@@ -858,7 +858,8 @@
       const c = j.candidate;
       S.byKey.set(c.key, c);
       input.value = '';
-      st.textContent = (j.existed ? 'already among the releases' : 'added') + `: ${c.artist} – ${c.title} (${TYPE_NAMES[c.type] || c.type}) — in the list`;
+      const other = c.releaseDate && Number(c.releaseDate.slice(0, 4)) !== Number(S.year) ? ` — NB: released ${c.releaseDate.slice(0, 4)}, not ${S.year} (✕ it if that's wrong)` : '';
+      st.textContent = (j.existed ? 'already among the releases' : 'added') + `: ${c.artist} – ${c.title} (${TYPE_NAMES[c.type] || c.type}) — in the list` + other;
       decide(c.key, 'in');
     } catch (e) {
       st.textContent = '✖ ' + e.message;

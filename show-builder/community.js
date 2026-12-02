@@ -9,7 +9,8 @@
 // two machines can each update different people between syncs.
 //
 // data/community-past.json: the labels/friends of the past lists and how active they are
-// now (community-activity.js, "check again" in the tab). Sync keeps the newer check.
+// now (community-activity.js, "check again" in the tab). Sync keeps the newer check — and
+// merges the labels/friends added there by hand (community-manual.js, POST /cl/past-add).
 //
 // The output is the HTML for radioštudent in the shape of modem-community-lists-2025:
 // a heading line, then per label/friend (A–Z) "Name ////" (the slashes link to their
@@ -24,6 +25,7 @@ const PAST = path.join(__dirname, 'data', 'community-past.json');
 // "From the shows": every label of the last two years' shows (community-shows.js)
 const SHOWS = path.join(__dirname, 'data', 'community-shows.json');
 const activity = require('./community-activity');
+const { mergeManual, norm } = require('./community-manual');
 const STATUSES = ['todo', 'sent', 'yes', 'received', 'formatted', 'published', 'no', 'noreply'];
 const FIELDS = ['name', 'kind', 'where', 'handle', 'status', 'notes', 'bandcamp', 'soundcloud', 'raw', 'picks'];
 
@@ -39,6 +41,10 @@ function writeAll(all) {
     fs.writeFileSync(path.join(dir, new Date().toISOString().slice(0, 10) + '.json'), text);
     fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort().slice(0, -60).forEach((f) => fs.unlinkSync(path.join(dir, f)));
   } catch (e) { /* a backup never stops a save */ }
+}
+function writePast(past) {
+  fs.writeFileSync(PAST + '.tmp', JSON.stringify(past, null, 1));
+  fs.renameSync(PAST + '.tmp', PAST);
 }
 const DEFAULT_INTRO = (n) => `★ ${n} labels and friends in alphabetical order and ${n} of their best-of lists in no particular order ★`;
 const emptyYear = () => ({ people: [], intro: { text: '', updated: 0 } });
@@ -153,6 +159,54 @@ function mount(app) {
     const year = Number(req.query.year) || new Date().getFullYear();
     const all = readJson(FILE, {});
     res.json({ ok: true, ...postHtml({ ...emptyYear(), ...(all[year] || {}) }) });
+  });
+
+  // A label or friend added by hand to "Still active?": its links (Bandcamp / SoundCloud /
+  // Instagram, any of them, pasted together) are looked up at once, like a check does.
+  app.post('/cl/past-add', async (req, res) => {
+    const { name, kind, links } = req.body || {};
+    const clean = String(name || '').trim();
+    if (!clean) return res.json({ ok: false, error: 'a name first' });
+    const key = norm(clean);
+    const urls = String(links || '').match(/https?:\/\/\S+/g) || [];
+    const row = { name: clean, kind: kind === 'friend' ? 'friend' : 'label', years: [], bandcamp: '', soundcloud: '', instagram: '', note: '', manual: true };
+    for (const u of urls) {
+      let url; try { url = new URL(u.replace(/[),.]+$/, '')); } catch (e) { continue; }
+      const host = url.hostname.replace(/^www\./, '');
+      if (host === 'soundcloud.com' || host === 'm.soundcloud.com') row.soundcloud = `https://soundcloud.com/${url.pathname.split('/')[1] || ''}`;
+      else if (host === 'instagram.com') row.instagram = `https://www.instagram.com/${url.pathname.split('/')[1] || ''}/`;
+      else row.bandcamp = url.origin; // a bandcamp.com page or the label's own domain on Bandcamp
+    }
+    const before = readJson(PAST, { rows: [] });
+    const there = (before.rows || []).find((r) => norm(r.name) === key);
+    if (there && !there.manual) return res.json({ ok: false, error: `${there.name} is already in the table (from the ${there.years.join(', ')} list${there.years.length > 1 ? 's' : ''})` });
+    if (row.bandcamp) {
+      try {
+        row.bc = await activity.bandcampFacts(row.bandcamp);
+        if (!row.instagram) row.instagram = (row.bc.links || []).find((u) => /instagram\.com/.test(u)) || '';
+      } catch (e) { row.note = 'Bandcamp: ' + String(e.message || e); }
+    }
+    if (row.soundcloud) {
+      try { row.sc = activity.soundcloudFacts(row.soundcloud); } catch (e) { row.note = [row.note, 'SoundCloud: ' + String(e.message || e)].filter(Boolean).join('; '); }
+    }
+    row.status = activity.verdict(row);
+    // into the file as it is now (a check may have finished while Bandcamp was asked)
+    const past = readJson(PAST, { rows: [] });
+    past.rows = (past.rows || []).filter((r) => norm(r.name) !== key || !r.manual);
+    past.rows.push(row);
+    past.manual = { ...(past.manual || {}), [key]: { name: clean, kind: row.kind, bandcamp: row.bandcamp, soundcloud: row.soundcloud, updated: Date.now() } };
+    writePast(mergeManual(past, null));
+    res.json({ ok: true, row });
+  });
+  // …and taken out again (only ones added by hand)
+  app.post('/cl/past-remove', (req, res) => {
+    const key = norm((req.body || {}).name);
+    const past = readJson(PAST, { rows: [] });
+    const row = (past.rows || []).find((r) => norm(r.name) === key);
+    if (!row || !row.manual) return res.json({ ok: false, error: 'only labels/friends added by hand can be taken out' });
+    past.manual = { ...(past.manual || {}), [key]: { name: row.name, deleted: true, updated: Date.now() } };
+    writePast(mergeManual(past, null));
+    res.json({ ok: true });
   });
 
   app.post('/cl/check', (req, res) => {

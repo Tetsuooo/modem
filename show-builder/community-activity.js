@@ -13,6 +13,7 @@
 const fs = require('fs');
 const path = require('path');
 const scanSoundcloud = require('./scan-soundcloud');
+const { mergeManual } = require('./community-manual');
 
 const PAST = path.join(__dirname, 'data', 'community-past.json');
 const LISTS = path.join(__dirname, 'data', 'community.json');
@@ -37,8 +38,9 @@ async function politeFetch(url, opts) {
 }
 
 async function bandcampFacts(url) {
-  const sub = new URL(url).hostname.split('.')[0];
-  const r = await politeFetch(`https://${sub}.bandcamp.com/music`, { headers: UA, redirect: 'follow' });
+  const u = new URL(url);
+  const page = /(^|\.)bandcamp\.com$/.test(u.hostname) ? `https://${u.hostname.split('.')[0]}.bandcamp.com/music` : `${u.origin}/music`; // or the label's own domain
+  const r = await politeFetch(page, { headers: UA, redirect: 'follow' });
   if (!r.ok) throw new Error('Bandcamp page ' + r.status);
   const h = await r.text();
   const m = h.match(/data-band="\{&quot;id&quot;:(\d+)/) || h.match(/band_id&quot;:(\d+)/) || h.match(/"band_id":\s*(\d+)/) || h.match(/[?&]band_id=(\d+)/);
@@ -110,9 +112,10 @@ if (require.main === module) (async () => {
     row.status = verdict(row);
     console.log(`${i}/${past.rows.length} ${row.name}: ${row.status}`);
   }
-  past.rows.sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }));
   past.checkedAt = Date.now();
-  fs.writeFileSync(PAST + '.tmp', JSON.stringify(past, null, 1));
+  // added / taken out by hand while this ran: kept (community-manual.js)
+  const out = mergeManual(past, readJson(PAST, { rows: [] }));
+  fs.writeFileSync(PAST + '.tmp', JSON.stringify(out, null, 1));
   fs.renameSync(PAST + '.tmp', PAST);
   console.log('done');
 })().catch((e) => { console.error(e); process.exit(1); });

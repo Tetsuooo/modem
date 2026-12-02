@@ -26,6 +26,13 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
 - Tested with two builders + a fake GitHub (both machines' picks and people end up on both,
   shown without a reload; idle Syncs say "up to date").
 - Community lists, "Still active?" + "From the shows": the row under the mouse lights up (blue edge); an invited row is green, and its "in 2026 ✔" turns into **✕ take off** on hover (asks first if they're already past "not asked yet" or have a list).
+- **Still active?: add a label / friend by hand** (name, label/friend, any Bandcamp / SoundCloud /
+  Instagram links pasted together; the label's own domain on Bandcamp works too) — looked up at once,
+  marked "by hand" (hover → ✕ to take it out; past-list rows can't be). Kept in community-past.json →
+  `manual` (community-manual.js): a "check again" and Sync both keep what was added / taken out on
+  either machine. Already on a past list → refused with which list.
+- Year-end: "+ add to the list" from a link was already there (field above the releases); it now
+  warns when the release came out in another year.
 - **On the Surface:** Sync, **restart the builder**, Sync again — *then* touch the Year-end list
   (the first Sync still runs the old code).
 

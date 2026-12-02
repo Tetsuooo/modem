@@ -425,6 +425,11 @@ button.warn { background: #3a2a1a; border-color: #6a4a22; color: #ffb066; }
 .cl-prow:not(.cl-head):hover .cl-pname { color: #fff; }
 .cl-prow.is-in { background: #12201a; }
 .cl-prow.is-in:hover { background: #1a2d24; box-shadow: inset 3px 0 0 #7dffb0; }
+.cl-addrow { margin: 4px 0 10px; }
+.cl-hand { margin-left: 4px; font: inherit; font-size: 10px; font-weight: 400; color: #9fc9ff; background: #14213a; border: 1px solid #2b4a7a; border-radius: 999px; padding: 0 6px; cursor: pointer; }
+.cl-hand b { display: none; }
+.cl-hand:hover { color: #ff8a8a; border-color: #8a3a3a; background: #2a1414; }
+.cl-hand:hover b { display: inline; }
 button.cl-in { background: none; border: 1px solid #2c5a40; border-radius: 999px; padding: 2px 8px; cursor: pointer; font: inherit; font-size: 11px; color: #7dffb0; white-space: nowrap; }
 button.cl-in .cl-in-off { display: none; }
 button.cl-in:hover { border-color: #8a3a3a; color: #ff8a8a; background: #2a1414; }

@@ -385,20 +385,26 @@
     const rows = [...(P.rows || [])].sort((a, b) => { const x = col[2](a), y = col[2](b); return (x < y ? -1 : x > y ? 1 : 0) * S.sort.dir; });
     const n = (s) => rows.filter((r) => r.status === s).length;
     body.innerHTML = `
-      <p class="ye-hint">The labels and friends of the 2022–2025 lists (best labels → community lists). <b>active</b> = something out on Bandcamp or SoundCloud in the last 12 months, <b>quiet</b> = 12–24 months, <b>gone</b> = longer. Releases per year are Bandcamp's; SC = SoundCloud uploads.
+      <p class="ye-hint">The labels and friends of the 2022–2025 lists (best labels → community lists), and any added by hand below. <b>active</b> = something out on Bandcamp or SoundCloud in the last 12 months, <b>quiet</b> = 12–24 months, <b>gone</b> = longer. Releases per year are Bandcamp's; SC = SoundCloud uploads.
       ${P.checkedAt ? `Checked ${new Date(P.checkedAt).toLocaleDateString()}.` : ''}</p>
       <div class="cl-bar">
         <span class="status">${n('active')} active · ${n('quiet')} quiet · ${n('gone')} gone</span>
         <button id="clCheck" class="ye-btn">↻ check again</button><span id="clCheckNote" class="status"></span>
         <button id="clCsv" class="ye-btn">⬇ spreadsheet (.csv)</button>
       </div>
+      <div class="cl-bar cl-addrow">
+        <input id="clPName" class="sc-input" placeholder="a label or friend not on a past list: name" style="max-width:260px">
+        <select id="clPKind" class="sc-input" style="max-width:90px"><option value="label">label</option><option value="friend">friend</option></select>
+        <input id="clPLinks" class="sc-input" placeholder="their Bandcamp / SoundCloud / Instagram link(s)" style="flex:1 1 300px">
+        <button id="clPAdd" class="ye-btn ye-in">+ add</button><span id="clPNote" class="status"></span>
+      </div>
       <div class="cl-past">
         <div class="cl-prow cl-head">${COLS.map(([k, t]) => `<span data-sort="${k}">${t}${S.sort.key === k ? (S.sort.dir > 0 ? ' ▴' : ' ▾') : ''}</span>`).join('')}<span>links</span><span></span></div>
         ${rows.map((r) => {
           const inYear = live().some((p) => norm(p.name) === norm(r.name));
           return `<div class="cl-prow${inYear ? ' is-in' : ''}" title="${escAttr([r.bc && r.bc.lastTitle ? 'last: ' + r.bc.lastTitle : '', (r.bc && r.bc.upcoming || []).length ? 'coming: ' + r.bc.upcoming.join('; ') : '', r.note || ''].filter(Boolean).join('\n'))}">
-            <span class="cl-pname">${esc(r.name)}${r.kind === 'friend' ? ' <span class="ye-x">friend</span>' : ''}${r.note ? ' <span class="ye-x">ⓘ</span>' : ''}</span>
-            <span>${r.years.map((y) => "'" + String(y).slice(2)).join(' ')}</span>
+            <span class="cl-pname">${esc(r.name)}${r.kind === 'friend' ? ' <span class="ye-x">friend</span>' : ''}${r.note ? ' <span class="ye-x">ⓘ</span>' : ''}${r.manual ? ` <button class="cl-hand" data-premove="${escAttr(r.name)}" title="added by hand — click to take it out of this table">by hand <b>✕</b></button>` : ''}</span>
+            <span>${r.years.length ? r.years.map((y) => "'" + String(y).slice(2)).join(' ') : '<span class="ye-x">—</span>'}</span>
             <span class="cl-now n-${r.status}">${r.status || '?'}</span>
             <span>${lastOf(r)}${(r.bc && r.bc.upcoming || []).length ? ' <span class="ye-played" title="announced">+' + r.bc.upcoming.length + ' soon</span>' : ''}</span>
             <span>${yr(r, 2024) || ''}</span><span>${yr(r, 2025) || ''}</span><span>${yr(r, 2026) || ''}</span>
@@ -413,6 +419,28 @@
     body.querySelectorAll('[data-sort]').forEach((h) => { h.onclick = () => { S.sort = { key: h.dataset.sort, dir: S.sort.key === h.dataset.sort ? -S.sort.dir : 1 }; renderPast(); }; });
     body.querySelectorAll('[data-invite]').forEach((b) => { b.onclick = () => { addFromPast(P.rows.find((r) => r.name === b.dataset.invite)); renderPast(); }; });
     wireUninvite(body, renderPast);
+    const addHand = async () => {
+      const name = el('clPName').value.trim(), note = el('clPNote');
+      if (!name) { el('clPName').focus(); return; }
+      el('clPAdd').disabled = true;
+      note.textContent = el('clPLinks').value.trim() ? 'looking it up on Bandcamp / SoundCloud…' : '';
+      try {
+        const j = await post('/cl/past-add', { name, kind: el('clPKind').value, links: el('clPLinks').value });
+        if (!j.ok) { note.textContent = '✖ ' + (j.error || 'not added'); return; }
+        await load(); // the table, with the new row
+        el('clPNote').textContent = `added: ${j.row.name} — ${j.row.status}`;
+      } catch (e) { note.textContent = '✖ ' + e.message; } finally { if (el('clPAdd')) el('clPAdd').disabled = false; }
+    };
+    el('clPAdd').onclick = addHand;
+    ['clPName', 'clPLinks'].forEach((id) => { el(id).onkeydown = (e) => { if (e.key === 'Enter') addHand(); }; });
+    body.querySelectorAll('[data-premove]').forEach((b) => {
+      b.onclick = async () => {
+        if (!confirm(`Take ${b.dataset.premove} out of this table?`)) return;
+        const j = await post('/cl/past-remove', { name: b.dataset.premove });
+        if (!j.ok) { alert(j.error); return; }
+        await load();
+      };
+    });
     el('clCsv').onclick = () => downloadCsv(rows);
     el('clCheck').onclick = async () => { await post('/cl/check'); pollCheck(); };
     pollCheck(true);

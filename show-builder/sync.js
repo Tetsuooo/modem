@@ -29,7 +29,8 @@
 //    list) → merge = per year, PERSON BY PERSON, the newer edit of each person wins (by its
 //    `updated`), so both machines can work on different people between syncs. A removed
 //    person stays as a `deleted` marker, so the other machine's copy doesn't bring them back.
-//  - community-past.json: how active the past lists' labels are now → the newer check wins.
+//  - community-past.json: how active the past lists' labels are now → the newer check wins,
+//    plus the labels/friends added (or taken out) by hand on either machine (community-manual.js).
 //
 // Two more files ride along WITHOUT being pushed by Sync: scripts/approvals.json
 // and src/assets/overrides.json, the decisions the SoundCloud-links and Tags tabs
@@ -45,6 +46,7 @@
 const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
+const { mergeManual } = require('./community-manual');
 
 const REPO_ROOT = path.join(__dirname, '..');
 const DATA_DIR = path.join(__dirname, 'data');
@@ -308,7 +310,9 @@ function runSync() {
     const mergedHistory = mergeHistory(localHistory, remoteHistory);
     const mergedYearEnd = mergeYearEnd(localYearEnd, remoteYearEnd);
     const mergedCommunity = mergeCommunity(localCommunity, remoteCommunity);
-    const mergedPast = !localPast ? remotePast : !remotePast ? localPast : ((localPast.checkedAt || 0) >= (remotePast.checkedAt || 0) ? localPast : remotePast);
+    // the newer check's rows, with the labels/friends added or taken out by hand on either machine
+    const mergedPast = !localPast ? remotePast : !remotePast ? localPast : (localPast.checkedAt || 0) > (remotePast.checkedAt || 0)
+      ? mergeManual(localPast, remotePast) : mergeManual(remotePast, localPast);
 
     // This machine's own copies of everything about to be reset, as they are now: kept in
     // data/.cache/sync-backups/ (the last 20 syncs), and put back if anything below fails.
