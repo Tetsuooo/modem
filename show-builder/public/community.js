@@ -50,7 +50,7 @@
   // ---------- loading + saving ---------------------------------------------------------
   async function load() {
     const j = await fetch('/cl/state?year=' + S.year).then((r) => r.json());
-    S.years = j.years; S.people = j.people || []; S.intro = j.intro || { text: '' }; S.past = j.past || { rows: [] };
+    S.years = j.years; S.people = j.people || []; S.intro = j.intro || { text: '' }; S.past = j.past || { rows: [] }; S.fromShows = j.fromShows || { rows: [] };
     S.loaded = true;
     render();
   }
@@ -91,7 +91,7 @@
       <div class="cl-bar">
         <select id="clYear">${S.years.map((y) => `<option${y === S.year ? ' selected' : ''}>${y}</option>`).join('')}</select>
         <div class="ye-seg">
-          ${[['invites', 'Invites &amp; lists'], ['post', 'Post HTML'], ['past', 'Still active?']].map(([v, t]) => `<button class="ye-seg-btn${S.view === v ? ' on' : ''}" data-view="${v}">${t}</button>`).join('')}
+          ${[['invites', 'Invites &amp; lists'], ['post', 'Post HTML'], ['past', 'Still active?'], ['shows', 'From the shows']].map(([v, t]) => `<button class="ye-seg-btn${S.view === v ? ' on' : ''}" data-view="${v}">${t}</button>`).join('')}
         </div>
         <span id="clSaveNote" class="cl-err"></span>
       </div>
@@ -100,6 +100,7 @@
     host().querySelectorAll('[data-view]').forEach((b) => { b.onclick = () => { S.view = b.dataset.view; render(); }; });
     if (S.view === 'invites') renderInvites(counts);
     else if (S.view === 'post') renderPost();
+    else if (S.view === 'shows') renderShows();
     else renderPast();
   }
 
@@ -210,7 +211,7 @@
     const ig = r.instagram || '';
     const p = {
       id: newId(), name: r.name, kind: r.kind || 'label', where: '', handle: ig, status: 'todo',
-      notes: `on the ${r.years.join(', ')} list${r.years.length > 1 ? 's' : ''}`,
+      notes: [r.years.length ? `on the ${r.years.join(', ')} list${r.years.length > 1 ? 's' : ''}` : 'never on a list', r.shows ? `played in ${r.shows.length} show${r.shows.length > 1 ? 's' : ''}` : ''].filter(Boolean).join(', '),
       bandcamp: r.bandcamp || '', soundcloud: r.soundcloud || '', raw: '', picks: '',
     };
     S.people.push(p); save(p);
@@ -415,6 +416,118 @@
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
     a.download = `community-lists-still-active-${new Date().toISOString().slice(0, 10)}.csv`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  }
+
+  // ---------- from the shows: every label of the last two years' shows -----------------------
+  // (show-builder/community-shows.js) — the same numbers as "Still active?", how often it was
+  // played, and whether it was ever on a list. ✎ sets its Bandcamp by hand.
+  const SCOLS = [
+    ['name', 'label', (r) => r.name.toLowerCase()],
+    ['shows', 'shows', (r) => -r.shows.length * 1000 - r.tracks],
+    ['tracks', 'tracks', (r) => -r.tracks],
+    ['years', 'on a list', (r) => (r.years.length ? r.years.join(',') : '0')],
+    ['status', 'now', (r) => ({ active: 0, quiet: 1, gone: 2, unknown: 3 })[r.status] ?? 3],
+    ['last', 'last release', (r) => lastOf(r)],
+    ['y24', "'24", (r) => -yr(r, 2024)],
+    ['y25', "'25", (r) => -yr(r, 2025)],
+    ['y26', "'26", (r) => -yr(r, 2026)],
+    ['total', 'all on BC', (r) => -((r.bc && r.bc.total) || 0)],
+    ['loc', 'where', (r) => (r.bc && r.bc.location) || 'zzz'],
+  ];
+  function renderShows() {
+    const body = el('clBody');
+    const F = S.fromShows || { rows: [] };
+    S.ssort = S.ssort || { key: 'shows', dir: 1 };
+    if (S.sNever === undefined) { S.sNever = true; S.sBig = false; }
+    const col = SCOLS.find((c) => c[0] === S.ssort.key) || SCOLS[1];
+    const q = norm(S.sq || '');
+    const all = F.rows || [];
+    const rows = all
+      .filter((r) => !S.sNever || !r.years.length)
+      .filter((r) => S.sBig || !r.big)
+      .filter((r) => !q || norm(r.name).includes(q))
+      .sort((a, b) => { const x = col[2](a), y = col[2](b); return (x < y ? -1 : x > y ? 1 : 0) * S.ssort.dir || b.shows.length - a.shows.length; });
+    const never = all.filter((r) => !r.years.length).length;
+    body.innerHTML = `
+      <p class="ye-hint">Every label tagged in the shows of the last two years${F.shows ? ` (#${F.shows[0]}–#${F.shows[1]})` : ''}: how many shows and tracks, whether it was ever on a best-labels / community list (any year since 2017), and its Bandcamp numbers as in "Still active?". <b>${never}</b> of ${all.length} were never on a list. ✎ sets a label's Bandcamp by hand (kept for every later check).
+      ${F.checkedAt ? `Checked ${new Date(F.checkedAt).toLocaleDateString()}.` : 'Not checked yet — press ↻.'}</p>
+      <div class="cl-bar">
+        <label class="cl-tog"><input type="checkbox" id="clNever"${S.sNever ? ' checked' : ''}> never on a list only</label>
+        <label class="cl-tog"><input type="checkbox" id="clBig"${S.sBig ? ' checked' : ''}> show big labels</label>
+        <input id="clSq" class="sc-input" placeholder="search a label" value="${escAttr(S.sq || '')}" style="max-width:220px">
+        <span class="status">${rows.length} shown</span>
+        <button id="clSCheck" class="ye-btn">↻ check again</button><span id="clSCheckNote" class="status"></span>
+        <button id="clSCsv" class="ye-btn">⬇ spreadsheet (.csv)</button>
+      </div>
+      <div class="cl-past">
+        <div class="cl-prow cl-srow cl-head">${SCOLS.map(([k, t]) => `<span data-ssort="${k}">${t}${S.ssort.key === k ? (S.ssort.dir > 0 ? ' ▴' : ' ▾') : ''}</span>`).join('')}<span>links</span><span></span></div>
+        ${rows.map((r) => {
+          const inYear = live().some((p) => norm(p.name) === norm(r.name));
+          const tip = [r.bc && r.bc.lastTitle ? 'last: ' + r.bc.lastTitle : '', (r.bc && r.bc.upcoming || []).length ? 'coming: ' + r.bc.upcoming.join('; ') : '', r.note || ''].filter(Boolean).join('\n');
+          return `<div class="cl-prow cl-srow" title="${escAttr(tip)}">
+            <span class="cl-pname">${esc(r.name)}${r.big ? ' <span class="ye-x">big</span>' : ''}${r.note ? ' <span class="ye-x">ⓘ</span>' : ''}</span>
+            <span title="${escAttr(r.shows.map((n) => '#' + n).join(' '))}">${r.shows.length}</span>
+            <span>${r.tracks || ''}</span>
+            <span>${r.years.length ? r.years.map((y) => "'" + String(y).slice(2)).join(' ') : '<span class="cl-never">never</span>'}</span>
+            <span class="cl-now n-${r.status}">${r.status === 'unknown' ? '?' : r.status}</span>
+            <span>${lastOf(r)}${(r.bc && r.bc.upcoming || []).length ? ' <span class="ye-played" title="announced">+' + r.bc.upcoming.length + '</span>' : ''}</span>
+            <span>${yr(r, 2024) || ''}</span><span>${yr(r, 2025) || ''}</span><span>${yr(r, 2026) || ''}</span>
+            <span>${(r.bc && r.bc.total) || ''}</span>
+            <span class="cl-loc">${esc((r.bc && r.bc.location) || '')}</span>
+            <span class="ye-go">${r.bandcamp ? `<a class="ye-go-bc${r.guessed ? ' cl-guess' : ''}" href="${escAttr(r.bandcamp)}" target="_blank" rel="noopener"${r.guessed ? ' title="found by its name — check it is theirs"' : ''}>BC${r.guessed ? '?' : ''}</a>` : ''}${r.instagram ? `<a class="cl-go-ig" href="${escAttr(r.instagram)}" target="_blank" rel="noopener">IG</a>` : ''}<button class="cl-fix" data-fix="${escAttr(r.key)}" title="set its Bandcamp by hand">✎</button></span>
+            <span>${inYear ? `<span class="cl-in">in ${S.year} ✔</span>` : `<button class="ye-btn" data-sinvite="${escAttr(r.key)}">+ invite</button>`}</span>
+          </div>`;
+        }).join('')}
+      </div>`;
+    el('clNever').onchange = (e) => { S.sNever = e.target.checked; renderShows(); };
+    el('clBig').onchange = (e) => { S.sBig = e.target.checked; renderShows(); };
+    el('clSq').oninput = (e) => { S.sq = e.target.value; const pos = e.target.selectionStart; renderShows(); const i = el('clSq'); i.focus(); i.setSelectionRange(pos, pos); };
+    body.querySelectorAll('[data-ssort]').forEach((h) => { h.onclick = () => { S.ssort = { key: h.dataset.ssort, dir: S.ssort.key === h.dataset.ssort ? -S.ssort.dir : 1 }; renderShows(); }; });
+    body.querySelectorAll('[data-sinvite]').forEach((b) => { b.onclick = () => { addFromPast(all.find((r) => r.key === b.dataset.sinvite)); renderShows(); }; });
+    body.querySelectorAll('[data-fix]').forEach((b) => {
+      b.onclick = async () => {
+        const r = all.find((x) => x.key === b.dataset.fix);
+        const url = prompt(`${r.name}: its Bandcamp address (empty = none)`, r.bandcamp || 'https://');
+        if (url === null) return;
+        b.textContent = '…';
+        const j = await post('/cl/shows-link', { key: r.key, bandcamp: url === 'https://' ? '' : url });
+        if (!j.ok) { alert(j.error || 'could not save'); renderShows(); return; }
+        Object.assign(r, j.row);
+        renderShows();
+      };
+    });
+    el('clSCsv').onclick = () => downloadShowsCsv(rows);
+    el('clSCheck').onclick = async () => { await post('/cl/shows-check'); pollShowsCheck(); };
+    pollShowsCheck(true);
+  }
+  function pollShowsCheck(quiet) {
+    clearTimeout(S.spoll);
+    fetch('/cl/shows-check-status').then((r) => r.json()).then((s) => {
+      const note = el('clSCheckNote');
+      if (!note) return;
+      if (s.state === 'running' || s.state === 'queued') {
+        note.textContent = '⏳ ' + ((s.log || []).slice(-1)[0] || 'checking…');
+        el('clSCheck').disabled = true;
+        S.spoll = setTimeout(() => pollShowsCheck(), 2000);
+        return;
+      }
+      el('clSCheck').disabled = false;
+      if (quiet) return;
+      if (s.state === 'error') { note.textContent = '✖ ' + (s.error || 'failed'); return; }
+      load();
+    }).catch(() => {});
+  }
+  function downloadShowsCsv(rows) {
+    const head = ['label', 'shows', 'which shows', 'tracks', 'on a list', 'now', 'last release', 'last release title', 'releases 2024', 'releases 2025', 'releases 2026', 'all on Bandcamp', 'location', 'Bandcamp', 'Instagram', 'big label', 'note'];
+    const q = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
+    const lines = rows.map((r) => [r.name, r.shows.length, r.shows.map((n) => '#' + n).join(' '), r.tracks, r.years.join(' ') || 'never', r.status, lastOf(r), r.bc && r.bc.lastTitle,
+      yr(r, 2024), yr(r, 2025), yr(r, 2026), r.bc && r.bc.total, r.bc && r.bc.location, r.bandcamp, r.instagram, r.big ? 'yes' : '', r.note].map(q).join(','));
+    const blob = new Blob(['﻿' + [head.map(q).join(','), ...lines].join('\r\n')], { type: 'text/csv;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `community-lists-labels-from-shows-${new Date().toISOString().slice(0, 10)}.csv`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   }

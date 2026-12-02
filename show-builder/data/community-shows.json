@@ -1,0 +1,4849 @@
+{
+ "checkedAt": 1796201128591,
+ "since": "2024-12-02",
+ "shows": [
+  201,
+  252
+ ],
+ "rows": [
+  {
+   "key": "ukiukiatama",
+   "name": "Ukiuki Atama",
+   "kind": "label",
+   "shows": [
+    206,
+    208,
+    210,
+    217,
+    222,
+    225,
+    230,
+    235,
+    236,
+    237,
+    244,
+    250
+   ],
+   "tracks": 12,
+   "bandcamp": "https://ukiukiatama.bandcamp.com",
+   "instagram": "http://www.instagram.com/ukiukiatama",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 74,
+    "albums": 65,
+    "perYear": {
+     "2017": 3,
+     "2018": 8,
+     "2019": 3,
+     "2020": 3,
+     "2021": 10,
+     "2022": 10,
+     "2023": 12,
+     "2024": 7,
+     "2025": 10,
+     "2026": 8
+    },
+    "last": "2026-10-10",
+    "lastTitle": "Rafatisu – bedroomyear",
+    "upcoming": [],
+    "location": "Japan",
+    "links": [
+     "https://soundcloud.com/ukiukiatama",
+     "http://www.instagram.com/ukiukiatama"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2018,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "status": "active"
+  },
+  {
+   "key": "katharsis",
+   "name": "Katharsis",
+   "kind": "label",
+   "shows": [
+    211,
+    217,
+    221,
+    233,
+    236,
+    239,
+    245,
+    248,
+    250
+   ],
+   "tracks": 14,
+   "bandcamp": "https://katharsis-label.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 67,
+    "albums": 66,
+    "perYear": {
+     "2020": 6,
+     "2021": 13,
+     "2022": 9,
+     "2023": 11,
+     "2024": 9,
+     "2025": 10,
+     "2026": 9
+    },
+    "last": "2026-10-26",
+    "lastTitle": "icfam – White Moon",
+    "upcoming": [
+     "2026-12-04 Monoconda – SATURA"
+    ],
+    "location": "Copenhagen, Denmark",
+    "links": []
+   },
+   "guessed": false,
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "status": "active"
+  },
+  {
+   "key": "orangemilk",
+   "name": "Orange Milk",
+   "kind": "label",
+   "shows": [
+    202,
+    210,
+    214,
+    218,
+    219,
+    226,
+    230,
+    248,
+    251
+   ],
+   "tracks": 11,
+   "bandcamp": "https://orangemilkrecords.bandcamp.com",
+   "instagram": "https://www.instagram.com/orangemilkrecords/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 214,
+    "albums": 213,
+    "perYear": {
+     "2011": 7,
+     "2012": 13,
+     "2013": 15,
+     "2014": 10,
+     "2015": 18,
+     "2016": 17,
+     "2017": 21,
+     "2018": 12,
+     "2019": 9,
+     "2020": 17,
+     "2021": 14,
+     "2022": 17,
+     "2023": 16,
+     "2024": 8,
+     "2025": 11,
+     "2026": 9
+    },
+    "last": "2026-10-30",
+    "lastTitle": "Shmu, Andy Loebs, galen tipton – ACROBATS IN THE NIGHT GARDEN",
+    "upcoming": [],
+    "location": "",
+    "links": [
+     "http://www.orangemilkrecords.com",
+     "https://soundcloud.com/orangemilk",
+     "https://www.facebook.com/pages/Orange-Milk-Records/138324672948458",
+     "https://www.instagram.com/orangemilkrecords/",
+     "https://twitter.com/orangemilkrecs"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2017,
+    2018,
+    2020,
+    2021,
+    2023,
+    2024
+   ],
+   "status": "active"
+  },
+  {
+   "key": "amspritzer",
+   "name": "am spritzer",
+   "kind": "label",
+   "shows": [
+    201,
+    214,
+    215,
+    221,
+    225,
+    241,
+    245
+   ],
+   "tracks": 13,
+   "bandcamp": "https://amspritzer.bandcamp.com",
+   "instagram": "https://www.instagram.com/amspritzer/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 42,
+    "albums": 22,
+    "perYear": {
+     "1970": 1,
+     "2018": 2,
+     "2020": 1,
+     "2021": 1,
+     "2022": 3,
+     "2023": 12,
+     "2024": 12,
+     "2025": 5,
+     "2026": 5
+    },
+    "last": "2026-11-29",
+    "lastTitle": "dj typscheis – freude riecht nach petrichor/koks",
+    "upcoming": [],
+    "location": "Athens, Ohio",
+    "links": [
+     "https://soundcloud.com/amspritzer",
+     "https://www.instagram.com/amspritzer/",
+     "https://www.youtube.com/@amspritzer3149/videos"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "phobho",
+   "name": "Pho Bho",
+   "kind": "label",
+   "shows": [
+    204,
+    208,
+    222,
+    229,
+    236,
+    242,
+    244
+   ],
+   "tracks": 11,
+   "bandcamp": "https://phobhorecords.bandcamp.com",
+   "instagram": "https://www.instagram.com/pho_bho_records/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 24,
+    "albums": 24,
+    "perYear": {
+     "2020": 2,
+     "2021": 4,
+     "2022": 2,
+     "2023": 3,
+     "2024": 4,
+     "2025": 5,
+     "2026": 4
+    },
+    "last": "2026-07-16",
+    "lastTitle": "V.A. – Pho Beat Bazar Vol. 6",
+    "upcoming": [
+     "2026-12-04 ñami~ñames – llegando a la luna"
+    ],
+    "location": "Turin, Italy",
+    "links": [
+     "https://soundcloud.com/phobhorecords",
+     "https://www.instagram.com/pho_bho_records/"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2024,
+    2025
+   ],
+   "status": "active"
+  },
+  {
+   "key": "soak",
+   "name": "soak",
+   "kind": "label",
+   "shows": [
+    210,
+    231,
+    233,
+    242,
+    243
+   ],
+   "tracks": 9,
+   "bandcamp": "",
+   "instagram": "",
+   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "big": false,
+   "years": [],
+   "status": "unknown"
+  },
+  {
+   "key": "bff",
+   "name": "BFF",
+   "kind": "label",
+   "shows": [
+    206,
+    213,
+    216,
+    218,
+    248
+   ],
+   "tracks": 8,
+   "bandcamp": "https://bffmusicbffmusic.bandcamp.com",
+   "instagram": "https://www.instagram.com/bffmusic0_0/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 13,
+    "albums": 13,
+    "perYear": {
+     "2023": 2,
+     "2024": 4,
+     "2025": 5,
+     "2026": 2
+    },
+    "last": "2026-09-21",
+    "lastTitle": "bogdan sėkalski – Final Boss Poems",
+    "upcoming": [],
+    "location": "Warsaw, Poland",
+    "links": [
+     "https://soundcloud.com/bffmusicbffmusic",
+     "https://www.instagram.com/bffmusic0_0/",
+     "https://www.facebook.com/bffmusicbffmusic"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2024
+   ],
+   "status": "active"
+  },
+  {
+   "key": "artetetra",
+   "name": "Artetetra",
+   "kind": "label",
+   "shows": [
+    202,
+    209,
+    227,
+    235,
+    240
+   ],
+   "tracks": 6,
+   "bandcamp": "https://artetetra.bandcamp.com",
+   "instagram": "https://www.instagram.com/artetetra_records/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 58,
+    "albums": 57,
+    "perYear": {
+     "2014": 1,
+     "2015": 5,
+     "2016": 6,
+     "2017": 6,
+     "2018": 4,
+     "2019": 2,
+     "2020": 5,
+     "2021": 6,
+     "2022": 5,
+     "2023": 6,
+     "2024": 3,
+     "2025": 4,
+     "2026": 5
+    },
+    "last": "2026-11-13",
+    "lastTitle": "Saturday Night Dengue – Saturday Night Dengue",
+    "upcoming": [],
+    "location": "Milan, Italy",
+    "links": [
+     "https://www.instagram.com/artetetra_records/",
+     "https://www.soundohm.com/label/artetetra"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "status": "active"
+  },
+  {
+   "key": "clam",
+   "name": "Clam",
+   "kind": "label",
+   "shows": [
+    207,
+    209,
+    222,
+    228,
+    250
+   ],
+   "tracks": 5,
+   "bandcamp": "https://clam-pressure.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 33,
+    "albums": 32,
+    "perYear": {
+     "2019": 1,
+     "2020": 5,
+     "2021": 5,
+     "2022": 3,
+     "2023": 3,
+     "2024": 4,
+     "2025": 7,
+     "2026": 5
+    },
+    "last": "2026-10-29",
+    "lastTitle": "Dilian – GOLEM",
+    "upcoming": [
+     "2026-12-11 Kuthi Jin – KiNDER PARNAXUS"
+    ],
+    "location": "",
+    "links": [
+     "https://soundcloud.com/clam-pressure,"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2020,
+    2021,
+    2023
+   ],
+   "status": "active"
+  },
+  {
+   "key": "mappa",
+   "name": "mappa",
+   "kind": "label",
+   "shows": [
+    202,
+    203,
+    207,
+    226,
+    239
+   ],
+   "tracks": 5,
+   "bandcamp": "https://mappa.bandcamp.com",
+   "instagram": "https://www.instagram.com/___mappa/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 74,
+    "albums": 74,
+    "perYear": {
+     "2016": 4,
+     "2017": 4,
+     "2018": 3,
+     "2019": 3,
+     "2020": 9,
+     "2021": 6,
+     "2022": 10,
+     "2023": 10,
+     "2024": 9,
+     "2025": 10,
+     "2026": 6
+    },
+    "last": "2026-09-10",
+    "lastTitle": "Various Artists – Synthetic Water Music",
+    "upcoming": [],
+    "location": "Lucenec, Slovakia",
+    "links": [
+     "https://www.instagram.com/___mappa/",
+     "https://soundcloud.com/mappaeditions"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2021,
+    2022,
+    2023,
+    2025
+   ],
+   "status": "active"
+  },
+  {
+   "key": "surf",
+   "name": "Surf",
+   "kind": "label",
+   "shows": [
+    209,
+    224,
+    226,
+    234,
+    249
+   ],
+   "tracks": 5,
+   "bandcamp": "https://surf.bandcamp.com",
+   "instagram": "https://www.instagram.com/official_wesurf",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 57,
+    "albums": 56,
+    "perYear": {
+     "2020": 10,
+     "2021": 19,
+     "2022": 7,
+     "2023": 8,
+     "2024": 6,
+     "2025": 3,
+     "2026": 4
+    },
+    "last": "2026-10-02",
+    "lastTitle": "Ashton Hyatt – 'Urban' Regurgitate",
+    "upcoming": [],
+    "location": "",
+    "links": [
+     "https://soundcloud.com/wesurf",
+     "https://www.instagram.com/official_wesurf"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2020,
+    2021,
+    2025
+   ],
+   "status": "active"
+  },
+  {
+   "key": "daddypower",
+   "name": "Daddypower",
+   "kind": "label",
+   "shows": [
+    202,
+    204,
+    214,
+    251
+   ],
+   "tracks": 6,
+   "bandcamp": "https://daddypower.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 38,
+    "albums": 37,
+    "perYear": {
+     "2011": 1,
+     "2012": 2,
+     "2013": 1,
+     "2014": 1,
+     "2015": 5,
+     "2016": 3,
+     "2017": 2,
+     "2018": 2,
+     "2019": 4,
+     "2020": 2,
+     "2021": 1,
+     "2022": 1,
+     "2023": 1,
+     "2024": 6,
+     "2025": 3,
+     "2026": 3
+    },
+    "last": "2026-11-06",
+    "lastTitle": "文 aa x ato hara – bun",
+    "upcoming": [],
+    "location": "",
+    "links": [
+     "http://soundcloud.com/daddypowwer",
+     "https://daddypower.cc"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2017,
+    2024
+   ],
+   "status": "active"
+  },
+  {
+   "key": "halo",
+   "name": "halo",
+   "kind": "label",
+   "shows": [
+    210,
+    233,
+    235,
+    236
+   ],
+   "tracks": 5,
+   "bandcamp": "https://halooo.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 16,
+    "albums": 14,
+    "perYear": {
+     "2024": 5,
+     "2025": 4,
+     "2026": 7
+    },
+    "last": "2026-07-21",
+    "lastTitle": "halo – Djubumba - 2024-2025 demotape (Remixies)",
+    "upcoming": [],
+    "location": "Japan",
+    "links": []
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "ginplatonic",
+   "name": "Gin&Platonic",
+   "kind": "label",
+   "shows": [
+    205,
+    210,
+    222,
+    228
+   ],
+   "tracks": 4,
+   "bandcamp": "https://ginandplatonic.bandcamp.com",
+   "instagram": "https://www.instagram.com/gin_and_platonic/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 32,
+    "albums": 32,
+    "perYear": {
+     "2018": 4,
+     "2019": 6,
+     "2020": 6,
+     "2021": 3,
+     "2022": 3,
+     "2023": 3,
+     "2024": 2,
+     "2025": 4,
+     "2026": 1
+    },
+    "last": "2025-12-27",
+    "lastTitle": "Ursula Sereghy – Unlock",
+    "upcoming": [
+     "2026-12-07 CNDSD – EmptyZip"
+    ],
+    "location": "",
+    "links": [
+     "http://ginandplatonic.online",
+     "https://soundcloud.com/ginandplatonic",
+     "https://www.instagram.com/gin_and_platonic/",
+     "https://www.facebook.com/ginandplatonicmusic/",
+     "https://mastodon.social/@gin_and_platonic"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "status": "active"
+  },
+  {
+   "key": "mondoj",
+   "name": "Mondoj",
+   "kind": "label",
+   "shows": [
+    202,
+    211,
+    218,
+    233
+   ],
+   "tracks": 4,
+   "bandcamp": "https://mondoj.bandcamp.com",
+   "instagram": "https://www.instagram.com/mondoj_/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 32,
+    "albums": 32,
+    "perYear": {
+     "2017": 2,
+     "2018": 4,
+     "2019": 3,
+     "2020": 4,
+     "2021": 5,
+     "2022": 2,
+     "2023": 2,
+     "2024": 5,
+     "2025": 4,
+     "2026": 1
+    },
+    "last": "2026-02-27",
+    "lastTitle": "vic bang – Oda",
+    "upcoming": [],
+    "location": "Warsaw, Poland",
+    "links": [
+     "http://www.mondoj.org",
+     "https://www.instagram.com/mondoj_/",
+     "https://soundcloud.com/mondoj-org"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2019,
+    2020,
+    2022
+   ],
+   "status": "active"
+  },
+  {
+   "key": "nonlocalresearch",
+   "name": "Nonlocal Research",
+   "kind": "label",
+   "shows": [
+    222,
+    225,
+    227,
+    248
+   ],
+   "tracks": 4,
+   "bandcamp": "https://nonlocalresearch.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 39,
+    "albums": 39,
+    "perYear": {
+     "2013": 1,
+     "2016": 1,
+     "2017": 6,
+     "2018": 3,
+     "2019": 5,
+     "2020": 4,
+     "2021": 3,
+     "2022": 4,
+     "2023": 3,
+     "2024": 4,
+     "2025": 4,
+     "2026": 1
+    },
+    "last": "2026-09-18",
+    "lastTitle": "Pacific Interest – Rasch Rasch",
+    "upcoming": [],
+    "location": "Chigualoco, Chile",
+    "links": []
+   },
+   "guessed": false,
+   "years": [
+    2018,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "status": "active"
+  },
+  {
+   "key": "seedlink",
+   "name": "Seedlink⁺",
+   "kind": "label",
+   "shows": [
+    206,
+    217,
+    235,
+    237
+   ],
+   "tracks": 4,
+   "bandcamp": "https://seedlink.bandcamp.com",
+   "instagram": "",
+   "note": "Bandcamp page found by its name, not from the tracks — check it is theirs (✎ to change)",
+   "big": false,
+   "bc": {
+    "total": 41,
+    "albums": 26,
+    "perYear": {
+     "2019": 1,
+     "2020": 6,
+     "2021": 5,
+     "2022": 6,
+     "2023": 2,
+     "2024": 4,
+     "2025": 8,
+     "2026": 9
+    },
+    "last": "2026-11-24",
+    "lastTitle": "ity – Imaginarium",
+    "upcoming": [],
+    "location": "Amsterdam, Netherlands",
+    "links": []
+   },
+   "guessed": true,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "pacificcitysoundvisions",
+   "name": "Pacific City Sound Visions",
+   "kind": "label",
+   "shows": [
+    212,
+    220,
+    224,
+    229
+   ],
+   "tracks": 3,
+   "bandcamp": "https://pacificcitysoundvisions.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 43,
+    "albums": 43,
+    "perYear": {
+     "2008": 2,
+     "2011": 1,
+     "2014": 1,
+     "2015": 1,
+     "2016": 4,
+     "2017": 2,
+     "2018": 3,
+     "2020": 4,
+     "2021": 2,
+     "2022": 4,
+     "2023": 4,
+     "2024": 6,
+     "2025": 4,
+     "2026": 5
+    },
+    "last": "2026-10-31",
+    "lastTitle": "Monopoly Child Nightlife – Flying Dreams",
+    "upcoming": [
+     "2026-12-04 Black Joker – Outer Planetary Oasis"
+    ],
+    "location": "Athens, Greece",
+    "links": [
+     "http://www.pacificitysoundvisions.com"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "ecofuturismcorporation",
+   "name": "Eco Futurism Corporation",
+   "kind": "label",
+   "shows": [
+    216,
+    221,
+    235
+   ],
+   "tracks": 8,
+   "bandcamp": "https://eco-futurism-corp.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 35,
+    "albums": 35,
+    "perYear": {
+     "2015": 3,
+     "2016": 5,
+     "2017": 3,
+     "2018": 4,
+     "2020": 3,
+     "2021": 1,
+     "2022": 1,
+     "2023": 1,
+     "2024": 1,
+     "2025": 6,
+     "2026": 7
+    },
+    "last": "2026-09-13",
+    "lastTitle": "Eco Futurism Corporation – Solarmodern: Chillstep Village",
+    "upcoming": [],
+    "location": "Sydney, Australia",
+    "links": [
+     "https://soundcloud.com/eco-futurism-corp",
+     "https://twitter.com/EcoFutrCorp"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2017
+   ],
+   "status": "active"
+  },
+  {
+   "key": "portraiture",
+   "name": "Portraiture",
+   "kind": "label",
+   "shows": [
+    224,
+    239,
+    242
+   ],
+   "tracks": 8,
+   "bandcamp": "https://portraitureplatform.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 7,
+    "albums": 6,
+    "perYear": {
+     "2025": 3,
+     "2026": 3,
+     "2027": 1
+    },
+    "last": "2026-06-19",
+    "lastTitle": "music lovers anonymous – I painted my fence in the rain so I could do it all over again",
+    "upcoming": [
+     "2027-01-01 Zachary Howenstein – A lamb is a lamb"
+    ],
+    "location": "Kingston, New York",
+    "links": []
+   },
+   "guessed": false,
+   "years": [
+    2025
+   ],
+   "status": "active"
+  },
+  {
+   "key": "muzik",
+   "name": "Muzik",
+   "kind": "label",
+   "shows": [
+    227,
+    237,
+    250
+   ],
+   "tracks": 5,
+   "bandcamp": "",
+   "instagram": "",
+   "note": "Bandcamp: Bandcamp page 404",
+   "big": false,
+   "years": [],
+   "status": "unknown"
+  },
+  {
+   "key": "awaport",
+   "name": "awaport",
+   "kind": "label",
+   "shows": [
+    218,
+    225,
+    238
+   ],
+   "tracks": 3,
+   "bandcamp": "https://awaport.bandcamp.com",
+   "instagram": "https://www.instagram.com/awaport_____",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 5,
+    "albums": 5,
+    "perYear": {
+     "2024": 2,
+     "2025": 2,
+     "2026": 1
+    },
+    "last": "2026-05-01",
+    "lastTitle": "0xygen – [awa005] 0xygen - Dolla 0xides",
+    "upcoming": [],
+    "location": "Japan",
+    "links": [
+     "http://soundcloud.com/awaport",
+     "https://www.instagram.com/awaport_____",
+     "https://twitter.com/awaport_____"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "deleted",
+   "name": "Deleted",
+   "kind": "label",
+   "shows": [
+    207,
+    231,
+    236
+   ],
+   "tracks": 3,
+   "bandcamp": "https://deletedeletedeleted.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 12,
+    "albums": 12,
+    "perYear": {
+     "2024": 2,
+     "2025": 3,
+     "2026": 7
+    },
+    "last": "2026-11-06",
+    "lastTitle": "rainfield – A Lighter Sentence",
+    "upcoming": [],
+    "location": "New York, New York",
+    "links": [
+     "https://soundcloud.com/deletedlosangeles"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "genome666mbp",
+   "name": "Genome 6.66Mbp",
+   "kind": "label",
+   "shows": [
+    201,
+    212,
+    220
+   ],
+   "tracks": 3,
+   "bandcamp": "https://genome666mbp.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 51,
+    "albums": 51,
+    "perYear": {
+     "2016": 3,
+     "2017": 4,
+     "2018": 6,
+     "2019": 7,
+     "2020": 5,
+     "2021": 7,
+     "2023": 5,
+     "2024": 9,
+     "2025": 4,
+     "2026": 1
+    },
+    "last": "2026-06-05",
+    "lastTitle": "Quit Life – Spin",
+    "upcoming": [],
+    "location": "Shanghai, China",
+    "links": [
+     "https://soundcloud.com/genomeshanghai"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "slagwerk",
+   "name": "Slagwerk",
+   "kind": "label",
+   "shows": [
+    201,
+    213,
+    223
+   ],
+   "tracks": 3,
+   "bandcamp": "https://slagwerk.bandcamp.com",
+   "instagram": "",
+   "note": "Bandcamp page found by its name, not from the tracks — check it is theirs (✎ to change)",
+   "big": false,
+   "bc": {
+    "total": 78,
+    "albums": 78,
+    "perYear": {
+     "2017": 5,
+     "2018": 14,
+     "2019": 10,
+     "2020": 10,
+     "2021": 9,
+     "2022": 4,
+     "2023": 8,
+     "2024": 4,
+     "2025": 4,
+     "2026": 10
+    },
+    "last": "2026-10-30",
+    "lastTitle": "bambinodj – Moon Heart / As One",
+    "upcoming": [],
+    "location": "Brussels, Belgium",
+    "links": [
+     "http://www.slag-werk.com"
+    ]
+   },
+   "guessed": true,
+   "years": [
+    2019,
+    2020,
+    2021
+   ],
+   "status": "active"
+  },
+  {
+   "key": "unseelie",
+   "name": "unseelie",
+   "kind": "label",
+   "shows": [
+    217,
+    219,
+    221
+   ],
+   "tracks": 3,
+   "bandcamp": "",
+   "instagram": "",
+   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "big": false,
+   "years": [],
+   "status": "unknown"
+  },
+  {
+   "key": "xvience",
+   "name": "XVIENCE",
+   "kind": "label",
+   "shows": [
+    219,
+    242
+   ],
+   "tracks": 6,
+   "bandcamp": "https://xvience.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 2,
+    "albums": 2,
+    "perYear": {
+     "2025": 1,
+     "2026": 1
+    },
+    "last": "2026-06-27",
+    "lastTitle": "XVIENCE – suspension",
+    "upcoming": [],
+    "location": "Japan",
+    "links": [
+     "http://linktr.ee/xvience"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "collerette",
+   "name": "Collerette",
+   "kind": "label",
+   "shows": [
+    204,
+    218
+   ],
+   "tracks": 5,
+   "bandcamp": "https://collerette.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 2,
+    "albums": 2,
+    "perYear": {
+     "2025": 2
+    },
+    "last": "2025-07-30",
+    "lastTitle": "Betty Hammerschlag – Forever Young",
+    "upcoming": [],
+    "location": "France",
+    "links": [
+     "https://soundcloud.com/collerette"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2025
+   ],
+   "status": "quiet"
+  },
+  {
+   "key": "lom",
+   "name": "LOM",
+   "kind": "label",
+   "shows": [
+    212,
+    240
+   ],
+   "tracks": 4,
+   "bandcamp": "",
+   "instagram": "",
+   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "big": false,
+   "years": [],
+   "status": "unknown"
+  },
+  {
+   "key": "roca",
+   "name": "Roca",
+   "kind": "label",
+   "shows": [
+    220,
+    239
+   ],
+   "tracks": 4,
+   "bandcamp": "https://rocahaha.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 6,
+    "albums": 6,
+    "perYear": {
+     "2022": 1,
+     "2023": 2,
+     "2025": 2,
+     "2026": 1
+    },
+    "last": "2026-05-24",
+    "lastTitle": "Boy Lucid – Sky People",
+    "upcoming": [],
+    "location": "London, UK",
+    "links": []
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "bambooshows",
+   "name": "Bamboo Shows",
+   "kind": "label",
+   "shows": [
+    202,
+    215
+   ],
+   "tracks": 3,
+   "bandcamp": "https://bambooshows.bandcamp.com",
+   "instagram": "https://www.instagram.com/erevan_bamboo/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 17,
+    "albums": 17,
+    "perYear": {
+     "2019": 1,
+     "2020": 2,
+     "2021": 2,
+     "2022": 2,
+     "2023": 2,
+     "2024": 4,
+     "2025": 3,
+     "2026": 1
+    },
+    "last": "2026-05-20",
+    "lastTitle": "Apulati Bien – Audiovisual Yonk",
+    "upcoming": [],
+    "location": "Lyon, France",
+    "links": [
+     "http://www.bambooshows.com",
+     "https://soundcloud.com/bambooshows",
+     "https://facebook.com/bambooshows",
+     "https://www.youtube.com/channel/UCmDxEYruiBAjPnnfeCLd3pg",
+     "https://www.instagram.com/erevan_bamboo/"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2025
+   ],
+   "status": "active"
+  },
+  {
+   "key": "mizuha",
+   "name": "Mizuha 罔象",
+   "kind": "label",
+   "shows": [
+    227,
+    237
+   ],
+   "tracks": 3,
+   "bandcamp": "https://mizuhamizuha.bandcamp.com",
+   "instagram": "https://www.instagram.com/mizuha.cc/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 28,
+    "albums": 28,
+    "perYear": {
+     "2021": 2,
+     "2022": 3,
+     "2023": 2,
+     "2024": 8,
+     "2025": 5,
+     "2026": 8
+    },
+    "last": "2026-10-09",
+    "lastTitle": "V/A – ISOS five seasons: 夏",
+    "upcoming": [],
+    "location": "Tokyo, Japan",
+    "links": [
+     "https://www.instagram.com/mizuha.cc/",
+     "https://soundcloud.com/mizuha-cc"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2021,
+    2022
+   ],
+   "status": "active"
+  },
+  {
+   "key": "discrepant",
+   "name": "Discrepant",
+   "kind": "label",
+   "shows": [
+    211,
+    252
+   ],
+   "tracks": 2,
+   "bandcamp": "https://discrepant.bandcamp.com",
+   "instagram": "https://www.instagram.com/d.i.s.c.r.e.p.a.n.t/",
+   "note": "Bandcamp page found by its name, not from the tracks — check it is theirs (✎ to change)",
+   "big": true,
+   "bc": {
+    "total": 276,
+    "albums": 276,
+    "perYear": {
+     "2011": 1,
+     "2012": 4,
+     "2013": 4,
+     "2014": 4,
+     "2015": 10,
+     "2016": 12,
+     "2017": 22,
+     "2018": 28,
+     "2019": 24,
+     "2020": 22,
+     "2021": 15,
+     "2022": 24,
+     "2023": 24,
+     "2024": 24,
+     "2025": 28,
+     "2026": 30
+    },
+    "last": "2026-11-27",
+    "lastTitle": "Tropic Brut – Variations on Mass Tourism — Songs from the Modular Coast",
+    "upcoming": [
+     "2026-12-11 Various – Anthology of Mechanical Folklore Vol.1: The Ruthless Mechanism of the World",
+     "2026-12-11 Akane – Monchhichi",
+     "2026-12-04 Black Joker – Outer Planetary Oasis"
+    ],
+    "location": "",
+    "links": [
+     "http://discrepant.net",
+     "https://www.instagram.com/d.i.s.c.r.e.p.a.n.t/",
+     "http://www.facebook.com/pages/Discrepant/143827958971580?ref=ts",
+     "https://soundcloud.com/discrepant",
+     "https://www.discogs.com/label/300431-Discrepant"
+    ]
+   },
+   "guessed": true,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "exiles",
+   "name": "Exiles",
+   "kind": "label",
+   "shows": [
+    202,
+    213
+   ],
+   "tracks": 2,
+   "bandcamp": "https://exiles-electronics.bandcamp.com",
+   "instagram": "https://www.instagram.com/exileselectronics/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 93,
+    "albums": 92,
+    "perYear": {
+     "2017": 3,
+     "2018": 10,
+     "2019": 16,
+     "2020": 16,
+     "2021": 12,
+     "2022": 17,
+     "2023": 10,
+     "2024": 4,
+     "2025": 3,
+     "2026": 2
+    },
+    "last": "2026-09-04",
+    "lastTitle": "Natalie Szende – vvvvv",
+    "upcoming": [],
+    "location": "Budapest, Hungary",
+    "links": [
+     "https://www.facebook.com/exileselectronics/",
+     "https://soundcloud.com/exiles-electronics",
+     "https://www.instagram.com/exileselectronics/"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   "status": "active"
+  },
+  {
+   "key": "glint",
+   "name": "glint music",
+   "kind": "label",
+   "shows": [
+    231,
+    243
+   ],
+   "tracks": 2,
+   "bandcamp": "",
+   "instagram": "",
+   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "big": false,
+   "years": [],
+   "status": "unknown"
+  },
+  {
+   "key": "iu",
+   "name": "i.u",
+   "kind": "label",
+   "shows": [
+    227,
+    244
+   ],
+   "tracks": 2,
+   "bandcamp": "https://inunison.bandcamp.com",
+   "instagram": "https://www.instagram.com/i.u_label/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 12,
+    "albums": 12,
+    "perYear": {
+     "2020": 1,
+     "2021": 3,
+     "2022": 3,
+     "2023": 3,
+     "2025": 1,
+     "2026": 1
+    },
+    "last": "2026-07-29",
+    "lastTitle": "Inferior Design – Inferior Design - Mobile Home Sagas",
+    "upcoming": [],
+    "location": "Brussels, Belgium",
+    "links": [
+     "https://soundcloud.com/inunisonlabel",
+     "https://www.instagram.com/i.u_label/"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2025
+   ],
+   "status": "active"
+  },
+  {
+   "key": "jollies",
+   "name": "Jollies",
+   "kind": "label",
+   "shows": [
+    243,
+    248
+   ],
+   "tracks": 2,
+   "bandcamp": "https://jollies.bandcamp.com",
+   "instagram": "https://www.instagram.com/jollies_records/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 37,
+    "albums": 37,
+    "perYear": {
+     "2019": 5,
+     "2020": 3,
+     "2021": 6,
+     "2022": 4,
+     "2023": 3,
+     "2024": 5,
+     "2025": 4,
+     "2026": 7
+    },
+    "last": "2026-10-15",
+    "lastTitle": "burça – Rain dance",
+    "upcoming": [],
+    "location": "Brooklyn, New York",
+    "links": [
+     "http://www.jolliesrecords.com/",
+     "https://www.instagram.com/jollies_records/"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   "status": "active"
+  },
+  {
+   "key": "kumocommunication",
+   "name": "Kumo Communication",
+   "kind": "label",
+   "shows": [
+    210,
+    249
+   ],
+   "tracks": 2,
+   "bandcamp": "https://kumocommunication.bandcamp.com",
+   "instagram": "https://www.instagram.com/imseeketa/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 66,
+    "albums": 56,
+    "perYear": {
+     "2016": 1,
+     "2017": 7,
+     "2018": 7,
+     "2019": 2,
+     "2020": 5,
+     "2021": 4,
+     "2022": 3,
+     "2023": 12,
+     "2024": 10,
+     "2025": 7,
+     "2026": 8
+    },
+    "last": "2026-11-07",
+    "lastTitle": "seaketa – guitar",
+    "upcoming": [],
+    "location": "Japan",
+    "links": [
+     "https://twitter.com/Kumoc_001",
+     "https://twitter.com/seaketaseaketa",
+     "https://www.instagram.com/imseeketa/",
+     "https://soundcloud.com/seaketa"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "status": "active"
+  },
+  {
+   "key": "mindclub",
+   "name": "Mind Club",
+   "kind": "label",
+   "shows": [
+    202,
+    214
+   ],
+   "tracks": 2,
+   "bandcamp": "https://mindclub.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 20,
+    "albums": 13,
+    "perYear": {
+     "2014": 2,
+     "2015": 1,
+     "2017": 2,
+     "2018": 1,
+     "2019": 2,
+     "2020": 5,
+     "2022": 1,
+     "2023": 1,
+     "2024": 3,
+     "2025": 2
+    },
+    "last": "2025-09-12",
+    "lastTitle": "MIND CLUB – DJ NJ Drone - \"live\" mixtape for unseelie (UNSLMX015)",
+    "upcoming": [],
+    "location": "New York, New York",
+    "links": [
+     "http://soundcloud.com/mind-club-worldwide"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "quiet"
+  },
+  {
+   "key": "montage",
+   "name": "Montage",
+   "kind": "label",
+   "shows": [
+    211,
+    226
+   ],
+   "tracks": 2,
+   "bandcamp": "https://m0ntage.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 42,
+    "albums": 32,
+    "perYear": {
+     "2016": 1,
+     "2017": 1,
+     "2018": 1,
+     "2019": 6,
+     "2020": 3,
+     "2021": 3,
+     "2022": 5,
+     "2023": 6,
+     "2024": 3,
+     "2025": 8,
+     "2026": 5
+    },
+    "last": "2026-06-24",
+    "lastTitle": "cratje – Music To Hug Your Friends Vol. I",
+    "upcoming": [],
+    "location": "Brussels, Belgium",
+    "links": [
+     "https://www.facebook.com/mntgrecords/"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2021,
+    2022
+   ],
+   "status": "active"
+  },
+  {
+   "key": "ost",
+   "name": "ost",
+   "kind": "label",
+   "shows": [
+    206,
+    226
+   ],
+   "tracks": 2,
+   "bandcamp": "",
+   "instagram": "",
+   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "big": false,
+   "years": [],
+   "status": "unknown"
+  },
+  {
+   "key": "pampsychia",
+   "name": "Pampsychia",
+   "kind": "label",
+   "shows": [
+    208,
+    217
+   ],
+   "tracks": 2,
+   "bandcamp": "https://pampsychia.bandcamp.com",
+   "instagram": "https://www.instagram.com/pampsychia_editions/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 21,
+    "albums": 21,
+    "perYear": {
+     "2018": 2,
+     "2019": 3,
+     "2020": 2,
+     "2021": 4,
+     "2022": 2,
+     "2023": 3,
+     "2024": 3,
+     "2025": 2
+    },
+    "last": "2025-07-09",
+    "lastTitle": "Reptilian Expo – Pozzi Poco Profondi",
+    "upcoming": [],
+    "location": "Italy",
+    "links": [
+     "https://www.instagram.com/pampsychia_editions/",
+     "https://soundcloud.com/pampsychia",
+     "https://www.facebook.com/pampsychiaeditions/"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "status": "quiet"
+  },
+  {
+   "key": "patienceimpatience",
+   "name": "Patience / Impatience",
+   "kind": "label",
+   "shows": [
+    203,
+    226
+   ],
+   "tracks": 2,
+   "bandcamp": "https://patienceimpatience.bandcamp.com",
+   "instagram": "https://www.instagram.com/patienceimpatience/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 23,
+    "albums": 22,
+    "perYear": {
+     "2019": 3,
+     "2020": 1,
+     "2021": 1,
+     "2022": 6,
+     "2023": 3,
+     "2024": 4,
+     "2025": 3,
+     "2026": 2
+    },
+    "last": "2026-11-20",
+    "lastTitle": "B. Close – B. Chamber (Stratum B)",
+    "upcoming": [],
+    "location": "New York, New York",
+    "links": [
+     "https://www.havesomepatience.com/",
+     "https://www.instagram.com/patienceimpatience/"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2025
+   ],
+   "status": "active"
+  },
+  {
+   "key": "riforma",
+   "name": "Riforma",
+   "kind": "label",
+   "shows": [
+    223,
+    230
+   ],
+   "tracks": 2,
+   "bandcamp": "https://riforma.bandcamp.com",
+   "instagram": "http://instagram.com/riformaxxl",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 47,
+    "albums": 47,
+    "perYear": {
+     "2020": 4,
+     "2021": 8,
+     "2022": 8,
+     "2023": 5,
+     "2024": 12,
+     "2025": 5,
+     "2026": 5
+    },
+    "last": "2026-11-30",
+    "lastTitle": "Örlygur Steinar Arnalds – að umorða",
+    "upcoming": [],
+    "location": "Italy",
+    "links": [
+     "https://t.me/riformalabel",
+     "http://riformalabel.cargo.site",
+     "http://instagram.com/riformaxxl"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2025
+   ],
+   "status": "active"
+  },
+  {
+   "key": "sedessaisirpublishing",
+   "name": "se Dessaisir Publishing",
+   "kind": "label",
+   "shows": [
+    206,
+    240
+   ],
+   "tracks": 2,
+   "bandcamp": "https://sedessaisirpublishing.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 10,
+    "albums": 10,
+    "perYear": {
+     "2024": 4,
+     "2025": 2,
+     "2026": 4
+    },
+    "last": "2026-10-16",
+    "lastTitle": "Pelican Daughters – The Low Bar",
+    "upcoming": [],
+    "location": "Australia",
+    "links": []
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "spa",
+   "name": "SPA",
+   "kind": "label",
+   "shows": [
+    225,
+    236
+   ],
+   "tracks": 2,
+   "bandcamp": "https://sparecordings.bandcamp.com",
+   "instagram": "https://www.instagram.com/spa_recordings/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 18,
+    "albums": 18,
+    "perYear": {
+     "2019": 4,
+     "2020": 2,
+     "2021": 2,
+     "2022": 2,
+     "2023": 1,
+     "2024": 5,
+     "2025": 1,
+     "2026": 1
+    },
+    "last": "2026-04-01",
+    "lastTitle": "Betty Hammerschlag – TYPE SHIT",
+    "upcoming": [],
+    "location": "Cologne, Germany",
+    "links": [
+     "https://www.instagram.com/spa_recordings/",
+     "http://soundcloud.com/spa_recordings",
+     "https://sparecordings.de"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "sum",
+   "name": "ŠUM",
+   "kind": "label",
+   "shows": [
+    227,
+    236
+   ],
+   "tracks": 2,
+   "bandcamp": "https://sumrecords.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 52,
+    "albums": 42,
+    "perYear": {
+     "2019": 8,
+     "2020": 7,
+     "2021": 6,
+     "2022": 5,
+     "2023": 8,
+     "2024": 6,
+     "2025": 10,
+     "2026": 2
+    },
+    "last": "2026-04-06",
+    "lastTitle": "Various Artists – Skate or Die",
+    "upcoming": [],
+    "location": "New Jersey",
+    "links": []
+   },
+   "guessed": false,
+   "years": [
+    2019
+   ],
+   "status": "active"
+  },
+  {
+   "key": "svbkvlt",
+   "name": "SVBKVLT",
+   "kind": "label",
+   "shows": [
+    206,
+    224
+   ],
+   "tracks": 2,
+   "bandcamp": "https://svbkvlt.bandcamp.com",
+   "instagram": "https://www.instagram.com/svbkvlt/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 89,
+    "albums": 89,
+    "perYear": {
+     "2013": 7,
+     "2014": 3,
+     "2015": 2,
+     "2016": 7,
+     "2017": 5,
+     "2018": 7,
+     "2019": 7,
+     "2020": 7,
+     "2021": 8,
+     "2022": 9,
+     "2023": 9,
+     "2024": 5,
+     "2025": 7,
+     "2026": 6
+    },
+    "last": "2026-10-29",
+    "lastTitle": "Zoë Mc Pherson feat. Jay Mitta – 3OK",
+    "upcoming": [
+     "2026-12-03 Scotch Rolex – 崩れた記録 Kuzureta Kiroku"
+    ],
+    "location": "UK",
+    "links": [
+     "https://soundcloud.com/svbkvlt",
+     "https://www.instagram.com/svbkvlt/"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2017
+   ],
+   "status": "active"
+  },
+  {
+   "key": "taxfree",
+   "name": "Tax Free",
+   "kind": "label",
+   "shows": [
+    203,
+    229
+   ],
+   "tracks": 2,
+   "bandcamp": "https://taxfreerecords.bandcamp.com",
+   "instagram": "https://www.instagram.com/tax_free_records/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 55,
+    "albums": 55,
+    "perYear": {
+     "2019": 5,
+     "2020": 9,
+     "2021": 10,
+     "2022": 8,
+     "2023": 7,
+     "2024": 4,
+     "2025": 6,
+     "2026": 6
+    },
+    "last": "2026-11-24",
+    "lastTitle": "(13) – La Città dei Pini Marittimi",
+    "upcoming": [],
+    "location": "Berlin, Germany",
+    "links": [
+     "https://soundcloud.com/taxfreerec",
+     "https://www.instagram.com/tax_free_records/",
+     "https://www.youtube.com/channel/UCRWLqgZ2XAPx5CzjPY-yUgg/playlists"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "transatlantic",
+   "name": "Transatlantic",
+   "kind": "label",
+   "shows": [
+    229,
+    239
+   ],
+   "tracks": 2,
+   "bandcamp": "https://transatlanticrecords.bandcamp.com",
+   "instagram": "https://www.instagram.com/transatlantic.earth/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 28,
+    "albums": 28,
+    "perYear": {
+     "2017": 1,
+     "2018": 2,
+     "2019": 1,
+     "2021": 1,
+     "2022": 4,
+     "2023": 4,
+     "2024": 6,
+     "2025": 4,
+     "2026": 5
+    },
+    "last": "2026-10-30",
+    "lastTitle": "Lux18 – Bart Vivaldi’s Adventures",
+    "upcoming": [],
+    "location": "Berlin, Germany",
+    "links": [
+     "http://transatlantic.earth",
+     "http://soundcloud.com/transatlanticrecords",
+     "https://www.instagram.com/transatlantic.earth/"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "gudserben",
+   "name": "gud serben",
+   "kind": "label",
+   "shows": [
+    249
+   ],
+   "tracks": 6,
+   "bandcamp": "https://gudserben.bandcamp.com",
+   "instagram": "http://instagram.com/gudserben",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 33,
+    "albums": 15,
+    "perYear": {
+     "2024": 3,
+     "2025": 9,
+     "2026": 21
+    },
+    "last": "2026-11-27",
+    "lastTitle": "ZA$X – #PESO",
+    "upcoming": [],
+    "location": "Milan, Italy",
+    "links": [
+     "http://instagram.com/gudserben"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "bugtech",
+   "name": "bugtech",
+   "kind": "label",
+   "shows": [
+    205
+   ],
+   "tracks": 5,
+   "bandcamp": "https://bugtech.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 4,
+    "albums": 4,
+    "perYear": {
+     "2023": 3,
+     "2025": 1
+    },
+    "last": "2025-01-25",
+    "lastTitle": "Various artists – Environ On&On",
+    "upcoming": [],
+    "location": "Seattle, Washington",
+    "links": []
+   },
+   "guessed": false,
+   "years": [
+    2023
+   ],
+   "status": "quiet"
+  },
+  {
+   "key": "cime",
+   "name": "Cime",
+   "kind": "label",
+   "shows": [
+    215
+   ],
+   "tracks": 5,
+   "bandcamp": "https://cime-world.bandcamp.com",
+   "instagram": "https://www.instagram.com/cime.world/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 12,
+    "albums": 12,
+    "perYear": {
+     "2020": 1,
+     "2021": 2,
+     "2022": 2,
+     "2023": 2,
+     "2024": 2,
+     "2025": 1,
+     "2026": 2
+    },
+    "last": "2026-09-25",
+    "lastTitle": "urge2bite – AG:LX.25.U2B",
+    "upcoming": [],
+    "location": "Leipzig, Germany",
+    "links": [
+     "https://www.instagram.com/cime.world/",
+     "https://soundcloud.com/cime-world"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "status": "active"
+  },
+  {
+   "key": "colorinc",
+   "name": "Color:inc",
+   "kind": "label",
+   "shows": [
+    250
+   ],
+   "tracks": 5,
+   "bandcamp": "",
+   "instagram": "",
+   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "big": false,
+   "years": [],
+   "status": "unknown"
+  },
+  {
+   "key": "charmlink",
+   "name": "charmlink",
+   "kind": "label",
+   "shows": [
+    208
+   ],
+   "tracks": 4,
+   "bandcamp": "https://charmlink.bandcamp.com",
+   "instagram": "http://instagram.com/charmlink.quest/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 4,
+    "albums": 3,
+    "perYear": {
+     "2023": 2,
+     "2024": 1,
+     "2025": 1
+    },
+    "last": "2025-03-07",
+    "lastTitle": "Various Artists – bloom:forever",
+    "upcoming": [],
+    "location": "Berlin, Germany",
+    "links": [
+     "http://charmlink.quest",
+     "https://soundcloud.com/charmlink",
+     "http://instagram.com/charmlink.quest/"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "quiet"
+  },
+  {
+   "key": "innermost",
+   "name": "InnerMost",
+   "kind": "label",
+   "shows": [
+    213
+   ],
+   "tracks": 4,
+   "bandcamp": "https://inner-most.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 17,
+    "albums": 13,
+    "perYear": {
+     "2020": 7,
+     "2021": 1,
+     "2022": 3,
+     "2023": 2,
+     "2024": 3,
+     "2025": 1
+    },
+    "last": "2025-05-15",
+    "lastTitle": "Inner Most – Drawerful",
+    "upcoming": [],
+    "location": "Reykjavík, Iceland",
+    "links": [
+     "https://www.inner-most.land/",
+     "https://soundcloud.com/inner-most",
+     "https://www.radionopal.com/?/%252523%2525252Finner-most#/inner-most",
+     "https://www.ninaprotocol.com/profiles/inner-most",
+     "https://freesound.org/people/inner_most_garden/"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2025
+   ],
+   "status": "quiet"
+  },
+  {
+   "key": "artfisia",
+   "name": "artfisia",
+   "kind": "label",
+   "shows": [
+    201
+   ],
+   "tracks": 3,
+   "bandcamp": "https://artfisia.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 5,
+    "albums": 5,
+    "perYear": {
+     "2019": 1,
+     "2021": 1,
+     "2023": 1,
+     "2024": 2
+    },
+    "last": "2024-12-06",
+    "lastTitle": "bREA, JJJJMP – CAMPOBRAVO",
+    "upcoming": [],
+    "location": "Mexico",
+    "links": []
+   },
+   "guessed": false,
+   "years": [],
+   "status": "quiet"
+  },
+  {
+   "key": "blush",
+   "name": "blush",
+   "kind": "label",
+   "shows": [
+    212
+   ],
+   "tracks": 3,
+   "bandcamp": "https://blushtbc.bandcamp.com",
+   "instagram": "https://www.instagram.com/blush_tbc/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 6,
+    "albums": 6,
+    "perYear": {
+     "2024": 1,
+     "2025": 2,
+     "2026": 3
+    },
+    "last": "2026-09-14",
+    "lastTitle": "perlah & sta dormida – parachute / this light",
+    "upcoming": [],
+    "location": "Glasgow, UK",
+    "links": [
+     "https://www.instagram.com/blush_tbc/",
+     "https://soundcloud.com/blushtbc",
+     "https://linktr.ee/blushtbc"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "centtauriinstitute",
+   "name": "Centtauri Institute",
+   "kind": "label",
+   "shows": [
+    218
+   ],
+   "tracks": 3,
+   "bandcamp": "https://centtauri.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 1,
+    "albums": 1,
+    "perYear": {
+     "2025": 1
+    },
+    "last": "2025-07-25",
+    "lastTitle": "Centtauri Institute – Centtauri Institute Vol. 1",
+    "upcoming": [],
+    "location": "Santiago, Chile",
+    "links": []
+   },
+   "guessed": false,
+   "years": [],
+   "status": "quiet"
+  },
+  {
+   "key": "coldstorage",
+   "name": "Cold Storage",
+   "kind": "label",
+   "shows": [
+    242
+   ],
+   "tracks": 3,
+   "bandcamp": "https://cold-storage.bandcamp.com",
+   "instagram": "https://www.instagram.com/coldeststorage/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 1,
+    "albums": 1,
+    "perYear": {
+     "2024": 1
+    },
+    "last": "2024-12-31",
+    "lastTitle": "Cold Storage – Diaries I",
+    "upcoming": [],
+    "location": "Brooklyn, New York",
+    "links": [
+     "https://soundcloud.com/coldeststorage",
+     "https://www.instagram.com/coldeststorage/"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "quiet"
+  },
+  {
+   "key": "hyperlink",
+   "name": "Hyperlink",
+   "kind": "label",
+   "shows": [
+    216
+   ],
+   "tracks": 3,
+   "bandcamp": "https://hyperlinkfr.bandcamp.com",
+   "instagram": "https://www.instagram.com/hyperlinkfr",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 14,
+    "albums": 14,
+    "perYear": {
+     "2021": 3,
+     "2022": 2,
+     "2023": 3,
+     "2024": 4,
+     "2025": 1,
+     "2026": 1
+    },
+    "last": "2026-10-02",
+    "lastTitle": "Hyperlink – egoseed - Audire",
+    "upcoming": [],
+    "location": "France",
+    "links": [
+     "https://soundcloud.com/hyperlinkfr",
+     "https://www.facebook.com/hyperlinkfr",
+     "https://www.instagram.com/hyperlinkfr"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2023,
+    2025
+   ],
+   "status": "active"
+  },
+  {
+   "key": "imprinteyes",
+   "name": "imprint eyes",
+   "kind": "label",
+   "shows": [
+    217
+   ],
+   "tracks": 3,
+   "bandcamp": "https://imprinteyes.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 2,
+    "albums": 2,
+    "perYear": {
+     "2025": 1,
+     "2026": 1
+    },
+    "last": "2026-03-27",
+    "lastTitle": "imprint eyes – various artists - intention",
+    "upcoming": [],
+    "location": "Cleveland, Ohio",
+    "links": [
+     "https://soundcloud.com/imprinteyes"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "nomorecomedowns",
+   "name": "no more comedowns",
+   "kind": "label",
+   "shows": [
+    207
+   ],
+   "tracks": 3,
+   "bandcamp": "https://nomorecomedowns.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 6,
+    "albums": 3,
+    "perYear": {
+     "2023": 1,
+     "2024": 3,
+     "2025": 2
+    },
+    "last": "2025-10-16",
+    "lastTitle": "Bob Traxx – Bob Traxx EP",
+    "upcoming": [],
+    "location": "Brussels, Belgium",
+    "links": []
+   },
+   "guessed": false,
+   "years": [],
+   "status": "quiet"
+  },
+  {
+   "key": "biofuturelaboratory",
+   "name": "Bio Future Laboratory",
+   "kind": "label",
+   "shows": [
+    230
+   ],
+   "tracks": 2,
+   "bandcamp": "https://bio-future-lab.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 28,
+    "albums": 28,
+    "perYear": {
+     "2017": 4,
+     "2018": 10,
+     "2019": 1,
+     "2020": 3,
+     "2022": 1,
+     "2025": 6,
+     "2026": 3
+    },
+    "last": "2026-08-11",
+    "lastTitle": "Bio Future Laboratory – MEGASTRUCTURE CLUB MUSIC II",
+    "upcoming": [],
+    "location": "Greenland",
+    "links": [
+     "https://soundcloud.com/bio-future-lab",
+     "https://vimeo.com/biofuturelab"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2018
+   ],
+   "status": "active"
+  },
+  {
+   "key": "focusupo",
+   "name": "focusupo",
+   "kind": "label",
+   "shows": [
+    235
+   ],
+   "tracks": 2,
+   "bandcamp": "https://focusupo.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 9,
+    "albums": 9,
+    "perYear": {
+     "2024": 3,
+     "2025": 4,
+     "2026": 2
+    },
+    "last": "2026-09-11",
+    "lastTitle": "poor mona – it's a cold comfort",
+    "upcoming": [],
+    "location": "Richmond, Virginia",
+    "links": [
+     "https://focusupo.itch.io"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "marmint",
+   "name": "Marmint",
+   "kind": "label",
+   "shows": [
+    216
+   ],
+   "tracks": 2,
+   "bandcamp": "https://marmintagency.bandcamp.com",
+   "instagram": "https://instagram.com/marmintagency",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 1,
+    "albums": 1,
+    "perYear": {
+     "2025": 1
+    },
+    "last": "2025-06-28",
+    "lastTitle": "Marmint Agency – Tüskebölcső",
+    "upcoming": [],
+    "location": "Hungary",
+    "links": [
+     "https://soundcloud.com/marmintagency",
+     "https://instagram.com/marmintagency"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "quiet"
+  },
+  {
+   "key": "mirrorworld",
+   "name": "MirrorWorld",
+   "kind": "label",
+   "shows": [
+    241
+   ],
+   "tracks": 2,
+   "bandcamp": "",
+   "instagram": "",
+   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "big": false,
+   "years": [],
+   "status": "unknown"
+  },
+  {
+   "key": "mysleepysnail",
+   "name": "my sleepy snail éditions",
+   "kind": "label",
+   "shows": [
+    223
+   ],
+   "tracks": 2,
+   "bandcamp": "https://mysleepysnail-editions.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 2,
+    "albums": 2,
+    "perYear": {
+     "2025": 1,
+     "2026": 1
+    },
+    "last": "2026-05-08",
+    "lastTitle": "m.j.suinat – Pushing the Screws",
+    "upcoming": [],
+    "location": "France",
+    "links": []
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "preciousleek",
+   "name": "precious leek",
+   "kind": "label",
+   "shows": [
+    212
+   ],
+   "tracks": 2,
+   "bandcamp": "https://preciousleek.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 47,
+    "albums": 41,
+    "perYear": {
+     "2018": 19,
+     "2019": 17,
+     "2020": 3,
+     "2021": 2,
+     "2022": 1,
+     "2024": 1,
+     "2025": 3,
+     "2026": 1
+    },
+    "last": "2026-02-14",
+    "lastTitle": "tal egg – a date with garlic {official ost}",
+    "upcoming": [],
+    "location": "",
+    "links": []
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "saldefete",
+   "name": "Sal de Fête",
+   "kind": "label",
+   "shows": [
+    241
+   ],
+   "tracks": 2,
+   "bandcamp": "https://saldefete.bandcamp.com",
+   "instagram": "https://www.instagram.com/saldefete/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 15,
+    "albums": 13,
+    "perYear": {
+     "2019": 3,
+     "2020": 3,
+     "2021": 1,
+     "2022": 1,
+     "2025": 5,
+     "2026": 2
+    },
+    "last": "2026-06-16",
+    "lastTitle": "Sal de Fête – GROTESQUES V/A",
+    "upcoming": [],
+    "location": "Brussels, Belgium",
+    "links": [
+     "https://www.instagram.com/saldefete/",
+     "https://soundcloud.com/saldefete",
+     "https://www.youtube.com/channel/UC0aYQozM8DsdRUPGrRZhubA/featured"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2020
+   ],
+   "status": "active"
+  },
+  {
+   "key": "sucata",
+   "name": "Sucata Tapes",
+   "kind": "label",
+   "shows": [
+    217
+   ],
+   "tracks": 2,
+   "bandcamp": "https://sucatatapes.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 55,
+    "albums": 55,
+    "perYear": {
+     "2014": 1,
+     "2015": 2,
+     "2017": 4,
+     "2018": 10,
+     "2019": 7,
+     "2020": 4,
+     "2021": 2,
+     "2022": 5,
+     "2023": 3,
+     "2024": 3,
+     "2025": 9,
+     "2026": 5
+    },
+    "last": "2026-11-06",
+    "lastTitle": "Munda – Delia",
+    "upcoming": [],
+    "location": "",
+    "links": [
+     "http://sucatatapes.com"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "swallowinghelmets",
+   "name": "Swallowing Helmets",
+   "kind": "label",
+   "shows": [
+    213
+   ],
+   "tracks": 2,
+   "bandcamp": "https://swallowinghelmets.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 19,
+    "albums": 16,
+    "perYear": {
+     "2016": 2,
+     "2018": 2,
+     "2019": 2,
+     "2020": 4,
+     "2021": 1,
+     "2022": 3,
+     "2023": 3,
+     "2025": 1,
+     "2026": 1
+    },
+    "last": "2026-06-01",
+    "lastTitle": "W. Ravenveer – MAGIA LÁCTEA",
+    "upcoming": [],
+    "location": "Brussels, Belgium",
+    "links": []
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "activiabenz",
+   "name": "activia benz",
+   "kind": "label",
+   "shows": [
+    222
+   ],
+   "tracks": 1,
+   "bandcamp": "https://activiabenz.bandcamp.com",
+   "instagram": "http://instagram.com/activiabenz",
+   "note": "Bandcamp page found by its name, not from the tracks — check it is theirs (✎ to change)",
+   "big": false,
+   "bc": {
+    "total": 36,
+    "albums": 36,
+    "perYear": {
+     "2012": 1,
+     "2013": 4,
+     "2014": 5,
+     "2015": 3,
+     "2016": 1,
+     "2017": 2,
+     "2018": 3,
+     "2019": 4,
+     "2020": 3,
+     "2021": 3,
+     "2022": 1,
+     "2024": 4,
+     "2025": 1,
+     "2026": 1
+    },
+    "last": "2026-08-07",
+    "lastTitle": "gorse panshawe – threads from the yarn barn",
+    "upcoming": [],
+    "location": "England, UK",
+    "links": [
+     "http://www.activiabenzplease.com",
+     "http://instagram.com/activiabenz",
+     "http://twitter.com/activiabenz"
+    ]
+   },
+   "guessed": true,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "anno",
+   "name": "anno",
+   "kind": "label",
+   "shows": [
+    213
+   ],
+   "tracks": 1,
+   "bandcamp": "https://anno2.bandcamp.com",
+   "instagram": "https://www.instagram.com/anno_._l/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 13,
+    "albums": 12,
+    "perYear": {
+     "2017": 1,
+     "2018": 1,
+     "2019": 2,
+     "2020": 3,
+     "2021": 1,
+     "2022": 1,
+     "2024": 1,
+     "2025": 3
+    },
+    "last": "2025-11-21",
+    "lastTitle": "Maniac Krypta & Larry Termite – 400 Cents",
+    "upcoming": [],
+    "location": "New York, New York",
+    "links": [
+     "https://www.instagram.com/anno_._l/",
+     "https://bsky.app/profile/anno.biz"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "quiet"
+  },
+  {
+   "key": "bie",
+   "name": "bié",
+   "kind": "label",
+   "shows": [
+    229
+   ],
+   "tracks": 1,
+   "bandcamp": "https://bierecords.bandcamp.com",
+   "instagram": "https://www.instagram.com/bie_records/",
+   "note": "Bandcamp page found by its name, not from the tracks — check it is theirs (✎ to change)",
+   "big": false,
+   "bc": {
+    "total": 43,
+    "albums": 42,
+    "perYear": {
+     "2021": 7,
+     "2022": 9,
+     "2023": 12,
+     "2024": 7,
+     "2025": 2,
+     "2026": 6
+    },
+    "last": "2026-09-11",
+    "lastTitle": "DaYe 大叶 – brain dancing, mouth no coming",
+    "upcoming": [],
+    "location": "Beijing, China",
+    "links": [
+     "https://www.biede.com/bie_records/",
+     "https://www.instagram.com/bie_records/",
+     "https://soundcloud.com/bie-records"
+    ]
+   },
+   "guessed": true,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "bientotveuves",
+   "name": "Bientôt Veuves",
+   "kind": "label",
+   "shows": [
+    202
+   ],
+   "tracks": 1,
+   "bandcamp": "",
+   "instagram": "",
+   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "big": false,
+   "years": [],
+   "status": "unknown"
+  },
+  {
+   "key": "blorpus",
+   "name": "Blorpus Editions",
+   "kind": "label",
+   "shows": [
+    205
+   ],
+   "tracks": 1,
+   "bandcamp": "https://blorpuseditions.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 58,
+    "albums": 58,
+    "perYear": {
+     "2022": 15,
+     "2023": 14,
+     "2024": 13,
+     "2025": 10,
+     "2026": 6
+    },
+    "last": "2026-09-03",
+    "lastTitle": "Vies – Schaduw / Fleeting Images",
+    "upcoming": [],
+    "location": "Chicago, Illinois",
+    "links": []
+   },
+   "guessed": false,
+   "years": [
+    2024
+   ],
+   "status": "active"
+  },
+  {
+   "key": "coclear",
+   "name": "co:clear",
+   "kind": "label",
+   "shows": [
+    251
+   ],
+   "tracks": 1,
+   "bandcamp": "https://coclear.bandcamp.com",
+   "instagram": "https://www.instagram.com/coclear_/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 9,
+    "albums": 9,
+    "perYear": {
+     "2024": 3,
+     "2025": 1,
+     "2026": 5
+    },
+    "last": "2026-10-30",
+    "lastTitle": "Portamento – At the Right Place at the Right Time",
+    "upcoming": [],
+    "location": "Glasgow, UK",
+    "links": [
+     "https://www.instagram.com/coclear_/",
+     "https://soundcloud.com/coclear"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "copyright420",
+   "name": "Copyright420",
+   "kind": "label",
+   "shows": [
+    236
+   ],
+   "tracks": 1,
+   "bandcamp": "https://copyright420.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 92,
+    "albums": 92,
+    "perYear": {
+     "2020": 39,
+     "2021": 21,
+     "2022": 12,
+     "2023": 8,
+     "2024": 3,
+     "2025": 7,
+     "2026": 2
+    },
+    "last": "2026-04-20",
+    "lastTitle": "copyright420.bandcamp.com – *CLICK HERE* Viral Audio clips on copyright420.bandcamp.com Four Hundred & Twenty 2026 Mixtape 1997 Special Edition [420th Anniversary BONUS TRACK Edition].zip",
+    "upcoming": [],
+    "location": "",
+    "links": []
+   },
+   "guessed": false,
+   "years": [
+    2024
+   ],
+   "status": "active"
+  },
+  {
+   "key": "cudighi",
+   "name": "Cudighi",
+   "kind": "label",
+   "shows": [
+    243
+   ],
+   "tracks": 1,
+   "bandcamp": "https://cudighirecords.bandcamp.com",
+   "instagram": "https://www.instagram.com/cudighirecords/",
+   "note": "Bandcamp page found by its name, not from the tracks — check it is theirs (✎ to change)",
+   "big": false,
+   "bc": {
+    "total": 91,
+    "albums": 91,
+    "perYear": {
+     "2018": 9,
+     "2019": 8,
+     "2020": 14,
+     "2021": 15,
+     "2022": 13,
+     "2023": 9,
+     "2024": 8,
+     "2025": 7,
+     "2026": 8
+    },
+    "last": "2026-11-27",
+    "lastTitle": "Karaocake – Take a toll",
+    "upcoming": [],
+    "location": "Los Angeles, California",
+    "links": [
+     "https://soundcloud.com/cudighirecords",
+     "https://www.facebook.com/cudighirecords/",
+     "https://twitter.com/cudighirecords",
+     "https://www.instagram.com/cudighirecords/",
+     "https://www.youtube.com/watch?v=Khh6LZEixVI"
+    ]
+   },
+   "guessed": true,
+   "years": [
+    2018,
+    2019,
+    2021
+   ],
+   "status": "active"
+  },
+  {
+   "key": "dismissyourself",
+   "name": "Dismiss Yourself",
+   "kind": "label",
+   "shows": [
+    208
+   ],
+   "tracks": 1,
+   "bandcamp": "https://dismissyourself.bandcamp.com",
+   "instagram": "https://www.instagram.com/dismissyourselfx",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 69,
+    "albums": 69,
+    "perYear": {
+     "2020": 7,
+     "2021": 17,
+     "2022": 17,
+     "2023": 5,
+     "2024": 6,
+     "2025": 13,
+     "2026": 4
+    },
+    "last": "2026-10-31",
+    "lastTitle": "Cacola – TRINITY;IDIOT",
+    "upcoming": [],
+    "location": "California",
+    "links": [
+     "https://dismiss.store",
+     "https://forums.dismissyourself.com",
+     "https://www.instagram.com/dismissyourselfx",
+     "https://youtube.com/dismissyourself",
+     "https://discord.gg/dismissyourself"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "divisi62",
+   "name": "DIVISI62",
+   "kind": "label",
+   "shows": [
+    242
+   ],
+   "tracks": 1,
+   "bandcamp": "https://divisi62.bandcamp.com",
+   "instagram": "http://www.instagram.com/divisi62",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 23,
+    "albums": 21,
+    "perYear": {
+     "2017": 1,
+     "2018": 3,
+     "2019": 2,
+     "2020": 1,
+     "2021": 3,
+     "2022": 2,
+     "2023": 2,
+     "2024": 4,
+     "2025": 2,
+     "2026": 3
+    },
+    "last": "2026-10-04",
+    "lastTitle": "Wahono, Riar Rizaldi – Tropenkolder",
+    "upcoming": [],
+    "location": "Jakarta, Indonesia",
+    "links": [
+     "http://www.instagram.com/divisi62",
+     "http://www.soundcloud.com/divisi62",
+     "http://www.facebook.com/divisi62"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "drownedbylocals",
+   "name": "Drowned by Locals",
+   "kind": "label",
+   "shows": [
+    248
+   ],
+   "tracks": 1,
+   "bandcamp": "https://drownedbylocals.bandcamp.com",
+   "instagram": "https://www.instagram.com/drownedbylocals",
+   "note": "Bandcamp page found by its name, not from the tracks — check it is theirs (✎ to change)",
+   "big": true,
+   "bc": {
+    "total": 52,
+    "albums": 46,
+    "perYear": {
+     "2020": 1,
+     "2021": 5,
+     "2022": 8,
+     "2023": 8,
+     "2024": 11,
+     "2025": 9,
+     "2026": 10
+    },
+    "last": "2026-10-16",
+    "lastTitle": "A LARGE SHEET OF MUSCLE – CHINESE BENEFITS",
+    "upcoming": [
+     "2026-12-11 FaltyDL – VEGA"
+    ],
+    "location": "Amman, Jordan",
+    "links": [
+     "https://drownedbylocals.com/",
+     "https://soundcloud.com/drownedbylocals",
+     "https://www.instagram.com/drownedbylocals",
+     "https://twitter.com/DrownedByLocals",
+     "https://www.youtube.com/@drownedbylocalstv"
+    ]
+   },
+   "guessed": true,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "em",
+   "name": "EM Records",
+   "kind": "label",
+   "shows": [
+    248
+   ],
+   "tracks": 1,
+   "bandcamp": "https://emrecords.bandcamp.com",
+   "instagram": "https://www.instagram.com/em_records_japan/",
+   "note": "",
+   "big": true,
+   "bc": {
+    "total": 128,
+    "albums": 126,
+    "perYear": {
+     "2018": 45,
+     "2019": 15,
+     "2020": 5,
+     "2021": 9,
+     "2022": 12,
+     "2023": 6,
+     "2024": 5,
+     "2025": 17,
+     "2026": 14
+    },
+    "last": "2026-11-14",
+    "lastTitle": "Warren Burt（ウォーレン・バート） – Three Movements from “Some Kind of Seasoning”（『ある種のスパイス』からの3楽章）",
+    "upcoming": [
+     "2026-12-25 Tong Music – Tong Music, 1986-1990",
+     "2026-12-25 Salon Kitty – 植物 (Shokubutsu)"
+    ],
+    "location": "Osaka Prefecture, Japan",
+    "links": [
+     "https://emrecords.net/",
+     "https://www.facebook.com/emrecordsjapan/",
+     "https://twitter.com/EM_Records_jp",
+     "https://www.instagram.com/em_records_japan/"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "enjoylife",
+   "name": "enjoy life",
+   "kind": "label",
+   "shows": [
+    226
+   ],
+   "tracks": 1,
+   "bandcamp": "https://enjoylife.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 96,
+    "albums": 95,
+    "perYear": {
+     "2001": 1,
+     "2012": 1,
+     "2014": 1,
+     "2016": 2,
+     "2017": 11,
+     "2018": 17,
+     "2019": 15,
+     "2020": 13,
+     "2021": 8,
+     "2022": 6,
+     "2023": 6,
+     "2024": 6,
+     "2025": 5,
+     "2026": 4
+    },
+    "last": "2026-09-01",
+    "lastTitle": "kaliente ilich & digital data – somatic echo",
+    "upcoming": [],
+    "location": "Warsaw, Poland",
+    "links": [
+     "https://www.facebook.com/enjoy-life-177284929381473/"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "ente",
+   "name": "Ente Tapes",
+   "kind": "label",
+   "shows": [
+    202
+   ],
+   "tracks": 1,
+   "bandcamp": "https://entetapes.bandcamp.com",
+   "instagram": "https://www.instagram.com/entetapes/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 17,
+    "albums": 11,
+    "perYear": {
+     "2017": 2,
+     "2020": 2,
+     "2022": 1,
+     "2023": 3,
+     "2024": 3,
+     "2025": 3,
+     "2026": 3
+    },
+    "last": "2026-09-04",
+    "lastTitle": "Svojat – Totalna deevolucija [single]",
+    "upcoming": [
+     "2026-12-04 Svojat – Fuga za narod"
+    ],
+    "location": "Ljubljana, Slovenia",
+    "links": [
+     "https://www.instagram.com/entetapes/"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "freqoptics",
+   "name": "FREQOPTICS",
+   "kind": "label",
+   "shows": [
+    235
+   ],
+   "tracks": 1,
+   "bandcamp": "https://freqoptics.bandcamp.com",
+   "instagram": "",
+   "note": "Bandcamp page found by its name, not from the tracks — check it is theirs (✎ to change)",
+   "big": false,
+   "bc": {
+    "total": 3,
+    "albums": 1,
+    "perYear": {
+     "2026": 3
+    },
+    "last": "2026-11-30",
+    "lastTitle": "FREQOPTICS+ – ART IMITATES LIFE IMITATES ART",
+    "upcoming": [],
+    "location": "Detroit, Michigan",
+    "links": [
+     "http://freqoptics.com"
+    ]
+   },
+   "guessed": true,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "gsv",
+   "name": "g_sv",
+   "kind": "label",
+   "shows": [
+    227
+   ],
+   "tracks": 1,
+   "bandcamp": "",
+   "instagram": "",
+   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "big": false,
+   "years": [],
+   "status": "unknown"
+  },
+  {
+   "key": "glamer",
+   "name": "glamer",
+   "kind": "label",
+   "shows": [
+    203
+   ],
+   "tracks": 1,
+   "bandcamp": "",
+   "instagram": "",
+   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "big": false,
+   "years": [],
+   "status": "unknown"
+  },
+  {
+   "key": "glarc",
+   "name": "GLARC",
+   "kind": "label",
+   "shows": [
+    210
+   ],
+   "tracks": 1,
+   "bandcamp": "https://glarc.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 29,
+    "albums": 29,
+    "perYear": {
+     "2016": 2,
+     "2017": 3,
+     "2018": 4,
+     "2019": 2,
+     "2020": 1,
+     "2021": 2,
+     "2022": 2,
+     "2023": 5,
+     "2024": 2,
+     "2025": 4,
+     "2026": 2
+    },
+    "last": "2026-10-22",
+    "lastTitle": "Raivo Sloan – I Can't Drive",
+    "upcoming": [],
+    "location": "Glasgow, UK",
+    "links": [
+     "http://glarc.net"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "hausumountain",
+   "name": "Hausu Mountain",
+   "kind": "label",
+   "shows": [
+    222
+   ],
+   "tracks": 1,
+   "bandcamp": "https://hausumountain.bandcamp.com",
+   "instagram": "",
+   "note": "Bandcamp page found by its name, not from the tracks — check it is theirs (✎ to change)",
+   "big": true,
+   "bc": {
+    "total": 162,
+    "albums": 161,
+    "perYear": {
+     "2012": 5,
+     "2013": 6,
+     "2014": 14,
+     "2015": 11,
+     "2016": 13,
+     "2017": 15,
+     "2018": 16,
+     "2019": 16,
+     "2020": 13,
+     "2021": 14,
+     "2022": 8,
+     "2023": 8,
+     "2024": 6,
+     "2025": 10,
+     "2026": 7
+    },
+    "last": "2026-11-06",
+    "lastTitle": "Cocojoey – STARS REROLL",
+    "upcoming": [],
+    "location": "Chicago, Illinois",
+    "links": [
+     "http://www.hausumountain.com"
+    ]
+   },
+   "guessed": true,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "iriaiverlag",
+   "name": "iriai verlag",
+   "kind": "label",
+   "shows": [
+    229
+   ],
+   "tracks": 1,
+   "bandcamp": "https://iriai.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 5,
+    "albums": 5,
+    "perYear": {
+     "2022": 1,
+     "2023": 1,
+     "2024": 2,
+     "2025": 1
+    },
+    "last": "2025-04-04",
+    "lastTitle": "C.D. Noé – Ornamental Hermits",
+    "upcoming": [],
+    "location": "",
+    "links": []
+   },
+   "guessed": false,
+   "years": [],
+   "status": "quiet"
+  },
+  {
+   "key": "isengard",
+   "name": "Isengard",
+   "kind": "label",
+   "shows": [
+    201
+   ],
+   "tracks": 1,
+   "bandcamp": "https://isengard1.bandcamp.com",
+   "instagram": "https://www.instagram.com/isengard_guilde/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 20,
+    "albums": 15,
+    "perYear": {
+     "2020": 1,
+     "2022": 1,
+     "2023": 2,
+     "2024": 2,
+     "2025": 6,
+     "2026": 8
+    },
+    "last": "2026-12-01",
+    "lastTitle": "Hugo Calcio – Send a letter to my love (feat. Elvira del Rocío)",
+    "upcoming": [],
+    "location": "Brussels, Belgium",
+    "links": [
+     "https://soundcloud.com/isengard01",
+     "https://www.instagram.com/isengard_guilde/",
+     "https://www.ninaprotocol.com/profiles/isengard.contact"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "kazumichikomatsu",
+   "name": "Kazumichi Komatsu",
+   "kind": "label",
+   "shows": [
+    249
+   ],
+   "tracks": 1,
+   "bandcamp": "",
+   "instagram": "",
+   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "big": false,
+   "years": [],
+   "status": "unknown"
+  },
+  {
+   "key": "kemiallisetystavat",
+   "name": "Kemialliset Ystävät",
+   "kind": "label",
+   "shows": [
+    202
+   ],
+   "tracks": 1,
+   "bandcamp": "https://kemiallisetystavat.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": true,
+   "bc": {
+    "total": 20,
+    "albums": 20,
+    "perYear": {
+     "2000": 1,
+     "2005": 2,
+     "2006": 2,
+     "2008": 1,
+     "2011": 1,
+     "2012": 2,
+     "2013": 1,
+     "2016": 2,
+     "2018": 2,
+     "2020": 1,
+     "2021": 1,
+     "2023": 1,
+     "2024": 1,
+     "2025": 1,
+     "2026": 1
+    },
+    "last": "2026-11-27",
+    "lastTitle": "Kemialliset Ystävät – Joskussaaret",
+    "upcoming": [],
+    "location": "Tampere, Finland",
+    "links": [
+     "http://www.kemiallisetystavat.com"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "kinship",
+   "name": "Kinship",
+   "kind": "label",
+   "shows": [
+    227
+   ],
+   "tracks": 1,
+   "bandcamp": "https://kin-ship.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 33,
+    "albums": 33,
+    "perYear": {
+     "2017": 1,
+     "2018": 10,
+     "2019": 2,
+     "2020": 5,
+     "2021": 2,
+     "2022": 4,
+     "2023": 2,
+     "2024": 1,
+     "2025": 4,
+     "2026": 2
+    },
+    "last": "2026-07-10",
+    "lastTitle": "Pearl Clutcher – For Friends Of Friends",
+    "upcoming": [],
+    "location": "Berlin, Germany",
+    "links": []
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "mmmeaningful",
+   "name": "M.M.〈Meaningful Music〉 ™",
+   "kind": "label",
+   "shows": [
+    252
+   ],
+   "tracks": 1,
+   "bandcamp": "",
+   "instagram": "",
+   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "big": false,
+   "years": [],
+   "status": "unknown"
+  },
+  {
+   "key": "molideltro",
+   "name": "moli del tro",
+   "kind": "label",
+   "shows": [
+    250
+   ],
+   "tracks": 1,
+   "bandcamp": "https://molideltro.bandcamp.com",
+   "instagram": "https://www.instagram.com/molideltro/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 19,
+    "albums": 18,
+    "perYear": {
+     "2022": 2,
+     "2023": 3,
+     "2024": 2,
+     "2025": 6,
+     "2026": 6
+    },
+    "last": "2026-10-23",
+    "lastTitle": "Pairi Daeza – Phosphene Island",
+    "upcoming": [
+     "2026-12-04 Keisuke Matsuda – Chord and Bug [MODUL 2]"
+    ],
+    "location": "Brussels, Belgium",
+    "links": [
+     "https://www.instagram.com/molideltro/",
+     "http://molideltro.com/"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "motionward",
+   "name": "Motion Ward",
+   "kind": "label",
+   "shows": [
+    203
+   ],
+   "tracks": 1,
+   "bandcamp": "https://motionward.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 24,
+    "albums": 23,
+    "perYear": {
+     "2015": 1,
+     "2016": 1,
+     "2017": 1,
+     "2018": 1,
+     "2019": 3,
+     "2020": 5,
+     "2021": 2,
+     "2022": 2,
+     "2023": 1,
+     "2024": 2,
+     "2026": 5
+    },
+    "last": "2026-10-20",
+    "lastTitle": "Hysterical Love Project – February's Album",
+    "upcoming": [],
+    "location": "Los Angeles, California",
+    "links": []
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "musicpackage",
+   "name": "Music Package",
+   "kind": "label",
+   "shows": [
+    247
+   ],
+   "tracks": 1,
+   "bandcamp": "",
+   "instagram": "",
+   "note": "Bandcamp: Bandcamp page 404",
+   "big": false,
+   "years": [],
+   "status": "unknown"
+  },
+  {
+   "key": "musiquemuscle",
+   "name": "Musique Muscle",
+   "kind": "label",
+   "shows": [
+    249
+   ],
+   "tracks": 1,
+   "bandcamp": "https://musiquemuscle.bandcamp.com",
+   "instagram": "https://www.instagram.com/musiquemuscle/?hl=fr",
+   "note": "Bandcamp page found by its name, not from the tracks — check it is theirs (✎ to change)",
+   "big": false,
+   "bc": {
+    "total": 26,
+    "albums": 26,
+    "perYear": {
+     "2016": 1,
+     "2017": 2,
+     "2018": 3,
+     "2019": 5,
+     "2020": 3,
+     "2021": 2,
+     "2022": 2,
+     "2023": 2,
+     "2024": 3,
+     "2025": 1,
+     "2026": 2
+    },
+    "last": "2026-10-01",
+    "lastTitle": "Log Planter – Log Planter",
+    "upcoming": [],
+    "location": "Brussels, Belgium",
+    "links": [
+     "https://www.facebook.com/Musique-Muscle-637127739781042/",
+     "https://soundcloud.com/user-597893369",
+     "https://www.instagram.com/musiquemuscle/?hl=fr"
+    ]
+   },
+   "guessed": true,
+   "years": [
+    2021
+   ],
+   "status": "active"
+  },
+  {
+   "key": "mykesrhiza",
+   "name": "mykesrhiza",
+   "kind": "label",
+   "shows": [
+    202
+   ],
+   "tracks": 1,
+   "bandcamp": "https://mykesrhiza.bandcamp.com",
+   "instagram": "",
+   "note": "Bandcamp page found by its name, not from the tracks — check it is theirs (✎ to change)",
+   "big": false,
+   "bc": {
+    "total": 5,
+    "albums": 5,
+    "perYear": {
+     "2024": 1,
+     "2025": 3,
+     "2026": 1
+    },
+    "last": "2026-08-25",
+    "lastTitle": "Chihei Hatakeyama + Ken Ikeda – The Empty Rose",
+    "upcoming": [],
+    "location": "Tokyo, Japan",
+    "links": []
+   },
+   "guessed": true,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "odyxxey",
+   "name": "Odyxxey",
+   "kind": "label",
+   "shows": [
+    229
+   ],
+   "tracks": 1,
+   "bandcamp": "https://odyxxey.bandcamp.com",
+   "instagram": "http://instagram.com/odyxxey",
+   "note": "Bandcamp page found by its name, not from the tracks — check it is theirs (✎ to change)",
+   "big": false,
+   "bc": {
+    "total": 9,
+    "albums": 8,
+    "perYear": {
+     "2023": 1,
+     "2024": 5,
+     "2025": 3
+    },
+    "last": "2025-11-27",
+    "lastTitle": "Virginia Waters – Naked",
+    "upcoming": [],
+    "location": "London, UK",
+    "links": [
+     "http://odyxxey.com",
+     "http://instagram.com/odyxxey",
+     "http://twitter.com/odyxxey"
+    ]
+   },
+   "guessed": true,
+   "years": [],
+   "status": "quiet"
+  },
+  {
+   "key": "opal",
+   "name": "Opal Tapes",
+   "kind": "label",
+   "shows": [
+    207
+   ],
+   "tracks": 1,
+   "bandcamp": "https://opaltapes.bandcamp.com",
+   "instagram": "https://www.instagram.com/opaltapes/",
+   "note": "",
+   "big": true,
+   "bc": {
+    "total": 356,
+    "albums": 355,
+    "perYear": {
+     "2012": 11,
+     "2013": 24,
+     "2014": 18,
+     "2015": 25,
+     "2016": 31,
+     "2017": 23,
+     "2018": 28,
+     "2019": 36,
+     "2020": 47,
+     "2021": 33,
+     "2022": 14,
+     "2023": 8,
+     "2024": 18,
+     "2025": 27,
+     "2026": 12,
+     "2027": 1
+    },
+    "last": "2026-10-29",
+    "lastTitle": "Kass Voren – 400up",
+    "upcoming": [
+     "2027-02-12 Viktor Toikkanen – Kulo"
+    ],
+    "location": "Newcastle Upon Tyne, UK",
+    "links": [
+     "https://www.instagram.com/opaltapes/",
+     "https://soundcloud.com/opaltapes"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "otherpeople",
+   "name": "other people",
+   "kind": "label",
+   "shows": [
+    224
+   ],
+   "tracks": 1,
+   "bandcamp": "https://otherpeople.bandcamp.com",
+   "instagram": "https://www.instagram.com/0p__0__/",
+   "note": "Bandcamp page found by its name, not from the tracks — check it is theirs (✎ to change)",
+   "big": false,
+   "bc": {
+    "total": 66,
+    "albums": 62,
+    "perYear": {
+     "2013": 2,
+     "2014": 5,
+     "2015": 8,
+     "2016": 5,
+     "2017": 1,
+     "2018": 3,
+     "2019": 2,
+     "2020": 6,
+     "2021": 2,
+     "2022": 6,
+     "2023": 5,
+     "2024": 8,
+     "2025": 9,
+     "2026": 4
+    },
+    "last": "2026-11-20",
+    "lastTitle": "AEAEA – Mist",
+    "upcoming": [],
+    "location": "New York, New York",
+    "links": [
+     "http://www.other-people.net",
+     "https://www.instagram.com/0p__0__/",
+     "https://linktr.ee/other___people",
+     "http://www.facebook.com/otherpeoplenyc"
+    ]
+   },
+   "guessed": true,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "peripheryserpentine",
+   "name": "Periphery Serpentine",
+   "kind": "label",
+   "shows": [
+    225
+   ],
+   "tracks": 1,
+   "bandcamp": "https://peripheryserpentine.bandcamp.com",
+   "instagram": "https://www.instagram.com/periphery.serpentine/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 6,
+    "albums": 5,
+    "perYear": {
+     "2022": 2,
+     "2023": 2,
+     "2025": 1,
+     "2026": 1
+    },
+    "last": "2026-06-05",
+    "lastTitle": "Robin Michel – nouns in a way into a place",
+    "upcoming": [],
+    "location": "Basel, Switzerland",
+    "links": [
+     "https://soundcloud.com/periphery-serpentine/",
+     "https://www.instagram.com/periphery.serpentine/"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "promesses",
+   "name": "Promesses",
+   "kind": "label",
+   "shows": [
+    223
+   ],
+   "tracks": 1,
+   "bandcamp": "https://promesses.bandcamp.com",
+   "instagram": "https://www.instagram.com/_promesses/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 54,
+    "albums": 54,
+    "perYear": {
+     "2017": 3,
+     "2018": 3,
+     "2019": 2,
+     "2020": 2,
+     "2021": 6,
+     "2022": 6,
+     "2023": 5,
+     "2024": 9,
+     "2025": 10,
+     "2026": 8
+    },
+    "last": "2026-11-27",
+    "lastTitle": "La Favi – Adicta (Remixes)",
+    "upcoming": [],
+    "location": "Paris, France",
+    "links": [
+     "https://soundcloud.com/prmsss/",
+     "https://www.facebook.com/prmsss/",
+     "https://www.instagram.com/_promesses/",
+     "https://www.youtube.com/c/Promesses-yt"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "puro",
+   "name": "Puro",
+   "kind": "label",
+   "shows": [
+    251
+   ],
+   "tracks": 1,
+   "bandcamp": "",
+   "instagram": "",
+   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "big": false,
+   "years": [],
+   "status": "unknown"
+  },
+  {
+   "key": "quantumnatives",
+   "name": "Quantum Natives",
+   "kind": "label",
+   "shows": [
+    204
+   ],
+   "tracks": 1,
+   "bandcamp": "https://quantumnatives.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 2,
+    "albums": 2,
+    "perYear": {
+     "2020": 1,
+     "2022": 1
+    },
+    "last": "2022-03-04",
+    "lastTitle": "undo despot – A64D",
+    "upcoming": [],
+    "location": "Croydon, UK",
+    "links": [
+     "http://quantumnatives.com/"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "status": "gone"
+  },
+  {
+   "key": "relaxin",
+   "name": "Relaxin",
+   "kind": "label",
+   "shows": [
+    202
+   ],
+   "tracks": 1,
+   "bandcamp": "https://relaxinrecords.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 21,
+    "albums": 20,
+    "perYear": {
+     "2022": 3,
+     "2023": 1,
+     "2024": 6,
+     "2025": 4,
+     "2026": 7
+    },
+    "last": "2026-11-13",
+    "lastTitle": "GHANDRX – BEDROOM",
+    "upcoming": [],
+    "location": "London, UK",
+    "links": []
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "rottenfresh",
+   "name": "Rotten \\ Fresh",
+   "kind": "label",
+   "shows": [
+    228
+   ],
+   "tracks": 1,
+   "bandcamp": "https://rottenfresh.bandcamp.com",
+   "instagram": "https://www.instagram.com/rotten.fresh/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 62,
+    "albums": 62,
+    "perYear": {
+     "2017": 4,
+     "2018": 4,
+     "2019": 5,
+     "2020": 4,
+     "2021": 7,
+     "2022": 7,
+     "2023": 7,
+     "2024": 7,
+     "2025": 9,
+     "2026": 8
+    },
+    "last": "2026-10-23",
+    "lastTitle": "husbands. – F.M. SENSAÇÃO",
+    "upcoming": [
+     "2026-12-13 First Paradoxical – Young-Deaf Blind"
+    ],
+    "location": "Lisbon, Portugal",
+    "links": [
+     "https://www.facebook.com/rottenfresh",
+     "https://www.instagram.com/rotten.fresh/",
+     "https://www.youtube.com/@rottenfresh2660/featured",
+     "https://www.discogs.com/label/1861418-Rotten-Fresh"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "rvng",
+   "name": "RVNG Intl.",
+   "kind": "label",
+   "shows": [
+    248
+   ],
+   "tracks": 1,
+   "bandcamp": "https://rvng.bandcamp.com",
+   "instagram": "",
+   "note": "Bandcamp page found by its name, not from the tracks — check it is theirs (✎ to change)",
+   "big": true,
+   "bc": {
+    "total": 210,
+    "albums": 202,
+    "perYear": {
+     "2009": 2,
+     "2010": 5,
+     "2011": 7,
+     "2012": 12,
+     "2013": 8,
+     "2014": 9,
+     "2015": 11,
+     "2016": 6,
+     "2017": 9,
+     "2018": 13,
+     "2019": 15,
+     "2020": 17,
+     "2021": 17,
+     "2022": 17,
+     "2023": 18,
+     "2024": 11,
+     "2025": 14,
+     "2026": 18,
+     "2027": 1
+    },
+    "last": "2026-11-06",
+    "lastTitle": "7FO – Water Falls Into A Blank",
+    "upcoming": [
+     "2027-02-19 Ka Baird – Khadga"
+    ],
+    "location": "New York, New York",
+    "links": [
+     "http://www.rvng.com"
+    ]
+   },
+   "guessed": true,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "s1m0nc3ll0",
+   "name": "s1m0nc3ll0",
+   "kind": "label",
+   "shows": [
+    251
+   ],
+   "tracks": 1,
+   "bandcamp": "https://s1m0nc3ll0.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 14,
+    "albums": 14,
+    "perYear": {
+     "2021": 2,
+     "2023": 4,
+     "2024": 3,
+     "2025": 2,
+     "2026": 3
+    },
+    "last": "2026-11-05",
+    "lastTitle": "103110 – 33",
+    "upcoming": [],
+    "location": "Bordeaux, France",
+    "links": [
+     "https://s1m0nc3ll0.com/"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "sair",
+   "name": "sair",
+   "kind": "label",
+   "shows": [
+    250
+   ],
+   "tracks": 1,
+   "bandcamp": "https://ssair.bandcamp.com",
+   "instagram": "https://www.instagram.com/sairqx/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 3,
+    "albums": 3,
+    "perYear": {
+     "2024": 2,
+     "2026": 1
+    },
+    "last": "2026-10-23",
+    "lastTitle": "Metoronori – forgot reef number",
+    "upcoming": [],
+    "location": "Berlin, Germany",
+    "links": [
+     "https://soundcloud.com/ssair",
+     "https://www.instagram.com/sairqx/"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "scorpiored",
+   "name": "SCORPIO RED",
+   "kind": "label",
+   "shows": [
+    208
+   ],
+   "tracks": 1,
+   "bandcamp": "https://scorpiored.bandcamp.com",
+   "instagram": "",
+   "note": "Bandcamp page found by its name, not from the tracks — check it is theirs (✎ to change)",
+   "big": false,
+   "bc": {
+    "total": 18,
+    "albums": 18,
+    "perYear": {
+     "2021": 1,
+     "2022": 3,
+     "2023": 2,
+     "2024": 4,
+     "2025": 5,
+     "2026": 3
+    },
+    "last": "2026-11-06",
+    "lastTitle": "Ans M – Likewing Drift",
+    "upcoming": [],
+    "location": "London, UK",
+    "links": [
+     "https://soundcloud.com/scorpio_red"
+    ]
+   },
+   "guessed": true,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "sferic",
+   "name": "sferic",
+   "kind": "label",
+   "shows": [
+    217
+   ],
+   "tracks": 1,
+   "bandcamp": "https://sferic.bandcamp.com",
+   "instagram": "https://www.instagram.com/__sferic/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 22,
+    "albums": 22,
+    "perYear": {
+     "2017": 1,
+     "2018": 2,
+     "2019": 1,
+     "2020": 3,
+     "2021": 3,
+     "2022": 2,
+     "2023": 3,
+     "2024": 2,
+     "2025": 3,
+     "2026": 2
+    },
+    "last": "2026-10-29",
+    "lastTitle": "Nathan Melja feat. Yungwebster – Unbounded",
+    "upcoming": [],
+    "location": "Manchester, UK",
+    "links": [
+     "https://soundcloud.com/sferic-records",
+     "https://www.instagram.com/__sferic/",
+     "https://twitter.com/sfericrecords"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "southofnorth",
+   "name": "South of North",
+   "kind": "label",
+   "shows": [
+    203
+   ],
+   "tracks": 1,
+   "bandcamp": "https://southofnorthamsterdam.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 46,
+    "albums": 42,
+    "perYear": {
+     "2018": 1,
+     "2019": 1,
+     "2020": 2,
+     "2021": 6,
+     "2022": 6,
+     "2023": 5,
+     "2024": 6,
+     "2025": 9,
+     "2026": 9,
+     "2027": 1
+    },
+    "last": "2026-11-09",
+    "lastTitle": "Magic Pony Productions – Las Flores Del Profesor",
+    "upcoming": [
+     "2027-01-25 Nboj Tespo – Stories In The Womb",
+     "2026-12-07 Bear Bones, Lay Low – Live At ARM5A"
+    ],
+    "location": "Paris, France",
+    "links": []
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "summon",
+   "name": "summon",
+   "kind": "label",
+   "shows": [
+    221
+   ],
+   "tracks": 1,
+   "bandcamp": "https://summon.bandcamp.com",
+   "instagram": "",
+   "note": "Bandcamp page found by its name, not from the tracks — check it is theirs (✎ to change)",
+   "big": false,
+   "bc": {
+    "total": 7,
+    "albums": 7,
+    "perYear": {
+     "2011": 1,
+     "2013": 1,
+     "2015": 3,
+     "2016": 2
+    },
+    "last": "2016-10-21",
+    "lastTitle": "SUMMON – ANUMALS",
+    "upcoming": [],
+    "location": "Albuquerque, New Mexico",
+    "links": [
+     "https://blakwulf.bandcamp.com/blakwulf",
+     "http://www.newcocoon.com",
+     "http://www.jadepalaceguard.com"
+    ]
+   },
+   "guessed": true,
+   "years": [],
+   "status": "gone"
+  },
+  {
+   "key": "theorytherapy",
+   "name": "Theory Therapy",
+   "kind": "label",
+   "shows": [
+    205
+   ],
+   "tracks": 1,
+   "bandcamp": "https://theorytherapy.bandcamp.com",
+   "instagram": "https://www.instagram.com/_theorytherapy",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 22,
+    "albums": 21,
+    "perYear": {
+     "2021": 1,
+     "2022": 2,
+     "2023": 3,
+     "2024": 7,
+     "2025": 5,
+     "2026": 4
+    },
+    "last": "2026-10-16",
+    "lastTitle": "Alien D – Smoker's Choice",
+    "upcoming": [],
+    "location": "Sydney, Australia",
+    "links": [
+     "http://www.lowendtheorists.com",
+     "https://soundcloud.com/theory-therapy",
+     "https://www.instagram.com/_theorytherapy"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "ufonic",
+   "name": "Ufonic",
+   "kind": "label",
+   "shows": [
+    233
+   ],
+   "tracks": 1,
+   "bandcamp": "",
+   "instagram": "",
+   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "big": false,
+   "years": [],
+   "status": "unknown"
+  },
+  {
+   "key": "ull",
+   "name": "ull",
+   "kind": "label",
+   "shows": [
+    251
+   ],
+   "tracks": 1,
+   "bandcamp": "https://ullastraus.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 8,
+    "albums": 7,
+    "perYear": {
+     "2017": 1,
+     "2020": 1,
+     "2022": 2,
+     "2024": 1,
+     "2025": 2,
+     "2026": 1
+    },
+    "last": "2026-11-05",
+    "lastTitle": "U.e. – Carrots",
+    "upcoming": [],
+    "location": "Germany",
+    "links": []
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "unjenesaisquoi",
+   "name": "unjenesaisquoi",
+   "kind": "label",
+   "shows": [
+    229
+   ],
+   "tracks": 1,
+   "bandcamp": "https://unjenesaisquoi.bandcamp.com",
+   "instagram": "https://www.instagram.com/ujnsq/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 44,
+    "albums": 44,
+    "perYear": {
+     "2012": 1,
+     "2016": 1,
+     "2017": 3,
+     "2018": 6,
+     "2019": 3,
+     "2020": 2,
+     "2021": 4,
+     "2022": 5,
+     "2023": 5,
+     "2024": 4,
+     "2025": 6,
+     "2026": 4
+    },
+    "last": "2026-10-16",
+    "lastTitle": "Claptrap – Second Guessing",
+    "upcoming": [],
+    "location": "France",
+    "links": [
+     "https://www.ujnsq.org",
+     "https://www.instagram.com/ujnsq/",
+     "https://www.facebook.com/ujnsq",
+     "https://mastodon.social/@ujnsq",
+     "https://www.youtube.com/user/UnjenesaisquoiLabel/"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "warp",
+   "name": "Warp",
+   "kind": "label",
+   "shows": [
+    251
+   ],
+   "tracks": 1,
+   "bandcamp": "",
+   "instagram": "",
+   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "big": true,
+   "years": [],
+   "status": "unknown"
+  },
+  {
+   "key": "wetimeaudiohouse",
+   "name": "We Time Audio House",
+   "kind": "label",
+   "shows": [
+    219
+   ],
+   "tracks": 1,
+   "bandcamp": "",
+   "instagram": "",
+   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "big": false,
+   "years": [],
+   "status": "unknown"
+  },
+  {
+   "key": "westmineral",
+   "name": "West Mineral Ltd.",
+   "kind": "label",
+   "shows": [
+    208
+   ],
+   "tracks": 1,
+   "bandcamp": "https://westmineral.bandcamp.com",
+   "instagram": "https://www.instagram.com/west_mineral",
+   "note": "",
+   "big": true,
+   "bc": {
+    "total": 20,
+    "albums": 20,
+    "perYear": {
+     "2018": 4,
+     "2019": 2,
+     "2020": 3,
+     "2021": 2,
+     "2022": 3,
+     "2023": 2,
+     "2024": 1,
+     "2025": 3
+    },
+    "last": "2025-06-27",
+    "lastTitle": "perila – omnis festinatio ex parte diaboli est (OUEST081)",
+    "upcoming": [],
+    "location": "Philadelphia, Pennsylvania",
+    "links": [
+     "https://westmineral.ltd",
+     "https://twitter.com/West_Mineral",
+     "https://www.instagram.com/west_mineral"
+    ]
+   },
+   "guessed": false,
+   "years": [],
+   "status": "quiet"
+  },
+  {
+   "key": "wnoadiarwb",
+   "name": "wnoadiarwb",
+   "kind": "label",
+   "shows": [
+    204
+   ],
+   "tracks": 1,
+   "bandcamp": "https://wnoadiarwb.bandcamp.com",
+   "instagram": "https://www.instagram.com/wnoadiarwb/",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 16,
+    "albums": 6,
+    "perYear": {
+     "2018": 1,
+     "2020": 1,
+     "2021": 1,
+     "2022": 8,
+     "2024": 3,
+     "2025": 1,
+     "2026": 1
+    },
+    "last": "2026-11-27",
+    "lastTitle": "Otto Benson – Horrors Unseen",
+    "upcoming": [],
+    "location": "New York",
+    "links": [
+     "https://wnoadiarwb.us",
+     "https://open.spotify.com/playlist/05RmXY8PPBBm0lgBfn7Ii1?si=c10428502fc64679",
+     "https://soundcloud.com/wnoadiarwb",
+     "https://www.instagram.com/wnoadiarwb/",
+     "https://www.youtube.com/channel/UCByrrBEMfHjJd8OZnZg6Umg"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2018
+   ],
+   "status": "active"
+  },
+  {
+   "key": "yegorka",
+   "name": "Yegorka",
+   "kind": "label",
+   "shows": [
+    237
+   ],
+   "tracks": 1,
+   "bandcamp": "",
+   "instagram": "",
+   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "big": false,
+   "years": [],
+   "status": "unknown"
+  },
+  {
+   "key": "yvette",
+   "name": "yve~tte",
+   "kind": "label",
+   "shows": [
+    208
+   ],
+   "tracks": 1,
+   "bandcamp": "https://yvette.bandcamp.com",
+   "instagram": "",
+   "note": "Bandcamp page found by its name, not from the tracks — check it is theirs (✎ to change)",
+   "big": false,
+   "bc": {
+    "total": 5,
+    "albums": 5,
+    "perYear": {
+     "2010": 1,
+     "2011": 1,
+     "2012": 1,
+     "2013": 1,
+     "2021": 1
+    },
+    "last": "2021-09-17",
+    "lastTitle": "YVETTE – How the Garden Grows",
+    "upcoming": [],
+    "location": "New York, New York",
+    "links": [
+     "http://www.yvetteyvetteyvette.com"
+    ]
+   },
+   "guessed": true,
+   "years": [],
+   "status": "gone"
+  },
+  {
+   "key": "americansouthwest",
+   "name": "american southwest",
+   "kind": "label",
+   "shows": [
+    228
+   ],
+   "tracks": 0,
+   "bandcamp": "https://americansouthwest.bandcamp.com",
+   "instagram": "",
+   "note": "Bandcamp page found by its name, not from the tracks — check it is theirs (✎ to change)",
+   "big": false,
+   "bc": {
+    "total": 8,
+    "albums": 7,
+    "perYear": {
+     "2018": 1,
+     "2020": 1,
+     "2022": 1,
+     "2025": 2,
+     "2026": 3
+    },
+    "last": "2026-10-02",
+    "lastTitle": "pedro TQM – Te Quiero Infinito",
+    "upcoming": [],
+    "location": "Texas",
+    "links": []
+   },
+   "guessed": true,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "hyperdub",
+   "name": "Hyperdub",
+   "kind": "label",
+   "shows": [
+    244
+   ],
+   "tracks": 0,
+   "bandcamp": "https://hyperdub.bandcamp.com",
+   "instagram": "",
+   "note": "Bandcamp page found by its name, not from the tracks — check it is theirs (✎ to change)",
+   "big": true,
+   "bc": {
+    "total": 226,
+    "albums": 223,
+    "perYear": {
+     "2004": 1,
+     "2005": 3,
+     "2006": 1,
+     "2007": 3,
+     "2008": 5,
+     "2009": 6,
+     "2010": 10,
+     "2011": 12,
+     "2012": 14,
+     "2013": 8,
+     "2014": 10,
+     "2015": 11,
+     "2016": 32,
+     "2017": 14,
+     "2018": 6,
+     "2019": 16,
+     "2020": 12,
+     "2021": 14,
+     "2022": 9,
+     "2023": 13,
+     "2024": 7,
+     "2025": 8,
+     "2026": 10,
+     "2027": 1
+    },
+    "last": "2026-10-16",
+    "lastTitle": "Nikki Nair – Majestic Animals",
+    "upcoming": [
+     "2027-02-19 Tim Reaper – World's End"
+    ],
+    "location": "London, UK",
+    "links": [
+     "http://www.hyperdub.net"
+    ]
+   },
+   "guessed": true,
+   "years": [],
+   "status": "active"
+  },
+  {
+   "key": "iw",
+   "name": "IW",
+   "kind": "label",
+   "shows": [
+    208
+   ],
+   "tracks": 0,
+   "bandcamp": "https://internationalwinners.bandcamp.com",
+   "instagram": "",
+   "note": "",
+   "big": false,
+   "bc": {
+    "total": 21,
+    "albums": 21,
+    "perYear": {
+     "2017": 1,
+     "2018": 3,
+     "2019": 3,
+     "2020": 2,
+     "2021": 4,
+     "2022": 3,
+     "2023": 1,
+     "2024": 3,
+     "2025": 1
+    },
+    "last": "2025-03-14",
+    "lastTitle": "KUTHI JIN – BACO SACRO ET PROFANO",
+    "upcoming": [],
+    "location": "New York",
+    "links": [
+     "https://soundcloud.com/international-winners"
+    ]
+   },
+   "guessed": false,
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "status": "quiet"
+  },
+  {
+   "key": "xqt",
+   "name": "xqt",
+   "kind": "label",
+   "shows": [
+    226
+   ],
+   "tracks": 0,
+   "bandcamp": "",
+   "instagram": "",
+   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "big": false,
+   "years": [
+    2025
+   ],
+   "status": "unknown"
+  },
+  {
+   "key": "year1000",
+   "name": "YEAR1000",
+   "kind": "label",
+   "shows": [
+    202
+   ],
+   "tracks": 0,
+   "bandcamp": "",
+   "instagram": "",
+   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "big": false,
+   "years": [],
+   "status": "unknown"
+  }
+ ],
+ "fixed": {}
+}

@@ -54,7 +54,7 @@ const { getArchive } = require('./archive-cache');
 // what a refusal below stopped on, for the page to commit or put back.
 const repoChanges = require('./repo-changes');
 const { EXPECTED_DIRTY, LIST_SLUG_PATTERN } = repoChanges;
-const SYNC_ONLY = ['show-builder/data/year-end.json', 'show-builder/data/community.json', 'show-builder/data/community-past.json', 'show-builder/data/shared-draft.json', 'show-builder/data/show-history.json'];
+const SYNC_ONLY = ['show-builder/data/year-end.json', 'show-builder/data/community.json', 'show-builder/data/community-past.json', 'show-builder/data/community-shows.json', 'show-builder/data/shared-draft.json', 'show-builder/data/show-history.json'];
 
 const REPO_ROOT = path.join(__dirname, '..');
 // macOS/Linux don't ship a bare `python` (it's `python3`); Windows has no

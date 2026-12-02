@@ -10,6 +10,27 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
 
 ---
 
+## Where we left off (2026-12-02, later)
+
+- **Community lists → From the shows** (Matej: "add these to a separate list in the
+  builder … the same stats + links + whether they have ever been featured in these best
+  label lists"). Every label tagged in the last two years of shows (#201–#252: 133 labels),
+  with how many shows and tracks, **on a list** (the years it was on a best-labels /
+  community list since 2017, or "never"), and the same Bandcamp numbers as "Still active?"
+  (now, last release, releases '24/'25/'26, all on Bandcamp, where) + BC / IG links.
+  - Starts with "never on a list only" ticked and big labels (Warp, Hyperdub, RVNG…)
+    hidden; sort by any column; "+ invite" puts a label on this year's invites ("never on a
+    list, played in 7 shows"); "⬇ spreadsheet"; "↻ check again" (~3–5 min,
+    `community-shows.js`).
+  - Its Bandcamp: the one from the lists, else the label page of its tagged albums, else a
+    guess by name (shown as a dashed **BC?** — check it). ✎ sets it by hand; that link is
+    kept for every later check, and Sync keeps hand-set links from both computers
+    (`data/community-shows.json`, Sync's own file).
+  - "Ever on a list" matches each list heading by name, by the name in brackets ("Awe IX
+    (Quantum Natives)") and by the heading's own Bandcamp page.
+  - Bandcamp answered "too many requests" after a few hundred quick lookups today: both
+    checks now wait 0.6 s between requests and retry after 10 / 30 / 60 s.
+
 ## Where we left off (2026-12-02)
 
 - **Year-end list: clicking a song no longer makes the list jump.** While the next song

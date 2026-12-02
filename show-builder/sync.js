@@ -63,7 +63,19 @@ const SHOW_HISTORY_REL = 'show-builder/data/show-history.json';
 const YEAR_END_REL = 'show-builder/data/year-end.json';
 const COMMUNITY_REL = 'show-builder/data/community.json';
 const COMMUNITY_PAST_REL = 'show-builder/data/community-past.json';
-const MANAGED_RELS = [USED_REL, SHARED_DRAFT_REL, SHOW_HISTORY_REL, YEAR_END_REL, COMMUNITY_REL, COMMUNITY_PAST_REL];
+const COMMUNITY_SHOWS_FILE = path.join(DATA_DIR, 'community-shows.json');
+const COMMUNITY_SHOWS_REL = 'show-builder/data/community-shows.json';
+const MANAGED_RELS = [USED_REL, SHARED_DRAFT_REL, SHOW_HISTORY_REL, YEAR_END_REL, COMMUNITY_REL, COMMUNITY_PAST_REL, COMMUNITY_SHOWS_REL];
+
+// community-shows.json ("From the shows"): the newer copy (check or hand-set link) wins,
+// and the Bandcamp links set by hand on either machine are all kept
+function mergeCommunityShows(local, remote) {
+  if (!local) return remote;
+  if (!remote) return local;
+  const t = (x) => Math.max(x.checkedAt || 0, x.fixedAt || 0);
+  const [newer, older] = t(local) >= t(remote) ? [local, remote] : [remote, local];
+  return { ...newer, fixed: { ...(older.fixed || {}), ...(newer.fixed || {}) } };
+}
 
 function readJson(file, fallback) {
   try {
@@ -245,6 +257,7 @@ function runSync() {
     const localYearEnd = readJson(YEAR_END_FILE, {});
     const localCommunity = readJson(COMMUNITY_FILE, {});
     const localPast = readJson(COMMUNITY_PAST_FILE, null);
+    const localShows = readJson(COMMUNITY_SHOWS_FILE, null);
 
     // Only two things leave the archive modified: a publish run that wasn't
     // pushed, or a save on the main dev server's local preview (/admin there).
@@ -276,6 +289,7 @@ function runSync() {
     const remoteYearEnd = readAtRef('origin/main', YEAR_END_REL, {});
     const remoteCommunity = readAtRef('origin/main', COMMUNITY_REL, {});
     const remotePast = readAtRef('origin/main', COMMUNITY_PAST_REL, null);
+    const remoteShows = readAtRef('origin/main', COMMUNITY_SHOWS_REL, null);
 
     const mergedUsed = [...new Set([...localUsed, ...remoteUsed])].sort();
     const mergedShared = pickNewest(localShared, remoteShared);
@@ -318,6 +332,8 @@ function runSync() {
     if (Object.keys(mergedYearEnd).length) writeJson(YEAR_END_FILE, mergedYearEnd);
     if (Object.keys(mergedCommunity).length) writeJson(COMMUNITY_FILE, mergedCommunity);
     if (mergedPast) writeJson(COMMUNITY_PAST_FILE, mergedPast);
+    const mergedShows = mergeCommunityShows(localShows, remoteShows);
+    if (mergedShows) writeJson(COMMUNITY_SHOWS_FILE, mergedShows);
 
     // Only add paths that actually exist on disk — SHARED_DRAFT_FILE won't
     // if this is the very first sync ever and no draft has been saved yet
@@ -363,4 +379,4 @@ function addHistoryEntry(entry) {
   return history;
 }
 
-module.exports = { runSync, getHistory, addHistoryEntry, mergeYearEnd, mergeCommunity };
+module.exports = { runSync, getHistory, addHistoryEntry, mergeYearEnd, mergeCommunity, mergeCommunityShows };

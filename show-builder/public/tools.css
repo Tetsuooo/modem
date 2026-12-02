@@ -424,3 +424,9 @@ button.warn { background: #3a2a1a; border-color: #6a4a22; color: #ffb066; }
 .cl-url { flex: 1 1 420px; }
 .cl-log { font: 11px/1.45 ui-monospace, Consolas, monospace; color: #9a9ba5; background: #101117; border: 1px solid #22232b; border-radius: 6px; padding: 6px 8px; white-space: pre-wrap; max-height: 220px; overflow: auto; margin: 6px 0; }
 .cl-ok { color: #7dffb0; font-size: 12px; margin: 6px 0; }
+.cl-srow { grid-template-columns: minmax(150px, 1.6fr) 46px 46px 100px 60px 120px 34px 34px 34px 64px minmax(100px, 1fr) 96px 90px; }
+.cl-never { color: #ffb066; font-weight: 600; }
+.cl-tog { font-size: 12px; color: #c7c8d1; display: flex; align-items: center; gap: 4px; }
+.cl-guess { border-style: dashed !important; }
+.cl-fix { padding: 1px 6px; font-size: 11px; background: none; border: 1px solid #3a3b45; border-radius: 999px; color: #9a9ba5; cursor: pointer; }
+.cl-fix:hover { color: #e8e8ea; border-color: #6f7080; }

@@ -20,14 +20,30 @@ const UA = { 'User-Agent': 'Mozilla/5.0' };
 const norm = (s) => String(s || '').toLowerCase().normalize('NFKD').replace(/\(.*?\)/g, '').replace(/[^a-z0-9]/g, '');
 const readJson = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return d; } };
 
+// Bandcamp says 429 ("too many requests") after a few hundred quick requests (2026-12-02):
+// every request waits a moment after the last one, and a 429 is tried again after 10, 30, 60 s.
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+let lastAt = 0;
+async function politeFetch(url, opts) {
+  for (const wait of [0, 10e3, 30e3, 60e3]) {
+    if (wait) { console.log(`  (Bandcamp says slow down — waiting ${wait / 1000} s)`); await sleep(wait); }
+    const gap = 600 - (Date.now() - lastAt);
+    if (gap > 0) await sleep(gap);
+    lastAt = Date.now();
+    const r = await fetch(url, opts);
+    if (r.status !== 429) return r;
+  }
+  throw new Error('Bandcamp keeps saying "too many requests" — try again in a while');
+}
+
 async function bandcampFacts(url) {
   const sub = new URL(url).hostname.split('.')[0];
-  const r = await fetch(`https://${sub}.bandcamp.com/music`, { headers: UA, redirect: 'follow' });
+  const r = await politeFetch(`https://${sub}.bandcamp.com/music`, { headers: UA, redirect: 'follow' });
   if (!r.ok) throw new Error('Bandcamp page ' + r.status);
   const h = await r.text();
   const m = h.match(/data-band="\{&quot;id&quot;:(\d+)/) || h.match(/band_id&quot;:(\d+)/) || h.match(/"band_id":\s*(\d+)/) || h.match(/[?&]band_id=(\d+)/);
   if (!m) throw new Error('no band id on the Bandcamp page');
-  const d = await (await fetch('https://bandcamp.com/api/mobile/25/band_details', {
+  const d = await (await politeFetch('https://bandcamp.com/api/mobile/25/band_details', {
     method: 'POST', headers: { ...UA, 'Content-Type': 'application/json' }, body: JSON.stringify({ band_id: Number(m[1]) }),
   })).json();
   const disc = (d.discography || []).map((x) => ({ ...x, at: new Date(x.release_date) })).filter((x) => !isNaN(x.at));
@@ -66,7 +82,8 @@ function verdict(row) {
   return months <= 12 ? 'active' : months <= 24 ? 'quiet' : 'gone';
 }
 
-(async () => {
+module.exports = { bandcampFacts, soundcloudFacts, verdict, norm, politeFetch };
+if (require.main === module) (async () => {
   const past = readJson(PAST, { rows: [] });
   // published from the tab → a row for next time
   const lists = readJson(LISTS, {});
