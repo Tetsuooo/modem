@@ -33,6 +33,10 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
   either machine. Already on a past list → refused with which list.
 - Year-end: "+ add to the list" from a link was already there (field above the releases); it now
   warns when the release came out in another year.
+- Year-end: an opened release (its ▶) ends with "only 3 of 12 tracks can be played · ↻ read it again": the
+  page read fresh (POST /ye/rescan), tracks/length/type/date/cover updated, picks + shows + label kept.
+  Gathering also re-reads a kept Bandcamp page with unplayable tracks once it is 12 h old (pre-orders:
+  icfam "White Moon" was 3/12 for a month). On 12-02 also lovejector + Telegogue were stuck like that.
 - **On the Surface:** Sync, **restart the builder**, Sync again — *then* touch the Year-end list
   (the first Sync still runs the old code).
 

@@ -266,6 +266,36 @@ function mount(app) {
     res.json({ ok: true, candidate: c });
   });
 
+  // "↻ read it again": one release's page read fresh (Bandcamp / SoundCloud) — an album
+  // gathered as a pre-order has all its tracks once it's out (icfam's "White Moon",
+  // 2026-12-02). Only what the page says changes (tracks, length, type, date, cover); the
+  // picks, its shows, names fixed by hand and the label from the show's tags stay.
+  app.post('/ye/rescan', (req, res) => {
+    const { year, key } = req.body || {};
+    const c = ((readAll()[year] || {}).candidates || []).find((x) => x.key === key);
+    if (!c) return res.status(404).json({ ok: false, error: 'no such release' });
+    let fresh;
+    releases.setFresh(true);
+    try {
+      if (c.source === 'bandcamp' && c.kind === 'album') fresh = releases.bandcampAlbum(c.albumId, c.url);
+      else fresh = releases.releaseFromUrl(c.url);
+    } catch (e) {
+      return res.json({ ok: false, error: String(e.message || e) });
+    } finally {
+      releases.setFresh(false);
+    }
+    if (!fresh || !(fresh.tracks || []).length) return res.json({ ok: false, error: "couldn't read the release's page" });
+    const all = readAll(); // as it is now (picks may have been saved meanwhile)
+    const fc = ((all[year] || {}).candidates || []).find((x) => x.key === key);
+    if (!fc) return res.status(404).json({ ok: false, error: 'no such release' });
+    const before = (fc.tracks || []).filter((t) => t.playable !== false).length;
+    for (const f of ['tracks', 'trackCount', 'duration', 'type', 'releaseDate', 'artwork']) if (fresh[f] != null) fc[f] = fresh[f];
+    if (fc.releaseDate) fc.year = Number(fc.releaseDate.slice(0, 4));
+    fc.rescannedAt = new Date().toISOString();
+    writeAll(all);
+    res.json({ ok: true, candidate: fc, playable: fc.tracks.filter((t) => t.playable !== false).length, before });
+  });
+
   // The HTML for radioštudent: the first 50 of the ranked list, alphabetical.
   app.post('/ye/html', (req, res) => {
     const year = Number((req.body || {}).year);

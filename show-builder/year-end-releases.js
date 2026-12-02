@@ -70,13 +70,23 @@ function decodeEntities(s) {
   return String(s || '').replace(/&quot;/g, '"').replace(/&#0*39;/g, "'").replace(/&#x27;/gi, "'")
     .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 }
-function bcPage(url) {
+const bcKey = (url) => 'bcpage-' + url.replace(/^https?:\/\//, '').replace(/[^\w.-]/g, '_') + '.html';
+function bcPage(url, fresh) {
   const live = {};
   // the same cache file name as scripts/sc-search.js's bcPage()
-  const body = cachedGet('bcpage-' + url.replace(/^https?:\/\//, '').replace(/[^\w.-]/g, '_') + '.html', url, live, FRESH);
+  const body = cachedGet(bcKey(url), url, live, FRESH || !!fresh);
   if (live.hit) { stats.bcLive++; sleep(400); }
   return body;
 }
+// How old the kept copy of a Bandcamp page is (ms; Infinity = none)
+function bcPageAge(url) {
+  try { return Date.now() - fs.statSync(path.join(__dirname, '..', 'scripts', '.cache', bcKey(url))).mtimeMs; } catch (e) { return Infinity; }
+}
+// Bandcamp pages are kept for good, so an album first read as a pre-order (icfam's
+// "White Moon", 2026-12-02: 3 of 12 tracks out) stayed that way through every gather.
+// A kept page with tracks that can't be played yet is read again once it's 12 h old.
+const PREORDER_RECHECK_MS = 12 * 3600e3;
+const notAllOut = (td) => (td.trackinfo || []).some((t) => !t.file || t.unreleased_track);
 function readTralbum(html) {
   const m = html && html.match(/data-tralbum="([^"]*)"/);
   if (!m) return null;
@@ -91,8 +101,13 @@ const bcArt = (td) => (td && td.art_id ? `https://f4.bcbits.com/img/a${td.art_id
 
 // One Bandcamp album page → a candidate (or null if the page can't be read).
 function bandcampAlbumRaw(albumId, albumUrl) {
-  const html = bcPage(albumUrl);
-  const td = readTralbum(html);
+  let html = bcPage(albumUrl);
+  let td = readTralbum(html);
+  if (td && !FRESH && notAllOut(td) && bcPageAge(albumUrl) > PREORDER_RECHECK_MS) {
+    const again = bcPage(albumUrl, true);
+    const td2 = readTralbum(again);
+    if (td2) { html = again; td = td2; }
+  }
   if (!td) return null;
   const band = readJsonAttr(html, 'data-band') || {};
   const embed = readJsonAttr(html, 'data-embed') || {};

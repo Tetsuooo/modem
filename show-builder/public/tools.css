@@ -312,6 +312,9 @@ button.warn { background: #3a2a1a; border-color: #6a4a22; color: #ffb066; }
 .ye-t:hover { background: #22232b; }
 .ye-t.cur { background: #263052; color: #fff; }
 .ye-t.dead { opacity: .4; cursor: default; }
+.ye-rescan { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 6px 4px 0; font-size: 11px; color: #8a8b96; }
+.ye-rescan.part > span:first-child { color: #ffd166; }
+.ye-rescan .ye-btn { padding: 2px 8px; font-size: 11px; }
 .ye-t-n { width: 18px; text-align: right; color: #6f7080; flex: none; }
 .ye-t-title { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .ye-t-dur { color: #6f7080; flex: none; font-variant-numeric: tabular-nums; }

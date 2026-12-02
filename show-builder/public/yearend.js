@@ -707,8 +707,10 @@
         ${shows ? `<span class="ye-played" title="played in these shows">♪ ${shows.map((n) => '#' + n).join(' ')}</span>` : ''}
         <span class="ye-t-dur">${t.duration ? formatTime(t.duration) : ''}</span>
         ${t.url ? `<a class="ye-t-go" href="${escAttr(t.url)}" target="_blank" rel="noopener" draggable="false" title="open this track on ${c.source === 'soundcloud' ? 'SoundCloud' : 'Bandcamp'}">↗</a>` : ''}</div>`;
-    }).join('') || '<div class="status">loading tracks…</div>'}</div>`;
+    }).join('') || '<div class="status">loading tracks…</div>'}</div>${rescanBar(c)}`;
     box.querySelectorAll('.ye-t').forEach((row) => row.addEventListener('click', (e) => { if (!e.target.closest('a')) playTrack(box, Number(row.dataset.i)); }));
+    const rb = box.querySelector('.ye-rescan-btn');
+    if (rb) rb.onclick = () => rescan(c.key, box);
     if (resume && resume.src) {
       const now = box.querySelector('.ye-now');
       now.innerHTML = trackPlayerHtml(resume.src, resume.hls);
@@ -718,6 +720,29 @@
       a.addEventListener('loadedmetadata', () => { a.currentTime = resume.time || 0; }, { once: true });
       if (resume.playing) a.play().catch(() => {});
     }
+  }
+  // under a release's tracks: how many can be played, and "↻ read it again" — the page read
+  // fresh, for an album gathered as a pre-order that's out in full now (2026-12-02)
+  function rescanBar(c) {
+    const all = (c.tracks || []).length;
+    if (!all) return '';
+    const ok = c.tracks.filter((t) => t.playable !== false).length;
+    return `<div class="ye-rescan${ok < all ? ' part' : ''}"><span>${ok < all ? `only ${ok} of ${all} tracks can be played` : `${all} track${all > 1 ? 's' : ''}`}${c.rescannedAt ? ` · read again ${new Date(c.rescannedAt).toLocaleDateString()}` : ''}</span>
+      <button class="ye-btn ye-rescan-btn" title="read the release's ${c.source === 'soundcloud' ? 'SoundCloud' : 'Bandcamp'} page again (tracks, length, date, cover) — the picks stay">↻ read it again</button><span class="ye-rescan-note status"></span></div>`;
+  }
+  async function rescan(key, box) {
+    const note = box.querySelector('.ye-rescan-note'), btn = box.querySelector('.ye-rescan-btn');
+    btn.disabled = true; note.textContent = 'reading the page…';
+    try {
+      const j = await post('/ye/rescan', { year: S.year, key });
+      if (!j.ok) { note.textContent = '✖ ' + (j.error || 'not read'); btn.disabled = false; return; }
+      S.byKey.set(key, j.candidate);
+      const cand = (S.data.candidates || []).findIndex((x) => x.key === key);
+      if (cand >= 0) S.data.candidates[cand] = j.candidate;
+      renderAll(); // the row's track count / length, and this track list (still open)
+      const again = host().querySelector(`.ye-tracks[data-key="${cssEsc(key)}"] .ye-rescan-note`);
+      if (again) again.textContent = j.playable > j.before ? `✔ now ${j.playable} can be played (was ${j.before})` : '✔ read again — no change';
+    } catch (e) { note.textContent = '✖ ' + e.message; btn.disabled = false; }
   }
   // same box as trackPlayerHtml() (same height), greyed, no audio yet
   const waitingPlayerHtml = () => `<div class="track-player ye-wait"><span class="track-player-icon">…</span><span class="track-player-time">0:00 / 0:00</span><div class="scrub-bar"><div class="scrub-fill"></div></div></div>`;
