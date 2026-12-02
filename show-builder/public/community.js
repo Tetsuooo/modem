@@ -219,6 +219,22 @@
   }
   const cssEscape = (s) => (window.CSS && CSS.escape ? CSS.escape(s) : String(s).replace(/"/g, '\\"'));
 
+  // the last cell of a "Still active?" / "From the shows" row: + invite, or — once they're on
+  // this year's list — a button that takes them off again (Matej 2026-12-02: reversible)
+  const inviteCell = (name, attr, val) => live().some((p) => norm(p.name) === norm(name))
+    ? `<button class="cl-in" data-uninvite="${escAttr(name)}" title="on ${S.year}'s list — click to take them off again"><span class="cl-in-on">in ${S.year} ✔</span><span class="cl-in-off">✕ take off</span></button>`
+    : `<button class="ye-btn" ${attr}="${escAttr(val)}">+ invite</button>`;
+  function wireUninvite(body, redraw) {
+    body.querySelectorAll('[data-uninvite]').forEach((b) => {
+      b.onclick = () => {
+        const p = live().find((x) => norm(x.name) === norm(b.dataset.uninvite));
+        if (!p) return;
+        const worked = (p.status || 'todo') !== 'todo' || p.picks || p.raw || p.where;
+        if (worked && !confirm(`${p.name} is already "${STATUS[p.status || 'todo']}"${p.picks || p.raw ? ', with a list' : ''} — take them off ${S.year}'s list anyway?`)) return;
+        p.deleted = true; save(p); redraw();
+      };
+    });
+  }
   function addFromPast(r) {
     if (live().some((p) => norm(p.name) === norm(r.name))) return;
     const ig = r.instagram || '';
@@ -380,7 +396,7 @@
         <div class="cl-prow cl-head">${COLS.map(([k, t]) => `<span data-sort="${k}">${t}${S.sort.key === k ? (S.sort.dir > 0 ? ' ▴' : ' ▾') : ''}</span>`).join('')}<span>links</span><span></span></div>
         ${rows.map((r) => {
           const inYear = live().some((p) => norm(p.name) === norm(r.name));
-          return `<div class="cl-prow" title="${escAttr([r.bc && r.bc.lastTitle ? 'last: ' + r.bc.lastTitle : '', (r.bc && r.bc.upcoming || []).length ? 'coming: ' + r.bc.upcoming.join('; ') : '', r.note || ''].filter(Boolean).join('\n'))}">
+          return `<div class="cl-prow${inYear ? ' is-in' : ''}" title="${escAttr([r.bc && r.bc.lastTitle ? 'last: ' + r.bc.lastTitle : '', (r.bc && r.bc.upcoming || []).length ? 'coming: ' + r.bc.upcoming.join('; ') : '', r.note || ''].filter(Boolean).join('\n'))}">
             <span class="cl-pname">${esc(r.name)}${r.kind === 'friend' ? ' <span class="ye-x">friend</span>' : ''}${r.note ? ' <span class="ye-x">ⓘ</span>' : ''}</span>
             <span>${r.years.map((y) => "'" + String(y).slice(2)).join(' ')}</span>
             <span class="cl-now n-${r.status}">${r.status || '?'}</span>
@@ -390,12 +406,13 @@
             <span>${((r.sc && r.sc.perYear) || {})[2026] || ''}</span>
             <span class="cl-loc">${esc((r.bc && r.bc.location) || '')}</span>
             <span class="ye-go">${r.bandcamp ? `<a class="ye-go-bc" href="${escAttr(r.bandcamp)}" target="_blank" rel="noopener">BC</a>` : ''}${r.soundcloud ? `<a class="ye-go-sc" href="${escAttr(r.soundcloud)}" target="_blank" rel="noopener">SC</a>` : ''}${r.instagram ? `<a class="cl-go-ig" href="${escAttr(r.instagram)}" target="_blank" rel="noopener">IG</a>` : ''}</span>
-            <span>${inYear ? `<span class="cl-in">in ${S.year} ✔</span>` : `<button class="ye-btn" data-invite="${escAttr(r.name)}">+ invite</button>`}</span>
+            <span>${inviteCell(r.name, 'data-invite', r.name)}</span>
           </div>`;
         }).join('')}
       </div>`;
     body.querySelectorAll('[data-sort]').forEach((h) => { h.onclick = () => { S.sort = { key: h.dataset.sort, dir: S.sort.key === h.dataset.sort ? -S.sort.dir : 1 }; renderPast(); }; });
     body.querySelectorAll('[data-invite]').forEach((b) => { b.onclick = () => { addFromPast(P.rows.find((r) => r.name === b.dataset.invite)); renderPast(); }; });
+    wireUninvite(body, renderPast);
     el('clCsv').onclick = () => downloadCsv(rows);
     el('clCheck').onclick = async () => { await post('/cl/check'); pollCheck(); };
     pollCheck(true);
@@ -479,7 +496,7 @@
         ${rows.map((r) => {
           const inYear = live().some((p) => norm(p.name) === norm(r.name));
           const tip = [r.bc && r.bc.lastTitle ? 'last: ' + r.bc.lastTitle : '', (r.bc && r.bc.upcoming || []).length ? 'coming: ' + r.bc.upcoming.join('; ') : '', r.note || ''].filter(Boolean).join('\n');
-          return `<div class="cl-prow cl-srow" title="${escAttr(tip)}">
+          return `<div class="cl-prow cl-srow${inYear ? ' is-in' : ''}" title="${escAttr(tip)}">
             <span class="cl-pname">${esc(r.name)}${r.big ? ' <span class="ye-x">big</span>' : ''}${r.note ? ' <span class="ye-x">ⓘ</span>' : ''}</span>
             <span title="${escAttr(r.shows.map((n) => '#' + n).join(' '))}">${r.shows.length}</span>
             <span>${r.tracks || ''}</span>
@@ -490,7 +507,7 @@
             <span>${(r.bc && r.bc.total) || ''}</span>
             <span class="cl-loc">${esc((r.bc && r.bc.location) || '')}</span>
             <span class="ye-go">${r.bandcamp ? `<a class="ye-go-bc${r.guessed ? ' cl-guess' : ''}" href="${escAttr(r.bandcamp)}" target="_blank" rel="noopener"${r.guessed ? ' title="found by its name — check it is theirs"' : ''}>BC${r.guessed ? '?' : ''}</a>` : ''}${r.instagram ? `<a class="cl-go-ig" href="${escAttr(r.instagram)}" target="_blank" rel="noopener">IG</a>` : ''}<button class="cl-fix" data-fix="${escAttr(r.key)}" title="set its Bandcamp by hand">✎</button></span>
-            <span>${inYear ? `<span class="cl-in">in ${S.year} ✔</span>` : `<button class="ye-btn" data-sinvite="${escAttr(r.key)}">+ invite</button>`}</span>
+            <span>${inviteCell(r.name, 'data-sinvite', r.key)}</span>
           </div>`;
         }).join('')}
       </div>`;
@@ -499,6 +516,7 @@
     el('clSq').oninput = (e) => { S.sq = e.target.value; const pos = e.target.selectionStart; renderShows(); const i = el('clSq'); i.focus(); i.setSelectionRange(pos, pos); };
     body.querySelectorAll('[data-ssort]').forEach((h) => { h.onclick = () => { S.ssort = { key: h.dataset.ssort, dir: S.ssort.key === h.dataset.ssort ? -S.ssort.dir : 1 }; renderShows(); }; });
     body.querySelectorAll('[data-sinvite]').forEach((b) => { b.onclick = () => { addFromPast(all.find((r) => r.key === b.dataset.sinvite)); renderShows(); }; });
+    wireUninvite(body, renderShows);
     body.querySelectorAll('[data-fix]').forEach((b) => {
       b.onclick = async () => {
         const r = all.find((x) => x.key === b.dataset.fix);

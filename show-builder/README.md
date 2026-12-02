@@ -25,6 +25,7 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
   between two equally old copies of a Community person/intro swapped back and forth).
 - Tested with two builders + a fake GitHub (both machines' picks and people end up on both,
   shown without a reload; idle Syncs say "up to date").
+- Community lists, "Still active?" + "From the shows": the row under the mouse lights up (blue edge); an invited row is green, and its "in 2026 ✔" turns into **✕ take off** on hover (asks first if they're already past "not asked yet" or have a list).
 - **On the Surface:** Sync, **restart the builder**, Sync again — *then* touch the Year-end list
   (the first Sync still runs the old code).
 

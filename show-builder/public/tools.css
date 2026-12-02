@@ -419,6 +419,17 @@ button.warn { background: #3a2a1a; border-color: #6a4a22; color: #ffb066; }
 .n-active { color: #7dffb0; } .n-quiet { color: #ffd166; } .n-gone { color: #ff8a8a; } .n-unknown { color: #9a9ba5; }
 .cl-go-ig { color: #ff8fd0; border-color: #6b2a50; background: #2b1022; }
 .cl-in { font-size: 11px; color: #7dffb0; }
+/* rows: which one the mouse is on (Matej 2026-12-02: hard to tell which row a button belongs to) */
+.cl-prow:not(.cl-head) { transition: background .08s; box-shadow: inset 3px 0 0 transparent; }
+.cl-prow:not(.cl-head):hover { background: #1f2030; box-shadow: inset 3px 0 0 #66b0ff; }
+.cl-prow:not(.cl-head):hover .cl-pname { color: #fff; }
+.cl-prow.is-in { background: #12201a; }
+.cl-prow.is-in:hover { background: #1a2d24; box-shadow: inset 3px 0 0 #7dffb0; }
+button.cl-in { background: none; border: 1px solid #2c5a40; border-radius: 999px; padding: 2px 8px; cursor: pointer; font: inherit; font-size: 11px; color: #7dffb0; white-space: nowrap; }
+button.cl-in .cl-in-off { display: none; }
+button.cl-in:hover { border-color: #8a3a3a; color: #ff8a8a; background: #2a1414; }
+button.cl-in:hover .cl-in-on { display: none; }
+button.cl-in:hover .cl-in-off { display: inline; }
 .cl-site { border: 1px solid #2a2b33; border-radius: 8px; padding: 10px 12px; margin: 12px 0; background: #15161c; }
 .cl-site-head { font-size: 13px; font-weight: 600; color: #e8e8ea; margin-bottom: 2px; }
 .cl-url { flex: 1 1 420px; }
