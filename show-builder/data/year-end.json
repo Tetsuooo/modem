@@ -276,6 +276,14 @@
           }
         ],
         "playedTracks": 6,
+        "credits": [
+          "Andy Loebs",
+          "Ity",
+          "edeF.",
+          "TUNA DISPLAY",
+          "Mifu",
+          "MASSI"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -727,6 +735,14 @@
           }
         ],
         "playedTracks": 6,
+        "credits": [
+          "Visible Cloaks",
+          "Les Halles",
+          "Ursula Sereghy & Dorota Barová",
+          "Jonáš Gruska",
+          "Memotone",
+          "Forces"
+        ],
         "year": 2026
       },
       {
@@ -907,6 +923,13 @@
           }
         ],
         "playedTracks": 5,
+        "credits": [
+          "yves aoi",
+          "kęnåi iiii i i i i i i",
+          "asciiwings",
+          "ixosyd",
+          "lucra400 x egoseed"
+        ],
         "year": 2026
       },
       {
@@ -1199,6 +1222,13 @@
           }
         ],
         "playedTracks": 5,
+        "credits": [
+          "kk.Shucko",
+          "inferior design",
+          "goo age",
+          "OL",
+          "obi uto"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -1352,6 +1382,9 @@
           }
         ],
         "playedTracks": 4,
+        "credits": [
+          "Ogel"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -1512,6 +1545,11 @@
           }
         ],
         "playedTracks": 3,
+        "credits": [
+          "boyhoodie",
+          "vanc",
+          "e03"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -1608,6 +1646,11 @@
           }
         ],
         "playedTracks": 3,
+        "credits": [
+          "Lénok",
+          "bod [包家巷]",
+          "Neo Dove"
+        ],
         "year": 2026
       },
       {
@@ -1818,6 +1861,11 @@
           }
         ],
         "playedTracks": 3,
+        "credits": [
+          "goo age",
+          "Ana Jikia",
+          "Infant"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -2098,6 +2146,11 @@
           }
         ],
         "playedTracks": 3,
+        "credits": [
+          "Ogel",
+          "naagelatin",
+          "Talons"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -2182,6 +2235,11 @@
           }
         ],
         "playedTracks": 3,
+        "credits": [
+          "ijji",
+          "Carolina Miragaia",
+          "akaJazy"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -2286,6 +2344,11 @@
           }
         ],
         "playedTracks": 3,
+        "credits": [
+          "tau contrib",
+          "Infant",
+          "usof"
+        ],
         "year": 2024,
         "scProfiles": [
           {
@@ -2338,6 +2401,10 @@
           }
         ],
         "playedTracks": 2,
+        "credits": [
+          "kęnåi & IRIGINO",
+          "kęnåi iiii i i i i i i"
+        ],
         "year": 2026,
         "alsoOn": [
           {
@@ -2427,6 +2494,9 @@
           }
         ],
         "playedTracks": 2,
+        "credits": [
+          "prototype money"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -2573,6 +2643,9 @@
           }
         ],
         "playedTracks": 2,
+        "credits": [
+          "Computer man"
+        ],
         "year": 2026,
         "alsoOn": [
           {
@@ -2733,6 +2806,9 @@
           }
         ],
         "playedTracks": 2,
+        "credits": [
+          "bogdan sėkalski"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -2803,42 +2879,42 @@
           },
           {
             "id": 2315997353,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "Liweuts tendron",
+            "artist": "Musica pro bono",
+            "url": "https://soundcloud.com/musica-pro-bono/6x-6",
+            "duration": 55,
             "playable": true
           },
           {
             "id": 2315997341,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "Ue",
+            "artist": "Musica pro bono",
+            "url": "https://soundcloud.com/musica-pro-bono/7x-7",
+            "duration": 47,
             "playable": true
           },
           {
             "id": 2315997356,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "John sturart mill",
+            "artist": "Musica pro bono",
+            "url": "https://soundcloud.com/musica-pro-bono/8x-8",
+            "duration": 95,
             "playable": true
           },
           {
             "id": 2316205547,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "Garbecahetron kim",
+            "artist": "Musica pro bono",
+            "url": "https://soundcloud.com/musica-pro-bono/9a2",
+            "duration": 47,
             "playable": true
           },
           {
             "id": 2316204962,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "I am a fan of the noble robot",
+            "artist": "Musica pro bono",
+            "url": "https://soundcloud.com/musica-pro-bono/10a1",
+            "duration": 64,
             "playable": true
           }
         ],
@@ -2852,6 +2928,9 @@
           }
         ],
         "playedTracks": 2,
+        "credits": [
+          "Musica pro bono"
+        ],
         "year": 2026
       },
       {
@@ -3029,6 +3108,10 @@
           }
         ],
         "playedTracks": 2,
+        "credits": [
+          "tau contrib",
+          "Ursula Sereghy"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -3148,6 +3231,10 @@
           }
         ],
         "playedTracks": 2,
+        "credits": [
+          "Apu Nanu",
+          "essence"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -3267,6 +3354,110 @@
           }
         ],
         "playedTracks": 2,
+        "credits": [
+          "Henry Earnest",
+          "Ev Carm"
+        ],
+        "year": 2026
+      },
+      {
+        "key": "sc:p:2209065800",
+        "source": "soundcloud",
+        "kind": "set",
+        "scId": "2209065800",
+        "setType": "ep",
+        "title": "ຟɧi๓Şiፈ",
+        "artist": "𖥠 ⚙︎ 𓊆⌖bøne⚕prøtrusiøn⌖𓊇 ⚙︎ 𖥠",
+        "account": "𖥠 ⚙︎ 𓊆⌖bøne⚕prøtrusiøn⌖𓊇 ⚙︎ 𖥠",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://soundcloud.com/boneprotrusion/sets/i-i",
+        "artistUrl": "https://soundcloud.com/boneprotrusion",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/artworks-UnVqElrP4DR4h0cn-Z5avnw-t500x500.jpg",
+        "releaseDate": "2026-03-20",
+        "trackCount": 8,
+        "duration": 1097,
+        "type": "EP",
+        "tracks": [
+          {
+            "id": 2287299683,
+            "title": "ɛąཞɬɧ ɬཞɛ℘ıɖąɬıơŋ ℘ơɛɱ",
+            "artist": "𖥠 ⚙︎ 𓊆⌖bøne⚕prøtrusiøn⌖𓊇 ⚙︎ 𖥠",
+            "url": "https://soundcloud.com/boneprotrusion/eazhlh-lzheidaliong-oem-1",
+            "duration": 112,
+            "playable": true
+          },
+          {
+            "id": 2287299698,
+            "title": "Fιɾҽɯσɾƙʂ ιɳ ƚԋҽ Cιƚყ Cҽɳƚҽɾ",
+            "artist": "𖥠 ⚙︎ 𓊆⌖bøne⚕prøtrusiøn⌖𓊇 ⚙︎ 𖥠",
+            "url": "https://soundcloud.com/boneprotrusion/firchwsrks-in-lch-cilq-cchnlchr-2",
+            "duration": 120,
+            "playable": true
+          },
+          {
+            "id": 2287299701,
+            "title": "ƒɨʀɛ ǟɖʋɛռȶʊʀɛ քօɛʍ",
+            "artist": "𖥠 ⚙︎ 𓊆⌖bøne⚕prøtrusiøn⌖𓊇 ⚙︎ 𖥠",
+            "url": "https://soundcloud.com/boneprotrusion/fire-adverhture-koew-3",
+            "duration": 88,
+            "playable": true
+          },
+          {
+            "id": 2287299692,
+            "title": "ɢʟօʀքʊʟօʊֆ ֆʟʊʀքɛɛ ǟɖʋɛռȶʊʀɛ",
+            "artist": "𖥠 ⚙︎ 𓊆⌖bøne⚕prøtrusiøn⌖𓊇 ⚙︎ 𖥠",
+            "url": "https://soundcloud.com/boneprotrusion/glorkulouf-flurkee-adverhture-4",
+            "duration": 148,
+            "playable": true
+          },
+          {
+            "id": 2287299695,
+            "title": "ₘᵤd/Cₕₐₒₛ, ₐ wᵣₒₙg ₜᵤᵣₙ ₚₒₑₘ",
+            "artist": "𖥠 ⚙︎ 𓊆⌖bøne⚕prøtrusiøn⌖𓊇 ⚙︎ 𖥠",
+            "url": "https://soundcloud.com/boneprotrusion/dc-wg-5",
+            "duration": 48,
+            "playable": true
+          },
+          {
+            "id": 2287299686,
+            "title": null,
+            "artist": "",
+            "url": null,
+            "duration": null,
+            "playable": true
+          },
+          {
+            "id": 2287299689,
+            "title": null,
+            "artist": "",
+            "url": null,
+            "duration": null,
+            "playable": true
+          },
+          {
+            "id": 2287299704,
+            "title": null,
+            "artist": "",
+            "url": null,
+            "duration": null,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "2287299692",
+              "2287299698"
+            ]
+          }
+        ],
+        "playedTracks": 2,
+        "credits": [
+          "𖥠 ⚙︎ 𓊆⌖bøne⚕prøtrusiøn⌖𓊇 ⚙︎ 𖥠"
+        ],
         "year": 2026
       },
       {
@@ -3331,7 +3522,703 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "mati 1"
+        ],
         "year": 5026
+      },
+      {
+        "key": "sc:p:2331758121",
+        "source": "soundcloud",
+        "kind": "set",
+        "scId": "2331758121",
+        "setType": "album",
+        "title": "myriad sparkle",
+        "artist": "tau contrib",
+        "account": "tau contrib",
+        "label": "tau records",
+        "labelFrom": "soundcloud",
+        "url": "https://soundcloud.com/taucontrib/sets/myriad-sparkle-1",
+        "artistUrl": "https://soundcloud.com/taucontrib",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/artworks-ZxpjqGjiphm2uUoP-9Yd4VA-t500x500.jpg",
+        "releaseDate": "2026-11-19",
+        "trackCount": 7,
+        "duration": 1342,
+        "type": "LP",
+        "tracks": [
+          {
+            "id": 2440966572,
+            "title": "amber (sparkle)",
+            "artist": "tau contrib",
+            "url": "https://soundcloud.com/taucontrib/amber-sparkle-1",
+            "duration": 136,
+            "playable": true
+          },
+          {
+            "id": 2440966575,
+            "title": "b molecule",
+            "artist": "tau contrib",
+            "url": "https://soundcloud.com/taucontrib/b-molecule-2",
+            "duration": 224,
+            "playable": true
+          },
+          {
+            "id": 2440966581,
+            "title": "loophole",
+            "artist": "tau contrib",
+            "url": "https://soundcloud.com/taucontrib/loophole-3",
+            "duration": 268,
+            "playable": true
+          },
+          {
+            "id": 2440966578,
+            "title": "whirl (slurry)",
+            "artist": "tau contrib",
+            "url": "https://soundcloud.com/taucontrib/whirl-slurry-4",
+            "duration": 186,
+            "playable": true
+          },
+          {
+            "id": 2440966587,
+            "title": "foam engram",
+            "artist": "tau contrib",
+            "url": "https://soundcloud.com/taucontrib/foam-engram-5",
+            "duration": 52,
+            "playable": true
+          },
+          {
+            "id": 2440966584,
+            "title": "step by step",
+            "artist": "tau contrib",
+            "url": "https://soundcloud.com/taucontrib/step-by-step-6",
+            "duration": 205,
+            "playable": true
+          },
+          {
+            "id": 2440966569,
+            "title": "firstsight",
+            "artist": "tau contrib",
+            "url": "https://soundcloud.com/taucontrib/firstsight-7",
+            "duration": 272,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "2440966572"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "tau contrib"
+        ],
+        "year": 2026
+      },
+      {
+        "key": "sc:p:2331050601",
+        "source": "soundcloud",
+        "kind": "set",
+        "scId": "2331050601",
+        "setType": "ep",
+        "title": "Paper town",
+        "artist": "Paper town",
+        "account": "Paper town",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://soundcloud.com/paper-town-538783621/sets/paper-town",
+        "artistUrl": "https://soundcloud.com/paper-town-538783621",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/artworks-wn87kbLw1gG8PJRi-IrSD6g-t500x500.jpg",
+        "releaseDate": "2026-11-18",
+        "trackCount": 5,
+        "duration": 641,
+        "type": "EP",
+        "tracks": [
+          {
+            "id": 2440213074,
+            "title": "In my scene",
+            "artist": "Paper town",
+            "url": "https://soundcloud.com/paper-town-538783621/in-my-scene-1",
+            "duration": 152,
+            "playable": true
+          },
+          {
+            "id": 2440213068,
+            "title": "Two phones",
+            "artist": "Paper town",
+            "url": "https://soundcloud.com/paper-town-538783621/two-phones-2",
+            "duration": 151,
+            "playable": true
+          },
+          {
+            "id": 2440213071,
+            "title": "Or 3",
+            "artist": "Paper town",
+            "url": "https://soundcloud.com/paper-town-538783621/or-3-3",
+            "duration": 125,
+            "playable": true
+          },
+          {
+            "id": 2440213077,
+            "title": "Clicker",
+            "artist": "Paper town",
+            "url": "https://soundcloud.com/paper-town-538783621/clicker-4",
+            "duration": 112,
+            "playable": true
+          },
+          {
+            "id": 2440213080,
+            "title": "Hello",
+            "artist": "Paper town",
+            "url": "https://soundcloud.com/paper-town-538783621/hello-5",
+            "duration": 102,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "2440213074"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "Paper town"
+        ],
+        "year": 2026
+      },
+      {
+        "key": "sc:t:2440743408",
+        "source": "soundcloud",
+        "kind": "track",
+        "scId": "2440743408",
+        "title": "",
+        "artist": "imuhki",
+        "account": "imuhki",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://soundcloud.com/imuhki/pkpv24zvrqyk",
+        "artistUrl": "https://soundcloud.com/imuhki",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/artworks-G8jECASw1anozTiE-ME2HnA-t500x500.jpg",
+        "releaseDate": "2026-11-18",
+        "trackCount": 1,
+        "duration": 68,
+        "type": "single",
+        "tracks": [
+          {
+            "id": 2440743408,
+            "title": "",
+            "artist": "imuhki",
+            "url": "https://soundcloud.com/imuhki/pkpv24zvrqyk",
+            "duration": 68,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "2440743408"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "imuhki"
+        ],
+        "year": 2026
+      },
+      {
+        "key": "sc:t:2439872517",
+        "source": "soundcloud",
+        "kind": "track",
+        "scId": "2439872517",
+        "title": "The murder of J. L. Curtis (Entitled EDITION)",
+        "artist": "Julek ploski, Giant Claw",
+        "account": "Julek ploski",
+        "label": "M.M.〈Meaningful Music〉 ™",
+        "labelFrom": "tag",
+        "url": "https://soundcloud.com/julekploski/the-murder-of-j-l-curtis",
+        "artistUrl": "https://soundcloud.com/julekploski",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/artworks-VqtEpqCWR7nbyGKu-ZqS1hg-t500x500.jpg",
+        "releaseDate": "2026-11-17",
+        "trackCount": 1,
+        "duration": 200,
+        "type": "single",
+        "tracks": [
+          {
+            "id": 2439872517,
+            "title": "The murder of J. L. Curtis (Entitled EDITION)",
+            "artist": "Julek ploski, Giant Claw",
+            "url": "https://soundcloud.com/julekploski/the-murder-of-j-l-curtis",
+            "duration": 200,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "2439872517"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "Julek ploski"
+        ],
+        "year": 2026
+      },
+      {
+        "key": "sc:t:2440208253",
+        "source": "soundcloud",
+        "kind": "track",
+        "scId": "2440208253",
+        "title": "4h4",
+        "artist": "4h4",
+        "account": "4h4",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://soundcloud.com/4hal4/music-isnt-what-i-thought",
+        "artistUrl": "https://soundcloud.com/4hal4",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/artworks-dU2Mh3MJ8oyPImxY-HSyESw-t500x500.jpg",
+        "releaseDate": "2026-11-17",
+        "trackCount": 1,
+        "duration": 65,
+        "type": "single",
+        "tracks": [
+          {
+            "id": 2440208253,
+            "title": "4h4",
+            "artist": "",
+            "url": "https://soundcloud.com/4hal4/music-isnt-what-i-thought",
+            "duration": 65,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "2440208253"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "4h4"
+        ],
+        "year": 2026
+      },
+      {
+        "key": "sc:t:2440221603",
+        "source": "soundcloud",
+        "kind": "track",
+        "scId": "2440221603",
+        "title": "dull 2026 snips",
+        "artist": "zᶻzᶻzᶻz﹒﹒",
+        "account": "dull",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://soundcloud.com/faintthearted/dull-2026-snips",
+        "artistUrl": "https://soundcloud.com/faintthearted",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/artworks-ytbiOhIbTMm2aJqG-f4N7xg-t500x500.jpg",
+        "releaseDate": "2026-11-17",
+        "trackCount": 1,
+        "duration": 2436,
+        "type": "single",
+        "tracks": [
+          {
+            "id": 2440221603,
+            "title": "dull 2026 snips",
+            "artist": "zᶻzᶻzᶻz﹒﹒",
+            "url": "https://soundcloud.com/faintthearted/dull-2026-snips",
+            "duration": 2436,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "2440221603"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "dull"
+        ],
+        "year": 2026
+      },
+      {
+        "key": "sc:t:2439176310",
+        "source": "soundcloud",
+        "kind": "track",
+        "scId": "2439176310",
+        "title": "得てれ(ETERE)",
+        "artist": "YNO",
+        "account": "YNO",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://soundcloud.com/user-252471624/etere",
+        "artistUrl": "https://soundcloud.com/user-252471624",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/avatars-000425583105-o59kcl-t500x500.jpg",
+        "releaseDate": "2026-11-16",
+        "trackCount": 1,
+        "duration": 104,
+        "type": "single",
+        "tracks": [
+          {
+            "id": 2439176310,
+            "title": "得てれ(ETERE)",
+            "artist": "YNO",
+            "url": "https://soundcloud.com/user-252471624/etere",
+            "duration": 104,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "2439176310"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "YNO"
+        ],
+        "year": 2026
+      },
+      {
+        "key": "sc:t:2437775604",
+        "source": "soundcloud",
+        "kind": "track",
+        "scId": "2437775604",
+        "title": "who's dad made this",
+        "artist": "tal egg",
+        "account": "tal egg",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://soundcloud.com/cucuflute/whos-dad-made-this",
+        "artistUrl": "https://soundcloud.com/cucuflute",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/artworks-nL1Vj1U7qrYzJFz5-ziuCSw-t500x500.jpg",
+        "releaseDate": "2026-11-13",
+        "trackCount": 1,
+        "duration": 110,
+        "type": "single",
+        "tracks": [
+          {
+            "id": 2437775604,
+            "title": "who's dad made this",
+            "artist": "tal egg",
+            "url": "https://soundcloud.com/cucuflute/whos-dad-made-this",
+            "duration": 110,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "2437775604"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "tal egg"
+        ],
+        "year": 2026
+      },
+      {
+        "key": "sc:t:2437141320",
+        "source": "soundcloud",
+        "kind": "track",
+        "scId": "2437141320",
+        "title": "fireflyte down",
+        "artist": "+spd",
+        "account": "+spd",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://soundcloud.com/soggy-diary/fireflyte-down",
+        "artistUrl": "https://soundcloud.com/soggy-diary",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/artworks-Kk3YD7DQWHnKSTsq-sxpxcQ-t500x500.png",
+        "releaseDate": "2026-11-12",
+        "trackCount": 1,
+        "duration": 103,
+        "type": "single",
+        "tracks": [
+          {
+            "id": 2437141320,
+            "title": "fireflyte down",
+            "artist": "+spd",
+            "url": "https://soundcloud.com/soggy-diary/fireflyte-down",
+            "duration": 103,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "2437141320"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "+spd"
+        ],
+        "year": 2026
+      },
+      {
+        "key": "bc:a:720533525",
+        "source": "bandcamp",
+        "kind": "album",
+        "albumId": "720533525",
+        "trackId": "1640904365",
+        "title": "Every Orchard Today",
+        "artist": "iyrliaes",
+        "account": "iyrliaes",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://iyrliaes.bandcamp.com/album/every-orchard-today",
+        "artistUrl": "https://iyrliaes.bandcamp.com",
+        "labelUrl": null,
+        "artwork": "https://f4.bcbits.com/img/a2821316846_16.jpg",
+        "releaseDate": "2026-11-11",
+        "trackCount": 3,
+        "duration": 529,
+        "type": "EP",
+        "tracks": [
+          {
+            "id": 1640904365,
+            "title": "karst spring",
+            "artist": "",
+            "url": "https://iyrliaes.bandcamp.com/track/karst-spring",
+            "duration": 192,
+            "playable": true
+          },
+          {
+            "id": 4223317081,
+            "title": "Kts Stallpoint",
+            "artist": "",
+            "url": "https://iyrliaes.bandcamp.com/track/kts-stallpoint",
+            "duration": 120,
+            "playable": true
+          },
+          {
+            "id": 814520420,
+            "title": "rit drawn,supplicant",
+            "artist": "",
+            "url": "https://iyrliaes.bandcamp.com/track/rit-drawn-supplicant",
+            "duration": 217,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "1640904365"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "iyrliaes"
+        ],
+        "year": 2026,
+        "scProfiles": [
+          {
+            "name": "iyrliaes",
+            "url": "https://soundcloud.com/iyrliaes"
+          }
+        ]
+      },
+      {
+        "key": "sc:t:2435929770",
+        "source": "soundcloud",
+        "kind": "track",
+        "scId": "2435929770",
+        "title": "Last summer in Bermuda !",
+        "artist": "'ant. adventure. . ...ᐟ tenuta",
+        "account": "ant. adventure.ᐟ",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://soundcloud.com/anteaterworld/last-summer-in-bermuda",
+        "artistUrl": "https://soundcloud.com/anteaterworld",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/artworks-7g3m4qopWuD1BFHR-OaFgTw-t500x500.jpg",
+        "releaseDate": "2026-11-11",
+        "trackCount": 1,
+        "duration": 149,
+        "type": "single",
+        "tracks": [
+          {
+            "id": 2435929770,
+            "title": "Last summer in Bermuda !",
+            "artist": "'ant. adventure. . ...ᐟ tenuta",
+            "url": "https://soundcloud.com/anteaterworld/last-summer-in-bermuda",
+            "duration": 149,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "2435929770"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "ant. adventure.ᐟ"
+        ],
+        "year": 2026
+      },
+      {
+        "key": "sc:t:2435830668",
+        "source": "soundcloud",
+        "kind": "track",
+        "scId": "2435830668",
+        "title": "lacewings & grigs",
+        "artist": "tomato-mart up'on thyme",
+        "account": "tomato-mart up'on thyme",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://soundcloud.com/tomatomart-755529038/lacewings-and-grigs",
+        "artistUrl": "https://soundcloud.com/tomatomart-755529038",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/artworks-y6LGRcz5QLh4ilHz-N2JJNw-t500x500.jpg",
+        "releaseDate": "2026-11-10",
+        "trackCount": 1,
+        "duration": 94,
+        "type": "single",
+        "tracks": [
+          {
+            "id": 2435830668,
+            "title": "lacewings & grigs",
+            "artist": "tomato-mart up'on thyme",
+            "url": "https://soundcloud.com/tomatomart-755529038/lacewings-and-grigs",
+            "duration": 94,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "2435830668"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "tomato-mart up'on thyme"
+        ],
+        "year": 2026
+      },
+      {
+        "key": "sc:t:2433854706",
+        "source": "soundcloud",
+        "kind": "track",
+        "scId": "2433854706",
+        "title": "Kentucky Sunday",
+        "artist": "charlykrause@hotmail.com",
+        "account": "charlykrause@hotmail.com",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://soundcloud.com/unis-krause-134556058/kentucky-sunday",
+        "artistUrl": "https://soundcloud.com/unis-krause-134556058",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/artworks-b69zWyVp1VycbTTj-I7BnCg-t500x500.jpg",
+        "releaseDate": "2026-11-07",
+        "trackCount": 1,
+        "duration": 73,
+        "type": "single",
+        "tracks": [
+          {
+            "id": 2433854706,
+            "title": "Kentucky Sunday",
+            "artist": "",
+            "url": "https://soundcloud.com/unis-krause-134556058/kentucky-sunday",
+            "duration": 73,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "2433854706"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "charlykrause@hotmail.com"
+        ],
+        "year": 2026
+      },
+      {
+        "key": "sc:t:2433861237",
+        "source": "soundcloud",
+        "kind": "track",
+        "scId": "2433861237",
+        "title": "tongue (1)",
+        "artist": "e03",
+        "account": "e03",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://soundcloud.com/e0333/tongue",
+        "artistUrl": "https://soundcloud.com/e0333",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/artworks-ejScVD1WtM9pVJFh-VGeeVQ-t500x500.jpg",
+        "releaseDate": "2026-11-07",
+        "trackCount": 1,
+        "duration": 196,
+        "type": "single",
+        "tracks": [
+          {
+            "id": 2433861237,
+            "title": "tongue (1)",
+            "artist": "e03",
+            "url": "https://soundcloud.com/e0333/tongue",
+            "duration": 196,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "2433861237"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "e03"
+        ],
+        "year": 2026
       },
       {
         "key": "bc:t:3589225076",
@@ -3371,6 +4258,51 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "文 aa x ato hara"
+        ],
+        "year": 2026
+      },
+      {
+        "key": "sc:t:2432390535",
+        "source": "soundcloud",
+        "kind": "track",
+        "scId": "2432390535",
+        "title": "november",
+        "artist": "shiv",
+        "account": "shiv",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://soundcloud.com/shuvbunga/c4w6rq2j0pa1",
+        "artistUrl": "https://soundcloud.com/shuvbunga",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/artworks-zsgWluSFmGYe9aTB-qFvmTA-t500x500.jpg",
+        "releaseDate": "2026-11-06",
+        "trackCount": 1,
+        "duration": 429,
+        "type": "single",
+        "tracks": [
+          {
+            "id": 2432390535,
+            "title": "november",
+            "artist": "",
+            "url": "https://soundcloud.com/shuvbunga/c4w6rq2j0pa1",
+            "duration": 429,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "2432390535"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "shiv"
+        ],
         "year": 2026
       },
       {
@@ -3515,6 +4447,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "103110"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -3609,6 +4544,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "egoseed"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -3719,6 +4657,60 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "U.e."
+        ],
+        "year": 2026
+      },
+      {
+        "key": "sc:p:2324838648",
+        "source": "soundcloud",
+        "kind": "set",
+        "scId": "2324838648",
+        "setType": "album",
+        "title": "Cards",
+        "artist": "Mordul Vaga",
+        "account": "Mordul Vaga",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://soundcloud.com/mordulvaga/sets/cards",
+        "artistUrl": "https://soundcloud.com/mordulvaga",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/artworks-QwDVWIiFgaSQxyOl-j9JvIw-t500x500.jpg",
+        "releaseDate": "2026-11-05",
+        "trackCount": 2,
+        "duration": 352,
+        "type": "LP",
+        "tracks": [
+          {
+            "id": 2432522943,
+            "title": "Cards",
+            "artist": "Mordul Vaga",
+            "url": "https://soundcloud.com/mordulvaga/cards-1",
+            "duration": 92,
+            "playable": true
+          },
+          {
+            "id": 2432522940,
+            "title": "Ballout forever anthem (ft. shuvbunga)",
+            "artist": "Mordul Vaga",
+            "url": "https://soundcloud.com/mordulvaga/ballout-forever-anthem-ft-shuvbunga-2",
+            "duration": 260,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "2432522940"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "Mordul Vaga"
+        ],
         "year": 2026
       },
       {
@@ -3758,6 +4750,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "🐦‍🔥⃤⃟⃝🦅earthTylenol"
+        ],
         "year": 2026
       },
       {
@@ -3797,6 +4792,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "志見祥"
+        ],
         "year": 2026
       },
       {
@@ -3836,6 +4834,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Inferior Design"
+        ],
         "year": 2026
       },
       {
@@ -3875,6 +4876,135 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Will Schorre"
+        ],
+        "year": 2026
+      },
+      {
+        "key": "sc:t:2432851626",
+        "source": "soundcloud",
+        "kind": "track",
+        "scId": "2432851626",
+        "title": "▌│█║♌︎ł♋︎⌘︎♏︎■︎ □︎●︎♓︎⬥︎🙵□︎⬥︎⍓︎ ▌║▌║ w/ olive garden",
+        "artist": "pombel, olive garden",
+        "account": "pombel",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://soundcloud.com/pombel/w-olive-garden",
+        "artistUrl": "https://soundcloud.com/pombel",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/artworks-C6ymLkrNuOYIzs9M-WHoYKw-t500x500.jpg",
+        "releaseDate": "2026-11-05",
+        "trackCount": 1,
+        "duration": 158,
+        "type": "single",
+        "tracks": [
+          {
+            "id": 2432851626,
+            "title": "▌│█║♌︎ł♋︎⌘︎♏︎■︎ □︎●︎♓︎⬥︎🙵□︎⬥︎⍓︎ ▌║▌║ w/ olive garden",
+            "artist": "pombel, olive garden",
+            "url": "https://soundcloud.com/pombel/w-olive-garden",
+            "duration": 158,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "2432851626"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "pombel"
+        ],
+        "year": 2026
+      },
+      {
+        "key": "sc:t:2432890002",
+        "source": "soundcloud",
+        "kind": "track",
+        "scId": "2432890002",
+        "title": "WOW!!!! So many Golden Chests!!!!!!!!!!!!!!!!!!!",
+        "artist": "𝒞𝒾𝑜𝒸𝒾𝒶𝓇𝒾𝒶𝓃 𝐹𝑜𝓁𝓀𝓈𝓉𝒶𝓇",
+        "account": "𝒞𝒾𝑜𝒸𝒾𝒶𝓇𝒾𝒶𝓃 𝐹𝑜𝓁𝓀𝓈𝓉𝒶𝓇",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://soundcloud.com/ciociarianfolkstar00/wow-so-many-golden-chests",
+        "artistUrl": "https://soundcloud.com/ciociarianfolkstar00",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/artworks-lPsHKzO8bVEeRZPc-UkiMQQ-t500x500.jpg",
+        "releaseDate": "2026-11-05",
+        "trackCount": 1,
+        "duration": 151,
+        "type": "single",
+        "tracks": [
+          {
+            "id": 2432890002,
+            "title": "WOW!!!! So many Golden Chests!!!!!!!!!!!!!!!!!!!",
+            "artist": "",
+            "url": "https://soundcloud.com/ciociarianfolkstar00/wow-so-many-golden-chests",
+            "duration": 151,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "2432890002"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "𝒞𝒾𝑜𝒸𝒾𝒶𝓇𝒾𝒶𝓃 𝐹𝑜𝓁𝓀𝓈𝓉𝒶𝓇"
+        ],
+        "year": 2026
+      },
+      {
+        "key": "sc:t:2431838460",
+        "source": "soundcloud",
+        "kind": "track",
+        "scId": "2431838460",
+        "title": "kk you",
+        "artist": "mażagħżugħa",
+        "account": "mażagħżugħa",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://soundcloud.com/mazaghzugha/you",
+        "artistUrl": "https://soundcloud.com/mazaghzugha",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/artworks-9x1fjcMxR4ZNn5L3-TW4GtA-t500x500.jpg",
+        "releaseDate": "2026-11-04",
+        "trackCount": 1,
+        "duration": 60,
+        "type": "single",
+        "tracks": [
+          {
+            "id": 2431838460,
+            "title": "kk you",
+            "artist": "mażagħżugħa",
+            "url": "https://soundcloud.com/mazaghzugha/you",
+            "duration": 60,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "2431838460"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "mażagħżugħa"
+        ],
         "year": 2026
       },
       {
@@ -3914,6 +5044,68 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "YNO"
+        ],
+        "year": 2026
+      },
+      {
+        "key": "sc:p:2322983874",
+        "source": "soundcloud",
+        "kind": "set",
+        "scId": "2322983874",
+        "setType": "ep",
+        "title": "[eee3]-instrumental split",
+        "artist": "a1d",
+        "account": "a1d",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://soundcloud.com/a1dd/sets/eee3-instrumental-split",
+        "artistUrl": "https://soundcloud.com/a1dd",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/artworks-eY3zKbK6WjRVpzFy-ncWtPg-t500x500.jpg",
+        "releaseDate": "2026-11-01",
+        "trackCount": 3,
+        "duration": 464,
+        "type": "EP",
+        "tracks": [
+          {
+            "id": 2430251550,
+            "title": "trencher-",
+            "artist": "a1d",
+            "url": "https://soundcloud.com/a1dd/trencher-1",
+            "duration": 160,
+            "playable": true
+          },
+          {
+            "id": 2430251547,
+            "title": "-rut-",
+            "artist": "a1d",
+            "url": "https://soundcloud.com/a1dd/rut-2",
+            "duration": 104,
+            "playable": true
+          },
+          {
+            "id": 2430251544,
+            "title": "-turpentine",
+            "artist": "a1d",
+            "url": "https://soundcloud.com/a1dd/turpentine-3",
+            "duration": 201,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "2430251550"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "a1d"
+        ],
         "year": 2026
       },
       {
@@ -3953,6 +5145,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "tal egg"
+        ],
         "year": 2026
       },
       {
@@ -4145,6 +5340,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Shmu & Andy Loebs & Galen Tipton"
+        ],
         "year": 2026
       },
       {
@@ -4185,6 +5383,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Fire-Toolz"
+        ],
         "year": 2026
       },
       {
@@ -4265,6 +5466,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Portamento"
+        ],
         "year": 2026
       },
       {
@@ -4304,6 +5508,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "simulacresetsimulation"
+        ],
         "year": 2026
       },
       {
@@ -4392,6 +5599,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Dilian"
+        ],
         "year": 2026
       },
       {
@@ -4431,6 +5641,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Kemialliset Ystävät"
+        ],
         "year": 2026
       },
       {
@@ -4470,6 +5683,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "rne"
+        ],
         "year": 2026
       },
       {
@@ -4509,6 +5725,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "tal egg"
+        ],
         "year": 2026
       },
       {
@@ -4637,6 +5856,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "icfam"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -4723,6 +5945,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Pairi Daeza"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -4825,6 +6050,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Metoronori"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -4903,6 +6131,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "iyrliaes, Popbot"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -4948,6 +6179,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "ant. adventure.ᐟ"
+        ],
         "year": 2026
       },
       {
@@ -5012,6 +6246,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "ToySoldier"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -5250,6 +6487,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "boyhoodie"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -5320,6 +6560,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Computer man"
+        ],
         "year": 2026
       },
       {
@@ -5359,6 +6602,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "4h4"
+        ],
         "year": 2026
       },
       {
@@ -5398,6 +6644,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "хмора"
+        ],
         "year": 2026
       },
       {
@@ -5437,6 +6686,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Computer man"
+        ],
         "year": 2026
       },
       {
@@ -5597,6 +6849,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Computer man & ant. adventure.ᐟ"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -5604,6 +6859,105 @@
             "url": "https://soundcloud.com/c0mput3rm4n"
           }
         ]
+      },
+      {
+        "key": "bc:a:1544326668",
+        "source": "bandcamp",
+        "kind": "album",
+        "albumId": "1544326668",
+        "trackId": "1885605420",
+        "title": "Fantarombo",
+        "artist": "Giovanni Lami",
+        "account": "Giovanni Lami",
+        "label": "Discrepant",
+        "labelFrom": "tag",
+        "url": "https://giovannilami.bandcamp.com/album/fantarombo",
+        "artistUrl": "https://giovannilami.bandcamp.com",
+        "labelUrl": null,
+        "artwork": "https://f4.bcbits.com/img/a662023101_16.jpg",
+        "releaseDate": "2026-10-16",
+        "trackCount": 8,
+        "duration": 2119,
+        "type": "LP",
+        "tracks": [
+          {
+            "id": 1885605420,
+            "title": "Gigabitto",
+            "artist": "",
+            "url": "https://giovannilami.bandcamp.com/track/gigabitto",
+            "duration": 93,
+            "playable": true
+          },
+          {
+            "id": 4253099380,
+            "title": "Bradipsico",
+            "artist": "",
+            "url": "https://giovannilami.bandcamp.com/track/bradipsico",
+            "duration": 147,
+            "playable": true
+          },
+          {
+            "id": 2203571916,
+            "title": "Tropi Tristi",
+            "artist": "",
+            "url": "https://giovannilami.bandcamp.com/track/tropi-tristi",
+            "duration": 140,
+            "playable": true
+          },
+          {
+            "id": 1027420524,
+            "title": "Tatuaggiotti Multistrato",
+            "artist": "",
+            "url": "https://giovannilami.bandcamp.com/track/tatuaggiotti-multistrato",
+            "duration": 124,
+            "playable": true
+          },
+          {
+            "id": 3313521621,
+            "title": "Graffiotosto Serpeggione",
+            "artist": "",
+            "url": "https://giovannilami.bandcamp.com/track/graffiotosto-serpeggione",
+            "duration": 156,
+            "playable": true
+          },
+          {
+            "id": 3906718272,
+            "title": "Lune Stralunanti",
+            "artist": "",
+            "url": "https://giovannilami.bandcamp.com/track/lune-stralunanti",
+            "duration": 224,
+            "playable": true
+          },
+          {
+            "id": 478386677,
+            "title": "Ciocco Neronotte",
+            "artist": "",
+            "url": "https://giovannilami.bandcamp.com/track/ciocco-neronotte",
+            "duration": 347,
+            "playable": true
+          },
+          {
+            "id": 2031475658,
+            "title": "Messer Tufo",
+            "artist": "",
+            "url": "https://giovannilami.bandcamp.com/track/messer-tufo",
+            "duration": 888,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "4253099380"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "Giovanni Lami"
+        ],
+        "year": 2026
       },
       {
         "key": "bc:a:3426559499",
@@ -5747,6 +7101,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "hill swum"
+        ],
         "year": 2026
       },
       {
@@ -5786,6 +7143,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "parka neko michra"
+        ],
         "year": 2026
       },
       {
@@ -5954,6 +7314,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "strange pressure vessel"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -5999,6 +7362,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "103110"
+        ],
         "year": 2026
       },
       {
@@ -6135,6 +7501,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Rafatisu"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -6229,6 +7598,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "NATOOO"
+        ],
         "year": 2026
       },
       {
@@ -6268,6 +7640,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "ranena"
+        ],
         "year": 2026
       },
       {
@@ -6307,6 +7682,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "ValuableScholar"
+        ],
         "year": 2026
       },
       {
@@ -6346,6 +7724,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "supersheep𓆙𓆙𓆙𖠌"
+        ],
         "year": 2026
       },
       {
@@ -6385,6 +7766,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Ein"
+        ],
         "year": 2026
       },
       {
@@ -6424,6 +7808,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "хмора"
+        ],
         "year": 2026
       },
       {
@@ -6463,6 +7850,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "frere tuck"
+        ],
         "year": 2026
       },
       {
@@ -6502,6 +7892,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "YNO"
+        ],
         "year": 2026
       },
       {
@@ -6662,6 +8055,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Ashton Hyatt"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -6708,6 +8104,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "261ssh & blue steel"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -6802,6 +8201,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Musique Muscle"
+        ],
         "year": 2026
       },
       {
@@ -6874,6 +8276,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "5 STAR COLLECTOR"
+        ],
         "year": 2026
       },
       {
@@ -6913,6 +8318,51 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "tal egg"
+        ],
+        "year": 2026
+      },
+      {
+        "key": "sc:t:2408162310",
+        "source": "soundcloud",
+        "kind": "track",
+        "scId": "2408162310",
+        "title": "spinning spokes w/ pombel",
+        "artist": "juleryk",
+        "account": "juleryk",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://soundcloud.com/vg3c/spinning-spokes-ft-pombel",
+        "artistUrl": "https://soundcloud.com/vg3c",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/artworks-QkK7s1TemW5ycFay-4pwJtg-t500x500.png",
+        "releaseDate": "2026-09-26",
+        "trackCount": 1,
+        "duration": 132,
+        "type": "single",
+        "tracks": [
+          {
+            "id": 2408162310,
+            "title": "spinning spokes w/ pombel",
+            "artist": "juleryk",
+            "url": "https://soundcloud.com/vg3c/spinning-spokes-ft-pombel",
+            "duration": 132,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "2408162310"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "juleryk"
+        ],
         "year": 2026
       },
       {
@@ -6993,6 +8443,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "M. Sage"
+        ],
         "year": 2026
       },
       {
@@ -7129,6 +8582,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Betty Hammerschlag"
+        ],
         "year": 2026
       },
       {
@@ -7168,6 +8624,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "rne"
+        ],
         "year": 2026
       },
       {
@@ -7207,6 +8666,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "K8K8K8K8"
+        ],
         "year": 2026
       },
       {
@@ -7247,6 +8709,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "digipet"
+        ],
         "year": 2026
       },
       {
@@ -7286,6 +8751,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Computer man"
+        ],
         "year": 2026
       },
       {
@@ -7326,6 +8794,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "nic"
+        ],
         "year": 2026
       },
       {
@@ -7365,6 +8836,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "YNO"
+        ],
         "year": 2026
       },
       {
@@ -7404,6 +8878,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "qii"
+        ],
         "year": 2026
       },
       {
@@ -7443,6 +8920,51 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "хмора"
+        ],
+        "year": 2026
+      },
+      {
+        "key": "sc:t:2405000943",
+        "source": "soundcloud",
+        "kind": "track",
+        "scId": "2405000943",
+        "title": "14oz paint thinner",
+        "artist": "i hit rock bottom every week",
+        "account": "i hit rock bottom every week",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://soundcloud.com/ihitrockbottomeveryweek/14oz-paint-thinner",
+        "artistUrl": "https://soundcloud.com/ihitrockbottomeveryweek",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/artworks-zwjGYBijaQb8aflS-7vrHQQ-t500x500.jpg",
+        "releaseDate": "2026-09-21",
+        "trackCount": 1,
+        "duration": 106,
+        "type": "single",
+        "tracks": [
+          {
+            "id": 2405000943,
+            "title": "14oz paint thinner",
+            "artist": "",
+            "url": "https://soundcloud.com/ihitrockbottomeveryweek/14oz-paint-thinner",
+            "duration": 106,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 252,
+            "tracks": [
+              "2405000943"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "i hit rock bottom every week"
+        ],
         "year": 2026
       },
       {
@@ -7587,6 +9109,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Pacific Interest"
+        ],
         "year": 2026
       },
       {
@@ -7683,33 +9208,77 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Ervin Omsk"
+        ],
         "year": 2026
       },
       {
-        "key": "sc:t:2393774700",
+        "key": "sc:p:2285442951",
         "source": "soundcloud",
-        "kind": "track",
-        "scId": "2393774700",
-        "title": "cyclops house - hanging the clothes out to dry -",
-        "artist": "ant. adventure.ᐟ mouseman",
+        "kind": "set",
+        "scId": "2285442951",
+        "setType": "playlist",
+        "title": "The broken umbrellas trick",
+        "artist": "ant. adventure.ᐟ",
         "account": "ant. adventure.ᐟ",
         "label": null,
         "labelFrom": null,
-        "url": "https://soundcloud.com/anteaterworld/cyclops-house-hanging-the",
+        "url": "https://soundcloud.com/anteaterworld/sets/the-broken-umbrellas-final",
         "artistUrl": "https://soundcloud.com/anteaterworld",
         "labelUrl": null,
-        "artwork": "https://i1.sndcdn.com/artworks-l12mcbw9IzARH55r-4aPH4w-t500x500.jpg",
+        "artwork": "https://i1.sndcdn.com/artworks-a23VaJzcYuj7rHz2-kK0dIg-t500x500.jpg",
         "releaseDate": "2026-09-14",
-        "trackCount": 1,
-        "duration": 218,
-        "type": "single",
+        "trackCount": 6,
+        "duration": 566,
+        "type": "EP",
         "tracks": [
+          {
+            "id": 2383465041,
+            "title": "The broken umbrellas trick",
+            "artist": "ant. adventure.ᐟ porkbelly",
+            "url": "https://soundcloud.com/anteaterworld/the-broken-umbrella-100-years",
+            "duration": 82,
+            "playable": true
+          },
           {
             "id": 2393774700,
             "title": "cyclops house - hanging the clothes out to dry -",
             "artist": "ant. adventure.ᐟ mouseman",
             "url": "https://soundcloud.com/anteaterworld/cyclops-house-hanging-the",
             "duration": 218,
+            "playable": true
+          },
+          {
+            "id": 2393771388,
+            "title": "kappas gone swimming !!",
+            "artist": "ant. adventure.ᐟ",
+            "url": "https://soundcloud.com/anteaterworld/kappas-gone-swimming",
+            "duration": 83,
+            "playable": true
+          },
+          {
+            "id": 2393776515,
+            "title": "country living",
+            "artist": "ant. adventure.ᐟ",
+            "url": "https://soundcloud.com/anteaterworld/country-living",
+            "duration": 57,
+            "playable": true
+          },
+          {
+            "id": 2393787816,
+            "title": "yokai factory !",
+            "artist": "ant. adventure.ᐟ",
+            "url": "https://soundcloud.com/anteaterworld/yokai-factory",
+            "duration": 63,
+            "playable": true
+          },
+          {
+            "id": 2395721016,
+            "title": "Nogitsune's Letter",
+            "artist": "ant. adventure.ᐟ ixosyd",
+            "url": "https://soundcloud.com/anteaterworld/grab-the-snipping-snippers",
+            "duration": 63,
             "playable": true
           }
         ],
@@ -7722,6 +9291,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "ant. adventure.ᐟ"
+        ],
         "year": 2026
       },
       {
@@ -7761,6 +9333,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "MouseMan"
+        ],
         "year": 2026
       },
       {
@@ -7800,6 +9375,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Computer man"
+        ],
         "year": 2026
       },
       {
@@ -7896,6 +9474,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "7FO"
+        ],
         "year": 2026
       },
       {
@@ -7976,6 +9557,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "torogu"
+        ],
         "year": 2026
       },
       {
@@ -8015,6 +9599,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "4h4"
+        ],
         "year": 2026
       },
       {
@@ -8103,6 +9690,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "STYLIANOS OU"
+        ],
         "year": 2026
       },
       {
@@ -8143,6 +9733,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Mifu"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -8188,6 +9781,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "pingstar"
+        ],
         "year": 2026
       },
       {
@@ -8227,6 +9823,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "orchead420"
+        ],
         "year": 2026
       },
       {
@@ -8266,6 +9865,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "ranena"
+        ],
         "year": 2026
       },
       {
@@ -8305,6 +9907,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Holly Waxwing"
+        ],
         "year": 2026
       },
       {
@@ -8344,6 +9949,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "ant. adventure.ᐟ"
+        ],
         "year": 2026
       },
       {
@@ -8496,6 +10104,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Vies"
+        ],
         "year": 2026
       },
       {
@@ -8535,6 +10146,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "serpuline"
+        ],
         "year": 2026
       },
       {
@@ -8647,6 +10261,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "bb"
+        ],
         "year": 2026
       },
       {
@@ -8711,90 +10328,90 @@
           },
           {
             "id": 2386114554,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "safron",
+            "artist": "cranes",
+            "url": "https://soundcloud.com/cranessssss/spicerack103-cranes",
+            "duration": 84,
             "playable": true
           },
           {
             "id": 2386449240,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "timbre w/ remghost",
+            "artist": "cranes",
+            "url": "https://soundcloud.com/cranessssss/timbre-w-remghost",
+            "duration": 144,
             "playable": true
           },
           {
             "id": 2360908232,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "us",
+            "artist": "cranes",
+            "url": "https://soundcloud.com/cranessssss/us2",
+            "duration": 133,
             "playable": true
           },
           {
             "id": 2360296667,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "2inarow",
+            "artist": "cranes",
+            "url": "https://soundcloud.com/cranessssss/2inarow",
+            "duration": 129,
             "playable": true
           },
           {
             "id": 2386448508,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "fanmade w/ djmegan",
+            "artist": "cranes",
+            "url": "https://soundcloud.com/cranessssss/manmade-w-djmegan",
+            "duration": 125,
             "playable": true
           },
           {
             "id": 2304992753,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "7/21/24 snippet",
+            "artist": "cranes",
+            "url": "https://soundcloud.com/cranessssss/here-1",
+            "duration": 90,
             "playable": true
           },
           {
             "id": 2386106892,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "emptied",
+            "artist": "cranes",
+            "url": "https://soundcloud.com/cranessssss/empty147-cranes",
+            "duration": 118,
             "playable": true
           },
           {
             "id": 2389976757,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "canarsie",
+            "artist": "cranes",
+            "url": "https://soundcloud.com/cranessssss/caransie",
+            "duration": 160,
             "playable": true
           },
           {
             "id": 2386127976,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "3000 years",
+            "artist": "cranes",
+            "url": "https://soundcloud.com/cranessssss/3000-years",
+            "duration": 90,
             "playable": true
           },
           {
             "id": 2386393980,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "vanilla cherry w/ monker178 & love life all the time",
+            "artist": "cranes",
+            "url": "https://soundcloud.com/cranessssss/legendary-w-monker178-love",
+            "duration": 207,
             "playable": true
           },
           {
             "id": 2390468805,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "pieces of me (exxtra)",
+            "artist": "cranes",
+            "url": "https://soundcloud.com/cranessssss/pieces-of-me-exxtra",
+            "duration": 122,
             "playable": true
           }
         ],
@@ -8807,6 +10424,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "cranes"
+        ],
         "year": 2026
       },
       {
@@ -8846,6 +10466,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "YNO"
+        ],
         "year": 2026
       },
       {
@@ -8966,6 +10589,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "seaketa"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -9011,6 +10637,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "margo proxy"
+        ],
         "year": 2026
       },
       {
@@ -9099,6 +10728,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Andy Loebs"
+        ],
         "year": 2026
       },
       {
@@ -9138,6 +10770,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "4h4"
+        ],
         "year": 2026
       },
       {
@@ -9177,6 +10812,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "nic"
+        ],
         "year": 2026
       },
       {
@@ -9216,6 +10854,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "mononomonooto"
+        ],
         "year": 2026
       },
       {
@@ -9360,6 +11001,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Euglossine"
+        ],
         "year": 2026
       },
       {
@@ -9480,6 +11124,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "dj galen"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -9525,6 +11172,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "LavanderGarden"
+        ],
         "year": 2026
       },
       {
@@ -9564,6 +11214,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Bryce Hayashi"
+        ],
         "year": 2026
       },
       {
@@ -9628,50 +11281,50 @@
           },
           {
             "id": 2364990752,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "06 Windmill",
+            "artist": "porkbelly",
+            "url": "https://soundcloud.com/nkieve8/06x-6",
+            "duration": 45,
             "playable": true
           },
           {
             "id": 2364990758,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "07 Delirium",
+            "artist": "orchid",
+            "url": "https://soundcloud.com/nkieve8/07x-7",
+            "duration": 94,
             "playable": true
           },
           {
             "id": 2364990737,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "08 Spirit",
+            "artist": "porkbelly",
+            "url": "https://soundcloud.com/nkieve8/08x-8",
+            "duration": 67,
             "playable": true
           },
           {
             "id": 2364990743,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "09 City",
+            "artist": "Flipphonecharm",
+            "url": "https://soundcloud.com/nkieve8/09x-9",
+            "duration": 145,
             "playable": true
           },
           {
             "id": 2364990746,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "10 Blue Fumes",
+            "artist": "porkbelly",
+            "url": "https://soundcloud.com/nkieve8/10x-10",
+            "duration": 71,
             "playable": true
           },
           {
             "id": 2364990740,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "11 Fever",
+            "artist": "orchid",
+            "url": "https://soundcloud.com/nkieve8/11-fin-11",
+            "duration": 80,
             "playable": true
           }
         ],
@@ -9682,6 +11335,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -9721,6 +11375,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "K8K8K8K8"
+        ],
         "year": 2026
       },
       {
@@ -9760,6 +11417,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "YNO"
+        ],
         "year": 2026
       },
       {
@@ -9824,50 +11484,50 @@
           },
           {
             "id": 2382793578,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "petrichor",
+            "artist": "devva",
+            "url": "https://soundcloud.com/devvaa/petrichor-6",
+            "duration": 95,
             "playable": true
           },
           {
             "id": 2382793587,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "fluttershy +100%sweetcafe",
+            "artist": "devva",
+            "url": "https://soundcloud.com/devvaa/fluttershy-100sweetcafe-7",
+            "duration": 123,
             "playable": true
           },
           {
             "id": 2382793605,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "hearth held",
+            "artist": "devva",
+            "url": "https://soundcloud.com/devvaa/hearth-held-8",
+            "duration": 80,
             "playable": true
           },
           {
             "id": 2382793599,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "gathering",
+            "artist": "devva",
+            "url": "https://soundcloud.com/devvaa/gathering-9",
+            "duration": 177,
             "playable": true
           },
           {
             "id": 2382793593,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "remembrance",
+            "artist": "devva",
+            "url": "https://soundcloud.com/devvaa/remembrance-10",
+            "duration": 138,
             "playable": true
           },
           {
             "id": 2382793596,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "iridescence +vanda",
+            "artist": "devva",
+            "url": "https://soundcloud.com/devvaa/iridescence-vanda-11",
+            "duration": 95,
             "playable": true
           }
         ],
@@ -9880,6 +11540,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "devva"
+        ],
         "year": 2026
       },
       {
@@ -9992,6 +11655,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "dovecot"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -10037,6 +11703,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "margo proxy"
+        ],
         "year": 2026
       },
       {
@@ -10076,6 +11745,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "egoseed"
+        ],
         "year": 2026
       },
       {
@@ -10115,6 +11787,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Bryce Hayashi"
+        ],
         "year": 2026
       },
       {
@@ -10195,6 +11870,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "C man & his band of virtuosos"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -10240,6 +11918,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "志見祥"
+        ],
         "year": 2026
       },
       {
@@ -10279,6 +11960,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "んんgos→"
+        ],
         "year": 2026
       },
       {
@@ -10318,6 +12002,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "premiere: blue steel"
+        ],
         "year": 2026
       },
       {
@@ -10390,6 +12077,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "DETENTE"
+        ],
         "year": 2026
       },
       {
@@ -10429,6 +12119,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "ValuableScholar"
+        ],
         "year": 2026
       },
       {
@@ -10468,6 +12161,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Alley Catss"
+        ],
         "year": 2026
       },
       {
@@ -10532,18 +12228,18 @@
           },
           {
             "id": 2377106660,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "Passports Please-Now Boarding",
+            "artist": "Connect the Dots",
+            "url": "https://soundcloud.com/connecthedot/passports-please-now-boarding",
+            "duration": 160,
             "playable": true
           },
           {
             "id": 2377106672,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "See you soon, Somewhere",
+            "artist": "Connect the Dots",
+            "url": "https://soundcloud.com/connecthedot/see-you-soon-somewhere",
+            "duration": 230,
             "playable": true
           }
         ],
@@ -10556,6 +12252,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Connect the Dots"
+        ],
         "year": 2026
       },
       {
@@ -10595,6 +12294,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "instagram@orchead420"
+        ],
         "year": 2026
       },
       {
@@ -10651,6 +12353,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "YNO"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -10697,6 +12402,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "excel dj"
+        ],
         "year": 2026
       },
       {
@@ -10807,6 +12515,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -10846,6 +12555,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "𝒞𝒾𝑜𝒸𝒾𝒶𝓇𝒾𝒶𝓃 𝐹𝑜𝓁𝓀𝓈𝓉𝒶𝓇"
+        ],
         "year": 2026
       },
       {
@@ -10885,6 +12597,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "boyhoodie"
+        ],
         "year": 2026
       },
       {
@@ -10941,6 +12656,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "monker178"
+        ],
         "year": 2026
       },
       {
@@ -11053,6 +12771,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "dj poser"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -11211,6 +12932,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "fyyy"
+        ],
         "year": 2026
       },
       {
@@ -11250,6 +12974,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "vanc"
+        ],
         "year": 2026
       },
       {
@@ -11354,6 +13081,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "vånda"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -11536,6 +13266,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "woopheadclrms"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -11606,34 +13339,34 @@
           },
           {
             "id": 2373053357,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "CandleStocker",
+            "artist": "yaoguaai, iyrliaes",
+            "url": "https://soundcloud.com/mari-park-629919278/candlestocker-6",
+            "duration": 141,
             "playable": true
           },
           {
             "id": 2373053366,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "Light fixture 55",
+            "artist": "mari park, yaoguaai, iyrliaes",
+            "url": "https://soundcloud.com/mari-park-629919278/light-fixture-55-7",
+            "duration": 205,
             "playable": true
           },
           {
             "id": 2373053363,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "Vetch",
+            "artist": "mari park, yaoguaai",
+            "url": "https://soundcloud.com/mari-park-629919278/vetch-8",
+            "duration": 124,
             "playable": true
           },
           {
             "id": 2373053360,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "This garment was hand selected for me",
+            "artist": "mari park, yaoguaai, iyrliaes",
+            "url": "https://soundcloud.com/mari-park-629919278/this-garment-was-hand-selected-for-me-9",
+            "duration": 226,
             "playable": true
           }
         ],
@@ -11646,6 +13379,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "mari park"
+        ],
         "year": 2026
       },
       {
@@ -11764,6 +13500,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -11826,6 +13563,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -11938,6 +13676,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Inferior Design"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -11984,6 +13725,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "daniel drabek music"
+        ],
         "year": 2026
       },
       {
@@ -12023,6 +13767,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "ranena"
+        ],
         "year": 2026
       },
       {
@@ -12135,6 +13882,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "dj poser"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -12180,6 +13930,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "YNO"
+        ],
         "year": 2026
       },
       {
@@ -12219,6 +13972,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "ValuableScholar"
+        ],
         "year": 2026
       },
       {
@@ -12258,6 +14014,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "guu"
+        ],
         "year": 2026
       },
       {
@@ -12297,6 +14056,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "DJ Anthropophobia 'Xen Pregnant Planet 🪐"
+        ],
         "year": 2026
       },
       {
@@ -12423,6 +14185,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -12567,6 +14330,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "foodman"
+        ],
         "year": 2026
       },
       {
@@ -12606,6 +14372,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "K8K8K8K8"
+        ],
         "year": 2026
       },
       {
@@ -12644,6 +14413,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -12683,6 +14453,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "se phone"
+        ],
         "year": 2026
       },
       {
@@ -12722,6 +14495,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "+0"
+        ],
         "year": 2026
       },
       {
@@ -12761,6 +14537,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "vaber66"
+        ],
         "year": 2026
       },
       {
@@ -12800,6 +14579,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "anem0s"
+        ],
         "year": 2026
       },
       {
@@ -12839,6 +14621,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "rne"
+        ],
         "year": 2026
       },
       {
@@ -12927,6 +14712,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Mimics gate"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -13221,6 +15009,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "cash money"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -13266,6 +15057,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "imuhki"
+        ],
         "year": 2026
       },
       {
@@ -13306,6 +15100,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "daniel drabek music"
+        ],
         "year": 2026
       },
       {
@@ -13345,6 +15142,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "RUOH"
+        ],
         "year": 2026
       },
       {
@@ -13384,6 +15184,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          ", s!p!d!"
+        ],
         "year": 2026
       },
       {
@@ -13423,6 +15226,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "YNO"
+        ],
         "year": 2026
       },
       {
@@ -13477,6 +15283,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -13517,6 +15324,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "dj poser"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -13524,6 +15334,65 @@
             "url": "https://soundcloud.com/amspritzer"
           }
         ]
+      },
+      {
+        "key": "sc:p:2264958992",
+        "source": "soundcloud",
+        "kind": "set",
+        "scId": "2264958992",
+        "setType": "playlist",
+        "title": "dj poolboy 2026",
+        "artist": "Andrew Snakez",
+        "account": "Andrew Snakez",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://soundcloud.com/user-316617590/sets/dj-poolboy-2026",
+        "artistUrl": "https://soundcloud.com/user-316617590",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/artworks-euMGNrjX2f0A6OFf-wdwAyg-t500x500.jpg",
+        "releaseDate": "2026-07-08",
+        "trackCount": 3,
+        "duration": 360,
+        "type": "EP",
+        "tracks": [
+          {
+            "id": 2345605313,
+            "title": "🐅",
+            "artist": "dj poolboy26",
+            "url": "https://soundcloud.com/user-316617590/hobbes-copy-1",
+            "duration": 100,
+            "playable": true
+          },
+          {
+            "id": 2327008037,
+            "title": "fighting with ai in comment sections",
+            "artist": "dj poolboy26",
+            "url": "https://soundcloud.com/user-316617590/sound-47",
+            "duration": 99,
+            "playable": true
+          },
+          {
+            "id": 2321808518,
+            "title": "♥ telling myself to stfu over and over ♥",
+            "artist": "dj poolboy26",
+            "url": "https://soundcloud.com/user-316617590/i-dont-copy-wav",
+            "duration": 162,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 240,
+            "tracks": [
+              "2327008037"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "Andrew Snakez"
+        ],
+        "year": 2026
       },
       {
         "key": "sc:t:2355928262",
@@ -13562,6 +15431,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "zombie basketball"
+        ],
         "year": 2026
       },
       {
@@ -13650,6 +15522,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "daniel drabek music"
+        ],
         "year": 2026
       },
       {
@@ -13690,6 +15565,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Computer man"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -13735,6 +15613,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "shiner's edge"
+        ],
         "year": 2026
       },
       {
@@ -13774,6 +15655,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "mårdhund"
+        ],
         "year": 2026
       },
       {
@@ -13813,6 +15697,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "K8K8K8K8"
+        ],
         "year": 2026
       },
       {
@@ -13852,6 +15739,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "monker178"
+        ],
         "year": 2026
       },
       {
@@ -13892,6 +15782,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Mifu"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -13944,6 +15837,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -14008,42 +15902,42 @@
           },
           {
             "id": 2350286579,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "Untitled_6",
+            "artist": "志見祥",
+            "url": "https://soundcloud.com/shimisyooo/untitled_6-6",
+            "duration": 91,
             "playable": true
           },
           {
             "id": 2350286576,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "Untitled_7",
+            "artist": "志見祥",
+            "url": "https://soundcloud.com/shimisyooo/untitled_7-7",
+            "duration": 313,
             "playable": true
           },
           {
             "id": 2350286582,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "Untitled_8",
+            "artist": "志見祥",
+            "url": "https://soundcloud.com/shimisyooo/untitled_8-8",
+            "duration": 144,
             "playable": true
           },
           {
             "id": 2350286561,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "Untitled_9",
+            "artist": "志見祥",
+            "url": "https://soundcloud.com/shimisyooo/untitled_9-9",
+            "duration": 254,
             "playable": true
           },
           {
             "id": 2350286570,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "Untitled_10",
+            "artist": "志見祥",
+            "url": "https://soundcloud.com/shimisyooo/untitled_10-10",
+            "duration": 72,
             "playable": true
           }
         ],
@@ -14056,6 +15950,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "志見祥"
+        ],
         "year": 2026
       },
       {
@@ -14095,6 +15992,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "atum bruit"
+        ],
         "year": 2026
       },
       {
@@ -14134,6 +16034,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "vlashh"
+        ],
         "year": 2026
       },
       {
@@ -14173,6 +16076,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "vånda"
+        ],
         "year": 2026
       },
       {
@@ -14212,6 +16118,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "fluffy"
+        ],
         "year": 2026
       },
       {
@@ -14251,6 +16160,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "хмора"
+        ],
         "year": 2026
       },
       {
@@ -14290,6 +16202,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "emotionalpastel"
+        ],
         "year": 2026
       },
       {
@@ -14329,6 +16244,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "margo proxy"
+        ],
         "year": 2026
       },
       {
@@ -14433,6 +16351,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "b7lanket"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -14495,6 +16416,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Tutoriel"
+        ],
         "year": 2026
       },
       {
@@ -14535,6 +16459,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "dj bingo"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -14580,6 +16507,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "YNO"
+        ],
         "year": 2026
       },
       {
@@ -14619,6 +16549,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Computer man"
+        ],
         "year": 2026
       },
       {
@@ -14658,6 +16591,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "nic"
+        ],
         "year": 2026
       },
       {
@@ -14698,6 +16634,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "nic"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -14743,6 +16682,156 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "renonce maintenant"
+        ],
+        "year": 2026
+      },
+      {
+        "key": "sc:p:2256139121",
+        "source": "soundcloud",
+        "kind": "set",
+        "scId": "2256139121",
+        "setType": "playlist",
+        "title": "all",
+        "artist": "io; i 2",
+        "account": "io; i 2",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://soundcloud.com/kvyeire/sets/all",
+        "artistUrl": "https://soundcloud.com/kvyeire",
+        "labelUrl": null,
+        "artwork": null,
+        "releaseDate": "2026-06-20",
+        "trackCount": 14,
+        "duration": 1148,
+        "type": "LP",
+        "tracks": [
+          {
+            "id": 2343212411,
+            "title": "061926 spirale",
+            "artist": "io; i 2",
+            "url": "https://soundcloud.com/kvyeire/061926-spirale",
+            "duration": 82,
+            "playable": true
+          },
+          {
+            "id": 2320335725,
+            "title": "lf5n v",
+            "artist": "io; i 2",
+            "url": "https://soundcloud.com/kvyeire/lf5n-v",
+            "duration": 48,
+            "playable": true
+          },
+          {
+            "id": 2320335662,
+            "title": "9cch",
+            "artist": "io; i 2",
+            "url": "https://soundcloud.com/kvyeire/9cch",
+            "duration": 111,
+            "playable": true
+          },
+          {
+            "id": 2320335467,
+            "title": "hn 5b",
+            "artist": "io; i 2",
+            "url": "https://soundcloud.com/kvyeire/hn-5b",
+            "duration": 87,
+            "playable": true
+          },
+          {
+            "id": 2320335230,
+            "title": "4 4--+3v",
+            "artist": "io; i 2",
+            "url": "https://soundcloud.com/kvyeire/4-4-3v",
+            "duration": 90,
+            "playable": true
+          },
+          {
+            "id": 2320335167,
+            "title": "543vrev",
+            "artist": "io; i 2",
+            "url": "https://soundcloud.com/kvyeire/543vrev",
+            "duration": 110,
+            "playable": true
+          },
+          {
+            "id": 2320334084,
+            "title": "u45 2ub u2b",
+            "artist": "io; i 2",
+            "url": "https://soundcloud.com/kvyeire/u45-2ub-u2b",
+            "duration": 75,
+            "playable": true
+          },
+          {
+            "id": 2320333961,
+            "title": "i6k",
+            "artist": "io; i 2",
+            "url": "https://soundcloud.com/kvyeire/i6k",
+            "duration": 75,
+            "playable": true
+          },
+          {
+            "id": 2320333835,
+            "title": "+ 5 l",
+            "artist": "io; i 2",
+            "url": "https://soundcloud.com/kvyeire/5-l",
+            "duration": 114,
+            "playable": true
+          },
+          {
+            "id": 2428237587,
+            "title": "102726 am6",
+            "artist": "io; i 2",
+            "url": "https://soundcloud.com/kvyeire/102726-am6",
+            "duration": 65,
+            "playable": true
+          },
+          {
+            "id": 2388343530,
+            "title": "082526 cn nn b",
+            "artist": "io; i 2",
+            "url": "https://soundcloud.com/kvyeire/082526-cn-nn-b",
+            "duration": 41,
+            "playable": true
+          },
+          {
+            "id": 2385508212,
+            "title": "081326 xz,cm",
+            "artist": "io; i 2",
+            "url": "https://soundcloud.com/kvyeire/081326-xz-cm",
+            "duration": 42,
+            "playable": true
+          },
+          {
+            "id": 2428237932,
+            "title": "102426 2oi",
+            "artist": "io; i 2",
+            "url": "https://soundcloud.com/kvyeire/102426-2oi",
+            "duration": 133,
+            "playable": true
+          },
+          {
+            "id": 2428238283,
+            "title": "101726 kfjjfj",
+            "artist": "io; i 2",
+            "url": "https://soundcloud.com/kvyeire/101726-kfjjfj",
+            "duration": 76,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 239,
+            "tracks": [
+              "2320335662"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "io; i 2"
+        ],
         "year": 2026
       },
       {
@@ -14782,6 +16871,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "103110"
+        ],
         "year": 2026
       },
       {
@@ -14926,6 +17018,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "excel dj"
+        ],
         "year": 2026
       },
       {
@@ -15086,6 +17181,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "music lovers anonymous"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -15132,6 +17230,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "mårdhund"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -15177,6 +17278,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "♡"
+        ],
         "year": 2026
       },
       {
@@ -15216,6 +17320,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Exyaponochabaroramadojejalalerorajotelapalexya"
+        ],
         "year": 2026
       },
       {
@@ -15255,6 +17362,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "nysa"
+        ],
         "year": 2026
       },
       {
@@ -15294,6 +17404,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Oracal"
+        ],
         "year": 2026
       },
       {
@@ -15334,6 +17447,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Julian p"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -15379,6 +17495,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "tobi"
+        ],
         "year": 2026
       },
       {
@@ -15418,6 +17537,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "shiv"
+        ],
         "year": 2026
       },
       {
@@ -15457,6 +17579,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "egoseed"
+        ],
         "year": 2026
       },
       {
@@ -15496,6 +17621,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "₍^. .^₎⟆"
+        ],
         "year": 2026
       },
       {
@@ -15566,6 +17694,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -15606,6 +17735,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "strange pressure vessel"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -15682,6 +17814,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -15754,6 +17887,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "nerve800"
+        ],
         "year": 2026
       },
       {
@@ -16042,6 +18178,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Al Rawdah District"
+        ],
         "year": 2026
       },
       {
@@ -16138,6 +18277,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "tibslc"
+        ],
         "year": 2026
       },
       {
@@ -16248,6 +18390,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -16406,6 +18549,98 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
+        "year": 2026
+      },
+      {
+        "key": "sc:p:2248737254",
+        "source": "soundcloud",
+        "kind": "set",
+        "scId": "2248737254",
+        "setType": "playlist",
+        "title": "its 23 clips man",
+        "artist": "23.558x23.558",
+        "account": "23.558x23.558",
+        "label": null,
+        "labelFrom": null,
+        "url": "https://soundcloud.com/23558x23558/sets/23-clips-man",
+        "artistUrl": "https://soundcloud.com/23558x23558",
+        "labelUrl": null,
+        "artwork": "https://i1.sndcdn.com/artworks-VbKPeNdHYyi20nmK-QuZRlQ-t500x500.jpg",
+        "releaseDate": "2026-06-06",
+        "trackCount": 7,
+        "duration": 8191,
+        "type": "LP",
+        "tracks": [
+          {
+            "id": 2255478239,
+            "title": "23 samples 1 ft. sentry",
+            "artist": "23.558x23.558",
+            "url": "https://soundcloud.com/23558x23558/clipsssssssssss",
+            "duration": 488,
+            "playable": true
+          },
+          {
+            "id": 2280887618,
+            "title": "⟳⟳⟳ volume 2 ⟳⟳⟳",
+            "artist": "23.558x23.558",
+            "url": "https://soundcloud.com/23558x23558/the-second-volume",
+            "duration": 584,
+            "playable": true
+          },
+          {
+            "id": 2319594023,
+            "title": "▁▂▃▄▅▆▇█➧",
+            "artist": "23.558x23.558",
+            "url": "https://soundcloud.com/23558x23558/lh3saqkknjc7",
+            "duration": 1366,
+            "playable": true
+          },
+          {
+            "id": 2333437451,
+            "title": "░▒▓█▓▒░",
+            "artist": "23.558x23.558",
+            "url": "https://soundcloud.com/23558x23558/4a1",
+            "duration": 1002,
+            "playable": true
+          },
+          {
+            "id": 2351332373,
+            "title": "(>‘o’)> ^( '-' )^ t(>.<t)",
+            "artist": "23.558x23.558",
+            "url": "https://soundcloud.com/23558x23558/o-t-t",
+            "duration": 1140,
+            "playable": true
+          },
+          {
+            "id": 2379891054,
+            "title": null,
+            "artist": "",
+            "url": null,
+            "duration": null,
+            "playable": true
+          },
+          {
+            "id": 2397743664,
+            "title": null,
+            "artist": "",
+            "url": null,
+            "duration": null,
+            "playable": true
+          }
+        ],
+        "shows": [
+          {
+            "number": 234,
+            "tracks": [
+              "2280887618"
+            ]
+          }
+        ],
+        "playedTracks": 1,
+        "credits": [
+          "23.558x23.558"
+        ],
         "year": 2026
       },
       {
@@ -16445,6 +18680,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "tal egg"
+        ],
         "year": 2026
       },
       {
@@ -16484,6 +18722,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "monker178"
+        ],
         "year": 2026
       },
       {
@@ -16596,6 +18837,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "dj poser"
+        ],
         "year": 2026
       },
       {
@@ -16635,6 +18879,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "ixosyd"
+        ],
         "year": 2026
       },
       {
@@ -16674,6 +18921,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "YNO"
+        ],
         "year": 2026
       },
       {
@@ -16738,50 +18988,50 @@
           },
           {
             "id": 2331672221,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "alexander panos x paxen imzi_20260601",
+            "artist": "e-veryday, novel",
+            "url": "https://soundcloud.com/e-veryday/alexander-panos-x-paxen-imzi_20260601-5",
+            "duration": 16,
             "playable": true
           },
           {
             "id": 2331672218,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "voljum x viznode_20260601",
+            "artist": "e-veryday, novel",
+            "url": "https://soundcloud.com/e-veryday/voljum-x-viznode_20260601-6",
+            "duration": 16,
             "playable": true
           },
           {
             "id": 2331672227,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "rissan x xfchiba_20260601",
+            "artist": "e-veryday, novel",
+            "url": "https://soundcloud.com/e-veryday/rissan-x-xfchiba_20260601-7",
+            "duration": 16,
             "playable": true
           },
           {
             "id": 2331672245,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "hudson lee x arcerion_20260601",
+            "artist": "e-veryday, novel",
+            "url": "https://soundcloud.com/e-veryday/hudson-lee-x-arcerion_20260601-8",
+            "duration": 16,
             "playable": true
           },
           {
             "id": 2331672236,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "june% x lilybug_20260601",
+            "artist": "e-veryday, novel",
+            "url": "https://soundcloud.com/e-veryday/june-x-lilybug_20260601-9",
+            "duration": 16,
             "playable": true
           },
           {
             "id": 2331672239,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "o-prime delta x awe_20260601",
+            "artist": "e-veryday, novel",
+            "url": "https://soundcloud.com/e-veryday/o-prime-delta-x-awe_20260601-10",
+            "duration": 16,
             "playable": true
           }
         ],
@@ -16792,6 +19042,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -16894,6 +19145,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -16958,114 +19210,114 @@
           },
           {
             "id": 2305065602,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "for",
+            "artist": "rainsdeaf",
+            "url": "https://soundcloud.com/rainsdeaf/samsung-s21-158",
+            "duration": 183,
             "playable": true
           },
           {
             "id": 2305027811,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "others",
+            "artist": "rainsdeaf",
+            "url": "https://soundcloud.com/rainsdeaf/7-classical-sounding-fewt-7",
+            "duration": 196,
             "playable": true
           },
           {
             "id": 2305027838,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "look",
+            "artist": "rainsdeaf",
+            "url": "https://soundcloud.com/rainsdeaf/4-lotus-eater-fewt-two-mels-140-4",
+            "duration": 165,
             "playable": true
           },
           {
             "id": 2305027835,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "at",
+            "artist": "rainsdeaf",
+            "url": "https://soundcloud.com/rainsdeaf/3-dude-sanging-footwork-160-3",
+            "duration": 159,
             "playable": true
           },
           {
             "id": 2305027826,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "your",
+            "artist": "rainsdeaf",
+            "url": "https://soundcloud.com/rainsdeaf/5-never-could-i-thoughtt-160-5",
+            "duration": 180,
             "playable": true
           },
           {
             "id": 2305027823,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "hands",
+            "artist": "rainsdeaf",
+            "url": "https://soundcloud.com/rainsdeaf/13-footwork-thingy-majig-14",
+            "duration": 197,
             "playable": true
           },
           {
             "id": 2305027820,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "and",
+            "artist": "rainsdeaf",
+            "url": "https://soundcloud.com/rainsdeaf/10-has-serato-samples-at-the-botto-mand-melodies-at-the-top-10",
+            "duration": 204,
             "playable": true
           },
           {
             "id": 2305027829,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "remember",
+            "artist": "rainsdeaf",
+            "url": "https://soundcloud.com/rainsdeaf/13-bounceeeee-weeeeeee-140-13",
+            "duration": 165,
             "playable": true
           },
           {
             "id": 2305027817,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": ".",
+            "artist": "rainsdeaf",
+            "url": "https://soundcloud.com/rainsdeaf/2-deaan-blunt-werk-150-2",
+            "duration": 141,
             "playable": true
           },
           {
             "id": 2305065851,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "under",
+            "artist": "rainsdeaf",
+            "url": "https://soundcloud.com/rainsdeaf/footwowrk-160",
+            "duration": 139,
             "playable": true
           },
           {
             "id": 2308802960,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "all",
+            "artist": "rainsdeaf",
+            "url": "https://soundcloud.com/rainsdeaf/new-jack-werk",
+            "duration": 98,
             "playable": true
           },
           {
             "id": 2305068446,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "circumstances",
+            "artist": "rainsdeaf",
+            "url": "https://soundcloud.com/rainsdeaf/fly-fast-160",
+            "duration": 149,
             "playable": true
           },
           {
             "id": 2305070777,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "love",
+            "artist": "rainsdeaf",
+            "url": "https://soundcloud.com/rainsdeaf/fdsggfhshgjnmllostimlostistuck",
+            "duration": 146,
             "playable": true
           },
           {
             "id": 2317786310,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "wins",
+            "artist": "rainsdeaf",
+            "url": "https://soundcloud.com/rainsdeaf/werk-loud-synthie-w-new-samp",
+            "duration": 202,
             "playable": true
           }
         ],
@@ -17078,6 +19330,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "rainsdeaf"
+        ],
         "year": 2026
       },
       {
@@ -17117,6 +19372,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "winter emiline 9"
+        ],
         "year": 2026
       },
       {
@@ -17157,6 +19415,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Clara!"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -17164,45 +19425,6 @@
             "url": "https://soundcloud.com/clara-uno"
           }
         ]
-      },
-      {
-        "key": "sc:t:2327008037",
-        "source": "soundcloud",
-        "kind": "track",
-        "scId": "2327008037",
-        "title": "fighting with ai in comment sections",
-        "artist": "poolboy26",
-        "account": "Andrew Florres",
-        "label": null,
-        "labelFrom": null,
-        "url": "https://soundcloud.com/user-316617590/sound-47",
-        "artistUrl": "https://soundcloud.com/user-316617590",
-        "labelUrl": null,
-        "artwork": "https://i1.sndcdn.com/artworks-kPSMCfOuZW5HqJiU-Vs1ofQ-t500x500.png",
-        "releaseDate": "2026-05-25",
-        "trackCount": 1,
-        "duration": 99,
-        "type": "single",
-        "tracks": [
-          {
-            "id": 2327008037,
-            "title": "fighting with ai in comment sections",
-            "artist": "poolboy26",
-            "url": "https://soundcloud.com/user-316617590/sound-47",
-            "duration": 99,
-            "playable": true
-          }
-        ],
-        "shows": [
-          {
-            "number": 240,
-            "tracks": [
-              "2327008037"
-            ]
-          }
-        ],
-        "playedTracks": 1,
-        "year": 2026
       },
       {
         "key": "bc:a:754563394",
@@ -17274,6 +19496,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Boy Lucid"
+        ],
         "year": 2026
       },
       {
@@ -17314,6 +19539,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "vånda & syra"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -17416,6 +19644,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "tumy"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -17461,6 +19692,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Exyaponochabaroramadojejalalerorajotelapalexya"
+        ],
         "year": 2026
       },
       {
@@ -17500,6 +19734,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "elioe39"
+        ],
         "year": 2026
       },
       {
@@ -17594,6 +19831,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -17706,6 +19944,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "GbClifford"
+        ],
         "year": 2026
       },
       {
@@ -17745,6 +19986,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "ak colet"
+        ],
         "year": 2026
       },
       {
@@ -17881,6 +20125,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Jeffrey Campbell"
+        ],
         "year": 2026
       },
       {
@@ -17921,6 +20168,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "xtclvr"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -17928,45 +20178,6 @@
             "url": "https://soundcloud.com/xtclvr"
           }
         ]
-      },
-      {
-        "key": "sc:t:2320335662",
-        "source": "soundcloud",
-        "kind": "track",
-        "scId": "2320335662",
-        "title": "9cch",
-        "artist": "io; i 2",
-        "account": "io; i 2",
-        "label": null,
-        "labelFrom": null,
-        "url": "https://soundcloud.com/kvyeire/9cch",
-        "artistUrl": "https://soundcloud.com/kvyeire",
-        "labelUrl": null,
-        "artwork": "https://i1.sndcdn.com/avatars-GqKzyMXljG1pB9FD-sZqdbw-t500x500.jpg",
-        "releaseDate": "2026-05-14",
-        "trackCount": 1,
-        "duration": 111,
-        "type": "single",
-        "tracks": [
-          {
-            "id": 2320335662,
-            "title": "9cch",
-            "artist": "io; i 2",
-            "url": "https://soundcloud.com/kvyeire/9cch",
-            "duration": 111,
-            "playable": true
-          }
-        ],
-        "shows": [
-          {
-            "number": 239,
-            "tracks": [
-              "2320335662"
-            ]
-          }
-        ],
-        "playedTracks": 1,
-        "year": 2026
       },
       {
         "key": "bc:a:1703333177",
@@ -18078,6 +20289,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "boyhoodie"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -18124,6 +20338,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Julek ploski"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -18202,6 +20419,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "iyrliaes"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -18248,6 +20468,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "vånda & syra"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -18293,6 +20516,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "bb"
+        ],
         "year": 2026
       },
       {
@@ -18332,6 +20558,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "K8K8K8K8"
+        ],
         "year": 2026
       },
       {
@@ -18444,6 +20673,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Aryo Adhianto"
+        ],
         "year": 2026
       },
       {
@@ -18508,6 +20740,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Connect the Dots"
+        ],
         "year": 2026
       },
       {
@@ -18547,6 +20782,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "boyhoodie"
+        ],
         "year": 2026
       },
       {
@@ -18586,6 +20824,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "TV"
+        ],
         "year": 2026
       },
       {
@@ -18690,6 +20931,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Galen Tipton & Junior Astronaut"
+        ],
         "year": 2026
       },
       {
@@ -18729,6 +20973,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "e03"
+        ],
         "year": 2026
       },
       {
@@ -18768,6 +21015,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "konofumin"
+        ],
         "year": 2026
       },
       {
@@ -18846,6 +21096,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -18892,6 +21143,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -18931,6 +21183,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "LavanderGarden"
+        ],
         "year": 2026
       },
       {
@@ -18970,6 +21225,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "YNO"
+        ],
         "year": 2026
       },
       {
@@ -19009,6 +21267,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "bb"
+        ],
         "year": 2026
       },
       {
@@ -19079,6 +21340,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -19191,6 +21453,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "yumetan"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -19237,6 +21502,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "blue steel"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -19282,6 +21550,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "shiv"
+        ],
         "year": 2026
       },
       {
@@ -19352,6 +21623,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -19391,6 +21663,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "хмора"
+        ],
         "year": 2026
       },
       {
@@ -19430,6 +21705,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "zero margin vol2"
+        ],
         "year": 2026
       },
       {
@@ -19469,6 +21747,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "cavitnak"
+        ],
         "year": 2026
       },
       {
@@ -19508,6 +21789,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "MASSI"
+        ],
         "year": 2026
       },
       {
@@ -19547,6 +21831,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "ant. adventure.ᐟ"
+        ],
         "year": 2026
       },
       {
@@ -19586,6 +21873,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "april_jade"
+        ],
         "year": 2026
       },
       {
@@ -19625,6 +21915,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Wake Turbulence"
+        ],
         "year": 2026
       },
       {
@@ -19671,6 +21964,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -19710,6 +22004,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          ";_______;"
+        ],
         "year": 2026
       },
       {
@@ -19782,6 +22079,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Mifu"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -19858,6 +22158,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -19962,6 +22263,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "bungalovv"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -20007,6 +22311,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "fewd"
+        ],
         "year": 2026
       },
       {
@@ -20046,6 +22353,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "rne"
+        ],
         "year": 2026
       },
       {
@@ -20085,6 +22395,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "vanc"
+        ],
         "year": 2026
       },
       {
@@ -20124,6 +22437,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "K8K8K8K8"
+        ],
         "year": 2026
       },
       {
@@ -20188,6 +22504,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Computer doctor"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -20233,6 +22552,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "MouseMan"
+        ],
         "year": 2026
       },
       {
@@ -20272,6 +22594,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "winter emiline 9"
+        ],
         "year": 2026
       },
       {
@@ -20312,6 +22637,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "woopheadclrms"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -20357,6 +22685,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "pure66"
+        ],
         "year": 2026
       },
       {
@@ -20396,6 +22727,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "🐦‍🔥⃤⃟⃝🦅earthTylenol"
+        ],
         "year": 2026
       },
       {
@@ -20492,6 +22826,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Strahinja Arbutina"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -20537,6 +22874,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "serpuline"
+        ],
         "year": 2026
       },
       {
@@ -20593,6 +22933,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "DjuBumba"
+        ],
         "year": 2026
       },
       {
@@ -20632,6 +22975,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "tenuta"
+        ],
         "year": 2026
       },
       {
@@ -20712,6 +23058,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "b7lanket & Luko M"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -20721,30 +23070,71 @@
         ]
       },
       {
-        "key": "sc:t:2298336860",
+        "key": "sc:p:2218537295",
         "source": "soundcloud",
-        "kind": "track",
-        "scId": "2298336860",
-        "title": "feels so real34727",
+        "kind": "set",
+        "scId": "2218537295",
+        "setType": "playlist",
+        "title": "Scape In Blue",
         "artist": "7ofspa",
         "account": "7ofspa",
         "label": null,
         "labelFrom": null,
-        "url": "https://soundcloud.com/7ofspa/feels-so-real34727",
+        "url": "https://soundcloud.com/7ofspa/sets/scape-in-blue",
         "artistUrl": "https://soundcloud.com/7ofspa",
         "labelUrl": null,
-        "artwork": "https://i1.sndcdn.com/artworks-P4igZ6Uc70CATFy8-3PiaOQ-t500x500.png",
+        "artwork": "https://i1.sndcdn.com/artworks-dzrkeTzDIUHebNaT-TTvNZA-t500x500.jpg",
         "releaseDate": "2026-04-07",
-        "trackCount": 1,
-        "duration": 97,
-        "type": "single",
+        "trackCount": 6,
+        "duration": 902,
+        "type": "EP",
         "tracks": [
           {
             "id": 2298336860,
             "title": "feels so real34727",
-            "artist": "",
+            "artist": "7ofspa",
             "url": "https://soundcloud.com/7ofspa/feels-so-real34727",
             "duration": 97,
+            "playable": true
+          },
+          {
+            "id": 2297851613,
+            "title": "530853freestyle",
+            "artist": "7ofspa",
+            "url": "https://soundcloud.com/7ofspa/530853freestyle",
+            "duration": 92,
+            "playable": true
+          },
+          {
+            "id": 2297902859,
+            "title": "89-67678",
+            "artist": "7ofspa",
+            "url": "https://soundcloud.com/7ofspa/89-67678",
+            "duration": 122,
+            "playable": true
+          },
+          {
+            "id": 2298570287,
+            "title": "27985036",
+            "artist": "7ofspa",
+            "url": "https://soundcloud.com/7ofspa/27985036a1",
+            "duration": 62,
+            "playable": true
+          },
+          {
+            "id": 2298572477,
+            "title": "5970725",
+            "artist": "7ofspa",
+            "url": "https://soundcloud.com/7ofspa/5970725a1",
+            "duration": 124,
+            "playable": true
+          },
+          {
+            "id": 2284540439,
+            "title": "59597?",
+            "artist": "7ofspa",
+            "url": "https://soundcloud.com/7ofspa/59676797a1",
+            "duration": 186,
             "playable": true
           }
         ],
@@ -20757,6 +23147,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "7ofspa"
+        ],
         "year": 2026
       },
       {
@@ -20796,6 +23189,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "wockawizzard"
+        ],
         "year": 2026
       },
       {
@@ -20996,6 +23392,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Bryce Hayashi"
+        ],
         "year": 2026
       },
       {
@@ -21156,6 +23555,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Computer man"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -21218,6 +23620,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "LOS THUTHANAKA"
+        ],
         "year": 2026
       },
       {
@@ -21306,6 +23711,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Dida"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -21440,6 +23848,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "username"
+        ],
         "year": 2026
       },
       {
@@ -21680,6 +24091,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Betty Hammerschlag"
+        ],
         "year": 2026
       },
       {
@@ -21728,6 +24142,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "DjuBumba"
+        ],
         "year": 2026
       },
       {
@@ -21800,6 +24217,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "SINERAW"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -21870,66 +24290,66 @@
           },
           {
             "id": 2292672185,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "noooo",
+            "artist": "志見祥",
+            "url": "https://soundcloud.com/shimisyooo/noooo-6",
+            "duration": 70,
             "playable": true
           },
           {
             "id": 2292672173,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "shape",
+            "artist": "志見祥",
+            "url": "https://soundcloud.com/shimisyooo/shape-7",
+            "duration": 174,
             "playable": true
           },
           {
             "id": 2292672170,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "debug",
+            "artist": "志見祥",
+            "url": "https://soundcloud.com/shimisyooo/debug-8",
+            "duration": 70,
             "playable": true
           },
           {
             "id": 2292672191,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "continue",
+            "artist": "志見祥",
+            "url": "https://soundcloud.com/shimisyooo/continue-9",
+            "duration": 116,
             "playable": true
           },
           {
             "id": 2292672176,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "book",
+            "artist": "志見祥",
+            "url": "https://soundcloud.com/shimisyooo/book-10",
+            "duration": 99,
             "playable": true
           },
           {
             "id": 2292672161,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "asa",
+            "artist": "志見祥",
+            "url": "https://soundcloud.com/shimisyooo/asa-11",
+            "duration": 111,
             "playable": true
           },
           {
             "id": 2292672182,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "timeline",
+            "artist": "志見祥",
+            "url": "https://soundcloud.com/shimisyooo/timeline-12",
+            "duration": 76,
             "playable": true
           },
           {
             "id": 2292672158,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "yugure",
+            "artist": "志見祥",
+            "url": "https://soundcloud.com/shimisyooo/yugure-13",
+            "duration": 226,
             "playable": true
           }
         ],
@@ -21942,6 +24362,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "志見祥"
+        ],
         "year": 2026
       },
       {
@@ -21981,6 +24404,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "coldplushtoy"
+        ],
         "year": 2026
       },
       {
@@ -22141,6 +24567,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Galen Tipton"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -22241,6 +24670,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -22401,6 +24831,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "eyok flowermy umiliab comdy300"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -22446,6 +24879,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "☁"
+        ],
         "year": 2026
       },
       {
@@ -22518,6 +24954,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "raf shermen"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -22634,6 +25073,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -22762,6 +25202,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Tasho Ishi"
+        ],
         "year": 2026
       },
       {
@@ -22801,6 +25244,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "winter emiline 9"
+        ],
         "year": 2026
       },
       {
@@ -22841,6 +25287,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "DjuBumba"
+        ],
         "year": 2026
       },
       {
@@ -22880,6 +25329,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "fluitershoek"
+        ],
         "year": 2026
       },
       {
@@ -22919,6 +25371,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Computer man"
+        ],
         "year": 2026
       },
       {
@@ -22959,6 +25414,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "ity"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -23004,6 +25462,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "vanc"
+        ],
         "year": 2026
       },
       {
@@ -23043,6 +25504,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "pure66"
+        ],
         "year": 2026
       },
       {
@@ -23082,6 +25546,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Computer man"
+        ],
         "year": 2026
       },
       {
@@ -23121,6 +25588,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          ", s!p!d!"
+        ],
         "year": 2026
       },
       {
@@ -23160,6 +25630,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "ant. adventure.ᐟ"
+        ],
         "year": 2026
       },
       {
@@ -23199,45 +25672,9 @@
           }
         ],
         "playedTracks": 1,
-        "year": 2026
-      },
-      {
-        "key": "sc:t:2280887618",
-        "source": "soundcloud",
-        "kind": "track",
-        "scId": "2280887618",
-        "title": "⟳⟳⟳ volume 2 ⟳⟳⟳",
-        "artist": "23.558x23.558",
-        "account": "23.558x23.558",
-        "label": null,
-        "labelFrom": null,
-        "url": "https://soundcloud.com/23558x23558/the-second-volume",
-        "artistUrl": "https://soundcloud.com/23558x23558",
-        "labelUrl": null,
-        "artwork": "https://i1.sndcdn.com/artworks-7l8m1lYcMcJ3RRAI-Cwobtw-t500x500.png",
-        "releaseDate": "2026-03-10",
-        "trackCount": 1,
-        "duration": 584,
-        "type": "single",
-        "tracks": [
-          {
-            "id": 2280887618,
-            "title": "⟳⟳⟳ volume 2 ⟳⟳⟳",
-            "artist": "",
-            "url": "https://soundcloud.com/23558x23558/the-second-volume",
-            "duration": 584,
-            "playable": true
-          }
+        "credits": [
+          "sb"
         ],
-        "shows": [
-          {
-            "number": 234,
-            "tracks": [
-              "2280887618"
-            ]
-          }
-        ],
-        "playedTracks": 1,
         "year": 2026
       },
       {
@@ -23277,6 +25714,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "serpuline"
+        ],
         "year": 2026
       },
       {
@@ -23316,6 +25756,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "cavitnak"
+        ],
         "year": 2026
       },
       {
@@ -23355,6 +25798,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Mimics gate"
+        ],
         "year": 2026
       },
       {
@@ -23394,6 +25840,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "RUBY"
+        ],
         "year": 2026
       },
       {
@@ -23433,6 +25882,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "mononomonooto"
+        ],
         "year": 2026
       },
       {
@@ -23472,6 +25924,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "milye"
+        ],
         "year": 2026
       },
       {
@@ -23544,6 +25999,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "crops"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -23589,6 +26047,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "zeromandia"
+        ],
         "year": 2026
       },
       {
@@ -23628,6 +26089,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "raf shermen"
+        ],
         "year": 2026
       },
       {
@@ -23772,6 +26236,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Inbox Within"
+        ],
         "year": 2026
       },
       {
@@ -23866,6 +26333,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -23905,6 +26373,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Meeno Wave"
+        ],
         "year": 2026
       },
       {
@@ -23953,6 +26424,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Atras"
+        ],
         "year": 2026
       },
       {
@@ -24017,10 +26491,10 @@
           },
           {
             "id": 2274338699,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "buffer",
+            "artist": "serpuline",
+            "url": "https://soundcloud.com/serpuline/buffer",
+            "duration": 158,
             "playable": true
           }
         ],
@@ -24033,6 +26507,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "serpuline"
+        ],
         "year": 2026
       },
       {
@@ -24072,6 +26549,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "4h4□■☆☆☆:&"
+        ],
         "year": 2026
       },
       {
@@ -24111,6 +26591,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "coldplushtoy"
+        ],
         "year": 2026
       },
       {
@@ -24221,6 +26704,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -24269,6 +26753,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "kęnåi iiii i i i i i i"
+        ],
         "year": 2026
       },
       {
@@ -24308,6 +26795,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "juleryk"
+        ],
         "year": 2026
       },
       {
@@ -24347,6 +26837,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "imuhki"
+        ],
         "year": 2026
       },
       {
@@ -24571,6 +27064,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "j.b. glazer"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -24616,6 +27112,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "nysa"
+        ],
         "year": 2026
       },
       {
@@ -24736,6 +27235,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Enimsa"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -24828,6 +27330,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -24948,6 +27451,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Andrew Snakez"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -24993,6 +27499,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "4h4□■☆☆☆:&"
+        ],
         "year": 2026
       },
       {
@@ -25032,6 +27541,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "pingstar"
+        ],
         "year": 2026
       },
       {
@@ -25071,6 +27583,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Meeno Wave"
+        ],
         "year": 2026
       },
       {
@@ -25135,42 +27650,42 @@
           },
           {
             "id": 2265651740,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "de-throne em",
+            "artist": "Charles Graham",
+            "url": "https://soundcloud.com/prostiiitutiiion/dethrone-em-2",
+            "duration": 211,
             "playable": true
           },
           {
             "id": 2265651734,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "ak#iiimbo rocket launchaz",
+            "artist": "Charles Graham",
+            "url": "https://soundcloud.com/prostiiitutiiion/st-1-5",
+            "duration": 120,
             "playable": true
           },
           {
             "id": 2265651737,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "wacom",
+            "artist": "Charles Graham",
+            "url": "https://soundcloud.com/prostiiitutiiion/wacommmm-6",
+            "duration": 177,
             "playable": true
           },
           {
             "id": 2264955137,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "waar never changes",
+            "artist": "Charles Graham",
+            "url": "https://soundcloud.com/prostiiitutiiion/classic-waar-demo",
+            "duration": 274,
             "playable": true
           },
           {
             "id": 2244919034,
-            "title": null,
-            "artist": "",
-            "url": null,
-            "duration": null,
+            "title": "free the world",
+            "artist": "Charles Graham",
+            "url": "https://soundcloud.com/prostiiitutiiion/dual-screen",
+            "duration": 247,
             "playable": true
           }
         ],
@@ -25183,6 +27698,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Charles Graham"
+        ],
         "year": 2026
       },
       {
@@ -25222,6 +27740,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "YNO"
+        ],
         "year": 2026
       },
       {
@@ -25261,6 +27782,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "strange pressure vessel"
+        ],
         "year": 2026
       },
       {
@@ -25300,6 +27824,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "margo proxy"
+        ],
         "year": 2026
       },
       {
@@ -25339,6 +27866,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "nakljucen soundclound account"
+        ],
         "year": 2026
       },
       {
@@ -25378,6 +27908,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "zeromandia"
+        ],
         "year": 2026
       },
       {
@@ -25442,6 +27975,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "marat koshkin"
+        ],
         "year": 2026
       },
       {
@@ -25482,6 +28018,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "clay colonna"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -25527,6 +28066,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          ", s!p!d!"
+        ],
         "year": 2026
       },
       {
@@ -25631,6 +28173,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "O A K M I L K"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -25699,6 +28244,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -25787,6 +28333,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Joshua Chuquimia Crampton"
+        ],
         "year": 2026
       },
       {
@@ -25826,6 +28375,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "guu"
+        ],
         "year": 2026
       },
       {
@@ -25888,6 +28440,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -25927,6 +28480,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "comfort fabric ritual"
+        ],
         "year": 2026
       },
       {
@@ -25966,6 +28522,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "LavanderGarden"
+        ],
         "year": 2026
       },
       {
@@ -26005,6 +28564,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "vånda"
+        ],
         "year": 2026
       },
       {
@@ -26045,6 +28607,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "CANETAMBURO"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -26090,6 +28655,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "YNO"
+        ],
         "year": 2026
       },
       {
@@ -26146,6 +28714,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "dj poser"
+        ],
         "year": 2026
       },
       {
@@ -26586,6 +29157,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Cystware Entities"
+        ],
         "year": 2026
       },
       {
@@ -26625,6 +29199,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "nysa"
+        ],
         "year": 2026
       },
       {
@@ -26664,6 +29241,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Bryce Hayashi"
+        ],
         "year": 2026
       },
       {
@@ -26703,6 +29283,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "monker178"
+        ],
         "year": 2026
       },
       {
@@ -26879,6 +29462,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "mårdhund"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -26924,6 +29510,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "23.558x23.558"
+        ],
         "year": 2026
       },
       {
@@ -26996,6 +29585,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Glint"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -27041,6 +29633,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "serpuline"
+        ],
         "year": 2026
       },
       {
@@ -27080,6 +29675,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "₍^. .^₎⟆"
+        ],
         "year": 2026
       },
       {
@@ -27119,6 +29717,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "monito del monte"
+        ],
         "year": 2026
       },
       {
@@ -27167,6 +29768,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Sanctuare"
+        ],
         "year": 2026
       },
       {
@@ -27206,6 +29810,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "vanc"
+        ],
         "year": 2026
       },
       {
@@ -27245,6 +29852,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "zombie basketball"
+        ],
         "year": 2026
       },
       {
@@ -27284,6 +29894,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "☁"
+        ],
         "year": 2026
       },
       {
@@ -27323,6 +29936,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "serpuline"
+        ],
         "year": 2026
       },
       {
@@ -27362,6 +29978,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "zombie basketball"
+        ],
         "year": 2026
       },
       {
@@ -27401,6 +30020,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "MASSI"
+        ],
         "year": 2026
       },
       {
@@ -27473,6 +30095,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Staxl"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -27583,6 +30208,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "estuary..fragmentation"
+        ],
         "year": 2026
       },
       {
@@ -27639,6 +30267,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Nuke Watch"
+        ],
         "year": 2026
       },
       {
@@ -27791,6 +30422,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "cloud:resolve"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -28027,6 +30661,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -28113,6 +30748,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2026
       },
       {
@@ -28201,6 +30837,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "w/lson"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -28246,6 +30885,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "imuhki"
+        ],
         "year": 2026
       },
       {
@@ -28302,6 +30944,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "4h4□■☆☆☆:&"
+        ],
         "year": 2026
       },
       {
@@ -28342,6 +30987,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "dj galen"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -28388,6 +31036,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "woopheadclrms"
+        ],
         "year": 2026,
         "scProfiles": [
           {
@@ -28433,6 +31084,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "prblm"
+        ],
         "year": 2026
       },
       {
@@ -28472,6 +31126,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "wgsp"
+        ],
         "year": 2026
       },
       {
@@ -28511,6 +31168,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Inferior Design"
+        ],
         "year": 2025
       },
       {
@@ -28623,6 +31283,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Matteo Coffetti"
+        ],
         "year": 2025,
         "scProfiles": [
           {
@@ -28668,6 +31331,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "sjstuff"
+        ],
         "year": 2025
       },
       {
@@ -28707,6 +31373,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Airport"
+        ],
         "year": 2025
       },
       {
@@ -28746,6 +31415,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "YNO"
+        ],
         "year": 2025
       },
       {
@@ -28785,6 +31457,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "cavitnak"
+        ],
         "year": 2025
       },
       {
@@ -28824,6 +31499,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "jadeblades"
+        ],
         "year": 2025
       },
       {
@@ -28904,6 +31582,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "vånda"
+        ],
         "year": 2025,
         "scProfiles": [
           {
@@ -28949,6 +31630,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "​​Daniel Welch"
+        ],
         "year": 2025
       },
       {
@@ -28988,6 +31672,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "threescore"
+        ],
         "year": 2025
       },
       {
@@ -29034,6 +31721,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2025
       },
       {
@@ -29073,6 +31761,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "7wvn"
+        ],
         "year": 2025
       },
       {
@@ -29129,6 +31820,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "dj poser"
+        ],
         "year": 2025
       },
       {
@@ -29225,6 +31919,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "KRXNX"
+        ],
         "year": 2025,
         "scProfiles": [
           {
@@ -29303,6 +32000,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "pm"
+        ],
         "year": 2025
       },
       {
@@ -29391,6 +32091,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Luke Leavitt"
+        ],
         "year": 2025
       },
       {
@@ -29430,6 +32133,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "alexa sophia"
+        ],
         "year": 2025
       },
       {
@@ -29470,6 +32176,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Computer man"
+        ],
         "year": 2025,
         "scProfiles": [
           {
@@ -29515,6 +32224,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "sophitia"
+        ],
         "year": 2025
       },
       {
@@ -29554,6 +32266,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "23,000 moneys"
+        ],
         "year": 2025
       },
       {
@@ -29593,6 +32308,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "wifi"
+        ],
         "year": 2025
       },
       {
@@ -29713,6 +32431,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "GUU"
+        ],
         "year": 2025
       },
       {
@@ -29752,6 +32473,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Mutante"
+        ],
         "year": 2025
       },
       {
@@ -29791,6 +32515,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Meeno Wave"
+        ],
         "year": 2025
       },
       {
@@ -29830,6 +32557,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "↳ ^^ left-right ^^ ↵➔holdmeinwards⬅ (u) close (we)"
+        ],
         "year": 2025
       },
       {
@@ -29869,6 +32599,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Popbot"
+        ],
         "year": 2025
       },
       {
@@ -30045,6 +32778,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Orque²"
+        ],
         "year": 2025,
         "scProfiles": [
           {
@@ -30153,6 +32889,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2025
       },
       {
@@ -30192,6 +32929,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "rne"
+        ],
         "year": 2025
       },
       {
@@ -30264,6 +33004,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Bleby"
+        ],
         "year": 2025
       },
       {
@@ -30400,6 +33143,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "J.G.G."
+        ],
         "year": 2025,
         "scProfiles": [
           {
@@ -30478,33 +33224,77 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "face stealer"
+        ],
         "year": 2025
       },
       {
-        "key": "sc:t:2078192552",
+        "key": "sc:p:2005625132",
         "source": "soundcloud",
-        "kind": "track",
-        "scId": "2078192552",
+        "kind": "set",
+        "scId": "2005625132",
+        "setType": "playlist",
         "title": "Canticle Hardposte",
         "artist": "Proc Fiskal",
         "account": "Proc Fiskal",
         "label": null,
         "labelFrom": null,
-        "url": "https://soundcloud.com/procfiskal/canticle-hardposte",
+        "url": "https://soundcloud.com/procfiskal/sets/canticle-hardposte-1",
         "artistUrl": "https://soundcloud.com/procfiskal",
         "labelUrl": null,
-        "artwork": "https://i1.sndcdn.com/artworks-CRzoB5Cqu6yhgrA6-WDqLkw-t500x500.png",
-        "releaseDate": "2025-04-11",
-        "trackCount": 1,
-        "duration": 195,
-        "type": "single",
+        "artwork": "https://i1.sndcdn.com/artworks-U7byHn3b9fjQYDmO-8Vu9Ww-t500x500.jpg",
+        "releaseDate": "2025-04-14",
+        "trackCount": 6,
+        "duration": 1129,
+        "type": "EP",
         "tracks": [
           {
-            "id": 2078192552,
-            "title": "Canticle Hardposte",
+            "id": 2078123588,
+            "title": "Lithium.feedr",
             "artist": "Proc Fiskal",
-            "url": "https://soundcloud.com/procfiskal/canticle-hardposte",
-            "duration": 195,
+            "url": "https://soundcloud.com/procfiskal/lithiumfeedr",
+            "duration": 162,
+            "playable": true
+          },
+          {
+            "id": 2078187576,
+            "title": "10am Est.Rd 2018",
+            "artist": "Proc Fiskal",
+            "url": "https://soundcloud.com/procfiskal/10am-estrd-2018",
+            "duration": 213,
+            "playable": true
+          },
+          {
+            "id": 2078189008,
+            "title": "Imagemage",
+            "artist": "Proc Fiskal",
+            "url": "https://soundcloud.com/procfiskal/imagemage",
+            "duration": 185,
+            "playable": true
+          },
+          {
+            "id": 2078189928,
+            "title": "uHazsh",
+            "artist": "Proc Fiskal",
+            "url": "https://soundcloud.com/procfiskal/uhazsh",
+            "duration": 163,
+            "playable": true
+          },
+          {
+            "id": 2078190968,
+            "title": "UK TORRENT",
+            "artist": "Proc Fiskal",
+            "url": "https://soundcloud.com/procfiskal/d173c3aa-b45c-4380-b0ef-dbec132aebe5",
+            "duration": 213,
+            "playable": true
+          },
+          {
+            "id": 2078192552,
+            "title": null,
+            "artist": "",
+            "url": null,
+            "duration": null,
             "playable": true
           }
         ],
@@ -30517,6 +33307,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Proc Fiskal"
+        ],
         "year": 2025
       },
       {
@@ -30645,6 +33438,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Camille Keller"
+        ],
         "year": 2025
       },
       {
@@ -30684,6 +33480,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "MouseMan"
+        ],
         "year": 2025
       },
       {
@@ -30858,6 +33657,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2025
       },
       {
@@ -30970,6 +33770,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "DaYe 大叶"
+        ],
         "year": 2025
       },
       {
@@ -31018,6 +33821,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "William"
+        ],
         "year": 2025,
         "scProfiles": [
           {
@@ -31136,6 +33942,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Lucien Balconi"
+        ],
         "year": 2025,
         "scProfiles": [
           {
@@ -31181,6 +33990,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "‣ dogbite ☆ ˾ₑₜₑᵣₙₐₗ ₛₒₗₐᵣ 𝓌ₒᵤₙ𝒹 ┚"
+        ],
         "year": 2024
       },
       {
@@ -31421,6 +34233,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Twerknation28"
+        ],
         "year": 2024
       },
       {
@@ -31581,6 +34396,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "ieca"
+        ],
         "year": 2024
       },
       {
@@ -31620,6 +34438,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "centurion.cee"
+        ],
         "year": 2024
       },
       {
@@ -31722,6 +34543,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2024
       },
       {
@@ -31761,6 +34583,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "yeongrak"
+        ],
         "year": 2024
       },
       {
@@ -31863,6 +34688,7 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [],
         "year": 2024
       },
       {
@@ -31902,6 +34728,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "banana(1)"
+        ],
         "year": 2019
       },
       {
@@ -31941,6 +34770,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "forma"
+        ],
         "year": 2016
       },
       {
@@ -31980,6 +34812,9 @@
           }
         ],
         "playedTracks": 1,
+        "credits": [
+          "Final Heal"
+        ],
         "year": 2016
       }
     ],
@@ -32006,7 +34841,38 @@
       "bc:a:3651519720": "in",
       "bc:a:1604024973": "in",
       "bc:a:2480980952": "in",
-      "bc:a:3198824310": "in"
+      "bc:a:3198824310": "in",
+      "sc:p:2285442951": "in",
+      "sc:p:2279718836": "in",
+      "sc:p:2331758121": "in",
+      "bc:a:1295454538": "in",
+      "bc:a:3309943983": "in",
+      "bc:a:3008188927": "in",
+      "bc:a:3007317970": "in",
+      "bc:a:3881606648": "in",
+      "bc:a:3470721751": "in",
+      "sc:p:2277741116": "in",
+      "bc:a:1119139300": "in",
+      "bc:a:860889532": "in",
+      "bc:a:2114147120": "in",
+      "bc:a:839427358": "in",
+      "bc:a:213601897": "in",
+      "bc:a:2631693765": "in",
+      "bc:a:29051778": "in",
+      "bc:a:2185131822": "in",
+      "bc:a:720533525": "in",
+      "bc:a:1279628895": "in",
+      "bc:a:668453289": "in",
+      "bc:a:705312098": "in",
+      "bc:a:3263860235": "in",
+      "bc:a:1136624974": "in",
+      "sc:p:2213736998": "in",
+      "bc:a:1335763063": "in",
+      "bc:a:42204836": "in",
+      "bc:a:1834293393": "in",
+      "bc:a:598821762": "in",
+      "bc:a:3995800564": "in",
+      "sc:p:2271140696": "in"
     },
     "order": [
       "bc:a:968084798",
@@ -32020,21 +34886,52 @@
       "bc:a:4215731890",
       "bc:a:4187872915",
       "bc:a:3661532075",
+      "sc:p:2285442951",
       "bc:a:430878210",
       "bc:a:576741943",
       "bc:a:28366204",
+      "sc:p:2331758121",
       "bc:a:3211619469",
       "bc:a:2012030593",
       "bc:a:3880270804",
       "bc:a:1878880625",
       "bc:a:147029047",
-      "bc:a:3651519720",
       "bc:a:1604024973",
       "bc:a:2480980952",
-      "bc:a:3198824310"
+      "bc:a:3198824310",
+      "sc:p:2279718836",
+      "bc:a:1295454538",
+      "bc:a:3309943983",
+      "bc:a:3008188927",
+      "bc:a:3007317970",
+      "bc:a:3881606648",
+      "bc:a:3470721751",
+      "bc:a:1119139300",
+      "bc:a:860889532",
+      "bc:a:2114147120",
+      "bc:a:839427358",
+      "bc:a:213601897",
+      "bc:a:3651519720",
+      "sc:p:2277741116",
+      "bc:a:2631693765",
+      "bc:a:29051778",
+      "bc:a:2185131822",
+      "bc:a:720533525",
+      "bc:a:668453289",
+      "bc:a:705312098",
+      "sc:p:2271140696",
+      "bc:a:1136624974",
+      "bc:a:3263860235",
+      "sc:p:2213736998",
+      "bc:a:1279628895",
+      "bc:a:1335763063",
+      "bc:a:42204836",
+      "bc:a:1834293393",
+      "bc:a:598821762",
+      "bc:a:3995800564"
     ],
     "edits": {},
-    "gatheredAt": "2026-11-20T06:24:30.288Z",
+    "gatheredAt": "2026-11-30T08:11:52.687Z",
     "shows": [
       229,
       230,
@@ -32058,9 +34955,12 @@
       248,
       249,
       250,
-      251
+      251,
+      252
     ],
-    "savedAt": 1795155870288
+    "savedAt": 1796117799585,
+    "draftShow": null,
+    "draftSig": "dc45041974b60b0d"
   },
   "aliases": {
     "groups": [
