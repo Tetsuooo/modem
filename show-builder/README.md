@@ -10,6 +10,38 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
 
 ---
 
+## Where we left off (2026-12-02)
+
+- **Year-end list: clicking a song no longer makes the list jump.** While the next song
+  loaded, a short "loading…" line stood in for the player (46 px), so everything below
+  jumped up and then down again. Now a greyed player of the same size stands in. Measured
+  on a test copy: the track list moved 29 px before, 0 px now.
+- **New tab: Community lists** (the yearly lists by labels and friends; until 2024 "best
+  labels"). Three views:
+  - *Invites & lists*: one row per label/friend for the year: name, where you asked them
+    (Instagram, Messenger, SoundCloud, mail, Discord, Bandcamp, WhatsApp, in person,
+    other), their handle or link, the status (not asked yet → invite sent → said yes →
+    list in → formatted → published, or said no / no reply) and notes. The chips on top
+    filter by status and show the counts. "+ last years' people" adds everyone from the
+    past lists who still puts out music, with their Instagram from Bandcamp where it's
+    listed. "✎ list" opens a person: paste their list as it came on the left; the
+    formatted picks go on the right, one per line, `Artist - Title (Label) | link`.
+  - *Post HTML*: everyone at "formatted" or "published", A–Z, in the shape of the 2025
+    post (`Name ////` + picks), with Copy HTML and a preview. The first line can be edited.
+  - *Still active?*: the 43 labels/friends of the 2022–2025 lists, with their Bandcamp
+    releases per year (Bandcamp's own discography data), SoundCloud uploads, last release
+    and active (something out in the last 12 months) / quiet (12–24) / gone. Sort by any
+    column; "↻ check again" re-reads everything (~1 min, `community-activity.js`);
+    "⬇ spreadsheet" saves it as a .csv for Excel. "+ invite" adds one person to the year.
+  - Saved on every edit to `data/community.json` (a copy a day in
+    `data/.cache/community-backups`). Sync carries it **person by person**: the newer edit
+    of each person wins, so the two computers can work on different people between syncs.
+    `data/community-past.json` (the activity check) also syncs; the newer check wins. Both
+    are Sync's own files, so they don't block a publish.
+  - Tested on a test copy: adding 40 people at once, statuses, the list editor, reload
+    (everything was still there), the post HTML, sorting, the server routes.
+  - After Sync, restart the builder (the yellow banner says so) and reload the page.
+
 ## Where we left off (2026-11-11)
 
 - **Covers: the layer list scrolls straight away with the trackpad.** (Matej: on the
