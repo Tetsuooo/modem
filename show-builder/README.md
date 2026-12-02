@@ -48,7 +48,8 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
   Encounters), We Time Audio House (SC), Yegorka (yegork4), YEAR1000 (year0001); Music Package
   (Bandcamp gone) + Puro unknown — notes only.
 - Invites & lists → "where": **instagram (h.265_)** and **instagram (modem)** instead of one
-  "instagram" (a row that still has the old plain one keeps showing it until it's changed).
+  "instagram" (a row that still has the old plain one keeps showing it until it's changed). Next to it
+  a small **"their name there"** field (`whereNote`): their name / account on that platform (searchable).
 - **On the Surface:** Sync, **restart the builder**, Sync again — *then* touch the Year-end list
   (the first Sync still runs the old code).
 

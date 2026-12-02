@@ -124,7 +124,7 @@
     const q = norm(S.q);
     const rows = live()
       .filter((p) => S.filter === 'all' || (p.status || 'todo') === S.filter)
-      .filter((p) => !q || norm(p.name + ' ' + p.handle + ' ' + p.notes).includes(q))
+      .filter((p) => !q || norm(p.name + ' ' + (p.whereNote || '') + ' ' + p.handle + ' ' + p.notes).includes(q))
       .sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }));
     const notIn = S.past.rows.filter((r) => r.status !== 'gone' && !live().some((p) => norm(p.name) === norm(r.name)));
     body.innerHTML = `
@@ -137,13 +137,13 @@
         ${notIn.length ? `<button id="clAddPast" class="ye-btn" title="everyone on the past lists who still puts out music (not the 'gone' ones), not yet on this year's list">+ last years' people (${notIn.length})</button>` : ''}
       </div>
       ${rows.length ? `<div class="cl-table">
-        <div class="cl-row cl-head"><span>name</span><span>where</span><span>handle / link</span><span>status</span><span>notes</span><span>changed</span><span></span></div>
+        <div class="cl-row cl-head"><span>name</span><span>where</span><span>their name there</span><span>handle / link</span><span>status</span><span>notes</span><span>changed</span><span></span></div>
         ${rows.map(personRow).join('')}
       </div>` : `<div class="empty">${live().length ? 'nobody here with this filter.' : `nobody on ${S.year}'s list yet — <b>+ add someone</b>, or bring in last years' people.`}</div>`}`;
     body.querySelectorAll('[data-f]').forEach((b) => { b.onclick = () => { S.filter = b.dataset.f; render(); }; });
     el('clQ').oninput = (e) => { S.q = e.target.value; const pos = e.target.selectionStart; render(); const i = el('clQ'); i.focus(); i.setSelectionRange(pos, pos); };
     el('clAdd').onclick = () => {
-      const p = { id: newId(), name: 'new', kind: 'label', where: '', handle: '', status: 'todo', notes: '', bandcamp: '', soundcloud: '', raw: '', picks: '' };
+      const p = { id: newId(), name: 'new', kind: 'label', where: '', whereNote: '', handle: '', status: 'todo', notes: '', bandcamp: '', soundcloud: '', raw: '', picks: '' };
       S.people.push(p); save(p); S.filter = 'all'; S.q = ''; render();
       const n = host().querySelector(`.cl-row[data-id="${p.id}"] .cl-name`); if (n) { n.focus(); n.select(); }
     };
@@ -160,6 +160,7 @@
       <div class="cl-row" data-id="${escAttr(p.id)}">
         <input class="cl-name" data-k="name" value="${escAttr(p.name)}">
         <select data-k="where">${(WHERE.includes(p.where || '') ? WHERE : [...WHERE, p.where]).map((w) => `<option value="${w}"${(p.where || '') === w ? ' selected' : ''}>${w || '—'}</option>`).join('')}</select>
+        <input class="cl-wnote" data-k="whereNote" value="${escAttr(p.whereNote || '')}" placeholder="their name / account there" title="their name or account on that platform (or anything about how you reached them)">
         <span class="cl-handle"><input data-k="handle" value="${escAttr(p.handle || '')}" placeholder="@name, mail or link">${handleLink}</span>
         <select class="cl-status st-${st}" data-k="status">${Object.entries(STATUS).map(([k, t]) => `<option value="${k}"${st === k ? ' selected' : ''}>${t}</option>`).join('')}</select>
         <input data-k="notes" value="${escAttr(p.notes || '')}" placeholder="notes">

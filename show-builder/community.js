@@ -27,7 +27,8 @@ const SHOWS = path.join(__dirname, 'data', 'community-shows.json');
 const activity = require('./community-activity');
 const { mergeManual, norm } = require('./community-manual');
 const STATUSES = ['todo', 'sent', 'yes', 'received', 'formatted', 'published', 'no', 'noreply'];
-const FIELDS = ['name', 'kind', 'where', 'handle', 'status', 'notes', 'bandcamp', 'soundcloud', 'raw', 'picks'];
+// whereNote = a small note next to 'where': their name / account there (Matej 2026-12-02)
+const FIELDS = ['name', 'kind', 'where', 'whereNote', 'handle', 'status', 'notes', 'bandcamp', 'soundcloud', 'raw', 'picks'];
 
 function readJson(f, d) { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return d; } }
 function writeAll(all) {
