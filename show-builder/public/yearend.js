@@ -129,6 +129,7 @@
     S.undo = []; S.redo = []; S.open.clear();
     renderAll();
     restorePending();
+    checkStale();
   }
 
   // a release with the names fixed by hand (see the ✎ editor in the list)
@@ -172,8 +173,9 @@
       const old = c.year && c.year < S.year;
       bits.push(old ? `<span class="ye-old" title="released ${esc(c.releaseDate)}">⚠ released ${esc(monthYear(c.releaseDate))}</span>` : esc(monthYear(c.releaseDate)));
     }
-    const shows = (c.shows || []).map((s) => `#${s.number}${s.tracks.length > 1 ? ` <span class="ye-x">×${s.tracks.length}</span>` : ''}`).join(' ');
-    if (shows) bits.push(`<span class="ye-played" title="played in these shows (×N: that many of its tracks)">♪ ${shows}</span>`);
+    // (a play in the show being built — the draft, not published yet — says so)
+    const shows = (c.shows || []).map((s) => `#${s.number}${s.tracks.length > 1 ? ` <span class="ye-x">×${s.tracks.length}</span>` : ''}${s.draft ? ' <span class="ye-wip">being built</span>' : ''}`).join(' ');
+    if (shows) bits.push(`<span class="ye-played" title="played in these shows (×N: that many of its tracks; “being built”: the show you're putting together now, not published yet)">♪ ${shows}</span>`);
     else if (c.addedByHand) bits.push('<span class="ye-hand" title="added from a link, not played in a show">added by hand</span>');
     return bits.join(' <span class="ye-dot">·</span> ');
   }
@@ -217,20 +219,85 @@
     // self-released last
     label: (a, b) => selfReleased(a) - selfReleased(b) || abc(a.label, b.label) || abc(a.artist, b.artist),
   };
+  // Search (2026-11-20, Matej: "computer man ant. adventure" didn't find The recluse — it was
+  // already in the list while the view was "to do", and only one track names ant. adventure):
+  // every word typed, in any order, at the start of a word anywhere in the release — title,
+  // artist, label, the account, its tracks' titles and artists, and the names the shows
+  // credited its tracks to (`credits`, from Gather) — ignoring case, accents and punctuation.
+  // While there's a search it looks through everything (every view, singles, older releases):
+  // each row says where it is ("#20", "out").
+  //
+  // Letters dressed up as other characters count as the plain letter, in a release and in
+  // what's typed (Matej, 2026-11-20: "𖥠 ⚙︎ 𓊆⌖bøne⚕prøtrusiøn⌖𓊇 ⚙︎ 𖥠" should be found with
+  // "bone" or "protrusion"). NFKD already makes most styled letters plain (𝖇𝖔𝖓𝖊, ｂｏｎｅ, ⓑ,
+  // ℯ, accents); FOLD has the ones it leaves: letters with a stroke or an odd shape (ø, ł,
+  // đ, ß, æ), small capitals (ʙᴏɴᴇ), Greek and Cyrillic letters used as Latin ones (ΛPHEX,
+  // ΣTERNAL, вопе — Greek capitals as they're styled: Σ is an E, σ an o), and the emoji
+  // letters (🅱🅾🅽🅴, 🇧🇴🇳🇪). Then only letters of real writing systems (and digits) make
+  // words; hieroglyphs, sigils and symbols stuck to a name (𓊆, 𖥠, ᐟ, ⌖) are spaces.
+  const FOLD = (() => {
+    const m = new Map();
+    const add = (chars, to) => { for (const ch of chars) m.set(ch, to); };
+    add('øǿɵꝋ', 'o'); add('æǽ', 'ae'); add('œ', 'oe'); add('ß', 'ss'); add('þ', 'th');
+    add('đðɖɗ', 'd'); add('łƚɫɬ', 'l'); add('ħɦ', 'h'); add('ŧƭʈ', 't'); add('ƀɓ', 'b'); add('ƈȼ', 'c');
+    add('ıɨɩ', 'i'); add('ȷɉ', 'j'); add('ʉᵾ', 'u'); add('ɍ', 'r'); add('ɏ', 'y'); add('ƶȥʐʑ', 'z');
+    add('ǥɠɡ', 'g'); add('ŋ', 'n'); add('ĸ', 'k'); add('ſ', 's'); add('ɑɐ', 'a'); add('ǝəɛ', 'e');
+    // small capitals
+    for (const [to, ch] of Object.entries({ a: 'ᴀ', b: 'ʙ', c: 'ᴄ', d: 'ᴅ', e: 'ᴇ', f: 'ꜰ', g: 'ɢ', h: 'ʜ', i: 'ɪ', j: 'ᴊ', k: 'ᴋ', l: 'ʟ', m: 'ᴍ', n: 'ɴ', o: 'ᴏ', p: 'ᴘ', q: 'ꞯ', r: 'ʀ', s: 'ꜱ', t: 'ᴛ', u: 'ᴜ', v: 'ᴠ', w: 'ᴡ', y: 'ʏ', z: 'ᴢ' })) add(ch, to);
+    // Greek as Latin: capitals as they're styled, small letters by their shape
+    add('ΑΛΔ', 'a'); add('Β', 'b'); add('ΕΣΞ', 'e'); add('Ζ', 'z'); add('Η', 'h'); add('Ι', 'i'); add('Κ', 'k'); add('Μ', 'm');
+    add('ΝΠ', 'n'); add('ΟΘΦΩ', 'o'); add('Ρ', 'p'); add('Τ', 't'); add('Υ', 'y'); add('Χ', 'x'); add('Γ', 'r');
+    add('α', 'a'); add('β', 'b'); add('γ', 'y'); add('δ', 'd'); add('εξ', 'e'); add('ζ', 'z'); add('ηπ', 'n'); add('ι', 'i'); add('κ', 'k');
+    add('μυ', 'u'); add('ν', 'v'); add('οθσφϕ', 'o'); add('ρ', 'p'); add('ς', 's'); add('τ', 't'); add('χ', 'x'); add('ω', 'w');
+    // Cyrillic as Latin (small and capital alike)
+    for (const [chars, to] of [['аАдД', 'a'], ['вВьЬ', 'b'], ['еЕёЁэЭ', 'e'], ['иИпП', 'n'], ['іІїЇ', 'i'], ['јЈ', 'j'], ['кК', 'k'], ['мМ', 'm'], ['нН', 'h'],
+      ['оО', 'o'], ['рР', 'p'], ['сС', 'c'], ['тТ', 't'], ['уУ', 'y'], ['хХ', 'x'], ['ѕЅ', 's'], ['шШԝ', 'w'], ['яЯгГ', 'r'], ['ԁ', 'd'], ['ԛ', 'q']]) add(chars, to);
+    return m;
+  })();
+  // 🅐…🅩, 🅰…🆉, 🄰…🅉 and the flag letters 🇦…🇿 → a…z
+  const emojiLetter = (cp) => {
+    for (const start of [0x1F150, 0x1F170, 0x1F130, 0x1F1E6]) if (cp >= start && cp <= start + 25) return String.fromCharCode(97 + cp - start);
+    return null;
+  };
+  const NOT_A_WORD = /[^\p{Script=Latin}\p{Script=Greek}\p{Script=Cyrillic}\p{Script=Armenian}\p{Script=Georgian}\p{Script=Hebrew}\p{Script=Arabic}\p{Script=Devanagari}\p{Script=Bengali}\p{Script=Gurmukhi}\p{Script=Gujarati}\p{Script=Tamil}\p{Script=Telugu}\p{Script=Kannada}\p{Script=Malayalam}\p{Script=Sinhala}\p{Script=Thai}\p{Script=Lao}\p{Script=Khmer}\p{Script=Myanmar}\p{Script=Ethiopic}\p{Script=Hangul}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}\p{N}]+/gu;
+  const searchKey = (s) => {
+    let out = '';
+    for (const ch of String(s || '').normalize('NFKD').replace(/\p{M}/gu, '')) {
+      out += FOLD.get(ch) || FOLD.get(ch.toLowerCase()) || emojiLetter(ch.codePointAt(0)) || ch;
+    }
+    return out.toLowerCase().replace(NOT_A_WORD, ' ').trim();
+  };
+  const searchWords = () => searchKey(S.q).split(' ').filter(Boolean);
+  // (kept per release until its names are edited: folding letter by letter on every key
+  // pressed, for every release, would be slow)
+  const hayCache = new WeakMap();
+  function haystack(raw, c) {
+    const sig = `${c.title}\u0001${c.artist}\u0001${c.label}`;
+    const hit = hayCache.get(raw);
+    if (hit && hit.sig === sig) return hit.hay;
+    const parts = [c.title, c.artist, c.label, raw.title, raw.artist, raw.label, raw.account, ...(raw.credits || []),
+      ...(raw.tracks || []).flatMap((t) => [t.title, t.artist])];
+    const hay = ' ' + searchKey(parts.filter(Boolean).join(' ')) + ' ';
+    hayCache.set(raw, { sig, hay });
+    return hay;
+  }
   // the releases on the left, filtered and sorted — as groups: with "group by artist" on,
   // an artist's releases sit together, in the order of the artist's best-placed one
   function visible() {
-    const q = S.q.trim().toLowerCase();
+    const words = searchWords();
     const list = [...S.byKey.values()].map((raw) => ({ raw, c: named(raw) })).filter(({ raw, c }) => {
+      if (words.length) {
+        const hay = haystack(raw, c);
+        return words.every((w) => hay.includes(' ' + w));
+      }
       if (S.view !== 'all' && decision(raw.key) !== S.view) return false;
       if (!S.types[raw.type]) return false;
       if (S.hideOld && isOld(raw)) return false;
-      if (q && !`${c.title} ${c.artist} ${c.label || ''} ${raw.account || ''}`.toLowerCase().includes(q)) return false;
       return true;
     });
     const by = SORTS[S.sort] || SORTS.played;
     const cmp = (x, y) => by(x.c, y.c);
-    if (!S.group) return list.sort(cmp).map((x) => ({ name: null, items: [x.raw] }));
+    if (!S.group || S.sort === 'recent') return list.sort(cmp).map((x) => ({ name: null, items: [x.raw] }));
     const groups = new Map();
     for (const x of list) {
       const k = artistKey(x.c.artist) || x.raw.key;
@@ -405,7 +472,7 @@
         <div class="ye-bar">
           <div class="ye-seg" id="yeViews"></div>
           <div class="ye-seg" id="yeTypes"></div>
-          <input id="yeSearch" class="sc-input" placeholder="search title / artist / label">
+          <input id="yeSearch" class="sc-input" placeholder="search all: title, artist, label, tracks" title="every word, in any order — looks through every view, singles and older releases too">
         </div>
         <div class="ye-bar">
           <label class="ye-sortlbl">sort
@@ -455,16 +522,20 @@
     el('yeGather').textContent = has ? `↻ Gather again` : `Gather the releases from ${S.year}'s shows`;
     el('yeGather').title = `look through every show from ${S.year} for its LPs, EPs and compilations (a few minutes the first time; your picks stay)`;
     if (!el('yeGatherStatus').dataset.busy) {
+      const wip = S.data.draftShow ? ` + modem ${S.data.draftShow.number} (being built)` : '';
       el('yeGatherStatus').textContent = has
-        ? `${S.byKey.size} releases from ${(S.data.shows || []).length} shows · gathered ${new Date(S.data.gatheredAt).toLocaleString()}`
+        ? `${S.byKey.size} releases from ${(S.data.shows || []).length} shows${wip} · gathered ${new Date(S.data.gatheredAt).toLocaleString()}`
         : '';
     }
     el('yeUndo').disabled = !S.undo.length; el('yeRedo').disabled = !S.redo.length;
   }
   function renderPool() {
     const { v, t, old } = counts();
+    // sorted by when they were played, an artist's releases stay where their shows put them
+    // (Matej, 2026-11-20): grouping is off for that sort, and comes back for the others
+    const groupable = S.sort !== 'recent';
     el('yeOpts').innerHTML =
-      `<button class="ye-seg-btn${S.group ? ' on' : ''}" data-opt="group" title="keep each artist's releases together">group by artist</button>` +
+      `<button class="ye-seg-btn${S.group && groupable ? ' on' : ''}" data-opt="group" ${groupable ? '' : 'disabled'} title="${groupable ? "keep each artist's releases together" : 'not while sorted by when they were played: each release stays at its own show'}">group by artist</button>` +
       `<button class="ye-seg-btn${S.hideOld ? ' on' : ''}" data-opt="hideOld" title="hide everything released before ${S.year} (a release with no known date stays)">hide released before ${S.year} <span>${old}</span></button>`;
     el('yeViews').innerHTML = [['todo', 'to do'], ['in', 'in the list'], ['out', 'out'], ['all', 'all']]
       .map(([k, n]) => `<button class="ye-seg-btn${S.view === k ? ' on' : ''}" data-view="${k}">${n} <span>${v[k]}</span></button>`).join('');
@@ -478,11 +549,16 @@
       return;
     }
     const groups = visible();
-    pool.innerHTML = groups.length
+    const found = groups.reduce((n, g) => n + g.items.length, 0);
+    const searching = searchWords().length > 0;
+    const note = searching
+      ? `<div class="ye-search-note">${found ? `${found} found` : 'Nothing found'} in all ${S.byKey.size} releases (every view, singles and older ones too).${found ? '' : ` Not played in a ${S.year} show? Paste its link above → <b>+ add to the list</b>.`}</div>`
+      : '';
+    pool.innerHTML = note + (groups.length
       ? groups.map((g) => (g.name
         ? `<div class="ye-group"><div class="ye-group-head">${esc(g.name)} <span>· ${g.items.length} releases</span></div>${g.items.map(candRow).join('')}</div>`
         : g.items.map(candRow).join(''))).join('')
-      : '<div class="empty">Nothing here.</div>';
+      : (searching ? '' : '<div class="empty">Nothing here.</div>'));
   }
   function renderList() {
     const keys = inList();
@@ -599,7 +675,7 @@
     const c = S.byKey.get(box.dataset.key);
     const state = S.open.get(box.dataset.where + ':' + c.key) || { i: 0 };
     const playedIds = new Map();
-    (c.shows || []).forEach((s) => s.tracks.forEach((id) => playedIds.set(String(id), (playedIds.get(String(id)) || []).concat(s.number))));
+    (c.shows || []).forEach((s) => s.tracks.forEach((id) => playedIds.set(String(id), (playedIds.get(String(id)) || []).concat(s.draft ? `${s.number} (being built)` : s.number))));
     box.innerHTML = `<div class="ye-now">${resume && resume.src ? '' : waitingPlayerHtml()}</div><div class="ye-tl">${(c.tracks || []).map((t, i) => {
       const shows = playedIds.get(String(t.id));
       return `<div class="ye-t${i === state.i ? ' cur' : ''}${t.playable === false ? ' dead' : ''}" data-i="${i}">
@@ -706,6 +782,22 @@
     const j = await post('/ye/gather', { year: S.year });
     if (!j.ok) { el('yeGatherStatus').textContent = j.error || 'could not start'; return; }
     pollGather();
+  }
+  // Gather again by itself when the year's releases are out of date: the show being built
+  // changed (or was published / started fresh), or a new show of the year is on the site
+  // (year-end.js /ye/stale). Checked when the tab opens, when it's shown again and when the
+  // year changes. Lookups are cached, so it takes seconds. At most once a minute.
+  async function checkStale() {
+    if (!S.year || !S.byKey.size || el('yeGatherStatus').dataset.busy) return;
+    if (S.autoGatherAt && Date.now() - S.autoGatherAt < 60000) return;
+    let j;
+    try { j = await fetch('/ye/stale?year=' + S.year).then((r) => r.json()); } catch (e) { return; }
+    if (!j || !j.stale) return;
+    // (one may be running already — started before a reload)
+    try { if ((await fetch('/ye/gather-status').then((r) => r.json())).running) return pollGather(); } catch (e) { return; }
+    S.autoGatherAt = Date.now();
+    el('yeGatherStatus').textContent = `⏳ ${j.reasons.join('; ')}: gathering again…`;
+    gather();
   }
   function pollGather() {
     clearTimeout(S.poll);
@@ -845,7 +937,7 @@
   }
 
   window.yearendTabActivated = async function () {
-    if (S.loaded) { fitCols(); return; } // the window may have changed size meanwhile
+    if (S.loaded) { fitCols(); checkStale(); return; } // the window may have changed size meanwhile; the draft may have changed
     S.loaded = true;
     host().innerHTML = '<div class="status">loading…</div>';
     wire();
