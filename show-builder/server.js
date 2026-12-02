@@ -57,10 +57,9 @@ const { EXPECTED_DIRTY, LIST_SLUG_PATTERN } = repoChanges;
 const SYNC_ONLY = ['show-builder/data/year-end.json', 'show-builder/data/community.json', 'show-builder/data/community-past.json', 'show-builder/data/community-shows.json', 'show-builder/data/shared-draft.json', 'show-builder/data/show-history.json'];
 
 const REPO_ROOT = path.join(__dirname, '..');
-// macOS/Linux don't ship a bare `python` (it's `python3`); Windows has no
-// `python3` by default. Everything else here (Node, curl, git) is already
-// cross-platform.
-const PYTHON_CMD = process.platform === 'win32' ? 'python' : 'python3';
+// The newest Python 3.11+ on the computer, not just whatever "python" is (python.js —
+// the desktop's "python" was a 3.10 too old for new yt-dlp versions, 2026-12-02).
+const { PYTHON_CMD } = require('./python');
 
 const app = express();
 app.use(express.json({ limit: '4mb' }));

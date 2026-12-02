@@ -21,7 +21,7 @@ const { execFileSync, spawn } = require('child_process');
 const HERE = __dirname;
 const REPO_ROOT = path.join(HERE, '..');
 const STATE_FILE = path.join(HERE, 'data', 'health.json');
-const PYTHON_CMD = process.platform === 'win32' ? 'python' : 'python3';
+const { PYTHON_CMD } = require('./python'); // the newest Python 3.11+ here (python.js)
 const SITE = 'https://modemodemodem.xyz';
 const FEED = 'https://radiostudent.si/glasba/modem/podcast';
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0 Safari/537.36';

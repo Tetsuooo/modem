@@ -22,8 +22,16 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
   - Fixed on the desktop: curl_cffi 0.16.3; Bandcamp reads again (tested).
   - The button now runs `pip install -U "yt-dlp[curl-cffi]" requests`: yt-dlp's own
     option, so pip only picks a curl_cffi that yt-dlp supports.
-  - Still to do: Python 3.12+ on the desktop (Health's yellow note). On 3.10, yt-dlp gets
-    no more updates, and SoundCloud / Bandcamp changes will break it sooner or later.
+  - **The builder now uses the newest Python 3.11+ on the computer** (`python.js`: the `py`
+    launcher's list, skipping copies embedded in other apps like ComfyUI; `MODEM_PYTHON`
+    overrides it), not whatever "python" is. The desktop had a Python 3.13 next to the
+    3.10 all along; yt-dlp 2026.11.23 + curl_cffi 0.17 are installed there, and Health →
+    Downloads is green (SoundCloud + Bandcamp tested). The 3.10 and the other tools on it
+    are left as they were.
+  - Health no longer offers "Update yt-dlp" when Python is too old for a newer yt-dlp (it
+    couldn't do anything); it says Python is the fix.
+  - On the Surface: after Sync + restart, if Health says yt-dlp isn't installed, its
+    button installs it into the Python the builder now picks.
 
 ## Where we left off (2026-12-02, later)
 
