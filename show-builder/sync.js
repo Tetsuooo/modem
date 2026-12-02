@@ -25,6 +25,11 @@
 //  - year-end.json: the Year-end list tab's work, one entry per year (the gathered
 //    releases, the picks, the ranked order) → merge = NEWEST WINS per year, by the
 //    year's own savedAt — like the draft, an ordered list isn't spliced together.
+//  - community.json: the Community lists tab (who was invited, where, how far along, their
+//    list) → merge = per year, PERSON BY PERSON, the newer edit of each person wins (by its
+//    `updated`), so both machines can work on different people between syncs. A removed
+//    person stays as a `deleted` marker, so the other machine's copy doesn't bring them back.
+//  - community-past.json: how active the past lists' labels are now → the newer check wins.
 //
 // Two more files ride along WITHOUT being pushed by Sync: scripts/approvals.json
 // and src/assets/overrides.json, the decisions the SoundCloud-links and Tags tabs
@@ -48,13 +53,17 @@ const USED_FILE = path.join(DATA_DIR, 'used-tracks.json');
 const SHARED_DRAFT_FILE = path.join(DATA_DIR, 'shared-draft.json');
 const SHOW_HISTORY_FILE = path.join(DATA_DIR, 'show-history.json');
 const YEAR_END_FILE = path.join(DATA_DIR, 'year-end.json');
+const COMMUNITY_FILE = path.join(DATA_DIR, 'community.json');
+const COMMUNITY_PAST_FILE = path.join(DATA_DIR, 'community-past.json');
 
 // Paths as git sees them (relative to REPO_ROOT, forward slashes).
 const USED_REL = 'show-builder/data/used-tracks.json';
 const SHARED_DRAFT_REL = 'show-builder/data/shared-draft.json';
 const SHOW_HISTORY_REL = 'show-builder/data/show-history.json';
 const YEAR_END_REL = 'show-builder/data/year-end.json';
-const MANAGED_RELS = [USED_REL, SHARED_DRAFT_REL, SHOW_HISTORY_REL, YEAR_END_REL];
+const COMMUNITY_REL = 'show-builder/data/community.json';
+const COMMUNITY_PAST_REL = 'show-builder/data/community-past.json';
+const MANAGED_RELS = [USED_REL, SHARED_DRAFT_REL, SHOW_HISTORY_REL, YEAR_END_REL, COMMUNITY_REL, COMMUNITY_PAST_REL];
 
 function readJson(file, fallback) {
   try {
@@ -172,6 +181,22 @@ function mergeYearEnd(local, remote) {
   return out;
 }
 
+// year → its people merged one by one (the newer `updated` wins); the intro line likewise
+function mergeCommunity(local, remote) {
+  const out = {};
+  for (const y of new Set([...Object.keys(local || {}), ...Object.keys(remote || {})])) {
+    const a = (local || {})[y] || {}, b = (remote || {})[y] || {};
+    const byId = new Map();
+    for (const p of [...(b.people || []), ...(a.people || [])]) {
+      const had = byId.get(p.id);
+      if (!had || (p.updated || 0) >= (had.updated || 0)) byId.set(p.id, p);
+    }
+    const ia = a.intro || { updated: 0 }, ib = b.intro || { updated: 0 };
+    out[y] = { ...b, ...a, people: [...byId.values()], intro: (ia.updated || 0) >= (ib.updated || 0) ? ia : ib };
+  }
+  return out;
+}
+
 function mergeHistory(local, remote) {
   const byKey = new Map();
   for (const entry of [...(local || []), ...(remote || [])]) {
@@ -218,6 +243,8 @@ function runSync() {
     const localShared = localSharedDraft();
     const localHistory = readJson(SHOW_HISTORY_FILE, []);
     const localYearEnd = readJson(YEAR_END_FILE, {});
+    const localCommunity = readJson(COMMUNITY_FILE, {});
+    const localPast = readJson(COMMUNITY_PAST_FILE, null);
 
     // Only two things leave the archive modified: a publish run that wasn't
     // pushed, or a save on the main dev server's local preview (/admin there).
@@ -247,11 +274,15 @@ function runSync() {
     const remoteShared = readAtRef('origin/main', SHARED_DRAFT_REL, null);
     const remoteHistory = readAtRef('origin/main', SHOW_HISTORY_REL, []);
     const remoteYearEnd = readAtRef('origin/main', YEAR_END_REL, {});
+    const remoteCommunity = readAtRef('origin/main', COMMUNITY_REL, {});
+    const remotePast = readAtRef('origin/main', COMMUNITY_PAST_REL, null);
 
     const mergedUsed = [...new Set([...localUsed, ...remoteUsed])].sort();
     const mergedShared = pickNewest(localShared, remoteShared);
     const mergedHistory = mergeHistory(localHistory, remoteHistory);
     const mergedYearEnd = mergeYearEnd(localYearEnd, remoteYearEnd);
+    const mergedCommunity = mergeCommunity(localCommunity, remoteCommunity);
+    const mergedPast = !localPast ? remotePast : !remotePast ? localPast : ((localPast.checkedAt || 0) >= (remotePast.checkedAt || 0) ? localPast : remotePast);
 
     // This machine's own copies of everything about to be reset, as they are now: kept in
     // data/.cache/sync-backups/ (the last 20 syncs), and put back if anything below fails.
@@ -285,6 +316,8 @@ function runSync() {
     if (mergedShared) writeJson(SHARED_DRAFT_FILE, mergedShared);
     writeJson(SHOW_HISTORY_FILE, mergedHistory);
     if (Object.keys(mergedYearEnd).length) writeJson(YEAR_END_FILE, mergedYearEnd);
+    if (Object.keys(mergedCommunity).length) writeJson(COMMUNITY_FILE, mergedCommunity);
+    if (mergedPast) writeJson(COMMUNITY_PAST_FILE, mergedPast);
 
     // Only add paths that actually exist on disk — SHARED_DRAFT_FILE won't
     // if this is the very first sync ever and no draft has been saved yet
@@ -295,7 +328,7 @@ function runSync() {
       git(['add', '--', ...paths]);
       const status = git(['status', '--short', '--', ...paths]);
       if (status.trim()) {
-        git(['commit', '-m', 'show-builder: sync used-tracks + draft + history + year-end list [skip ci]']);
+        git(['commit', '-m', 'show-builder: sync used-tracks + draft + history + year-end list + community lists [skip ci]']);
         git(['push']);
         pushed = true;
       }
@@ -330,4 +363,4 @@ function addHistoryEntry(entry) {
   return history;
 }
 
-module.exports = { runSync, getHistory, addHistoryEntry, mergeYearEnd };
+module.exports = { runSync, getHistory, addHistoryEntry, mergeYearEnd, mergeCommunity };

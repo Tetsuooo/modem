@@ -21,7 +21,7 @@ const KEEP_BACKUPS = 30;
 
 // What a publish run itself changes (and Sync's own files): never "unexpected" for a run,
 // and never committed from here. Moved here from server.js, unchanged.
-const EXPECTED_DIRTY = /(^|\/)(src\/assets\/modem-archive\.json|show-builder\/data\/used-tracks\.json|scripts\/approvals\.json|src\/assets\/overrides\.json|src\/assets\/builder-shows\.json|src\/assets\/show-timestamps\.json)$|(^|\/)(src\/assets\/modem_covers\/|docs\/)|(^|\/)show-builder\/data\/(year-end|shared-draft|show-history)\.json$/;
+const EXPECTED_DIRTY = /(^|\/)(src\/assets\/modem-archive\.json|show-builder\/data\/used-tracks\.json|scripts\/approvals\.json|src\/assets\/overrides\.json|src\/assets\/builder-shows\.json|src\/assets\/show-timestamps\.json)$|(^|\/)(src\/assets\/modem_covers\/|docs\/)|(^|\/)show-builder\/data\/(year-end|shared-draft|show-history|community|community-past)\.json$/;
 const LIST_SLUG_PATTERN = /best-releases|best-labels|best-videos|best-of-|community-lists/i;
 // the builder's own code or the scripts it runs (the same test as health.js's restart check)
 const CODE_FILE = /^(show-builder\/(?!data\/)|scripts\/|package(-lock)?\.json$)/;

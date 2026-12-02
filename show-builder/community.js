@@ -1,0 +1,131 @@
+// "Community lists" tab, server half — the yearly community lists (until 2024 "best labels").
+//
+// data/community.json → [year]:
+//   people   [{ id, name, kind ('label' | 'friend'), where (instagram, messenger, …),
+//               handle, status, notes, bandcamp, soundcloud, raw (their list as it came),
+//               picks (one per line: "Artist - Title (Label) | link"), updated (ms), deleted }]
+//   intro    { text, updated }   the post's first line
+// Sync merges it person by person (the newer edit of each person wins — sync.js), so the
+// two machines can each update different people between syncs.
+//
+// data/community-past.json: the labels/friends of the past lists and how active they are
+// now (community-activity.js, "check again" in the tab). Sync keeps the newer check.
+//
+// The output is the HTML for radioštudent in the shape of modem-community-lists-2025:
+// a heading line, then per label/friend (A–Z) "Name ////" (the slashes link to their
+// SoundCloud or Bandcamp) and their picks, "Artist - Title (Label)" linked.
+const fs = require('fs');
+const path = require('path');
+const jobs = require('./jobs');
+const { escapeHtml } = require('./lib');
+
+const FILE = path.join(__dirname, 'data', 'community.json');
+const PAST = path.join(__dirname, 'data', 'community-past.json');
+const STATUSES = ['todo', 'sent', 'yes', 'received', 'formatted', 'published', 'no', 'noreply'];
+const FIELDS = ['name', 'kind', 'where', 'handle', 'status', 'notes', 'bandcamp', 'soundcloud', 'raw', 'picks'];
+
+function readJson(f, d) { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return d; } }
+function writeAll(all) {
+  fs.mkdirSync(path.dirname(FILE), { recursive: true });
+  const text = JSON.stringify(all, null, 1);
+  fs.writeFileSync(FILE + '.tmp', text);
+  fs.renameSync(FILE + '.tmp', FILE);
+  try { // a copy per day, like the year-end list (not synced, the last 60 days)
+    const dir = path.join(__dirname, 'data', '.cache', 'community-backups');
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, new Date().toISOString().slice(0, 10) + '.json'), text);
+    fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort().slice(0, -60).forEach((f) => fs.unlinkSync(path.join(dir, f)));
+  } catch (e) { /* a backup never stops a save */ }
+}
+const DEFAULT_INTRO = (n) => `★ ${n} labels and friends in alphabetical order and ${n} of their best-of lists in no particular order ★`;
+const emptyYear = () => ({ people: [], intro: { text: '', updated: 0 } });
+
+// "Artist - Title (Label) | link" → { text, label, url }; a line without " - " stays plain text
+function parsePick(line) {
+  let s = line.trim().replace(/^\s*(\d+[.)]|[-*•·])\s+/, '');
+  if (!s) return null;
+  let url = '';
+  const bar = s.lastIndexOf(' | ');
+  if (bar >= 0) { url = s.slice(bar + 3).trim(); s = s.slice(0, bar).trim(); } else {
+    const m = s.match(/\s(https?:\/\/\S+)$/); if (m) { url = m[1]; s = s.slice(0, m.index).trim(); }
+  }
+  let label = '';
+  const lm = s.match(/\s\(([^()]*)\)$/);
+  if (lm) { label = lm[1]; s = s.slice(0, lm.index).trim(); }
+  return { text: s, label, url };
+}
+const picksOf = (p) => String(p.picks || '').split(/\r?\n/).map(parsePick).filter(Boolean);
+
+function postHtml(yearData) {
+  const people = (yearData.people || []).filter((p) => !p.deleted && ['formatted', 'published'].includes(p.status) && picksOf(p).length)
+    .sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }));
+  const intro = (yearData.intro && yearData.intro.text) || DEFAULT_INTRO(people.length);
+  const out = [`<p><strong>${escapeHtml(intro)}</strong></p>`];
+  for (const p of people) {
+    const link = p.soundcloud || p.bandcamp;
+    out.push(`<p><strong>${escapeHtml(p.name)} ////</strong>${link ? `<a href="${escapeHtml(link)}"><strong>///////</strong></a>` : '<strong>///////</strong>'}<strong>///////</strong></p>`);
+    for (const k of picksOf(p)) {
+      const t = escapeHtml(k.text);
+      out.push(`<p>${k.url ? `<a href="${escapeHtml(k.url)}">${t}</a>` : t}${k.label ? ` (${escapeHtml(k.label)})` : ''}</p>`);
+    }
+  }
+  return { html: out.join('\n'), count: people.length };
+}
+
+function mount(app) {
+  app.get('/cl/state', (req, res) => {
+    const year = Number(req.query.year) || new Date().getFullYear();
+    const all = readJson(FILE, {});
+    const years = [...new Set([year, ...Object.keys(all).filter((k) => /^\d{4}$/.test(k)).map(Number)])].sort((a, b) => b - a);
+    res.json({ ok: true, year, years, statuses: STATUSES, ...emptyYear(), ...(all[year] || {}), past: readJson(PAST, { rows: [] }) });
+  });
+
+  // one person changed (or added, or ✕ — deleted: true stays as a marker so Sync
+  // doesn't bring them back from the other machine)
+  // (`people: [...]` = several at once — the tab sends whatever is waiting in one go)
+  app.post('/cl/person', (req, res) => {
+    const { year, person, people } = req.body || {};
+    const list = Array.isArray(people) ? people : person ? [person] : [];
+    if (!Number(year) || !list.length || list.some((x) => !x || !x.id)) return res.status(400).json({ ok: false, error: 'no year / person' });
+    const all = readJson(FILE, {});
+    const y = { ...emptyYear(), ...(all[year] || {}) };
+    const now = Date.now();
+    const saved = list.map((person) => {
+      let p = y.people.find((x) => x.id === String(person.id));
+      if (!p) { p = { id: String(person.id), status: 'todo' }; y.people.push(p); }
+      for (const f of FIELDS) if (person[f] !== undefined) p[f] = String(person[f]);
+      if (!STATUSES.includes(p.status)) p.status = 'todo';
+      if (person.deleted) p.deleted = true; else delete p.deleted;
+      p.updated = now;
+      return p;
+    });
+    all[year] = y;
+    writeAll(all);
+    res.json({ ok: true, people: saved });
+  });
+
+  app.post('/cl/intro', (req, res) => {
+    const { year, text } = req.body || {};
+    if (!Number(year)) return res.status(400).json({ ok: false, error: 'no year' });
+    const all = readJson(FILE, {});
+    const y = { ...emptyYear(), ...(all[year] || {}) };
+    y.intro = { text: String(text || ''), updated: Date.now() };
+    all[year] = y;
+    writeAll(all);
+    res.json({ ok: true });
+  });
+
+  app.get('/cl/html', (req, res) => {
+    const year = Number(req.query.year) || new Date().getFullYear();
+    const all = readJson(FILE, {});
+    res.json({ ok: true, ...postHtml({ ...emptyYear(), ...(all[year] || {}) }) });
+  });
+
+  app.post('/cl/check', (req, res) => {
+    const job = jobs.enqueue('community-activity', [[['show-builder/community-activity.js'], 'checking Bandcamp + SoundCloud']]);
+    res.json({ ok: true, state: job.state });
+  });
+  app.get('/cl/check-status', (req, res) => res.json(jobs.status('community-activity')));
+}
+
+module.exports = { mount, postHtml, parsePick };

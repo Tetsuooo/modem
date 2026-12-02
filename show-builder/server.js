@@ -30,6 +30,7 @@ const tagTools = require('./tag-tools');
 const siteTools = require('./site-tools');
 const timeTools = require('./time-tools');
 const yearEnd = require('./year-end');
+const community = require('./community');
 const health = require('./health');
 const { undoesSomething } = tagTools;
 const { compareWithLive } = require('./compare-live');
@@ -53,7 +54,7 @@ const { getArchive } = require('./archive-cache');
 // what a refusal below stopped on, for the page to commit or put back.
 const repoChanges = require('./repo-changes');
 const { EXPECTED_DIRTY, LIST_SLUG_PATTERN } = repoChanges;
-const SYNC_ONLY = ['show-builder/data/year-end.json', 'show-builder/data/shared-draft.json', 'show-builder/data/show-history.json'];
+const SYNC_ONLY = ['show-builder/data/year-end.json', 'show-builder/data/community.json', 'show-builder/data/community-past.json', 'show-builder/data/shared-draft.json', 'show-builder/data/show-history.json'];
 
 const REPO_ROOT = path.join(__dirname, '..');
 // macOS/Linux don't ship a bare `python` (it's `python3`); Windows has no
@@ -124,6 +125,7 @@ scLinks.mount(app);
 tagTools.mount(app);
 timeTools.mount(app);
 yearEnd.mount(app);
+community.mount(app);
 const healthApi = health.mount(app);
 // show / commit / put back what a publish stopped on (/repo-changes/*)
 repoChanges.mount(app, { isBusy: () => !!(publishJob && publishJob.running) });

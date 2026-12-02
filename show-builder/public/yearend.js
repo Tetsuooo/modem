@@ -600,7 +600,7 @@
     const state = S.open.get(box.dataset.where + ':' + c.key) || { i: 0 };
     const playedIds = new Map();
     (c.shows || []).forEach((s) => s.tracks.forEach((id) => playedIds.set(String(id), (playedIds.get(String(id)) || []).concat(s.number))));
-    box.innerHTML = `<div class="ye-now"></div><div class="ye-tl">${(c.tracks || []).map((t, i) => {
+    box.innerHTML = `<div class="ye-now">${resume && resume.src ? '' : waitingPlayerHtml()}</div><div class="ye-tl">${(c.tracks || []).map((t, i) => {
       const shows = playedIds.get(String(t.id));
       return `<div class="ye-t${i === state.i ? ' cur' : ''}${t.playable === false ? ' dead' : ''}" data-i="${i}">
         <span class="ye-t-n">${i + 1}</span><span class="ye-t-title">${esc(t.title || '…')}${t.artist && t.artist !== c.artist ? ` <span class="ye-label">– ${esc(t.artist)}</span>` : ''}</span>
@@ -619,6 +619,8 @@
       if (resume.playing) a.play().catch(() => {});
     }
   }
+  // same box as trackPlayerHtml() (same height), greyed, no audio yet
+  const waitingPlayerHtml = () => `<div class="track-player ye-wait"><span class="track-player-icon">…</span><span class="track-player-time">0:00 / 0:00</span><div class="scrub-bar"><div class="scrub-fill"></div></div></div>`;
   async function playTrack(box, i) {
     const c = S.byKey.get(box.dataset.key);
     const id = box.dataset.where + ':' + c.key;
@@ -630,7 +632,9 @@
     box.querySelectorAll('.ye-t').forEach((r) => r.classList.toggle('cur', Number(r.dataset.i) === i));
     const now = box.querySelector('.ye-now');
     releaseTrackPlayers(now);
-    now.innerHTML = '<div class="status">loading…</div>';
+    // a stand-in player of the same size while the stream is fetched, so nothing
+    // below it jumps up and down (a "loading…" line was shorter than the player)
+    now.innerHTML = waitingPlayerHtml();
     try {
       const j = await post('/preview-stream', { item: { source: c.source === 'soundcloud' ? 'soundcloud' : 'bandcamp-library', url: t.url, trackId: t.id } });
       if (!S.open.has(id)) return; // closed meanwhile

@@ -532,6 +532,7 @@
     <button class="tab-btn" data-tab="tags">Edit site</button>
     <button class="tab-btn" data-tab="times">Tracklist</button>
     <button class="tab-btn" data-tab="yearend">Year-end list</button>
+    <button class="tab-btn" data-tab="community">Community lists</button>
     <button class="tab-btn" data-tab="history">History</button>
     <button class="tab-btn" data-tab="health">Health<span id="healthBadge" class="tab-badge" hidden></span></button>
   </nav>
@@ -753,6 +754,11 @@
   <section class="tab-panel tab-panel-wide" id="panel-yearend" hidden>
     <h2>Year-end list — the year's 50 best releases</h2>
     <div id="yearendTab"><div class="empty">Loading…</div></div>
+  </section>
+
+  <section class="tab-panel tab-panel-wide" id="panel-community" hidden>
+    <h2>Community lists — labels and friends' best-of lists</h2>
+    <div id="communityTab"><div class="empty">Loading…</div></div>
   </section>
 
   <section class="tab-panel" id="panel-history" hidden>
@@ -4854,7 +4860,7 @@ async function resumeShowAudio() {
 
 // Scan / Download & Arrange / Publish & Edit / Mix tabs — one panel visible
 // at a time, remembered per-browser so a reload doesn't dump you back on Scan.
-const TABS = ['scan', 'arrange', 'publish', 'mix', 'covers', 'sc', 'tags', 'times', 'yearend', 'history', 'health'];
+const TABS = ['scan', 'arrange', 'publish', 'mix', 'covers', 'sc', 'tags', 'times', 'yearend', 'community', 'history', 'health'];
 // Neither Mix nor Covers needs a tab-switch-triggered auto-fill anymore —
 // syncMixToShowOrder()/syncCoverLayersToShowOrder() both run off
 // renderSelected() regardless of which tab is even visible.
@@ -4872,6 +4878,7 @@ function switchTab(tab) {
   if (tab === 'tags' && window.tagsTabActivated) tagsTabActivated();
   if (tab === 'times' && window.timesTabActivated) timesTabActivated();
   if (tab === 'yearend' && window.yearendTabActivated) yearendTabActivated();
+  if (tab === 'community' && window.communityTabActivated) communityTabActivated();
   if (tab === 'health' && window.healthTabActivated) healthTabActivated();
 }
 document.querySelectorAll('.tab-btn').forEach((b) => {
@@ -5333,6 +5340,7 @@ el('clearDraftBtn').addEventListener('click', clearDraftClick);
 <script src="/tags.js"></script>
 <script src="/timestamps.js"></script>
 <script src="/yearend.js"></script>
+<script src="/community.js"></script>
 <script src="/health.js"></script>
 <script>
 loadArtistLabelNames();

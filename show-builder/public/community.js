@@ -1,0 +1,327 @@
+// "Community lists" tab — the yearly lists by labels and friends (until 2024 "best labels").
+//
+// Invites: who, where they were asked (Instagram, Messenger, mail…), how far along it is
+// (invite sent → said yes → list in → formatted → published), notes. ✎ opens a person's
+// list: their list as it came (pasted in), and the formatted picks, one per line
+// "Artist - Title (Label) | link" — those make the post.
+// Post: the HTML for radioštudent, in the shape of modem-community-lists-2025.
+// Still active?: the labels and friends of the past lists, with their Bandcamp /
+// SoundCloud activity (show-builder/community-activity.js), "+ invite" to add one.
+//
+// Every edit is saved at once (show-builder/community.js → data/community.json) and
+// travels with Sync person by person.
+// Loaded after index.html's inline script and shares its globals (el, esc, escAttr).
+(function () {
+  'use strict';
+
+  const STATUS = {
+    todo: 'not asked yet', sent: 'invite sent', yes: 'said yes', received: 'list in',
+    formatted: 'formatted', published: 'published', no: 'said no', noreply: 'no reply',
+  };
+  const WHERE = ['', 'instagram', 'messenger', 'soundcloud', 'mail', 'discord', 'bandcamp', 'whatsapp', 'in person', 'other'];
+  const S = {
+    loaded: false, year: new Date().getFullYear(), years: [], people: [], intro: { text: '' }, past: { rows: [] },
+    view: 'invites', filter: 'all', q: '', open: new Set(), pending: new Map(), retry: null,
+    sort: { key: 'name', dir: 1 }, poll: null, html: null,
+  };
+  const host = () => el('communityTab');
+  const post = (url, body) => fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body || {}) }).then((r) => r.json());
+  const norm = (s) => String(s || '').toLowerCase().normalize('NFKD').replace(/\(.*?\)/g, '').replace(/[^a-z0-9]/g, '');
+  const live = () => S.people.filter((p) => !p.deleted);
+  const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+  const fmtDate = (ms) => { if (!ms) return ''; const d = new Date(ms); return `${d.getDate()}. ${d.getMonth() + 1}.`; };
+
+  // "Artist - Title (Label) | link" — the same reading as community.js's parsePick
+  function parsePick(line) {
+    let s = line.trim().replace(/^\s*(\d+[.)]|[-*•·])\s+/, '');
+    if (!s) return null;
+    let url = '';
+    const bar = s.lastIndexOf(' | ');
+    if (bar >= 0) { url = s.slice(bar + 3).trim(); s = s.slice(0, bar).trim(); } else {
+      const m = s.match(/\s(https?:\/\/\S+)$/); if (m) { url = m[1]; s = s.slice(0, m.index).trim(); }
+    }
+    let label = '';
+    const lm = s.match(/\s\(([^()]*)\)$/);
+    if (lm) { label = lm[1]; s = s.slice(0, lm.index).trim(); }
+    return { text: s, label, url };
+  }
+  const picksOf = (p) => String(p.picks || '').split(/\r?\n/).map(parsePick).filter(Boolean);
+
+  // ---------- loading + saving ---------------------------------------------------------
+  async function load() {
+    const j = await fetch('/cl/state?year=' + S.year).then((r) => r.json());
+    S.years = j.years; S.people = j.people || []; S.intro = j.intro || { text: '' }; S.past = j.past || { rows: [] };
+    S.loaded = true;
+    render();
+  }
+  // a person's edit goes out at once; one that doesn't get through is tried again every 3 s
+  function save(p) {
+    p.updated = Date.now();
+    S.pending.set(S.year + ':' + p.id, { year: S.year, p }); // the year it belongs to, even if the year is switched meanwhile
+    flush();
+  }
+  window.addEventListener('beforeunload', (e) => { if (S.pending.size) { e.preventDefault(); e.returnValue = ''; } });
+  // one request at a time, carrying everything waiting (adding last years' people = 40 at once)
+  async function flush() {
+    if (S.flushing) { S.again = true; return; }
+    clearTimeout(S.retry);
+    S.flushing = true;
+    const batch = [...S.pending]; // [["year:id", { year, p }], …]
+    let failed = false;
+    for (const year of new Set(batch.map(([, v]) => v.year))) {
+      const mine = batch.filter(([, v]) => v.year === year);
+      try {
+        const j = await post('/cl/person', { year, people: mine.map(([, v]) => ({ ...v.p })) });
+        if (!j.ok) throw new Error(j.error);
+        mine.forEach(([k, v]) => { if (S.pending.get(k) === v) S.pending.delete(k); });
+      } catch (e) { failed = true; }
+    }
+    S.flushing = false;
+    const note = el('clSaveNote');
+    if (note) { note.textContent = S.pending.size && failed ? `✖ not saved yet (${S.pending.size}) — trying again…` : ''; }
+    if (S.again) { S.again = false; if (!failed) return flush(); }
+    if (S.pending.size) S.retry = setTimeout(flush, failed ? 3000 : 0);
+  }
+
+  // ---------- rendering --------------------------------------------------------------
+  function render() {
+    const counts = { all: live().length };
+    Object.keys(STATUS).forEach((k) => { counts[k] = live().filter((p) => (p.status || 'todo') === k).length; });
+    host().innerHTML = `
+      <div class="cl-bar">
+        <select id="clYear">${S.years.map((y) => `<option${y === S.year ? ' selected' : ''}>${y}</option>`).join('')}</select>
+        <div class="ye-seg">
+          ${[['invites', 'Invites &amp; lists'], ['post', 'Post HTML'], ['past', 'Still active?']].map(([v, t]) => `<button class="ye-seg-btn${S.view === v ? ' on' : ''}" data-view="${v}">${t}</button>`).join('')}
+        </div>
+        <span id="clSaveNote" class="cl-err"></span>
+      </div>
+      <div id="clBody"></div>`;
+    el('clYear').onchange = (e) => { S.year = Number(e.target.value); S.open.clear(); load(); };
+    host().querySelectorAll('[data-view]').forEach((b) => { b.onclick = () => { S.view = b.dataset.view; render(); }; });
+    if (S.view === 'invites') renderInvites(counts);
+    else if (S.view === 'post') renderPost();
+    else renderPast();
+  }
+
+  function renderInvites(counts) {
+    const body = el('clBody');
+    const q = norm(S.q);
+    const rows = live()
+      .filter((p) => S.filter === 'all' || (p.status || 'todo') === S.filter)
+      .filter((p) => !q || norm(p.name + ' ' + p.handle + ' ' + p.notes).includes(q))
+      .sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }));
+    const notIn = S.past.rows.filter((r) => r.status !== 'gone' && !live().some((p) => norm(p.name) === norm(r.name)));
+    body.innerHTML = `
+      <div class="cl-bar">
+        <div class="cl-chips">
+          ${['all', ...Object.keys(STATUS)].map((k) => `<button class="cl-chip st-${k}${S.filter === k ? ' on' : ''}" data-f="${k}">${k === 'all' ? 'all' : STATUS[k]} <span>${counts[k]}</span></button>`).join('')}
+        </div>
+        <input id="clQ" class="sc-input" placeholder="search name / handle / notes" value="${escAttr(S.q)}">
+        <button id="clAdd" class="ye-btn ye-in">+ add someone</button>
+        ${notIn.length ? `<button id="clAddPast" class="ye-btn" title="everyone on the past lists who still puts out music (not the 'gone' ones), not yet on this year's list">+ last years' people (${notIn.length})</button>` : ''}
+      </div>
+      ${rows.length ? `<div class="cl-table">
+        <div class="cl-row cl-head"><span>name</span><span>where</span><span>handle / link</span><span>status</span><span>notes</span><span>changed</span><span></span></div>
+        ${rows.map(personRow).join('')}
+      </div>` : `<div class="empty">${live().length ? 'nobody here with this filter.' : `nobody on ${S.year}'s list yet — <b>+ add someone</b>, or bring in last years' people.`}</div>`}`;
+    body.querySelectorAll('[data-f]').forEach((b) => { b.onclick = () => { S.filter = b.dataset.f; render(); }; });
+    el('clQ').oninput = (e) => { S.q = e.target.value; const pos = e.target.selectionStart; render(); const i = el('clQ'); i.focus(); i.setSelectionRange(pos, pos); };
+    el('clAdd').onclick = () => {
+      const p = { id: newId(), name: 'new', kind: 'label', where: '', handle: '', status: 'todo', notes: '', bandcamp: '', soundcloud: '', raw: '', picks: '' };
+      S.people.push(p); save(p); S.filter = 'all'; S.q = ''; render();
+      const n = host().querySelector(`.cl-row[data-id="${p.id}"] .cl-name`); if (n) { n.focus(); n.select(); }
+    };
+    if (el('clAddPast')) el('clAddPast').onclick = () => { notIn.forEach(addFromPast); render(); };
+    wireRows(body);
+  }
+
+  function personRow(p) {
+    const st = p.status || 'todo';
+    const n = picksOf(p).length;
+    const isOpen = S.open.has(p.id);
+    const handleLink = /^https?:\/\//.test(p.handle || '') ? `<a class="cl-go" href="${escAttr(p.handle)}" target="_blank" rel="noopener" title="open">↗</a>` : '';
+    return `<div class="cl-person${isOpen ? ' open' : ''}" data-id="${escAttr(p.id)}">
+      <div class="cl-row" data-id="${escAttr(p.id)}">
+        <input class="cl-name" data-k="name" value="${escAttr(p.name)}">
+        <select data-k="where">${WHERE.map((w) => `<option value="${w}"${(p.where || '') === w ? ' selected' : ''}>${w || '—'}</option>`).join('')}</select>
+        <span class="cl-handle"><input data-k="handle" value="${escAttr(p.handle || '')}" placeholder="@name, mail or link">${handleLink}</span>
+        <select class="cl-status st-${st}" data-k="status">${Object.entries(STATUS).map(([k, t]) => `<option value="${k}"${st === k ? ' selected' : ''}>${t}</option>`).join('')}</select>
+        <input data-k="notes" value="${escAttr(p.notes || '')}" placeholder="notes">
+        <span class="cl-when">${fmtDate(p.updated)}</span>
+        <span class="cl-acts">
+          <button class="ye-btn cl-list-btn${n ? ' has' : ''}" data-act="open" title="their list">${isOpen ? '▾' : '✎'} list${n ? ` · ${n}` : ''}</button>
+          <button class="ye-btn ye-x-btn" data-act="del" title="remove from this year">✕</button>
+        </span>
+      </div>
+      ${isOpen ? listEditor(p) : ''}
+    </div>`;
+  }
+
+  function listEditor(p) {
+    const picks = picksOf(p);
+    return `<div class="cl-edit" data-id="${escAttr(p.id)}">
+      <div class="cl-links">
+        <label>Bandcamp <input data-k="bandcamp" value="${escAttr(p.bandcamp || '')}" placeholder="https://….bandcamp.com"></label>
+        <label>SoundCloud <input data-k="soundcloud" value="${escAttr(p.soundcloud || '')}" placeholder="https://soundcloud.com/…"></label>
+        <label>is a <select data-k="kind"><option value="label"${p.kind !== 'friend' ? ' selected' : ''}>label</option><option value="friend"${p.kind === 'friend' ? ' selected' : ''}>friend</option></select></label>
+      </div>
+      <div class="cl-cols">
+        <div><div class="cl-cap">their list, as it came (paste it here)</div><textarea data-k="raw" rows="12" placeholder="paste their message / list here">${esc(p.raw || '')}</textarea></div>
+        <div><div class="cl-cap">formatted — one per line: <code>Artist - Title (Label) | link</code></div><textarea data-k="picks" rows="12" placeholder="Barker - Stochastic Drift (Smalltown Supersound) | https://sambarker.bandcamp.com/album/stochastic-drift">${esc(p.picks || '')}</textarea></div>
+      </div>
+      <div class="cl-cap">${picks.length ? `${picks.length} picks, as they'll look:` : 'no formatted picks yet.'}${picks.length && !['formatted', 'published'].includes(p.status) ? ' <span class="cl-warn">— set the status to "formatted" to put them in the post</span>' : ''}</div>
+      <div class="cl-preview">${picks.map((k) => `<div>${k.url ? `<a href="${escAttr(k.url)}" target="_blank" rel="noopener">${esc(k.text)}</a>` : esc(k.text)}${k.label ? ` (${esc(k.label)})` : ''}${k.url ? '' : ' <span class="cl-warn">— no link</span>'}</div>`).join('')}</div>
+    </div>`;
+  }
+
+  function wireRows(root) {
+    const find = (node) => S.people.find((p) => p.id === node.closest('[data-id]').dataset.id);
+    root.querySelectorAll('[data-k]').forEach((inp) => {
+      const commit = () => {
+        const p = find(inp);
+        if (!p || p[inp.dataset.k] === inp.value) return;
+        p[inp.dataset.k] = inp.value;
+        save(p);
+        if (inp.dataset.k === 'status' || inp.dataset.k === 'kind') render();
+        else if (inp.dataset.k === 'picks') { const box = inp.closest('.cl-person'); box.outerHTML = personRow(p); wireRows(host().querySelector(`.cl-person[data-id="${cssEscape(p.id)}"]`)); }
+        else { const w = inp.closest('.cl-person').querySelector('.cl-when'); if (w) w.textContent = fmtDate(p.updated); }
+      };
+      inp.addEventListener(inp.tagName === 'SELECT' ? 'change' : 'change', commit);
+      if (inp.tagName === 'TEXTAREA') {
+        let t = null;
+        inp.addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => { const p = find(inp); if (p && p[inp.dataset.k] !== inp.value && inp.dataset.k === 'raw') { p.raw = inp.value; save(p); } }, 800); });
+      }
+    });
+    root.querySelectorAll('[data-act]').forEach((b) => {
+      b.onclick = () => {
+        const p = find(b);
+        if (b.dataset.act === 'open') { S.open.has(p.id) ? S.open.delete(p.id) : S.open.add(p.id); render(); }
+        if (b.dataset.act === 'del') {
+          if (!confirm(`Remove ${p.name} from ${S.year}'s list?`)) return;
+          p.deleted = true; save(p); render();
+        }
+      };
+    });
+  }
+  const cssEscape = (s) => (window.CSS && CSS.escape ? CSS.escape(s) : String(s).replace(/"/g, '\\"'));
+
+  function addFromPast(r) {
+    if (live().some((p) => norm(p.name) === norm(r.name))) return;
+    const ig = r.instagram || '';
+    const p = {
+      id: newId(), name: r.name, kind: r.kind || 'label', where: '', handle: ig, status: 'todo',
+      notes: `on the ${r.years.join(', ')} list${r.years.length > 1 ? 's' : ''}`,
+      bandcamp: r.bandcamp || '', soundcloud: r.soundcloud || '', raw: '', picks: '',
+    };
+    S.people.push(p); save(p);
+  }
+
+  // ---------- the post ------------------------------------------------------------------
+  async function renderPost() {
+    const body = el('clBody');
+    const j = await fetch('/cl/html?year=' + S.year).then((r) => r.json());
+    const ready = live().filter((p) => ['formatted', 'published'].includes(p.status) && picksOf(p).length);
+    const waiting = live().filter((p) => ['received', 'yes', 'sent'].includes(p.status));
+    body.innerHTML = `
+      <p class="ye-hint">Everyone at <b>formatted</b> or <b>published</b> with picks goes in, A–Z, in the shape of the 2025 post. ${ready.length} in${waiting.length ? `; still waiting on ${waiting.length} (${waiting.map((p) => esc(p.name)).join(', ')})` : ''}.</p>
+      <label class="cl-cap">first line (empty = "★ ${ready.length} labels and friends in alphabetical order and ${ready.length} of their best-of lists in no particular order ★")</label>
+      <input id="clIntro" class="sc-input cl-intro" value="${escAttr(S.intro.text || '')}">
+      <div class="cl-bar"><button id="clCopy" class="ye-btn ye-in">Copy HTML</button><span id="clCopied" class="status"></span></div>
+      <textarea id="clHtml" class="cl-html" rows="12" readonly>${esc(j.html || '')}</textarea>
+      <div class="cl-cap">preview</div>
+      <div class="cl-post">${j.html || ''}</div>`;
+    el('clIntro').onchange = async (e) => { S.intro = { text: e.target.value }; await post('/cl/intro', { year: S.year, text: e.target.value }); renderPost(); };
+    el('clCopy').onclick = async () => { await navigator.clipboard.writeText(el('clHtml').value); el('clCopied').textContent = 'copied ✔'; };
+    body.querySelectorAll('.cl-post a').forEach((a) => { a.target = '_blank'; a.rel = 'noopener'; });
+  }
+
+  // ---------- still active? --------------------------------------------------------------
+  const COLS = [
+    ['name', 'name', (r) => r.name.toLowerCase()],
+    ['years', 'on lists', (r) => r.years.join(',')],
+    ['status', 'now', (r) => ({ active: 0, quiet: 1, gone: 2, unknown: 3 })[r.status] ?? 3],
+    ['last', 'last release', (r) => lastOf(r)],
+    ['y24', "'24", (r) => yr(r, 2024)],
+    ['y25', "'25", (r) => yr(r, 2025)],
+    ['y26', "'26", (r) => yr(r, 2026)],
+    ['total', 'all on BC', (r) => (r.bc && r.bc.total) || 0],
+    ['sc26', "SC '26", (r) => ((r.sc && r.sc.perYear) || {})[2026] || 0],
+    ['loc', 'where', (r) => (r.bc && r.bc.location) || ''],
+  ];
+  const yr = (r, y) => ((r.bc && r.bc.perYear) || {})[y] || 0;
+  const lastOf = (r) => [r.bc && r.bc.last, r.sc && r.sc.last].filter(Boolean).sort().pop() || '';
+
+  function renderPast() {
+    const body = el('clBody');
+    const P = S.past;
+    const col = COLS.find((c) => c[0] === S.sort.key) || COLS[0];
+    const rows = [...(P.rows || [])].sort((a, b) => { const x = col[2](a), y = col[2](b); return (x < y ? -1 : x > y ? 1 : 0) * S.sort.dir; });
+    const n = (s) => rows.filter((r) => r.status === s).length;
+    body.innerHTML = `
+      <p class="ye-hint">The labels and friends of the 2022–2025 lists (best labels → community lists). <b>active</b> = something out on Bandcamp or SoundCloud in the last 12 months, <b>quiet</b> = 12–24 months, <b>gone</b> = longer. Releases per year are Bandcamp's; SC = SoundCloud uploads.
+      ${P.checkedAt ? `Checked ${new Date(P.checkedAt).toLocaleDateString()}.` : ''}</p>
+      <div class="cl-bar">
+        <span class="status">${n('active')} active · ${n('quiet')} quiet · ${n('gone')} gone</span>
+        <button id="clCheck" class="ye-btn">↻ check again</button><span id="clCheckNote" class="status"></span>
+        <button id="clCsv" class="ye-btn">⬇ spreadsheet (.csv)</button>
+      </div>
+      <div class="cl-past">
+        <div class="cl-prow cl-head">${COLS.map(([k, t]) => `<span data-sort="${k}">${t}${S.sort.key === k ? (S.sort.dir > 0 ? ' ▴' : ' ▾') : ''}</span>`).join('')}<span>links</span><span></span></div>
+        ${rows.map((r) => {
+          const inYear = live().some((p) => norm(p.name) === norm(r.name));
+          return `<div class="cl-prow" title="${escAttr([r.bc && r.bc.lastTitle ? 'last: ' + r.bc.lastTitle : '', (r.bc && r.bc.upcoming || []).length ? 'coming: ' + r.bc.upcoming.join('; ') : '', r.note || ''].filter(Boolean).join('\n'))}">
+            <span class="cl-pname">${esc(r.name)}${r.kind === 'friend' ? ' <span class="ye-x">friend</span>' : ''}${r.note ? ' <span class="ye-x">ⓘ</span>' : ''}</span>
+            <span>${r.years.map((y) => "'" + String(y).slice(2)).join(' ')}</span>
+            <span class="cl-now n-${r.status}">${r.status || '?'}</span>
+            <span>${lastOf(r)}${(r.bc && r.bc.upcoming || []).length ? ' <span class="ye-played" title="announced">+' + r.bc.upcoming.length + ' soon</span>' : ''}</span>
+            <span>${yr(r, 2024) || ''}</span><span>${yr(r, 2025) || ''}</span><span>${yr(r, 2026) || ''}</span>
+            <span>${(r.bc && r.bc.total) || ''}</span>
+            <span>${((r.sc && r.sc.perYear) || {})[2026] || ''}</span>
+            <span class="cl-loc">${esc((r.bc && r.bc.location) || '')}</span>
+            <span class="ye-go">${r.bandcamp ? `<a class="ye-go-bc" href="${escAttr(r.bandcamp)}" target="_blank" rel="noopener">BC</a>` : ''}${r.soundcloud ? `<a class="ye-go-sc" href="${escAttr(r.soundcloud)}" target="_blank" rel="noopener">SC</a>` : ''}${r.instagram ? `<a class="cl-go-ig" href="${escAttr(r.instagram)}" target="_blank" rel="noopener">IG</a>` : ''}</span>
+            <span>${inYear ? `<span class="cl-in">in ${S.year} ✔</span>` : `<button class="ye-btn" data-invite="${escAttr(r.name)}">+ invite</button>`}</span>
+          </div>`;
+        }).join('')}
+      </div>`;
+    body.querySelectorAll('[data-sort]').forEach((h) => { h.onclick = () => { S.sort = { key: h.dataset.sort, dir: S.sort.key === h.dataset.sort ? -S.sort.dir : 1 }; renderPast(); }; });
+    body.querySelectorAll('[data-invite]').forEach((b) => { b.onclick = () => { addFromPast(P.rows.find((r) => r.name === b.dataset.invite)); renderPast(); }; });
+    el('clCsv').onclick = () => downloadCsv(rows);
+    el('clCheck').onclick = async () => { await post('/cl/check'); pollCheck(); };
+    pollCheck(true);
+  }
+
+  function pollCheck(quiet) {
+    clearTimeout(S.poll);
+    fetch('/cl/check-status').then((r) => r.json()).then((s) => {
+      const note = el('clCheckNote');
+      if (!note) return;
+      if (s.state === 'running' || s.state === 'queued') {
+        note.textContent = '⏳ ' + ((s.log || []).slice(-1)[0] || 'checking…');
+        el('clCheck').disabled = true;
+        S.poll = setTimeout(() => pollCheck(), 1500);
+        return;
+      }
+      el('clCheck').disabled = false;
+      if (quiet) return;
+      if (s.state === 'error') { note.textContent = '✖ ' + (s.error || 'failed'); return; }
+      load();
+    }).catch(() => {});
+  }
+
+  function downloadCsv(rows) {
+    const head = ['name', 'kind', 'on lists', 'now', 'last release', 'last release title', 'releases 2023', 'releases 2024', 'releases 2025', 'releases 2026', 'announced', 'all on Bandcamp', 'SoundCloud uploads 2025', 'SoundCloud uploads 2026', 'SoundCloud last upload', 'location', 'Bandcamp', 'SoundCloud', 'Instagram', 'note'];
+    const q = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
+    const lines = rows.map((r) => [r.name, r.kind, r.years.join(' '), r.status, lastOf(r), r.bc && r.bc.lastTitle, yr(r, 2023), yr(r, 2024), yr(r, 2025), yr(r, 2026),
+      (r.bc && r.bc.upcoming || []).join('; '), r.bc && r.bc.total, ((r.sc && r.sc.perYear) || {})[2025], ((r.sc && r.sc.perYear) || {})[2026], r.sc && r.sc.last,
+      r.bc && r.bc.location, r.bandcamp, r.soundcloud, r.instagram, r.note].map(q).join(','));
+    const blob = new Blob(['﻿' + [head.map(q).join(','), ...lines].join('\r\n')], { type: 'text/csv;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `community-lists-still-active-${new Date().toISOString().slice(0, 10)}.csv`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  }
+
+  window.communityTabActivated = function () { if (!S.loaded) load(); else render(); };
+  if (el('panel-community') && !el('panel-community').hidden) window.communityTabActivated();
+})();
