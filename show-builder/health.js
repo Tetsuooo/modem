@@ -408,8 +408,11 @@ const RUN = {
 // ---------- fixes (run in a child process, or by the server) ---------------------------
 const FIXES = {
   'sc-key': { label: 'Get a new SoundCloud key', child: true },
-  // curl_cffi: lets yt-dlp pose as a browser, which Bandcamp needs since 2026-11-07
-  ytdlp: { label: 'Update yt-dlp', cmd: [PYTHON_CMD, ['-m', 'pip', 'install', '-U', 'yt-dlp', 'requests', 'curl_cffi']] },
+  // curl_cffi: lets yt-dlp pose as a browser, which Bandcamp needs since 2026-11-07.
+  // Through yt-dlp's own "curl-cffi" extra, so pip picks a curl_cffi THAT yt-dlp supports:
+  // a plain "-U curl_cffi" put 0.17 next to yt-dlp 2026.10.21 (the last one for Python 3.10),
+  // which only takes up to 0.16 — "Impersonate target firefox is not available" (2026-12-02).
+  ytdlp: { label: 'Update yt-dlp', cmd: [PYTHON_CMD, ['-m', 'pip', 'install', '-U', 'yt-dlp[curl-cffi]', 'requests']] },
   browser: { label: 'Install the test browser', cmd: ['npx', ['playwright', 'install', 'chromium']], shell: true },
   update: { label: 'Sync + get the latest version' },
   restart: { label: 'Restart the builder' },

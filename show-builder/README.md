@@ -10,6 +10,21 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
 
 ---
 
+## Where we left off (2026-12-02, evening: yt-dlp on the desktop)
+
+- **Health → Downloads was red on the desktop: Bandcamp failed with "Impersonate target
+  firefox is not available".** The desktop's Python is 3.10, so the newest yt-dlp it can get
+  is 2026.10.21, and that one only works with curl_cffi 0.10–0.16. "Update yt-dlp" ran
+  `pip install -U … curl_cffi`, which put in curl_cffi 0.17 → yt-dlp called it
+  "unsupported" and couldn't pose as Firefox. (The pip error Matej saw first, "Cannot
+  uninstall requests 2.32.5 … no RECORD file", was a leftover folder from an earlier update
+  that stopped halfway; removed.)
+  - Fixed on the desktop: curl_cffi 0.16.3; Bandcamp reads again (tested).
+  - The button now runs `pip install -U "yt-dlp[curl-cffi]" requests`: yt-dlp's own
+    option, so pip only picks a curl_cffi that yt-dlp supports.
+  - Still to do: Python 3.12+ on the desktop (Health's yellow note). On 3.10, yt-dlp gets
+    no more updates, and SoundCloud / Bandcamp changes will break it sooner or later.
+
 ## Where we left off (2026-12-02, later)
 
 - **Community lists → From the shows** (Matej: "add these to a separate list in the
