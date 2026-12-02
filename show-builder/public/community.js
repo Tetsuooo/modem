@@ -228,11 +228,108 @@
       <input id="clIntro" class="sc-input cl-intro" value="${escAttr(S.intro.text || '')}">
       <div class="cl-bar"><button id="clCopy" class="ye-btn ye-in">Copy HTML</button><span id="clCopied" class="status"></span></div>
       <textarea id="clHtml" class="cl-html" rows="12" readonly>${esc(j.html || '')}</textarea>
+      <div class="cl-site">
+        <div class="cl-site-head">Put it on the site</div>
+        <div class="cl-cap">1. Copy HTML, post it on radioštudent. &nbsp;2. Paste the post's address here. &nbsp;3. Build — look at it in the preview — Confirm &amp; push.</div>
+        <div class="cl-bar">
+          <input id="clPostUrl" class="sc-input cl-url" value="${escAttr(postUrl())}" placeholder="https://radiostudent.si/glasba/modem/modem-community-lists-${S.year}">
+          <button id="clBuild" class="ye-btn ye-in">Build the site with it</button>
+        </div>
+        <div id="clSiteBox"></div>
+      </div>
       <div class="cl-cap">preview</div>
       <div class="cl-post">${j.html || ''}</div>`;
     el('clIntro').onchange = async (e) => { S.intro = { text: e.target.value }; await post('/cl/intro', { year: S.year, text: e.target.value }); renderPost(); };
     el('clCopy').onclick = async () => { await navigator.clipboard.writeText(el('clHtml').value); el('clCopied').textContent = 'copied ✔'; };
     body.querySelectorAll('.cl-post a').forEach((a) => { a.target = '_blank'; a.rel = 'noopener'; });
+    el('clPostUrl').onchange = (e) => { try { localStorage.setItem('cl-post-url-' + S.year, e.target.value.trim()); } catch (_) { /* fine */ } };
+    el('clBuild').onclick = buildSite;
+    siteStatus(); // a build already waiting for its push shows its review again
+  }
+
+  // ---------- "Put it on the site": the builder's publish run for a list ------------------
+  // (server.js /publish-list-run → the same review as every publish: preview, Confirm & push)
+  function postUrl() {
+    let v = '';
+    try { v = localStorage.getItem('cl-post-url-' + S.year) || ''; } catch (_) { /* fine */ }
+    return v || `https://radiostudent.si/glasba/modem/modem-community-lists-${S.year}`;
+  }
+  const slugOf = (url) => String(url || '').trim().replace(/[?#].*$/, '').replace(/\/+$/, '').split('/').pop().toLowerCase();
+  async function buildSite() {
+    const slug = slugOf(el('clPostUrl').value);
+    const box = el('clSiteBox');
+    if (!/^[a-z0-9-]+$/.test(slug)) { box.innerHTML = '<div class="cl-err">that doesn\'t look like a radioštudent post address</div>'; return; }
+    el('clBuild').disabled = true;
+    box.innerHTML = '<pre class="cl-log">starting…</pre>';
+    let j;
+    try {
+      j = await post('/publish-list-run', { year: S.year, slug, name: 'community lists', cover: 'community' + S.year });
+    } catch (e) { j = { ok: false, error: 'could not reach the builder: ' + (e.message || e) }; }
+    if (!j.ok) {
+      el('clBuild').disabled = false;
+      box.innerHTML = '';
+      if (window.showRepoChanges && showRepoChanges(box, j, buildSite)) return;
+      box.innerHTML = `<div class="cl-err">${esc(j.error || 'could not start')}${j.dirtyFiles ? '<br>' + j.dirtyFiles.map(esc).join('<br>') : ''}</div>`;
+      return;
+    }
+    siteStatus();
+  }
+  async function siteStatus() {
+    clearTimeout(S.sitePoll);
+    let j;
+    try { j = await fetch('/publish-status').then((r) => r.json()); } catch (e) { return; }
+    const box = el('clSiteBox');
+    if (!box || j.kind !== 'list') return;
+    const btn = el('clBuild');
+    if (j.running) {
+      btn.disabled = true;
+      box.innerHTML = `<pre class="cl-log">${esc((j.log || []).slice(-8).join('\n'))}</pre>`;
+      S.sitePoll = setTimeout(siteStatus, 1500);
+      return;
+    }
+    btn.disabled = false;
+    if (j.error) { box.innerHTML = `<div class="cl-err">it stopped: ${esc(j.error)}</div><pre class="cl-log">${esc((j.log || []).slice(-8).join('\n'))}</pre>`; return; }
+    if (!j.done) return;
+    btn.disabled = true; // one build waiting at a time
+    box.innerHTML = `
+      <div class="cl-ok">✔ built with ${esc(j.slug || '')} — nothing is on the live site yet.</div>
+      <div class="cl-bar">
+        <button id="clLook" class="ye-btn">Look at it first ↗</button>
+        <button id="clPush" class="ye-btn ye-in">Confirm &amp; push</button>
+        <button id="clDiscard" class="ye-btn ye-x-btn">Discard</button>
+        <span id="clPushNote" class="status"></span>
+      </div>
+      <details><summary class="cl-cap">what changes</summary><pre class="cl-log">${esc(j.diffSummary || '')}</pre></details>`;
+    el('clLook').onclick = async () => {
+      const w = window.open('', '_blank');
+      try {
+        const r = await post('/site/preview');
+        if (!r.ok) throw new Error(r.error);
+        w.location = r.base + '/year-end-lists';
+      } catch (e) { if (w) w.close(); el('clPushNote').textContent = 'preview failed: ' + (e.message || e); }
+    };
+    el('clDiscard').onclick = async () => {
+      const r = await post('/publish-discard');
+      if (!r.ok) { el('clPushNote').textContent = '✖ ' + (r.error || 'could not discard'); return; }
+      box.innerHTML = '<div class="status">discarded — the site files are back as they were.</div>';
+      btn.disabled = false;
+    };
+    el('clPush').onclick = async () => {
+      if (!confirm('This will commit and push to the live site’s repository. Continue?')) return;
+      el('clPush').disabled = true; el('clDiscard').disabled = true;
+      el('clPush').textContent = 'Pushing…';
+      let r;
+      try { r = await post('/publish-push'); } catch (e) { r = { ok: false, error: String(e.message || e) }; }
+      if (!r.ok) {
+        el('clPush').disabled = false; el('clDiscard').disabled = false; el('clPush').textContent = 'Confirm & push';
+        el('clPushNote').textContent = '✖ ' + (r.error || 'push failed');
+        return;
+      }
+      // everyone who was in the post is now published
+      live().filter((p) => p.status === 'formatted' && picksOf(p).length).forEach((p) => { p.status = 'published'; save(p); });
+      box.innerHTML = `<div class="cl-ok">${r.pushed ? '✔ pushed — the site updates in a minute or two. Everyone at "formatted" is now "published".' : esc(r.message || 'nothing to commit')}</div>`;
+      btn.disabled = false;
+    };
   }
 
   // ---------- still active? --------------------------------------------------------------

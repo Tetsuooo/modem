@@ -704,7 +704,7 @@ app.post('/publish-run', (req, res) => {
 app.get('/publish-status', (req, res) => {
   if (!publishJob) return res.json({ running: false, done: false, log: [] });
   res.json({
-    kind: publishJob.kind, show: publishJob.show || null,
+    kind: publishJob.kind, show: publishJob.show || null, slug: publishJob.slug || null,
     running: publishJob.running, done: publishJob.done, error: publishJob.error,
     log: publishJob.log.slice(-25), diffSummary: publishJob.diffSummary, changed: publishJob.changed || null,
   });
@@ -822,16 +822,65 @@ app.post('/show-audio-run', (req, res) => {
   res.json({ ok: true, started: true });
 });
 
+// ---------- /publish-list-run — "Put it on the site" (Community lists tab) ----------------
+// A year-end list already posted on radioštudent: scrape just that post into the archive
+// (--shows 1-0 = no shows), put it on the year-end lists page with its picture
+// (scripts/add-list-to-page.js), rebuild — then the tab's own review: look at it in the
+// local preview, Confirm & push (/publish-push) or Discard (/publish-discard).
+// Matej, 2026-12-02: "add a button in the interface that would allow me to push".
+app.post('/publish-list-run', (req, res) => {
+  if (publishJob && publishJob.running) return res.json({ ok: true, already: true });
+  const { year, slug, name, cover } = req.body || {};
+  if (!/^\d{4}$/.test(String(year)) || !/^[a-z0-9-]+$/.test(String(slug || '')) || !String(name || '').trim() || !/^[a-z0-9_-]+$/.test(String(cover || ''))) {
+    return res.status(400).json({ ok: false, error: 'needs the year, the post\'s radioštudent address, the link text and the picture name' });
+  }
+  let files;
+  try {
+    files = execFileSync('git', ['status', '--short'], { cwd: REPO_ROOT, encoding: 'utf8' }).split(/\r?\n/).filter((l) => l.length > 0).map((l) => l.slice(3)); // NOT trimmed first — see /publish-run
+  } catch (e) {
+    return res.status(500).json({ ok: false, error: 'could not check git status: ' + String(e.message || e) });
+  }
+  if (files.some((f) => SHOW_PUBLISH_OUTPUT.test(f))) {
+    return res.status(409).json({ ok: false, error: 'A show publish was run but not pushed yet. Finish it first (Publish & Edit → Confirm & push), then put the list on the site.' });
+  }
+  const unrelated = files.filter((f) => !EXPECTED_DIRTY.test(f));
+  if (unrelated.length) {
+    return res.status(409).json({ ok: false, error: 'The repo has uncommitted changes that aren\'t a normal publish. Commit or discard them first (git status in the repo folder).', dirtyFiles: unrelated, changes: repoChanges.unexpected((f) => !EXPECTED_DIRTY.test(f)) });
+  }
+  // site edits saved but not published yet go along (a push commits them anyway)
+  const withEdits = files.some((f) => /(^|\/)(src\/assets\/overrides\.json|scripts\/approvals\.json)$/.test(f));
+  const rederive = withEdits && tagUndoSinceLastPublish();
+  publishJob = { kind: 'list', running: true, done: false, error: null, log: [`${slug}: reading the post from radioštudent…`], show: null, slug, withEdits, diffSummary: null };
+  if (withEdits) publishJob.log.push('(your saved site edits that aren\'t on the site yet go along)');
+  const script = (n, ...args) => [process.execPath, [path.join(REPO_ROOT, 'scripts', n), ...args]];
+  runJob([
+    script('scrape-modem.js', '--shows', '1-0', '--lists', slug, '--fresh'),
+    script('add-list-to-page.js', '--year', String(year), '--slug', slug, '--name', String(name).trim(), '--cover', cover),
+    ...(rederive ? [script('reparse-guard.js', '--snapshot'), script('scrape-modem.js', '--reparse'), script('reparse-guard.js', '--restore')] : []),
+    script('build-track-index.js'),
+    script('apply-sc-matches.js'),
+    script('apply-overrides.js'),
+    script(path.join('tracklists', 'apply-timestamp-edits.js')),
+    WEBPACK_STEP,
+  ]);
+  res.json({ ok: true, started: true });
+});
+
 // ---------- /publish-discard — throw away an unpushed "Publish site edits" build
 // (or a show-audio one). Puts the site's archive and docs/ back to the last commit. The
 // saved edits themselves (overrides.json, approvals.json) stay, ready for the next run.
 app.post('/publish-discard', (req, res) => {
   if (publishJob && publishJob.running) return res.status(409).json({ ok: false, error: 'a run is still going' });
-  if (publishJob && !['edits', 'audio'].includes(publishJob.kind)) return res.status(409).json({ ok: false, error: 'only a "Publish site edits" or show-audio build can be discarded here' });
+  if (publishJob && !['edits', 'audio', 'list'].includes(publishJob.kind)) return res.status(409).json({ ok: false, error: 'only a "Publish site edits", show-audio or list build can be discarded here' });
   try {
+    const list = !!publishJob && publishJob.kind === 'list';
     const files = execFileSync('git', ['status', '--short'], { cwd: REPO_ROOT, encoding: 'utf8' }).split(/\r?\n/).filter(Boolean).map((l) => l.slice(3));
-    if (files.some((f) => SHOW_PUBLISH_OUTPUT.test(f))) return res.status(409).json({ ok: false, error: 'a show publish is waiting to be pushed — not touching it' });
-    execFileSync('git', ['checkout', '--', 'src/assets/modem-archive.json', 'src/assets/show-timestamps.json', 'docs'], { cwd: REPO_ROOT, encoding: 'utf8' });
+    // a list build's own new pictures (the post's cover mirror) aren't a show's
+    const ownPicture = (f) => list && f.endsWith('/' + publishJob.slug + '.webp');
+    if (files.some((f) => SHOW_PUBLISH_OUTPUT.test(f) && !ownPicture(f))) return res.status(409).json({ ok: false, error: 'a show publish is waiting to be pushed — not touching it' });
+    execFileSync('git', ['checkout', '--', 'src/assets/modem-archive.json', 'src/assets/show-timestamps.json', 'docs', ...(list ? ['src/year-end-lists.html'] : [])], { cwd: REPO_ROOT, encoding: 'utf8' });
+    // …and its new pictures (untracked: the cover mirror, the page's hover picture, their docs/ copies)
+    if (list) execFileSync('git', ['clean', '-fq', '--', 'src/assets/year_end_list_covers', 'src/assets/modem_covers/' + publishJob.slug + '.webp', 'docs'], { cwd: REPO_ROOT, encoding: 'utf8' });
     publishJob = null;
     res.json({ ok: true });
   } catch (e) {
@@ -843,7 +892,8 @@ app.post('/publish-push', (req, res) => {
   if (!publishJob || !publishJob.done) return res.status(400).json({ ok: false, error: 'run the publish pipeline first' });
   const show = publishJob.show;
   const audio = publishJob.kind === 'audio';
-  const edits = publishJob.kind === 'edits' || (audio && publishJob.withEdits);
+  const list = publishJob.kind === 'list';
+  const edits = publishJob.kind === 'edits' || ((audio || list) && publishJob.withEdits);
   try {
     // The "Review before pushing" box only ever showed `git diff --stat` —
     // line-count totals, not content — so a human glancing at it has no real
@@ -853,7 +903,7 @@ app.post('/publish-push', (req, res) => {
     // before it goes live, instead of trusting the stat alone.
     // (Not for a site-edits run: a tag merge legitimately renames a tag on a
     // year-end list too — its review lists every changed show/list by name.)
-    const archiveDiff = edits ? '' : execFileSync('git', ['diff', '--', 'src/assets/modem-archive.json'], { cwd: REPO_ROOT, encoding: 'utf8' });
+    const archiveDiff = edits || list ? '' : execFileSync('git', ['diff', '--', 'src/assets/modem-archive.json'], { cwd: REPO_ROOT, encoding: 'utf8' });
     if (LIST_SLUG_PATTERN.test(archiveDiff)) {
       return res.status(409).json({
         ok: false,
@@ -881,7 +931,8 @@ app.post('/publish-push', (req, res) => {
       publishJob = null;
       return res.json({ ok: true, pushed: true, log, message: `pushed ${ahead} commit(s) that hadn't reached GitHub` });
     }
-    const message = audio ? `modem-${show}: full-show SoundCloud player${publishJob.withEdits ? ' + site edits' : ''} via show-builder [skip ci]`
+    const message = list ? `${publishJob.slug}: on the year-end lists page${publishJob.withEdits ? ' + site edits' : ''} via show-builder [skip ci]`
+      : audio ? `modem-${show}: full-show SoundCloud player${publishJob.withEdits ? ' + site edits' : ''} via show-builder [skip ci]`
       : edits ? 'Site edits (tags / SoundCloud links) via show-builder [skip ci]' : `Publish modem-${show} via show-builder [skip ci]`;
     execFileSync('git', ['commit', '-m', message], { cwd: REPO_ROOT, encoding: 'utf8' });
     const log = pushTakingInGitHub();
