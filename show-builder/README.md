@@ -47,7 +47,11 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
     page with the post's picture (`scripts/add-list-to-page.js`, makes the year's column if
     needed), and rebuilds. Then: "Look at it first" (the local preview), "Confirm & push"
     (the usual push; everyone at "formatted" becomes "published") or "Discard" (the site
-    files go back as they were). Not tried end to end yet — there's no 2026 post to read.
+    files go back as they were). Tested on a test copy with the 2025 post (pushing to a
+    fake GitHub): a new 2026 column, adding to an existing year, Discard (nothing left
+    behind), Confirm & push (one commit). Gotcha found: on a copy without the git-ignored
+    `scripts/sc-match-candidates.json`, any rebuild drops ~6 SoundCloud players — check
+    "what changes" before pushing from a computer that might not have it.
   - After Sync, restart the builder (the yellow banner says so) and reload the page.
 
 ## Where we left off (2026-11-20)
