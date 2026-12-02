@@ -60,6 +60,19 @@
     S.pending.set(S.year + ':' + p.id, { year: S.year, p }); // the year it belongs to, even if the year is switched meanwhile
     flush();
   }
+  // Sync rewrites data/community.json with the other computer's people merged in: what's
+  // waiting is saved first, and the tab reads the merged file afterwards (2026-12-02 — before,
+  // it kept showing what it had loaded, and editing a person sent that old copy back).
+  window.syncHooks = window.syncHooks || [];
+  window.syncHooks.push({
+    before: async () => {
+      for (let i = 0; i < 25 && (S.pending.size || S.flushing); i++) {
+        if (!S.flushing) await flush(); else await new Promise((r) => setTimeout(r, 200));
+        if (S.pending.size && !S.flushing) break; // the builder isn't taking it: kept, tried again later
+      }
+    },
+    after: async () => { if (S.loaded) await load(); },
+  });
   window.addEventListener('beforeunload', (e) => { if (S.pending.size) { e.preventDefault(); e.returnValue = ''; } });
   // one request at a time, carrying everything waiting (adding last years' people = 40 at once)
   async function flush() {

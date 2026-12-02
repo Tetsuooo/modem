@@ -674,7 +674,7 @@ app.post('/publish-run', (req, res) => {
     // getting re-scraped alongside an unrelated show).
     const notes = {}; // for the page's list (repo-changes.js): why a normal-looking path is in it
     if (dirtyLines.some((l) => /src\/assets\/modem-archive\.json$/.test(l.slice(3)))) {
-      const archiveDiff = execFileSync('git', ['diff', '--', 'src/assets/modem-archive.json'], { cwd: REPO_ROOT, encoding: 'utf8' });
+      const archiveDiff = execFileSync('git', ['diff', '--', 'src/assets/modem-archive.json'], { cwd: REPO_ROOT, encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 });
       if (LIST_SLUG_PATTERN.test(archiveDiff)) {
         suspicious.push('src/assets/modem-archive.json (its diff mentions a year-end list, not just the show being published)');
         notes['src/assets/modem-archive.json'] = 'its changes mention a year-end list, not just a show: most likely left over from a run that didn’t finish';
@@ -927,7 +927,7 @@ app.post('/publish-push', (req, res) => {
     // before it goes live, instead of trusting the stat alone.
     // (Not for a site-edits run: a tag merge legitimately renames a tag on a
     // year-end list too — its review lists every changed show/list by name.)
-    const archiveDiff = edits || list ? '' : execFileSync('git', ['diff', '--', 'src/assets/modem-archive.json'], { cwd: REPO_ROOT, encoding: 'utf8' });
+    const archiveDiff = edits || list ? '' : execFileSync('git', ['diff', '--', 'src/assets/modem-archive.json'], { cwd: REPO_ROOT, encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 });
     if (LIST_SLUG_PATTERN.test(archiveDiff)) {
       return res.status(409).json({
         ok: false,

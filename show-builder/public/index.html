@@ -5287,15 +5287,23 @@ el('restartBannerBtn').addEventListener('click', () => {
 
 // ---------- Sync: reconcile used-tracks + the portable draft subset with
 // whatever's on git (see show-builder/sync.js for the merge strategy) ------
+// Tabs holding their own copy of a synced file (Year-end, Community lists) register
+// { before, after } in window.syncHooks: before = save what's waiting, after = read the
+// merged file again. Also run around Health's "Get the latest version" (a Sync too).
+window.syncHooks = window.syncHooks || [];
+window.beforeSync = () => Promise.all(window.syncHooks.map((h) => Promise.resolve().then(h.before).catch(() => {})));
+window.afterSync = () => Promise.all(window.syncHooks.map((h) => Promise.resolve().then(h.after).catch(() => {})));
 async function runSyncClick() {
   const btn = el('syncBtn');
   const status = el('syncStatus');
   btn.disabled = true;
   status.textContent = 'syncing…';
   try {
+    await window.beforeSync();
     const r = await fetch('/sync', { method: 'POST' });
     const j = await r.json();
     if (!j.ok) throw new Error(j.error || 'sync failed');
+    await window.afterSync(); // "synced" only once the tabs show the merged files
     if (j.shared) applySyncedDraft(j.shared);
     if (j.history) renderHistory(j.history);
     if (j.restartNeeded) el('restartBanner').hidden = false; else await checkRestartNeeded();

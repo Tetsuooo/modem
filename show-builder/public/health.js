@@ -80,7 +80,9 @@
     render();
     let j;
     try {
+      if (fixId === 'update' && window.beforeSync) await window.beforeSync(); // it's a Sync: see index.html
       j = await post('/health/fix', { id: fixId });
+      if (fixId === 'update' && j.ok && window.afterSync) window.afterSync();
     } catch (e) {
       j = { ok: false, log: String(e) };
     }

@@ -84,13 +84,21 @@ function readJson(file, fallback) {
     return fallback;
   }
 }
+// The Year-end and Community files are written by their tabs with 1-space indents: kept that
+// way here, or every Sync re-indented the whole (1 MB) year-end list and committed it even
+// when nothing had changed (2026-12-02).
+const ONE_SPACE = new Set([YEAR_END_FILE, COMMUNITY_FILE, COMMUNITY_PAST_FILE, COMMUNITY_SHOWS_FILE]);
 function writeJson(file, data) {
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, JSON.stringify(data, null, 2));
+  fs.writeFileSync(file, JSON.stringify(data, null, ONE_SPACE.has(file) ? 1 : 2));
 }
 
+// maxBuffer: Node's default is 1 MB of output, and year-end.json passed 1 MB in Nov 2026 (the
+// gathered releases). From then on "git show origin/main:…year-end.json" failed, readAtRef took
+// that for "not on GitHub", and each machine kept and pushed its own year-end list — the other
+// computer's picks never arrived (found 2026-12-02).
 function git(args) {
-  return execFileSync('git', args, { cwd: REPO_ROOT, encoding: 'utf8' });
+  return execFileSync('git', args, { cwd: REPO_ROOT, encoding: 'utf8', maxBuffer: 512 * 1024 * 1024 });
 }
 
 // The builder version this server started with: it runs that code until it restarts, even
@@ -116,10 +124,12 @@ function existsAtRef(ref, relPath) {
 
 function readAtRef(ref, relPath, fallback) {
   if (!existsAtRef(ref, relPath)) return fallback;
+  // It's there but can't be read: stop the Sync rather than carry on as if it weren't —
+  // carrying on overwrites the other computer's copy with this one's (see git() above).
   try {
     return JSON.parse(git(['show', `${ref}:${relPath}`]));
   } catch (e) {
-    return fallback;
+    throw new Error(`couldn't read ${ref === 'HEAD' ? 'this computer\'s last saved' : 'GitHub\'s'} copy of ${relPath} — nothing was changed. (${String(e.message || e).slice(0, 200)})`);
   }
 }
 
@@ -201,10 +211,12 @@ function mergeCommunity(local, remote) {
     const byId = new Map();
     for (const p of [...(b.people || []), ...(a.people || [])]) {
       const had = byId.get(p.id);
-      if (!had || (p.updated || 0) >= (had.updated || 0)) byId.set(p.id, p);
+      // a tie keeps GitHub's copy: two equally old copies otherwise swapped places on
+      // every Sync, and each Sync committed the swap (2026-12-02)
+      if (!had || (p.updated || 0) > (had.updated || 0)) byId.set(p.id, p);
     }
     const ia = a.intro || { updated: 0 }, ib = b.intro || { updated: 0 };
-    out[y] = { ...b, ...a, people: [...byId.values()], intro: (ia.updated || 0) >= (ib.updated || 0) ? ia : ib };
+    out[y] = { ...b, ...a, people: [...byId.values()], intro: (ia.updated || 0) > (ib.updated || 0) || !b.intro ? ia : ib };
   }
   return out;
 }

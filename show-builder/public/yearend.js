@@ -74,20 +74,44 @@
     keepPending();
     const at = Date.now();
     const s = el('yeSaved'); if (s) { s.textContent = 'saving…'; s.classList.remove('ye-unsaved'); }
-    S.saveTimer = setTimeout(async () => {
-      try {
-        const j = await post('/ye/save', { year: S.year, decisions: S.decisions, order: S.order, edits: S.edits });
-        if (!j.ok) throw new Error(j.error || 'not saved');
-        S.savedAt = j.savedAt;
-        dropPending(at);
-        if (el('yeSaved')) el('yeSaved').textContent = 'saved';
-      } catch (e) {
-        const s2 = el('yeSaved');
-        if (s2) { s2.textContent = 'NOT SAVED — the builder isn’t answering. Your changes are kept in this browser and saved as soon as it’s back.'; s2.classList.add('ye-unsaved'); }
-        S.saveTimer = setTimeout(scheduleSave, 3000);
-      }
-    }, 500);
+    S.saveTimer = setTimeout(() => { S.saveTimer = null; trackSave(saveNow(at)); }, 500);
   }
+  async function saveNow(at) {
+    try {
+      const j = await post('/ye/save', { year: S.year, decisions: S.decisions, order: S.order, edits: S.edits });
+      if (!j.ok) throw new Error(j.error || 'not saved');
+      S.savedAt = j.savedAt;
+      dropPending(at);
+      if (el('yeSaved')) el('yeSaved').textContent = 'saved';
+    } catch (e) {
+      const s2 = el('yeSaved');
+      if (s2) { s2.textContent = 'NOT SAVED — the builder isn’t answering. Your changes are kept in this browser and saved as soon as it’s back.'; s2.classList.add('ye-unsaved'); }
+      S.saveTimer = setTimeout(scheduleSave, 3000);
+    }
+  }
+  function trackSave(pr) { S.saving = pr; pr.finally(() => { if (S.saving === pr) S.saving = null; }); return pr; }
+
+  // Sync (the button, or Health's "Get the latest version") rewrites data/year-end.json with
+  // the other computer's work merged in. Before it: what's waiting is saved now. After it: the
+  // list is read again — until 2026-12-02 the tab kept showing what it had loaded, and the next
+  // click saved that old copy as the newest, undoing the other computer's picks everywhere.
+  // (A save that still can't get through stays in this browser; load() then asks about it.)
+  window.syncHooks = window.syncHooks || [];
+  window.syncHooks.push({
+    before: async () => {
+      if (S.saving) await S.saving;
+      if (S.saveTimer) { clearTimeout(S.saveTimer); S.saveTimer = null; await trackSave(saveNow(Date.now())); }
+    },
+    after: async () => {
+      if (!S.loaded || !S.year) return;
+      const yr = await fetch('/ye/years').then((r) => r.json());
+      S.years = yr.years || S.years; S.gathered = yr.gathered || S.gathered;
+      const j = await fetch('/ye/state?year=' + S.year).then((r) => r.json());
+      const same = (j.savedAt || 0) === (S.savedAt || 0) && JSON.stringify(j.aliases || null) === JSON.stringify(S.rawAliases || null);
+      if (same) { renderAll(); return; } // nothing came in for this year: leave it (and its players) alone
+      await load(S.year, j);
+    },
+  });
 
   // Changes that never reached the builder (a reload or restart in between): when the
   // builder's copy hasn't changed since, they're the newest, so they come back and are
@@ -120,9 +144,9 @@
     fitCols();
   }
 
-  async function load(year) {
-    const j = await fetch('/ye/state?year=' + year).then((r) => r.json());
-    S.year = j.year; S.data = j; S.listSize = j.listSize || 50; S.savedAt = j.savedAt || 0;
+  async function load(year, got) {
+    const j = got || await fetch('/ye/state?year=' + year).then((r) => r.json());
+    S.year = j.year; S.data = j; S.listSize = j.listSize || 50; S.savedAt = j.savedAt || 0; S.rawAliases = j.aliases || null;
     S.byKey = new Map((j.candidates || []).map((c) => [c.key, c]));
     S.decisions = j.decisions || {}; S.order = j.order || []; S.edits = j.edits || {}; S.editing = null;
     setAliases(j.aliases);

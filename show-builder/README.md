@@ -10,6 +10,24 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
 
 ---
 
+## Where we left off (2026-12-02, night: Sync of the Year-end list + Community lists)
+
+- **Year-end picks had stopped travelling** (only since the morning of 12-02): `data/year-end.json`
+  passed 1 MB, Node's default output limit for `git show`, so Sync couldn't read GitHub's copy,
+  took that for "not on GitHub" and kept + pushed this computer's own. Fixed (`sync.js`: big
+  buffer; a copy that's there but can't be read now **stops** the Sync with a message instead).
+  Nothing was lost on the PC (its 54 picks = GitHub's).
+- **Open tabs now follow a Sync**: before it, Year-end and Community lists save what's waiting;
+  after it, they read the merged files again (`window.syncHooks` in index.html; also around
+  Health's "Get the latest version"). Before, an open tab kept its old copy, and the next click
+  saved it as the newest — undoing the other computer's picks.
+- Sync no longer commits when nothing changed (it re-indented year-end.json every time; a tie
+  between two equally old copies of a Community person/intro swapped back and forth).
+- Tested with two builders + a fake GitHub (both machines' picks and people end up on both,
+  shown without a reload; idle Syncs say "up to date").
+- **On the Surface:** Sync, **restart the builder**, Sync again — *then* touch the Year-end list
+  (the first Sync still runs the old code).
+
 ## Where we left off (2026-12-02, evening: yt-dlp on the desktop)
 
 - **Health → Downloads was red on the desktop: Bandcamp failed with "Impersonate target
