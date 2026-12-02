@@ -305,12 +305,13 @@ const RUN = {
         ? fail(`yt-dlp can't read ${which} any more. A newer yt-dlp is out, which usually fixes exactly this.`, detail, 'ytdlp', 'Update yt-dlp')
         : fail(`yt-dlp can't read ${which} any more, and it's already the newest version. yt-dlp's makers usually fix this within days — try "Update yt-dlp" again in a day or two.`, detail, 'ytdlp', 'Update yt-dlp');
     }
-    const notes = [];
-    if (outdated) notes.push(`A newer yt-dlp is out (${latest}) — updating now saves trouble later.`);
+    // On an old Python a newer yt-dlp may exist but not be installable (pip keeps the last one
+    // that runs on it) — then "Update yt-dlp" can't help, so it isn't offered (2026-12-02:
+    // Matej pressed it again and again on the desktop's Python 3.10 and nothing changed)
     if (oldPython) {
-      notes.push(`The builder's Python (${python}) is getting old: yt-dlp is dropping support for it, and after that yt-dlp can't be updated here. Install Python 3.12 or newer from python.org (tick "Add python.exe to PATH"), then press "Update yt-dlp" and restart the builder — or ask Claude to set it up.`);
+      return warn(`Works (yt-dlp ${version}). But the builder's Python (${python}) is too old for newer yt-dlp versions${outdated ? ` (${latest} is out, and can't be installed here)` : ''}, so when SoundCloud or Bandcamp change something, downloads will break with no update to fix them. "Update yt-dlp" can't help with this — install Python 3.12 or newer from python.org (tick "Add python.exe to PATH"), then restart the builder, or ask Claude to set it up.`, detail);
     }
-    if (notes.length) return warn(`Works (yt-dlp ${version}). ${notes.join(' ')}`, detail, 'ytdlp', 'Update yt-dlp');
+    if (outdated) return warn(`Works (yt-dlp ${version}). A newer yt-dlp is out (${latest}) — updating now saves trouble later.`, detail, 'ytdlp', 'Update yt-dlp');
     return ok(`Works (yt-dlp ${version}, the newest).`, detail);
   },
 
@@ -569,4 +570,4 @@ if (require.main === module) {
   })().catch((e) => { process.stderr.write(errText(e)); process.exit(1); });
 }
 
-module.exports = { mount, CHECKS };
+module.exports = { mount, CHECKS, RUN };
