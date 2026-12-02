@@ -20,7 +20,7 @@
   };
   // two Instagram accounts (Matej 2026-12-02): his own (h.265_) and modem's; a plain
   // "instagram" from before still shows on the rows that have it, until it's changed
-  const WHERE = ['', 'instagram (h.265_)', 'instagram (modem)', 'messenger', 'soundcloud', 'mail', 'discord', 'bandcamp', 'whatsapp', 'in person', 'other'];
+  const WHERE = ['', 'instagram (h.265_)', 'instagram (modem)', 'messenger', 'soundcloud', 'mail', 'discord', 'bandcamp', 'whatsapp', 'telegram', 'in person', 'other'];
   const S = {
     loaded: false, year: new Date().getFullYear(), years: [], people: [], intro: { text: '' }, past: { rows: [] },
     view: 'invites', filter: 'all', q: '', open: new Set(), pending: new Map(), retry: null,
