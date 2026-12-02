@@ -37,6 +37,18 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
   page read fresh (POST /ye/rescan), tracks/length/type/date/cover updated, picks + shows + label kept.
   Gathering also re-reads a kept Bandcamp page with unplayable tracks once it is 12 h old (pre-orders:
   icfam "White Moon" was 3/12 for a month). On 12-02 also lovejector + Telegogue were stuck like that.
+- **From the shows: ✎ opens a small form under the row** — Bandcamp, SoundCloud, label or
+  **person** (friend), and a note of your own (shown under the name). Kept in community-shows.json →
+  `fixed[key]` (was a bare Bandcamp address; old ones still read) and used by every "check again";
+  Sync keeps the newer edit per label (with that label's row). SoundCloud-only labels show their
+  uploads per year in orange. Filled in from Matej's answers (12-02): soak, Muzik (= Xross on
+  SoundCloud), unseelie, LOM (zvukolom), glint, ost, Color:inc (SC), MirrorWorld, Bientôt Veuves,
+  g_sv, glamer (glam3r — from its track's album, check), Kazumichi Komatsu (person = Madegg),
+  M.M. Meaningful Music (person = Julek Ploski, SC), Ufonic (its Bandcamp = Shifted Sonic
+  Encounters), We Time Audio House (SC), Yegorka (yegork4), YEAR1000 (year0001); Music Package
+  (Bandcamp gone) + Puro unknown — notes only.
+- Invites & lists → "where": **instagram (h.265_)** and **instagram (modem)** instead of one
+  "instagram" (a row that still has the old plain one keeps showing it until it's changed).
 - **On the Surface:** Sync, **restart the builder**, Sync again — *then* touch the Year-end list
   (the first Sync still runs the old code).
 

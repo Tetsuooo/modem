@@ -84,7 +84,43 @@ function verdict(row) {
   return months <= 12 ? 'active' : months <= 24 ? 'quiet' : 'gone';
 }
 
-module.exports = { bandcampFacts, soundcloudFacts, verdict, norm, politeFetch };
+// "From the shows": what Matej set by hand for a label (✎ in the tab; data/community-shows.json
+// → fixed[key]). Was a bare Bandcamp address; since 2026-12-02 also its SoundCloud, whether
+// it's a label or a person ("friend": Kazumichi Komatsu = Madegg) and a note of his own.
+function fixOf(v) {
+  if (!v) return null;
+  if (typeof v === 'string') return { bandcamp: v };
+  return v;
+}
+const bcBase = (u) => String(u || '').trim().replace(/\/+$/, '').replace(/^(https?:\/\/[^/]+).*$/, '$1').replace(/^http:/, 'https:').toLowerCase();
+const scBase = (u) => { const m = String(u || '').trim().match(/^https?:\/\/(?:www\.|m\.)?soundcloud\.com\/([^/?#]+)/i); return m ? 'https://soundcloud.com/' + m[1].toLowerCase() : ''; };
+// a row made to match what was set by hand (its numbers read again)
+async function applyFix(row, fix) {
+  fix = fixOf(fix) || {};
+  if (fix.kind) row.kind = fix.kind;
+  row.handNote = fix.note || '';
+  row.note = '';
+  if ('bandcamp' in fix) {
+    row.bandcamp = fix.bandcamp || ''; row.guessed = false; row.bc = null;
+    if (row.bandcamp) {
+      try {
+        row.bc = await bandcampFacts(row.bandcamp);
+        row.instagram = (row.bc.links || []).find((u) => /instagram\.com/.test(u)) || row.instagram || '';
+      } catch (e) { row.note = 'Bandcamp: ' + String(e.message || e); }
+    }
+  }
+  if ('soundcloud' in fix) {
+    row.soundcloud = fix.soundcloud || ''; row.sc = null;
+    if (row.soundcloud) {
+      try { row.sc = soundcloudFacts(row.soundcloud); } catch (e) { row.note = [row.note, 'SoundCloud: ' + String(e.message || e)].filter(Boolean).join(' · '); }
+    }
+  }
+  if (!row.bandcamp && !row.soundcloud && !row.note && !row.handNote) row.note = 'no Bandcamp — set by hand';
+  row.status = verdict(row);
+  return row;
+}
+
+module.exports = { bandcampFacts, soundcloudFacts, verdict, norm, politeFetch, fixOf, applyFix, bcBase, scBase };
 if (require.main === module) (async () => {
   const past = readJson(PAST, { rows: [] });
   // published from the tab → a row for next time

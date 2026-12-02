@@ -16,7 +16,7 @@
 //   node show-builder/community-shows.js
 const fs = require('fs');
 const path = require('path');
-const { bandcampFacts, verdict, norm, politeFetch } = require('./community-activity');
+const { bandcampFacts, verdict, norm, politeFetch, fixOf, applyFix } = require('./community-activity');
 
 const ARCHIVE = path.join(__dirname, '..', 'src', 'assets', 'modem-archive.json');
 const PAST = path.join(__dirname, 'data', 'community-past.json');
@@ -41,7 +41,7 @@ async function pageExists(sub) {
   const A = readJson(ARCHIVE, { records: [], tracks: [] });
   const past = readJson(PAST, { rows: [] });
   const prev = readJson(OUT, { rows: [], fixed: {} });
-  const fixed = prev.fixed || {}; // name key -> Bandcamp URL set by hand in the tab
+  const fixed = prev.fixed || {}; // name key -> what was set by hand in the tab (✎: Bandcamp, SoundCloud, label/person, note)
   const prevByKey = new Map((prev.rows || []).map((r) => [r.key, r]));
 
   // ---- who was ever on a list: name keys / Bandcamp subdomains -> years
@@ -100,7 +100,17 @@ async function pageExists(sub) {
     // its Bandcamp: by hand > the list's page > its albums' label page > found before > a guess
     const looks = [...e.subs].filter((s) => { const c = norm(s); return c.includes(k) || k.includes(c); });
     const old = prevByKey.get(k);
-    let url = fixed[k] || (pr && pr.bandcamp) || (looks[0] ? `https://${looks[0]}.bandcamp.com` : '') || (old && old.bandcamp && !old.guessed ? old.bandcamp : '');
+    const fix = fixOf(fixed[k]);
+    if (fix) {
+      await applyFix(row, fix);
+      if (!row.instagram && pr && pr.instagram) row.instagram = pr.instagram;
+      const yrs = new Set([...(onLists.get(k) || []), ...(onLists.get(norm(name)) || []), ...(row.bandcamp && subOf(row.bandcamp) ? onLists.get('bc:' + subOf(row.bandcamp)) || [] : [])]);
+      row.years = [...yrs].sort();
+      rows.push(row);
+      console.log(`${i}/${L.size} ${row.name}: ${row.status} (set by hand)${row.years.length ? ' (on lists ' + row.years.join(' ') + ')' : ''}`);
+      continue;
+    }
+    let url = (pr && pr.bandcamp) || (looks[0] ? `https://${looks[0]}.bandcamp.com` : '') || (old && old.bandcamp && !old.guessed ? old.bandcamp : '');
     let guessed = false;
     if (!url) {
       for (const s of [...new Set([norm(name), k, k + 'records'])].filter((s) => s.length > 1)) {

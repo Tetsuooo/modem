@@ -89,30 +89,30 @@ function mount(app) {
     res.json({ ok: true, year, years, statuses: STATUSES, ...emptyYear(), ...(all[year] || {}), past: readJson(PAST, { rows: [] }), fromShows: readJson(SHOWS, { rows: [] }) });
   });
 
-  // "From the shows": a label's Bandcamp set by hand (kept in `fixed`, so the next check
-  // uses it) — read at once, so the row shows its numbers straight away
+  // "From the shows": a label's links set by hand (kept in `fixed`, so every later check
+  // uses them) — read at once, so the row shows its numbers straight away.
+  // { key, bandcamp, soundcloud, kind: 'label' | 'friend', note } — empty = none
   app.post('/cl/shows-link', async (req, res) => {
-    const { key, bandcamp } = req.body || {};
-    const url = String(bandcamp || '').trim().replace(/\/+$/, '');
-    if (!key || (url && !/^https:\/\/[a-z0-9-]+\.bandcamp\.com(\/.*)?$/i.test(url))) return res.status(400).json({ ok: false, error: 'a Bandcamp address like https://name.bandcamp.com' });
-    const data = readJson(SHOWS, { rows: [], fixed: {} });
-    const row = (data.rows || []).find((r) => r.key === key);
+    const b = req.body || {};
+    const key = b.key;
+    const bc = activity.bcBase(b.bandcamp), sc = activity.scBase(b.soundcloud);
+    if (!key) return res.status(400).json({ ok: false, error: 'no label' });
+    if (String(b.bandcamp || '').trim() && !/^https:\/\/[^/]+\.[a-z]+$/i.test(bc)) return res.status(400).json({ ok: false, error: 'a Bandcamp address like https://name.bandcamp.com' });
+    if (String(b.soundcloud || '').trim() && !sc) return res.status(400).json({ ok: false, error: 'a SoundCloud address like https://soundcloud.com/name' });
+    const fix = { bandcamp: bc, soundcloud: sc, kind: b.kind === 'friend' ? 'friend' : 'label', note: String(b.note || '').trim(), updated: Date.now() };
+    const data0 = readJson(SHOWS, { rows: [], fixed: {} });
+    const row = (data0.rows || []).find((r) => r.key === key);
     if (!row) return res.status(404).json({ ok: false, error: 'no such label' });
-    const base = url ? url.replace(/^(https:\/\/[^/]+).*$/, '$1').toLowerCase() : '';
+    await activity.applyFix(row, fix);
+    const data = readJson(SHOWS, { rows: [], fixed: {} }); // as it is now (after the lookups)
+    const i = (data.rows || []).findIndex((r) => r.key === key);
+    if (i >= 0) data.rows[i] = row;
     data.fixed = data.fixed || {};
-    if (base) data.fixed[key] = base; else delete data.fixed[key];
-    row.bandcamp = base; row.guessed = false; row.bc = null; row.note = base ? '' : 'no Bandcamp — set by hand';
-    if (base) {
-      try {
-        row.bc = await activity.bandcampFacts(base);
-        row.instagram = (row.bc.links || []).find((u) => /instagram\.com/.test(u)) || row.instagram || '';
-      } catch (e) { row.note = 'Bandcamp: ' + String(e.message || e); }
-    }
-    row.status = activity.verdict(row);
+    if (bc || sc || fix.note || fix.kind !== 'label') data.fixed[key] = fix; else delete data.fixed[key];
     data.fixedAt = Date.now();
     fs.writeFileSync(SHOWS + '.tmp', JSON.stringify(data, null, 1));
     fs.renameSync(SHOWS + '.tmp', SHOWS);
-    res.json({ ok: true, row });
+    res.json({ ok: true, row, fix: data.fixed[key] || null });
   });
   app.post('/cl/shows-check', (req, res) => {
     const job = jobs.enqueue('community-shows', [[['show-builder/community-shows.js'], 'labels of the last two years of shows']]);

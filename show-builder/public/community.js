@@ -18,7 +18,9 @@
     todo: 'not asked yet', sent: 'invite sent', yes: 'said yes', received: 'list in',
     formatted: 'formatted', published: 'published', no: 'said no', noreply: 'no reply',
   };
-  const WHERE = ['', 'instagram', 'messenger', 'soundcloud', 'mail', 'discord', 'bandcamp', 'whatsapp', 'in person', 'other'];
+  // two Instagram accounts (Matej 2026-12-02): his own (h.265_) and modem's; a plain
+  // "instagram" from before still shows on the rows that have it, until it's changed
+  const WHERE = ['', 'instagram (h.265_)', 'instagram (modem)', 'messenger', 'soundcloud', 'mail', 'discord', 'bandcamp', 'whatsapp', 'in person', 'other'];
   const S = {
     loaded: false, year: new Date().getFullYear(), years: [], people: [], intro: { text: '' }, past: { rows: [] },
     view: 'invites', filter: 'all', q: '', open: new Set(), pending: new Map(), retry: null,
@@ -157,7 +159,7 @@
     return `<div class="cl-person${isOpen ? ' open' : ''}" data-id="${escAttr(p.id)}">
       <div class="cl-row" data-id="${escAttr(p.id)}">
         <input class="cl-name" data-k="name" value="${escAttr(p.name)}">
-        <select data-k="where">${WHERE.map((w) => `<option value="${w}"${(p.where || '') === w ? ' selected' : ''}>${w || '—'}</option>`).join('')}</select>
+        <select data-k="where">${(WHERE.includes(p.where || '') ? WHERE : [...WHERE, p.where]).map((w) => `<option value="${w}"${(p.where || '') === w ? ' selected' : ''}>${w || '—'}</option>`).join('')}</select>
         <span class="cl-handle"><input data-k="handle" value="${escAttr(p.handle || '')}" placeholder="@name, mail or link">${handleLink}</span>
         <select class="cl-status st-${st}" data-k="status">${Object.entries(STATUS).map(([k, t]) => `<option value="${k}"${st === k ? ' selected' : ''}>${t}</option>`).join('')}</select>
         <input data-k="notes" value="${escAttr(p.notes || '')}" placeholder="notes">
@@ -376,6 +378,21 @@
     ['loc', 'where', (r) => (r.bc && r.bc.location) || ''],
   ];
   const yr = (r, y) => ((r.bc && r.bc.perYear) || {})[y] || 0;
+  // a year's releases in "From the shows": Bandcamp's, or SoundCloud uploads for a label
+  // that's only on SoundCloud (orange)
+  const syr = (r, y) => r.bc || !r.sc ? `<span>${yr(r, y) || ''}</span>` : `<span class="cl-sc" title="uploads on SoundCloud">${(r.sc.perYear || {})[y] || ''}</span>`;
+  // ✎ under a "From the shows" row: what's set by hand (kept for every later check)
+  function fixForm(r, F) {
+    const fx = (F.fixed && F.fixed[r.key]) || {};
+    const f = typeof fx === 'string' ? { bandcamp: fx } : fx;
+    return `<div class="cl-fixform">
+      <label>Bandcamp <input name="bandcamp" class="sc-input" placeholder="https://name.bandcamp.com" value="${escAttr(f.bandcamp ?? r.bandcamp ?? '')}"></label>
+      <label>SoundCloud <input name="soundcloud" class="sc-input" placeholder="https://soundcloud.com/name" value="${escAttr(f.soundcloud ?? r.soundcloud ?? '')}"></label>
+      <label>is a <select name="kind" class="sc-input"><option value="label">label</option><option value="friend"${(f.kind || r.kind) === 'friend' ? ' selected' : ''}>person (friend)</option></select></label>
+      <label class="cl-fixnote">note <input name="note" class="sc-input" placeholder="e.g. Julek's own label" value="${escAttr(f.note || '')}"></label>
+      <button class="ye-btn cl-fixsave">save</button><button class="ye-btn cl-fixcancel">cancel</button><span class="status">empty = none · kept for every later check</span>
+    </div>`;
+  }
   const lastOf = (r) => [r.bc && r.bc.last, r.sc && r.sc.last].filter(Boolean).sort().pop() || '';
 
   function renderPast() {
@@ -509,7 +526,7 @@
       .sort((a, b) => { const x = col[2](a), y = col[2](b); return (x < y ? -1 : x > y ? 1 : 0) * S.ssort.dir || b.shows.length - a.shows.length; });
     const never = all.filter((r) => !r.years.length).length;
     body.innerHTML = `
-      <p class="ye-hint">Every label tagged in the shows of the last two years${F.shows ? ` (#${F.shows[0]}–#${F.shows[1]})` : ''}: how many shows and tracks, whether it was ever on a best-labels / community list (any year since 2017), and its Bandcamp numbers as in "Still active?". <b>${never}</b> of ${all.length} were never on a list. ✎ sets a label's Bandcamp by hand (kept for every later check).
+      <p class="ye-hint">Every label tagged in the shows of the last two years${F.shows ? ` (#${F.shows[0]}–#${F.shows[1]})` : ''}: how many shows and tracks, whether it was ever on a best-labels / community list (any year since 2017), and its Bandcamp numbers as in "Still active?". <b>${never}</b> of ${all.length} were never on a list. ✎ sets a label's Bandcamp / SoundCloud, whether it's a person, and a note, by hand (kept for every later check).
       ${F.checkedAt ? `Checked ${new Date(F.checkedAt).toLocaleDateString()}.` : 'Not checked yet — press ↻.'}</p>
       <div class="cl-bar">
         <label class="cl-tog"><input type="checkbox" id="clNever"${S.sNever ? ' checked' : ''}> never on a list only</label>
@@ -525,18 +542,18 @@
           const inYear = live().some((p) => norm(p.name) === norm(r.name));
           const tip = [r.bc && r.bc.lastTitle ? 'last: ' + r.bc.lastTitle : '', (r.bc && r.bc.upcoming || []).length ? 'coming: ' + r.bc.upcoming.join('; ') : '', r.note || ''].filter(Boolean).join('\n');
           return `<div class="cl-prow cl-srow${inYear ? ' is-in' : ''}" title="${escAttr(tip)}">
-            <span class="cl-pname">${esc(r.name)}${r.big ? ' <span class="ye-x">big</span>' : ''}${r.note ? ' <span class="ye-x">ⓘ</span>' : ''}</span>
+            <span class="cl-pname">${esc(r.name)}${r.big ? ' <span class="ye-x">big</span>' : ''}${r.kind === 'friend' ? ' <span class="ye-x cl-person">person</span>' : ''}${r.note ? ' <span class="ye-x">ⓘ</span>' : ''}${r.handNote ? `<span class="cl-handnote">${esc(r.handNote)}</span>` : ''}</span>
             <span title="${escAttr(r.shows.map((n) => '#' + n).join(' '))}">${r.shows.length}</span>
             <span>${r.tracks || ''}</span>
             <span>${r.years.length ? r.years.map((y) => "'" + String(y).slice(2)).join(' ') : '<span class="cl-never">never</span>'}</span>
             <span class="cl-now n-${r.status}">${r.status === 'unknown' ? '?' : r.status}</span>
             <span>${lastOf(r)}${(r.bc && r.bc.upcoming || []).length ? ' <span class="ye-played" title="announced">+' + r.bc.upcoming.length + '</span>' : ''}</span>
-            <span>${yr(r, 2024) || ''}</span><span>${yr(r, 2025) || ''}</span><span>${yr(r, 2026) || ''}</span>
-            <span>${(r.bc && r.bc.total) || ''}</span>
+            ${[2024, 2025, 2026].map((y) => syr(r, y)).join('')}
+            <span>${(r.bc && r.bc.total) || (r.sc && !r.bc ? `<span class="cl-sc" title="tracks on SoundCloud">${r.sc.tracks}</span>` : '')}</span>
             <span class="cl-loc">${esc((r.bc && r.bc.location) || '')}</span>
-            <span class="ye-go">${r.bandcamp ? `<a class="ye-go-bc${r.guessed ? ' cl-guess' : ''}" href="${escAttr(r.bandcamp)}" target="_blank" rel="noopener"${r.guessed ? ' title="found by its name — check it is theirs"' : ''}>BC${r.guessed ? '?' : ''}</a>` : ''}${r.instagram ? `<a class="cl-go-ig" href="${escAttr(r.instagram)}" target="_blank" rel="noopener">IG</a>` : ''}<button class="cl-fix" data-fix="${escAttr(r.key)}" title="set its Bandcamp by hand">✎</button></span>
+            <span class="ye-go">${r.bandcamp ? `<a class="ye-go-bc${r.guessed ? ' cl-guess' : ''}" href="${escAttr(r.bandcamp)}" target="_blank" rel="noopener"${r.guessed ? ' title="found by its name — check it is theirs"' : ''}>BC${r.guessed ? '?' : ''}</a>` : ''}${r.instagram ? `<a class="cl-go-ig" href="${escAttr(r.instagram)}" target="_blank" rel="noopener">IG</a>` : ''}${r.soundcloud ? `<a class="ye-go-sc" href="${escAttr(r.soundcloud)}" target="_blank" rel="noopener">SC</a>` : ''}<button class="cl-fix${F.fixed && F.fixed[r.key] ? ' is-set' : ''}" data-fix="${escAttr(r.key)}" title="set its Bandcamp / SoundCloud, label or person, and a note — by hand">✎</button></span>
             <span>${inviteCell(r.name, 'data-sinvite', r.key)}</span>
-          </div>`;
+          </div>${S.sEdit === r.key ? fixForm(r, F) : ''}`;
         }).join('')}
       </div>`;
     el('clNever').onchange = (e) => { S.sNever = e.target.checked; renderShows(); };
@@ -546,17 +563,27 @@
     body.querySelectorAll('[data-sinvite]').forEach((b) => { b.onclick = () => { addFromPast(all.find((r) => r.key === b.dataset.sinvite)); renderShows(); }; });
     wireUninvite(body, renderShows);
     body.querySelectorAll('[data-fix]').forEach((b) => {
-      b.onclick = async () => {
-        const r = all.find((x) => x.key === b.dataset.fix);
-        const url = prompt(`${r.name}: its Bandcamp address (empty = none)`, r.bandcamp || 'https://');
-        if (url === null) return;
-        b.textContent = '…';
-        const j = await post('/cl/shows-link', { key: r.key, bandcamp: url === 'https://' ? '' : url });
-        if (!j.ok) { alert(j.error || 'could not save'); renderShows(); return; }
+      b.onclick = () => { S.sEdit = S.sEdit === b.dataset.fix ? null : b.dataset.fix; renderShows(); const f = body.querySelector('.cl-fixform input'); if (f) f.focus(); };
+    });
+    const form = body.querySelector('.cl-fixform');
+    if (form) {
+      const r = all.find((x) => x.key === S.sEdit);
+      const go = async () => {
+        const v = (n) => form.querySelector(`[name="${n}"]`).value;
+        form.querySelector('.cl-fixsave').disabled = true;
+        form.querySelector('.status').textContent = 'reading its pages…';
+        const j = await post('/cl/shows-link', { key: r.key, bandcamp: v('bandcamp'), soundcloud: v('soundcloud'), kind: v('kind'), note: v('note') });
+        if (!j.ok) { form.querySelector('.status').textContent = '✖ ' + (j.error || 'not saved'); form.querySelector('.cl-fixsave').disabled = false; return; }
         Object.assign(r, j.row);
+        F.fixed = F.fixed || {};
+        if (j.fix) F.fixed[r.key] = j.fix; else delete F.fixed[r.key];
+        S.sEdit = null;
         renderShows();
       };
-    });
+      form.querySelector('.cl-fixsave').onclick = go;
+      form.querySelector('.cl-fixcancel').onclick = () => { S.sEdit = null; renderShows(); };
+      form.querySelectorAll('input').forEach((i) => { i.onkeydown = (e) => { if (e.key === 'Enter') go(); if (e.key === 'Escape') { S.sEdit = null; renderShows(); } }; });
+    }
     el('clSCsv').onclick = () => downloadShowsCsv(rows);
     el('clSCheck').onclick = async () => { await post('/cl/shows-check'); pollShowsCheck(); };
     pollShowsCheck(true);
@@ -579,10 +606,10 @@
     }).catch(() => {});
   }
   function downloadShowsCsv(rows) {
-    const head = ['label', 'shows', 'which shows', 'tracks', 'on a list', 'now', 'last release', 'last release title', 'releases 2024', 'releases 2025', 'releases 2026', 'all on Bandcamp', 'location', 'Bandcamp', 'Instagram', 'big label', 'note'];
+    const head = ['label', 'shows', 'which shows', 'tracks', 'on a list', 'now', 'last release', 'last release title', 'releases 2024', 'releases 2025', 'releases 2026', 'all on Bandcamp', 'location', 'Bandcamp', 'SoundCloud', 'Instagram', 'big label', 'label or person', 'note'];
     const q = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
     const lines = rows.map((r) => [r.name, r.shows.length, r.shows.map((n) => '#' + n).join(' '), r.tracks, r.years.join(' ') || 'never', r.status, lastOf(r), r.bc && r.bc.lastTitle,
-      yr(r, 2024), yr(r, 2025), yr(r, 2026), r.bc && r.bc.total, r.bc && r.bc.location, r.bandcamp, r.instagram, r.big ? 'yes' : '', r.note].map(q).join(','));
+      yr(r, 2024), yr(r, 2025), yr(r, 2026), r.bc && r.bc.total, r.bc && r.bc.location, r.bandcamp, r.soundcloud, r.instagram, r.big ? 'yes' : '', r.kind === 'friend' ? 'person' : 'label', [r.handNote, r.note].filter(Boolean).join(' · ')].map(q).join(','));
     const blob = new Blob(['﻿' + [head.map(q).join(','), ...lines].join('\r\n')], { type: 'text/csv;charset=utf-8' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);

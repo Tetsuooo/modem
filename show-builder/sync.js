@@ -70,13 +70,24 @@ const COMMUNITY_SHOWS_REL = 'show-builder/data/community-shows.json';
 const MANAGED_RELS = [USED_REL, SHARED_DRAFT_REL, SHOW_HISTORY_REL, YEAR_END_REL, COMMUNITY_REL, COMMUNITY_PAST_REL, COMMUNITY_SHOWS_REL];
 
 // community-shows.json ("From the shows"): the newer copy (check or hand-set link) wins,
-// and the Bandcamp links set by hand on either machine are all kept
+// and what was set by hand (✎) on either machine is kept — per label, the newer edit, with
+// that label's row from the same copy (its numbers read with those links)
 function mergeCommunityShows(local, remote) {
   if (!local) return remote;
   if (!remote) return local;
   const t = (x) => Math.max(x.checkedAt || 0, x.fixedAt || 0);
   const [newer, older] = t(local) >= t(remote) ? [local, remote] : [remote, local];
-  return { ...newer, fixed: { ...(older.fixed || {}), ...(newer.fixed || {}) } };
+  const fixed = { ...(newer.fixed || {}) };
+  const rows = [...(newer.rows || [])];
+  const upd = (v) => (v && typeof v === 'object' && v.updated) || 0;
+  for (const [k, v] of Object.entries(older.fixed || {})) {
+    if (k in fixed && upd(fixed[k]) >= upd(v)) continue;
+    fixed[k] = v;
+    const theirs = (older.rows || []).find((r) => r.key === k);
+    const i = rows.findIndex((r) => r.key === k);
+    if (theirs && i >= 0) rows[i] = theirs;
+  }
+  return { ...newer, rows, fixed };
 }
 
 function readJson(file, fallback) {
