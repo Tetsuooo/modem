@@ -87,7 +87,14 @@ function mount(app) {
     const year = Number(req.query.year) || new Date().getFullYear();
     const all = readJson(FILE, {});
     const years = [...new Set([year, ...Object.keys(all).filter((k) => /^\d{4}$/.test(k)).map(Number)])].sort((a, b) => b - a);
-    res.json({ ok: true, year, years, statuses: STATUSES, ...emptyYear(), ...(all[year] || {}), past: readJson(PAST, { rows: [] }), fromShows: readJson(SHOWS, { rows: [] }) });
+    // every other year's invites (where / who / how it went) — shown next to the same name in
+    // this year's rows, "Still active?" and "From the shows" (2025 = Matej's index, 2026-12-03)
+    const contacts = [];
+    for (const [y, v] of Object.entries(all)) {
+      if (!/^\d{4}$/.test(y) || Number(y) === year) continue;
+      for (const p of (v.people || [])) if (!p.deleted) contacts.push({ year: Number(y), name: p.name, where: p.where || '', whereNote: p.whereNote || '', handle: p.handle || '', status: p.status || 'todo' });
+    }
+    res.json({ ok: true, year, years, statuses: STATUSES, ...emptyYear(), ...(all[year] || {}), contacts, past: readJson(PAST, { rows: [] }), fromShows: readJson(SHOWS, { rows: [] }) });
   });
 
   // "From the shows": a label's links set by hand (kept in `fixed`, so every later check

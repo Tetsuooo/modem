@@ -385,6 +385,13 @@ button.warn { background: #3a2a1a; border-color: #6a4a22; color: #ffb066; }
 .cl-row input { width: 100%; box-sizing: border-box; background: #101117; color: #e8e8ea; border: 1px solid #2a2b33; border-radius: 5px; padding: 4px 6px; font-size: 12px; }
 .cl-row input:focus, .cl-edit input:focus, .cl-edit textarea:focus { border-color: #3a6ff0; outline: none; }
 .cl-row .cl-name { font-weight: 600; font-size: 13px; }
+.cl-namecell { display: flex; align-items: center; gap: 4px; min-width: 0; }
+.cl-namecell .cl-name { flex: 1 1 auto; min-width: 0; }
+.cl-prev { flex: none; font-size: 10px; padding: 1px 5px; border-radius: 999px; border: 1px solid #3a3b45; color: #9a9ba5; cursor: default; white-space: nowrap; }
+.cl-prev.st-published, .cl-prev.st-received, .cl-prev.st-formatted { color: #7ee2a8; border-color: #2a5a3d; }
+.cl-prev.st-yes { color: #ffd166; border-color: #6b5a20; }
+.cl-prev.st-no { color: #ff8f8f; border-color: #6b2a2a; }
+.cl-prevline { display: block; font-size: 11px; color: #8a8b96; font-weight: normal; white-space: normal; }
 .cl-handle { display: flex; gap: 4px; align-items: center; }
 .cl-go { color: #66b0ff; text-decoration: none; font-size: 12px; }
 .cl-when { font-size: 11px; color: #6f7080; }

@@ -30,6 +30,28 @@
   const post = (url, body) => fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body || {}) }).then((r) => r.json());
   const norm = (s) => String(s || '').toLowerCase().normalize('NFKD').replace(/\(.*?\)/g, '').replace(/[^a-z0-9]/g, '');
   const live = () => S.people.filter((p) => !p.deleted);
+  // the same name in other years' invites, newest first (earlier years before later ones)
+  function contactsOf(name) {
+    const k = norm(name);
+    return (S.contacts || []).filter((c) => norm(c.name) === k)
+      .sort((a, b) => ((a.year < S.year) === (b.year < S.year) ? b.year - a.year : a.year < S.year ? -1 : 1));
+  }
+  const CMARK = { published: '✓', received: '✓', formatted: '✓', yes: 'said yes', sent: 'asked', noreply: 'no reply', no: 'said no', todo: 'not asked' };
+  const whereText = (c) => [c.where, c.whereNote].filter(Boolean).join(' · ');
+  const contactTip = (cs) => cs.map((c) => `${c.year}: ${whereText(c) || 'where not noted'} — ${STATUS[c.status] || c.status}`).join('\n');
+  // a small "'25 ✓" next to a name in this year's invites
+  function prevBadge(name) {
+    const cs = contactsOf(name).filter((c) => c.status !== 'todo' || c.where);
+    if (!cs.length) return '';
+    const c = cs[0];
+    return `<span class="cl-prev st-${c.status}" title="${escAttr(contactTip(cs))}">'${String(c.year).slice(2)} ${CMARK[c.status] || ''}</span>`;
+  }
+  // one line under a name in "Still active?" / "From the shows"
+  function prevLine(name) {
+    const cs = contactsOf(name).filter((c) => c.status !== 'todo' || c.where);
+    if (!cs.length) return '';
+    return `<span class="cl-prevline" title="${escAttr(contactTip(cs))}">${cs.map((c) => `'${String(c.year).slice(2)}: ${esc(whereText(c) || '?')} — ${esc(CMARK[c.status] === '✓' ? 'list ✓' : CMARK[c.status] || c.status)}`).join(' · ')}</span>`;
+  }
   const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
   const fmtDate = (ms) => { if (!ms) return ''; const d = new Date(ms); return `${d.getDate()}. ${d.getMonth() + 1}.`; };
 
@@ -52,7 +74,7 @@
   // ---------- loading + saving ---------------------------------------------------------
   async function load() {
     const j = await fetch('/cl/state?year=' + S.year).then((r) => r.json());
-    S.years = j.years; S.people = j.people || []; S.intro = j.intro || { text: '' }; S.past = j.past || { rows: [] }; S.fromShows = j.fromShows || { rows: [] };
+    S.years = j.years; S.people = j.people || []; S.intro = j.intro || { text: '' }; S.past = j.past || { rows: [] }; S.fromShows = j.fromShows || { rows: [] }; S.contacts = j.contacts || []; S.record = j.record || '';
     S.loaded = true;
     render();
   }
@@ -158,7 +180,7 @@
     const handleLink = /^https?:\/\//.test(p.handle || '') ? `<a class="cl-go" href="${escAttr(p.handle)}" target="_blank" rel="noopener" title="open">↗</a>` : '';
     return `<div class="cl-person${isOpen ? ' open' : ''}" data-id="${escAttr(p.id)}">
       <div class="cl-row" data-id="${escAttr(p.id)}">
-        <input class="cl-name" data-k="name" value="${escAttr(p.name)}">
+        <span class="cl-namecell"><input class="cl-name" data-k="name" value="${escAttr(p.name)}">${prevBadge(p.name)}</span>
         <select data-k="where">${(WHERE.includes(p.where || '') ? WHERE : [...WHERE, p.where]).map((w) => `<option value="${w}"${(p.where || '') === w ? ' selected' : ''}>${w || '—'}</option>`).join('')}</select>
         <input class="cl-wnote" data-k="whereNote" value="${escAttr(p.whereNote || '')}" placeholder="their name / account there" title="their name or account on that platform (or anything about how you reached them)">
         <span class="cl-handle"><input data-k="handle" value="${escAttr(p.handle || '')}" placeholder="@name, mail or link">${handleLink}</span>
@@ -240,10 +262,11 @@
   }
   function addFromPast(r) {
     if (live().some((p) => norm(p.name) === norm(r.name))) return;
-    const ig = r.instagram || '';
+    const prev = contactsOf(r.name).find((c) => c.where) || {};
+    const ig = r.instagram || prev.handle || '';
     const p = {
-      id: newId(), name: r.name, kind: r.kind || 'label', where: '', handle: ig, status: 'todo',
-      notes: [r.years.length ? `on the ${r.years.join(', ')} list${r.years.length > 1 ? 's' : ''}` : 'never on a list', r.shows ? `played in ${r.shows.length} show${r.shows.length > 1 ? 's' : ''}` : ''].filter(Boolean).join(', '),
+      id: newId(), name: r.name, kind: r.kind || 'label', where: prev.where || '', whereNote: prev.whereNote || '', handle: ig, status: 'todo',
+      notes: [r.years.length ? `on the ${r.years.join(', ')} list${r.years.length > 1 ? 's' : ''}` : 'never on a list', r.shows ? `played in ${r.shows.length} show${r.shows.length > 1 ? 's' : ''}` : '', prev.year && prev.status !== 'todo' ? `${prev.year}: ${STATUS[prev.status] || prev.status}` : ''].filter(Boolean).join(', '),
       bandcamp: r.bandcamp || '', soundcloud: r.soundcloud || '', raw: '', picks: '',
     };
     S.people.push(p); save(p);
@@ -261,7 +284,7 @@
       <input id="clIntro" class="sc-input cl-intro" value="${escAttr(S.intro.text || '')}">
       <div class="cl-bar"><button id="clCopy" class="ye-btn ye-in">Copy HTML</button><span id="clCopied" class="status"></span></div>
       <textarea id="clHtml" class="cl-html" rows="12" readonly>${esc(j.html || '')}</textarea>
-      <div class="cl-site">
+      ${S.record && S.year < new Date().getFullYear() ? `<div class="cl-site"><div class="cl-cap">${S.year} is a record of who was asked (${esc(S.record)}) — its list is already on the site, so there's no "Put it on the site" here.</div></div>` : `<div class="cl-site">
         <div class="cl-site-head">Put it on the site</div>
         <div class="cl-cap">1. Copy HTML, post it on radioštudent. &nbsp;2. Paste the post's address here. &nbsp;3. Build — look at it in the preview — Confirm &amp; push.</div>
         <div class="cl-bar">
@@ -269,12 +292,13 @@
           <button id="clBuild" class="ye-btn ye-in">Build the site with it</button>
         </div>
         <div id="clSiteBox"></div>
-      </div>
+      </div>`}
       <div class="cl-cap">preview</div>
       <div class="cl-post">${j.html || ''}</div>`;
     el('clIntro').onchange = async (e) => { S.intro = { text: e.target.value }; await post('/cl/intro', { year: S.year, text: e.target.value }); renderPost(); };
     el('clCopy').onclick = async () => { await navigator.clipboard.writeText(el('clHtml').value); el('clCopied').textContent = 'copied ✔'; };
     body.querySelectorAll('.cl-post a').forEach((a) => { a.target = '_blank'; a.rel = 'noopener'; });
+    if (!el('clBuild')) return; // (a past year kept as a record: nothing to put on the site)
     el('clPostUrl').onchange = (e) => { try { localStorage.setItem('cl-post-url-' + S.year, e.target.value.trim()); } catch (_) { /* fine */ } };
     el('clBuild').onclick = buildSite;
     siteStatus(); // a build already waiting for its push shows its review again
@@ -421,7 +445,7 @@
         ${rows.map((r) => {
           const inYear = live().some((p) => norm(p.name) === norm(r.name));
           return `<div class="cl-prow${inYear ? ' is-in' : ''}" title="${escAttr([r.bc && r.bc.lastTitle ? 'last: ' + r.bc.lastTitle : '', (r.bc && r.bc.upcoming || []).length ? 'coming: ' + r.bc.upcoming.join('; ') : '', r.note || ''].filter(Boolean).join('\n'))}">
-            <span class="cl-pname">${esc(r.name)}${r.kind === 'friend' ? ' <span class="ye-x">friend</span>' : ''}${r.note ? ' <span class="ye-x">ⓘ</span>' : ''}${r.manual ? ` <button class="cl-hand" data-premove="${escAttr(r.name)}" title="added by hand — click to take it out of this table">by hand <b>✕</b></button>` : ''}</span>
+            <span class="cl-pname">${esc(r.name)}${r.kind === 'friend' ? ' <span class="ye-x">friend</span>' : ''}${r.note ? ' <span class="ye-x">ⓘ</span>' : ''}${r.manual ? ` <button class="cl-hand" data-premove="${escAttr(r.name)}" title="added by hand — click to take it out of this table">by hand <b>✕</b></button>` : ''}${prevLine(r.name)}</span>
             <span>${r.years.length ? r.years.map((y) => "'" + String(y).slice(2)).join(' ') : '<span class="ye-x">—</span>'}</span>
             <span class="cl-now n-${r.status}">${r.status || '?'}</span>
             <span>${lastOf(r)}${(r.bc && r.bc.upcoming || []).length ? ' <span class="ye-played" title="announced">+' + r.bc.upcoming.length + ' soon</span>' : ''}</span>
@@ -543,7 +567,7 @@
           const inYear = live().some((p) => norm(p.name) === norm(r.name));
           const tip = [r.bc && r.bc.lastTitle ? 'last: ' + r.bc.lastTitle : '', (r.bc && r.bc.upcoming || []).length ? 'coming: ' + r.bc.upcoming.join('; ') : '', r.note || ''].filter(Boolean).join('\n');
           return `<div class="cl-prow cl-srow${inYear ? ' is-in' : ''}" title="${escAttr(tip)}">
-            <span class="cl-pname">${esc(r.name)}${r.big ? ' <span class="ye-x">big</span>' : ''}${r.kind === 'friend' ? ' <span class="ye-x cl-person">person</span>' : ''}${r.note ? ' <span class="ye-x">ⓘ</span>' : ''}${r.handNote ? `<span class="cl-handnote">${esc(r.handNote)}</span>` : ''}</span>
+            <span class="cl-pname">${esc(r.name)}${r.big ? ' <span class="ye-x">big</span>' : ''}${r.kind === 'friend' ? ' <span class="ye-x cl-person">person</span>' : ''}${r.note ? ' <span class="ye-x">ⓘ</span>' : ''}${r.handNote ? `<span class="cl-handnote">${esc(r.handNote)}</span>` : ''}${prevLine(r.name)}</span>
             <span title="${escAttr(r.shows.map((n) => '#' + n).join(' '))}">${r.shows.length}</span>
             <span>${r.tracks || ''}</span>
             <span>${r.years.length ? r.years.map((y) => "'" + String(y).slice(2)).join(' ') : '<span class="cl-never">never</span>'}</span>

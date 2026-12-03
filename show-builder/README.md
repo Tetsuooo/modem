@@ -50,6 +50,18 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
 - Invites & lists → "where": **instagram (h.265_)** and **instagram (modem)** instead of one
   "instagram" (a row that still has the old plain one keeps showing it until it's changed). Next to it
   a small **"their name there"** field (`whereNote`): their name / account on that platform (searchable).
+  Also **telegram**.
+- **2025 = Matej's "2025 list of lists" index** (pasted 12-03), imported into data/community.json["2025"]
+  (57 names; `record` set, so its Post HTML has no "Put it on the site"). Read as: "sent" = asked,
+  "DOWN" = said yes, "cant" = said no, no mark = not asked; "ig thru main" = instagram (h.265_), "thru
+  modem" = instagram (modem), "fb X" = messenger + X. On the published 2025 list → published (all 25 of
+  the list are in the index); DOWN but no list → "said yes"; only sent → "no reply". The index's own
+  words are kept in each one's notes. (ArachNE in the index = ArachHE, arachhe.bandcamp.com.)
+- **Other years show up next to the same name**: in a year's invites a small "'25 ✓ / said yes / no
+  reply" badge (hover = where + who + how it went); in "Still active?" and "From the shows" a line
+  under the name ("'25: messenger · Tomas Slunsky — list ✓"). "+ invite" from those tables now fills
+  where / their name there / handle from the last year, and notes how that year went. 2026 rows that
+  had no "where" yet got 2025's (21 rows; the ones already filled were left alone).
 - **On the Surface:** Sync, **restart the builder**, Sync again — *then* touch the Year-end list
   (the first Sync still runs the old code).
 
