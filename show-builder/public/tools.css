@@ -381,6 +381,12 @@ button.warn { background: #3a2a1a; border-color: #6a4a22; color: #ffb066; }
 .cl-row { display: grid; grid-template-columns: minmax(130px, 1.2fr) 140px minmax(110px, 1fr) minmax(130px, 1.1fr) 74px 130px minmax(130px, 1.6fr) 50px 150px; gap: 6px; align-items: center; padding: 5px 8px; }
 .cl-person { border-top: 1px solid #22232b; background: #17181e; }
 .cl-person.open { background: #1b1c24; }
+/* the same row hover as "Still active?" / "From the shows" (Matej 2026-12-03) */
+.cl-person > .cl-row { transition: background .08s; }
+.cl-person > .cl-row:hover { background: #1f2030; box-shadow: inset 3px 0 0 #66b0ff; }
+.cl-person > .cl-row:hover input, .cl-person > .cl-row:hover select:not(.cl-status) { border-color: #3a3d55; }
+.cl-person > .cl-row:hover .cl-name { color: #fff; }
+.cl-person.open > .cl-row { box-shadow: inset 3px 0 0 #3a6ff0; }
 .cl-head { font-size: 11px; color: #6f7080; text-transform: uppercase; letter-spacing: .05em; background: #121318; }
 .cl-row input { width: 100%; box-sizing: border-box; background: #101117; color: #e8e8ea; border: 1px solid #2a2b33; border-radius: 5px; padding: 4px 6px; font-size: 12px; }
 .cl-row input:focus, .cl-edit input:focus, .cl-edit textarea:focus { border-color: #3a6ff0; outline: none; }
