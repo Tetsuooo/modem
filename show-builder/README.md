@@ -62,6 +62,9 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
   under the name ("'25: messenger · Tomas Slunsky — list ✓"). "+ invite" from those tables now fills
   where / their name there / handle from the last year, and notes how that year went. 2026 rows that
   had no "where" yet got 2025's (21 rows; the ones already filled were left alone).
+- Invites & lists rows have a **BC / SC** column: the person's own Bandcamp / SoundCloud (set in ✎ list),
+  else the same name's from "Still active?" / "From the shows" (dashed outline = borrowed); a "+" when
+  there are none opens ✎ list to add them.
 - **On the Surface:** Sync, **restart the builder**, Sync again — *then* touch the Year-end list
   (the first Sync still runs the old code).
 
