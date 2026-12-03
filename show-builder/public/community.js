@@ -7,6 +7,8 @@
 // Post: the HTML for radioštudent, in the shape of modem-community-lists-2025.
 // Still active?: the labels and friends of the past lists, with their Bandcamp /
 // SoundCloud activity (show-builder/community-activity.js), "+ invite" to add one.
+// Statistics: every list post in the archive (2017 →), per label / friend — which years they
+// made a list, how often their releases were picked in the others' lists (community-stats.js).
 //
 // Every edit is saved at once (show-builder/community.js → data/community.json) and
 // travels with Sync person by person.
@@ -25,6 +27,7 @@
     loaded: false, year: new Date().getFullYear(), years: [], people: [], intro: { text: '' }, past: { rows: [] },
     view: 'invites', filter: 'all', q: '', open: new Set(), pending: new Map(), retry: null,
     sort: { key: 'name', dir: 1 }, poll: null, html: null,
+    stats: null, stSort: { key: 'lists', dir: -1 }, stFilter: 'made', stQ: '', stOpen: null,
   };
   const host = () => el('communityTab');
   const post = (url, body) => fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body || {}) }).then((r) => r.json());
@@ -128,7 +131,7 @@
       <div class="cl-bar">
         <select id="clYear">${S.years.map((y) => `<option${y === S.year ? ' selected' : ''}>${y}</option>`).join('')}</select>
         <div class="ye-seg">
-          ${[['invites', 'Invites &amp; lists'], ['post', 'Post HTML'], ['past', 'Still active?'], ['shows', 'From the shows']].map(([v, t]) => `<button class="ye-seg-btn${S.view === v ? ' on' : ''}" data-view="${v}">${t}</button>`).join('')}
+          ${[['invites', 'Invites &amp; lists'], ['post', 'Post HTML'], ['past', 'Still active?'], ['shows', 'From the shows'], ['stats', 'Statistics']].map(([v, t]) => `<button class="ye-seg-btn${S.view === v ? ' on' : ''}" data-view="${v}">${t}</button>`).join('')}
         </div>
         <span id="clSaveNote" class="cl-err"></span>
       </div>
@@ -138,6 +141,7 @@
     if (S.view === 'invites') renderInvites(counts);
     else if (S.view === 'post') renderPost();
     else if (S.view === 'shows') renderShows();
+    else if (S.view === 'stats') renderStats();
     else renderPast();
   }
 
@@ -439,6 +443,107 @@
     </div>`;
   }
   const lastOf = (r) => [r.bc && r.bc.last, r.sc && r.sc.last].filter(Boolean).sort().pop() || '';
+
+  // ---------- Statistics ---------------------------------------------------------------
+  // [key, heading, value to sort by, tooltip]
+  const STCOLS = [
+    ['name', 'name', (r) => r.name.toLowerCase(), ''],
+    ['lists', 'lists', (r) => r.listCount * 1000 + r.pickedCount, 'how many years they made a list'],
+    ['years', 'every year: ✓ = made a list · number = picked that year', (r) => r.listCount * 1000 + r.pickedCount, ''],
+    ['first', 'first', (r) => r.first || 9999, 'the first year they made a list'],
+    ['last', 'last', (r) => r.last || 0, 'the last year they made a list'],
+    ['picked', 'picked', (r) => r.pickedCount * 1000 + r.pickedBy, "how many times their releases are in the others' lists"],
+    ['by', 'by', (r) => r.pickedBy * 1000 + r.pickedCount, 'by how many different labels / friends'],
+    ['self', 'own', (r) => r.self, 'their own releases on their own lists (not counted as picks)'],
+    ['modem', 'modem', (r) => r.modemCount, "in modem's own best releases of the year"],
+    ['shows', 'shows', (r) => r.shows * 1000 + (r.lastShow || 0), 'modem shows that played them (all years)'],
+    ['now', "'" + String(new Date().getFullYear()).slice(2), (r) => (r.invites[new Date().getFullYear()] ? 1 : 0), "this year's invite"],
+  ];
+  async function renderStats() {
+    const body = el('clBody');
+    if (!S.stats) {
+      body.innerHTML = '<p class="ye-hint">reading the lists in the archive…</p>';
+      try { S.stats = await fetch('/cl/stats').then((r) => r.json()); } catch (e) { S.stats = { ok: false, error: String(e) }; }
+      if (S.view !== 'stats') return;
+    }
+    const T = S.stats;
+    if (!T.ok) { body.innerHTML = `<p class="cl-err">couldn't read the archive: ${esc(T.error || '?')}</p>`; return; }
+    const now = new Date().getFullYear();
+    const years = T.years;
+    const FILTERS = { made: ['made a list', (r) => r.listCount > 0], picked: ['picked 2+ times', (r) => r.pickedCount >= 2], all: ['everyone', () => true] };
+    const q = norm(S.stQ);
+    const col = STCOLS.find((c) => c[0] === S.stSort.key) || STCOLS[1];
+    const rows = T.rows.filter(FILTERS[S.stFilter][1]).filter((r) => !q || norm(r.name).includes(q))
+      .sort((a, b) => { const x = col[2](a), y = col[2](b); return (x < y ? -1 : x > y ? 1 : 0) * S.stSort.dir || a.name.localeCompare(b.name); });
+    const maxPick = Math.max(1, ...T.rows.map((r) => Math.max(0, ...Object.values(r.pickYears))));
+    const perYear = years.map((y) => ({ y, list: T.lists.find((l) => l.year === y), picks: T.rows.reduce((n, r) => n + (r.pickYears[y] || 0), 0) }));
+    const strip = (r) => years.map((y) => {
+      const made = r.lists[y], n = r.pickYears[y] || 0;
+      const by = r.picked.filter((p) => p.year === y).map((p) => p.by);
+      const tip = `${y}: ${made ? 'made a list' + (made.as && norm(made.as) !== norm(r.name) ? ` (as "${made.as}")` : '') : 'no list'}${n ? ` · picked ${n}× (by ${[...new Set(by)].join(', ')})` : ''}`;
+      // one hue, brighter = picked more that year; ✓ + green ring = made a list
+      const a = n ? (0.25 + 0.75 * Math.min(1, n / Math.min(maxPick, 8))).toFixed(2) : 0;
+      return `<span class="st-y${made ? ' made' : ''}${n ? ' pk' : ''}" style="--a:${a}" title="${escAttr(tip)}">${made ? '✓' : n || ''}${made && n ? `<sup>${n}</sup>` : ''}</span>`;
+    }).join('');
+    const nowCell = (r) => { const s = r.invites[now]; return s ? `<span class="cl-prev st-${s}" title="${escAttr(`${now}: ${STATUS[s] || s}`)}">${esc(CMARK[s] === '✓' ? 'list ✓' : CMARK[s] || s)}</span>` : ''; };
+    const detail = (r) => {
+      const ys = [...new Set([...r.listYears, ...r.picked.map((p) => p.year), ...r.modem.map((m) => m.year)])].sort((a, b) => b - a);
+      return `<div class="st-detail">${ys.map((y) => {
+        const made = r.lists[y];
+        const pk = r.picked.filter((p) => p.year === y), md = r.modem.filter((m) => m.year === y);
+        return `<div class="st-dyear"><b>${y}</b>
+          ${made ? `<div>made a list${made.as && norm(made.as) !== norm(r.name) ? ` as “${esc(made.as)}”` : ''}${made.url ? ` — <a href="${escAttr(made.url)}" target="_blank" rel="noopener">open the post ↗</a>` : made.draft ? ' (not on the site yet)' : ''}</div>` : ''}
+          ${pk.length ? `<div class="st-dcap">picked ${pk.length}× in the others' lists:</div>${pk.map((p) => `<div class="st-dpick">${p.url ? `<a href="${escAttr(p.url)}" target="_blank" rel="noopener">${esc(p.text)}</a>` : esc(p.text)} <span class="ye-x">— ${esc(p.by)}</span></div>`).join('')}` : ''}
+          ${md.length ? `<div class="st-dcap">in modem's best releases:</div>${md.map((m) => `<div class="st-dpick">${esc(m.text)}</div>`).join('')}` : ''}
+        </div>`;
+      }).join('')}${r.shows ? `<div class="st-dyear"><b>shows</b><div>played in ${r.shows} modem show${r.shows === 1 ? '' : 's'} (#${r.firstShow}${r.lastShow !== r.firstShow ? ` → #${r.lastShow}` : ''})</div></div>` : ''}</div>`;
+    };
+    const madeN = T.rows.filter((r) => r.listCount).length;
+    body.innerHTML = `
+      <p class="ye-hint">Every list post on the site, ${years[0]}–${years[years.length - 1]} (best of 2017 → best labels 2018–2024 → community lists), counted per label / friend:
+      the years they <b>made a list</b>, and how many times their releases were <b>picked</b> in the others' lists (by the "(Label)" after each pick — their own releases on their own list are counted apart as <b>own</b>).
+      <b>modem</b> = in modem's own "best releases of"; <b>shows</b> = modem shows that played them. Click a row for the details.</p>
+      <div class="st-years">${perYear.map((p) => `<a class="st-ycard"${p.list && p.list.url ? ` href="${escAttr(p.list.url)}" target="_blank" rel="noopener"` : ''} title="${escAttr(p.list ? p.list.title : '')}"><b>${p.y}</b><span>${p.list ? p.list.makers : 0} lists</span><span>${p.picks} picks</span></a>`).join('')}</div>
+      <div class="cl-bar">
+        <div class="ye-seg">${Object.entries(FILTERS).map(([k, [t, f]]) => `<button class="ye-seg-btn${S.stFilter === k ? ' on' : ''}" data-stf="${k}">${t} <span class="ye-x">${T.rows.filter(f).length}</span></button>`).join('')}</div>
+        <input id="clStQ" class="sc-input" placeholder="search a name" value="${escAttr(S.stQ)}" style="max-width:220px">
+        <span class="status">${madeN} made a list at least once · ${rows.length} shown</span>
+        <button id="clStCsv" class="ye-btn">⬇ spreadsheet (.csv)</button>
+        <button id="clStRe" class="ye-btn" title="read the archive again (after a new list is published)">↻</button>
+      </div>
+      <div class="st-legend"><span class="st-y made">✓</span> made a list that year <span class="st-y pk" style="--a:.5">2</span> picked 2× that year (brighter = more) <span class="st-y made pk" style="--a:.5">✓<sup>2</sup></span> both</div>
+      <div class="cl-past st-table" style="--ny:${years.length}">
+        <div class="cl-prow st-row cl-head">${STCOLS.map(([k, t, , tip]) => k === 'years' ? `<span class="st-strip st-yhead">${years.map((y) => `<span>'${String(y).slice(2)}</span>`).join('')}</span>` : `<span data-stsort="${k}"${['name', 'now'].includes(k) ? '' : ' class="st-num"'} title="${escAttr(tip)}">${t}${S.stSort.key === k ? (S.stSort.dir > 0 ? ' ▴' : ' ▾') : ''}</span>`).join('')}</div>
+        ${rows.slice(0, S.stAll ? rows.length : 300).map((r) => `<div class="cl-prow st-row${S.stOpen === r.key ? ' open' : ''}" data-stkey="${escAttr(r.key)}">
+            <span class="cl-pname">${esc(r.name)}${r.kind === 'friend' ? ' <span class="ye-x">friend</span>' : ''}${r.status ? ` <span class="cl-now n-${r.status}">${esc(r.status)}</span>` : ''}</span>
+            <span class="st-num">${r.listCount || ''}</span>
+            <span class="st-strip">${strip(r)}</span>
+            <span class="st-num">${r.first ? "'" + String(r.first).slice(2) : ''}</span>
+            <span class="st-num">${r.last ? "'" + String(r.last).slice(2) : ''}</span>
+            <span class="st-num">${r.pickedCount || ''}</span>
+            <span class="st-num">${r.pickedBy || ''}</span>
+            <span class="st-num ye-x">${r.self || ''}</span>
+            <span class="st-num">${r.modemCount || ''}</span>
+            <span class="st-num" title="${r.shows ? escAttr(`#${r.firstShow} → #${r.lastShow}`) : ''}">${r.shows || ''}</span>
+            <span>${nowCell(r)}</span>
+          </div>${S.stOpen === r.key ? detail(r) : ''}`).join('')}
+        ${rows.length > 300 && !S.stAll ? `<div class="st-more"><button id="clStAll" class="ye-btn">show all ${rows.length}</button></div>` : ''}
+      </div>`;
+    body.querySelectorAll('[data-stf]').forEach((b) => { b.onclick = () => { S.stFilter = b.dataset.stf; S.stAll = false; renderStats(); }; });
+    body.querySelectorAll('[data-stsort]').forEach((h) => { h.onclick = () => { const k = h.dataset.stsort; S.stSort = { key: k, dir: S.stSort.key === k ? -S.stSort.dir : (['name', 'first'].includes(k) ? 1 : -1) }; renderStats(); }; });
+    body.querySelectorAll('.st-row[data-stkey]').forEach((rw) => { rw.onclick = (e) => { if (e.target.closest('a')) return; S.stOpen = S.stOpen === rw.dataset.stkey ? null : rw.dataset.stkey; renderStats(); }; });
+    el('clStQ').oninput = (e) => { S.stQ = e.target.value; const pos = e.target.selectionStart; renderStats(); const i = el('clStQ'); i.focus(); i.setSelectionRange(pos, pos); };
+    el('clStRe').onclick = () => { S.stats = null; renderStats(); };
+    if (el('clStAll')) el('clStAll').onclick = () => { S.stAll = true; renderStats(); };
+    el('clStCsv').onclick = () => {
+      const qq = (v) => `"${String(v == null ? '' : v).replace(/"/g, '""')}"`;
+      const lines = [['name', 'label or person', 'lists made', 'years with a list', 'first', 'last', 'times picked by others', 'by how many', ...years.map((y) => `picked ${y}`), 'own releases on own lists', "modem's best releases", 'modem shows', `${now} invite`, 'Bandcamp', 'SoundCloud'].map(qq).join(',')];
+      for (const r of rows) lines.push([r.name, r.kind === 'friend' ? 'person' : 'label', r.listCount, r.listYears.join(' '), r.first, r.last, r.pickedCount, r.pickedBy, ...years.map((y) => r.pickYears[y] || ''), r.self, r.modemCount, r.shows, r.invites[now] ? STATUS[r.invites[now]] : '', r.bandcamp, r.soundcloud].map(qq).join(','));
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob(['\ufeff' + lines.join('\n')], { type: 'text/csv' }));
+      a.download = `community-lists-statistics-${S.stFilter}.csv`; a.click();
+    };
+  }
 
   function renderPast() {
     const body = el('clBody');

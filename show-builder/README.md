@@ -65,6 +65,13 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
 - Invites & lists rows have a **BC / SC** column: the person's own Bandcamp / SoundCloud (set in ✎ list),
   else the same name's from "Still active?" / "From the shows" (dashed outline = borrowed); a "+" when
   there are none opens ✎ list to add them.
+- **Statistics** (5th view, `community-stats.js`, `GET /cl/stats`): read fresh from the archive every time —
+  every list post 2017– (best-of-2017, best-labels-of-*, modem-community-lists-*) per label / friend:
+  years they made a list, times their releases were picked in the others' lists (the "(Label)" after a
+  pick; "from X / Label" and "A / B" split; their own releases on their own list counted apart as
+  "own"), modem's own best-releases picks, modem shows (all years), this year's invite. Filters: made a
+  list / picked 2+ / everyone; click a row = per-year picks with links; CSV. Years not in the archive
+  yet come from this tab's formatted / published lists. Pick lines without a "(Label)" aren't counted.
 - **On the Surface:** Sync, **restart the builder**, Sync again — *then* touch the Year-end list
   (the first Sync still runs the old code).
 

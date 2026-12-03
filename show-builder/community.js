@@ -222,6 +222,10 @@ function mount(app) {
     res.json({ ok: true, state: job.state });
   });
   app.get('/cl/check-status', (req, res) => res.json(jobs.status('community-activity')));
+  // "Statistics": every list post in the archive, counted per label / friend (community-stats.js)
+  app.get('/cl/stats', (req, res) => {
+    try { res.json(require('./community-stats').compute()); } catch (e) { res.status(500).json({ ok: false, error: String(e.message || e) }); }
+  });
 }
 
 module.exports = { mount, postHtml, parsePick };
