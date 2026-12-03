@@ -159,7 +159,7 @@
         ${notIn.length ? `<button id="clAddPast" class="ye-btn" title="everyone on the past lists who still puts out music (not the 'gone' ones), not yet on this year's list">+ last years' people (${notIn.length})</button>` : ''}
       </div>
       ${rows.length ? `<div class="cl-table">
-        <div class="cl-row cl-head"><span>name</span><span>where</span><span>their name there</span><span>handle / link</span><span>status</span><span>notes</span><span>changed</span><span></span></div>
+        <div class="cl-row cl-head"><span>name</span><span>where</span><span>their name there</span><span>handle / link</span><span>BC / SC</span><span>status</span><span>notes</span><span>changed</span><span></span></div>
         ${rows.map(personRow).join('')}
       </div>` : `<div class="empty">${live().length ? 'nobody here with this filter.' : `nobody on ${S.year}'s list yet — <b>+ add someone</b>, or bring in last years' people.`}</div>`}`;
     body.querySelectorAll('[data-f]').forEach((b) => { b.onclick = () => { S.filter = b.dataset.f; render(); }; });
@@ -173,6 +173,21 @@
     wireRows(body);
   }
 
+  // their Bandcamp / SoundCloud: their own (set in ✎ list), else the same name's in
+  // "Still active?" / "From the shows" (Matej 2026-12-03: "just for ease of use")
+  function linksOf(p) {
+    const k = norm(p.name);
+    const other = [...((S.past && S.past.rows) || []), ...((S.fromShows && S.fromShows.rows) || [])].filter((r) => norm(r.name) === k);
+    const pick = (f) => p[f] ? { url: p[f], from: '' } : (other.find((r) => r[f]) ? { url: other.find((r) => r[f])[f], from: S.past.rows.includes(other.find((r) => r[f])) ? 'Still active?' : 'From the shows' } : null);
+    return { bc: pick('bandcamp'), sc: pick('soundcloud') };
+  }
+  function linkChips(p) {
+    const { bc, sc } = linksOf(p);
+    const chip = (l, cls, t) => `<a class="${cls}${l.from ? ' cl-borrowed' : ''}" href="${escAttr(l.url)}" target="_blank" rel="noopener" title="${escAttr(l.url + (l.from ? ` — from ${l.from}` : ''))}">${t}</a>`;
+    if (!bc && !sc) return `<span class="ye-go cl-links-cell"><button class="cl-nolinks" data-act="open" title="no Bandcamp / SoundCloud yet — add them in ✎ list">+</button></span>`;
+    return `<span class="ye-go cl-links-cell">${bc ? chip(bc, 'ye-go-bc', 'BC') : ''}${sc ? chip(sc, 'ye-go-sc', 'SC') : ''}</span>`;
+  }
+
   function personRow(p) {
     const st = p.status || 'todo';
     const n = picksOf(p).length;
@@ -184,6 +199,7 @@
         <select data-k="where">${(WHERE.includes(p.where || '') ? WHERE : [...WHERE, p.where]).map((w) => `<option value="${w}"${(p.where || '') === w ? ' selected' : ''}>${w || '—'}</option>`).join('')}</select>
         <input class="cl-wnote" data-k="whereNote" value="${escAttr(p.whereNote || '')}" placeholder="their name / account there" title="their name or account on that platform (or anything about how you reached them)">
         <span class="cl-handle"><input data-k="handle" value="${escAttr(p.handle || '')}" placeholder="@name, mail or link">${handleLink}</span>
+        ${linkChips(p)}
         <select class="cl-status st-${st}" data-k="status">${Object.entries(STATUS).map(([k, t]) => `<option value="${k}"${st === k ? ' selected' : ''}>${t}</option>`).join('')}</select>
         <input data-k="notes" value="${escAttr(p.notes || '')}" placeholder="notes">
         <span class="cl-when">${fmtDate(p.updated)}</span>
@@ -200,8 +216,8 @@
     const picks = picksOf(p);
     return `<div class="cl-edit" data-id="${escAttr(p.id)}">
       <div class="cl-links">
-        <label>Bandcamp <input data-k="bandcamp" value="${escAttr(p.bandcamp || '')}" placeholder="https://….bandcamp.com"></label>
-        <label>SoundCloud <input data-k="soundcloud" value="${escAttr(p.soundcloud || '')}" placeholder="https://soundcloud.com/…"></label>
+        <label>Bandcamp <input data-k="bandcamp" value="${escAttr(p.bandcamp || '')}" placeholder="${escAttr((!p.bandcamp && linksOf(p).bc && linksOf(p).bc.url) || 'https://….bandcamp.com')}"></label>
+        <label>SoundCloud <input data-k="soundcloud" value="${escAttr(p.soundcloud || '')}" placeholder="${escAttr((!p.soundcloud && linksOf(p).sc && linksOf(p).sc.url) || 'https://soundcloud.com/…')}"></label>
         <label>is a <select data-k="kind"><option value="label"${p.kind !== 'friend' ? ' selected' : ''}>label</option><option value="friend"${p.kind === 'friend' ? ' selected' : ''}>friend</option></select></label>
       </div>
       <div class="cl-cols">
@@ -221,6 +237,10 @@
         if (!p || p[inp.dataset.k] === inp.value) return;
         p[inp.dataset.k] = inp.value;
         save(p);
+        if (['bandcamp', 'soundcloud', 'name'].includes(inp.dataset.k)) { // just the BC / SC chips — keeps the cursor where it is
+          const box = inp.closest('.cl-person'), cell = box && box.querySelector('.cl-links-cell');
+          if (cell) { cell.outerHTML = linkChips(p); const nb = box.querySelector('.cl-links-cell .cl-nolinks'); if (nb) nb.onclick = () => { S.open.add(p.id); render(); }; }
+        }
         if (inp.dataset.k === 'status' || inp.dataset.k === 'kind') render();
         else if (inp.dataset.k === 'picks') { const box = inp.closest('.cl-person'); box.outerHTML = personRow(p); wireRows(host().querySelector(`.cl-person[data-id="${cssEscape(p.id)}"]`)); }
         else { const w = inp.closest('.cl-person').querySelector('.cl-when'); if (w) w.textContent = fmtDate(p.updated); }
