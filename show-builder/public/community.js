@@ -55,6 +55,10 @@
     if (!cs.length) return '';
     return `<span class="cl-prevline" title="${escAttr(contactTip(cs))}">${cs.map((c) => `'${String(c.year).slice(2)}: ${esc(whereText(c) || '?')} — ${esc(CMARK[c.status] === '✓' ? 'list ✓' : CMARK[c.status] || c.status)}`).join(' · ')}</span>`;
   }
+  // label or artist (Matej 2026-12-04: "s1m0nc3ll0 is not a label but an artist") — the data
+  // keeps kind 'label' | 'friend' (as Sync, Still active? and the checks have it); shown as "artist"
+  const KIND = (k) => (k === 'friend' ? 'artist' : 'label');
+  const kindTag = (k) => (k === 'friend' ? ' <span class="cl-kindtag k-artist">artist</span>' : '');
   const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
   const fmtDate = (ms) => { if (!ms) return ''; const d = new Date(ms); return `${d.getDate()}. ${d.getMonth() + 1}.`; };
 
@@ -164,6 +168,7 @@
     const q = norm(S.q);
     const rows = live()
       .filter((p) => S.filter === 'all' || (p.status || 'todo') === S.filter)
+      .filter((p) => !S.kindF || KIND(p.kind) === S.kindF)
       .filter((p) => !q || norm(p.name + ' ' + (p.whereNote || '') + ' ' + p.handle + ' ' + p.notes).includes(q))
       .sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }));
     const notIn = S.past.rows.filter((r) => r.status !== 'gone' && !live().some((p) => norm(p.name) === norm(r.name)));
@@ -172,6 +177,7 @@
         <div class="cl-chips">
           ${['all', ...Object.keys(STATUS)].map((k) => `<button class="cl-chip st-${k}${S.filter === k ? ' on' : ''}" data-f="${k}">${k === 'all' ? 'all' : STATUS[k]} <span>${counts[k]}</span></button>`).join('')}
         </div>
+        <div class="ye-seg cl-kindseg">${[['', 'all'], ['label', 'labels'], ['artist', 'artists']].map(([k, t]) => `<button class="ye-seg-btn${(S.kindF || '') === k ? ' on' : ''}" data-kf="${k}">${t} <span class="ye-x">${k ? live().filter((p) => KIND(p.kind) === k).length : live().length}</span></button>`).join('')}</div>
         <input id="clQ" class="sc-input" placeholder="search name / handle / notes" value="${escAttr(S.q)}">
         <button id="clAdd" class="ye-btn ye-in">+ add someone</button>
         ${notIn.length ? `<button id="clAddPast" class="ye-btn" title="everyone on the past lists who still puts out music (not the 'gone' ones), not yet on this year's list">+ last years' people (${notIn.length})</button>` : ''}
@@ -181,6 +187,7 @@
         ${rows.map(personRow).join('')}
       </div>` : `<div class="empty">${live().length ? 'nobody here with this filter.' : `nobody on ${S.year}'s list yet — <b>+ add someone</b>, or bring in last years' people.`}</div>`}`;
     body.querySelectorAll('[data-f]').forEach((b) => { b.onclick = () => { S.filter = b.dataset.f; render(); }; });
+    body.querySelectorAll('[data-kf]').forEach((b) => { b.onclick = () => { S.kindF = b.dataset.kf; render(); }; });
     el('clQ').oninput = (e) => { S.q = e.target.value; const pos = e.target.selectionStart; render(); const i = el('clQ'); i.focus(); i.setSelectionRange(pos, pos); };
     el('clAdd').onclick = () => {
       const p = { id: newId(), name: 'new', kind: 'label', where: '', whereNote: '', handle: '', status: 'todo', notes: '', bandcamp: '', soundcloud: '', raw: '', picks: '' };
@@ -213,7 +220,7 @@
     const handleLink = /^https?:\/\//.test(p.handle || '') ? `<a class="cl-go" href="${escAttr(p.handle)}" target="_blank" rel="noopener" title="open">↗</a>` : '';
     return `<div class="cl-person${isOpen ? ' open' : ''}" data-id="${escAttr(p.id)}">
       <div class="cl-row" data-id="${escAttr(p.id)}">
-        <span class="cl-namecell"><input class="cl-name" data-k="name" value="${escAttr(p.name)}">${prevBadge(p.name)}</span>
+        <span class="cl-namecell"><input class="cl-name" data-k="name" value="${escAttr(p.name)}"><button class="cl-kind k-${KIND(p.kind)}" data-act="kind" title="a label or an artist — click to switch">${KIND(p.kind)}</button>${prevBadge(p.name)}</span>
         <select data-k="where">${(WHERE.includes(p.where || '') ? WHERE : [...WHERE, p.where]).map((w) => `<option value="${w}"${(p.where || '') === w ? ' selected' : ''}>${w || '—'}</option>`).join('')}</select>
         <input class="cl-wnote" data-k="whereNote" value="${escAttr(p.whereNote || '')}" placeholder="their name / account there" title="their name or account on that platform (or anything about how you reached them)">
         <span class="cl-handle"><input data-k="handle" value="${escAttr(p.handle || '')}" placeholder="@name, mail or link">${handleLink}</span>
@@ -236,7 +243,7 @@
       <div class="cl-links">
         <label>Bandcamp <input data-k="bandcamp" value="${escAttr(p.bandcamp || '')}" placeholder="${escAttr((!p.bandcamp && linksOf(p).bc && linksOf(p).bc.url) || 'https://….bandcamp.com')}"></label>
         <label>SoundCloud <input data-k="soundcloud" value="${escAttr(p.soundcloud || '')}" placeholder="${escAttr((!p.soundcloud && linksOf(p).sc && linksOf(p).sc.url) || 'https://soundcloud.com/…')}"></label>
-        <label>is a <select data-k="kind"><option value="label"${p.kind !== 'friend' ? ' selected' : ''}>label</option><option value="friend"${p.kind === 'friend' ? ' selected' : ''}>friend</option></select></label>
+        <label>is a <select data-k="kind"><option value="label"${p.kind !== 'friend' ? ' selected' : ''}>label</option><option value="friend"${p.kind === 'friend' ? ' selected' : ''}>artist</option></select></label>
       </div>
       <div class="cl-cols">
         <div><div class="cl-cap">their list, as it came (paste it here)</div><textarea data-k="raw" rows="12" placeholder="paste their message / list here">${esc(p.raw || '')}</textarea></div>
@@ -272,6 +279,7 @@
     root.querySelectorAll('[data-act]').forEach((b) => {
       b.onclick = () => {
         const p = find(b);
+        if (b.dataset.act === 'kind') { p.kind = p.kind === 'friend' ? 'label' : 'friend'; save(p); render(); return; }
         if (b.dataset.act === 'open') { S.open.has(p.id) ? S.open.delete(p.id) : S.open.add(p.id); render(); }
         if (b.dataset.act === 'del') {
           if (!confirm(`Remove ${p.name} from ${S.year}'s list?`)) return;
@@ -464,7 +472,7 @@
     return `<div class="cl-fixform">
       <label>Bandcamp <input name="bandcamp" class="sc-input" placeholder="https://name.bandcamp.com" value="${escAttr(f.bandcamp ?? r.bandcamp ?? '')}"></label>
       <label>SoundCloud <input name="soundcloud" class="sc-input" placeholder="https://soundcloud.com/name" value="${escAttr(f.soundcloud ?? r.soundcloud ?? '')}"></label>
-      <label>is a <select name="kind" class="sc-input"><option value="label">label</option><option value="friend"${(f.kind || r.kind) === 'friend' ? ' selected' : ''}>person (friend)</option></select></label>
+      <label>is a <select name="kind" class="sc-input"><option value="label">label</option><option value="friend"${(f.kind || r.kind) === 'friend' ? ' selected' : ''}>artist</option></select></label>
       <label class="cl-fixnote">note <input name="note" class="sc-input" placeholder="e.g. Julek's own label" value="${escAttr(f.note || '')}"></label>
       <button class="ye-btn cl-fixsave">save</button><button class="ye-btn cl-fixcancel">cancel</button><span class="status">empty = none · kept for every later check</span>
     </div>`;
@@ -542,7 +550,7 @@
       <div class="cl-past st-table" style="--ny:${years.length}">
         <div class="cl-prow st-row cl-head">${STCOLS.map(([k, t, , tip]) => k === 'years' ? `<span class="st-strip st-yhead">${years.map((y) => `<span>'${String(y).slice(2)}</span>`).join('')}</span>` : `<span data-stsort="${k}"${['name', 'now'].includes(k) ? '' : ' class="st-num"'} title="${escAttr(tip)}">${t}${S.stSort.key === k ? (S.stSort.dir > 0 ? ' ▴' : ' ▾') : ''}</span>`).join('')}</div>
         ${rows.slice(0, S.stAll ? rows.length : 300).map((r) => `<div class="cl-prow st-row${S.stOpen === r.key ? ' open' : ''}" data-stkey="${escAttr(r.key)}">
-            <span class="cl-pname">${esc(r.name)}${r.kind === 'friend' ? ' <span class="ye-x">friend</span>' : ''}${r.status ? ` <span class="cl-now n-${r.status}">${esc(r.status)}</span>` : ''}</span>
+            <span class="cl-pname">${esc(r.name)}${kindTag(r.kind)}${r.status ? ` <span class="cl-now n-${r.status}">${esc(r.status)}</span>` : ''}</span>
             <span class="st-num">${r.listCount || ''}</span>
             <span class="st-strip">${strip(r)}</span>
             <span class="st-num">${r.first ? "'" + String(r.first).slice(2) : ''}</span>
@@ -565,7 +573,7 @@
     el('clStCsv').onclick = () => {
       const qq = (v) => `"${String(v == null ? '' : v).replace(/"/g, '""')}"`;
       const lines = [['name', 'label or person', 'lists made', 'years with a list', 'first', 'last', 'times picked by others', 'by how many', ...years.map((y) => `picked ${y}`), 'own releases on own lists', "modem's best releases", 'modem shows', `${now} invite`, 'Bandcamp', 'SoundCloud'].map(qq).join(',')];
-      for (const r of rows) lines.push([r.name, r.kind === 'friend' ? 'person' : 'label', r.listCount, r.listYears.join(' '), r.first, r.last, r.pickedCount, r.pickedBy, ...years.map((y) => r.pickYears[y] || ''), r.self, r.modemCount, r.shows, r.invites[now] ? STATUS[r.invites[now]] : '', r.bandcamp, r.soundcloud].map(qq).join(','));
+      for (const r of rows) lines.push([r.name, KIND(r.kind), r.listCount, r.listYears.join(' '), r.first, r.last, r.pickedCount, r.pickedBy, ...years.map((y) => r.pickYears[y] || ''), r.self, r.modemCount, r.shows, r.invites[now] ? STATUS[r.invites[now]] : '', r.bandcamp, r.soundcloud].map(qq).join(','));
       const a = document.createElement('a');
       a.href = URL.createObjectURL(new Blob(['\ufeff' + lines.join('\n')], { type: 'text/csv' }));
       a.download = `community-lists-statistics-${S.stFilter}.csv`; a.click();
@@ -588,7 +596,7 @@
       </div>
       <div class="cl-bar cl-addrow">
         <input id="clPName" class="sc-input" placeholder="a label or friend not on a past list: name" style="max-width:260px">
-        <select id="clPKind" class="sc-input" style="max-width:90px"><option value="label">label</option><option value="friend">friend</option></select>
+        <select id="clPKind" class="sc-input" style="max-width:90px"><option value="label">label</option><option value="friend">artist</option></select>
         <input id="clPLinks" class="sc-input" placeholder="their Bandcamp / SoundCloud / Instagram link(s)" style="flex:1 1 300px">
         <button id="clPAdd" class="ye-btn ye-in">+ add</button><span id="clPNote" class="status"></span>
       </div>
@@ -597,7 +605,7 @@
         ${rows.map((r) => {
           const inYear = live().some((p) => norm(p.name) === norm(r.name));
           return `<div class="cl-prow${inYear ? ' is-in' : ''}" title="${escAttr([r.bc && r.bc.lastTitle ? 'last: ' + r.bc.lastTitle : '', (r.bc && r.bc.upcoming || []).length ? 'coming: ' + r.bc.upcoming.join('; ') : '', r.note || ''].filter(Boolean).join('\n'))}">
-            <span class="cl-pname">${esc(r.name)}${r.kind === 'friend' ? ' <span class="ye-x">friend</span>' : ''}${r.note ? ' <span class="ye-x">ⓘ</span>' : ''}${r.manual ? ` <button class="cl-hand" data-premove="${escAttr(r.name)}" title="added by hand — click to take it out of this table">by hand <b>✕</b></button>` : ''}${prevLine(r.name)}</span>
+            <span class="cl-pname">${esc(r.name)}${kindTag(r.kind)}${r.note ? ' <span class="ye-x">ⓘ</span>' : ''}${r.manual ? ` <button class="cl-hand" data-premove="${escAttr(r.name)}" title="added by hand — click to take it out of this table">by hand <b>✕</b></button>` : ''}${prevLine(r.name)}</span>
             <span>${r.years.length ? r.years.map((y) => "'" + String(y).slice(2)).join(' ') : '<span class="ye-x">—</span>'}</span>
             <span class="cl-now n-${r.status}">${r.status || '?'}</span>
             <span>${lastOf(r)}${(r.bc && r.bc.upcoming || []).length ? ' <span class="ye-played" title="announced">+' + r.bc.upcoming.length + ' soon</span>' : ''}</span>
@@ -719,7 +727,7 @@
           const inYear = live().some((p) => norm(p.name) === norm(r.name));
           const tip = [r.bc && r.bc.lastTitle ? 'last: ' + r.bc.lastTitle : '', (r.bc && r.bc.upcoming || []).length ? 'coming: ' + r.bc.upcoming.join('; ') : '', r.note || ''].filter(Boolean).join('\n');
           return `<div class="cl-prow cl-srow${inYear ? ' is-in' : ''}" title="${escAttr(tip)}">
-            <span class="cl-pname">${esc(r.name)}${r.big ? ' <span class="ye-x">big</span>' : ''}${r.kind === 'friend' ? ' <span class="ye-x cl-person">person</span>' : ''}${r.note ? ' <span class="ye-x">ⓘ</span>' : ''}${r.handNote ? `<span class="cl-handnote">${esc(r.handNote)}</span>` : ''}${prevLine(r.name)}</span>
+            <span class="cl-pname">${esc(r.name)}${r.big ? ' <span class="ye-x">big</span>' : ''}${kindTag(r.kind)}${r.note ? ' <span class="ye-x">ⓘ</span>' : ''}${r.handNote ? `<span class="cl-handnote">${esc(r.handNote)}</span>` : ''}${prevLine(r.name)}</span>
             <span title="${escAttr(r.shows.map((n) => '#' + n).join(' '))}">${r.shows.length}</span>
             <span>${r.tracks || ''}</span>
             <span>${r.years.length ? r.years.map((y) => "'" + String(y).slice(2)).join(' ') : '<span class="cl-never">never</span>'}</span>
@@ -786,7 +794,7 @@
     const head = ['label', 'shows', 'which shows', 'tracks', 'on a list', 'now', 'last release', 'last release title', 'releases 2024', 'releases 2025', 'releases 2026', 'all on Bandcamp', 'location', 'Bandcamp', 'SoundCloud', 'Instagram', 'big label', 'label or person', 'note'];
     const q = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
     const lines = rows.map((r) => [r.name, r.shows.length, r.shows.map((n) => '#' + n).join(' '), r.tracks, r.years.join(' ') || 'never', r.status, lastOf(r), r.bc && r.bc.lastTitle,
-      yr(r, 2024), yr(r, 2025), yr(r, 2026), r.bc && r.bc.total, r.bc && r.bc.location, r.bandcamp, r.soundcloud, r.instagram, r.big ? 'yes' : '', r.kind === 'friend' ? 'person' : 'label', [r.handNote, r.note].filter(Boolean).join(' · ')].map(q).join(','));
+      yr(r, 2024), yr(r, 2025), yr(r, 2026), r.bc && r.bc.total, r.bc && r.bc.location, r.bandcamp, r.soundcloud, r.instagram, r.big ? 'yes' : '', KIND(r.kind), [r.handNote, r.note].filter(Boolean).join(' · ')].map(q).join(','));
     const blob = new Blob(['﻿' + [head.map(q).join(','), ...lines].join('\r\n')], { type: 'text/csv;charset=utf-8' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
