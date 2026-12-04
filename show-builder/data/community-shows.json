@@ -1,5 +1,5 @@
 {
- "checkedAt": 1796201128591,
+ "checkedAt": 1796233034629,
  "since": "2024-12-02",
  "shows": [
   201,
@@ -283,12 +283,29 @@
     243
    ],
    "tracks": 9,
-   "bandcamp": "",
+   "bandcamp": "https://s0ak.bandcamp.com",
    "instagram": "",
-   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "note": "",
    "big": false,
-   "years": [],
-   "status": "unknown"
+   "handNote": "",
+   "guessed": false,
+   "bc": {
+    "total": 12,
+    "albums": 12,
+    "perYear": {
+     "2025": 5,
+     "2026": 7
+    },
+    "last": "2026-07-10",
+    "lastTitle": "prototype money – lovejector",
+    "upcoming": [],
+    "location": "Petropavl, Kazakhstan",
+    "links": []
+   },
+   "soundcloud": "",
+   "sc": null,
+   "status": "active",
+   "years": []
   },
   {
    "key": "bff",
@@ -947,10 +964,23 @@
    "tracks": 5,
    "bandcamp": "",
    "instagram": "",
-   "note": "Bandcamp: Bandcamp page 404",
+   "note": "",
    "big": false,
-   "years": [],
-   "status": "unknown"
+   "handNote": "now called Xross on SoundCloud (muzik-label.bandcamp.com is gone)",
+   "guessed": false,
+   "bc": null,
+   "soundcloud": "https://soundcloud.com/xross_label",
+   "sc": {
+    "tracks": 23,
+    "followers": 163,
+    "last": "2026-10-19",
+    "perYear": {
+     "2025": 8,
+     "2026": 15
+    }
+   },
+   "status": "active",
+   "years": []
   },
   {
    "key": "awaport",
@@ -1003,15 +1033,15 @@
    "note": "",
    "big": false,
    "bc": {
-    "total": 12,
-    "albums": 12,
+    "total": 13,
+    "albums": 13,
     "perYear": {
      "2024": 2,
      "2025": 3,
-     "2026": 7
+     "2026": 8
     },
-    "last": "2026-11-06",
-    "lastTitle": "rainfield – A Lighter Sentence",
+    "last": "2026-12-01",
+    "lastTitle": "Jazz Lambaux – Xmas O'Clock",
     "upcoming": [],
     "location": "New York, New York",
     "links": [
@@ -1118,12 +1148,38 @@
     221
    ],
    "tracks": 3,
-   "bandcamp": "",
+   "bandcamp": "https://unseelie-nyc.bandcamp.com",
    "instagram": "",
-   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "note": "",
    "big": false,
-   "years": [],
-   "status": "unknown"
+   "handNote": "",
+   "guessed": false,
+   "bc": {
+    "total": 60,
+    "albums": 35,
+    "perYear": {
+     "2018": 2,
+     "2019": 5,
+     "2020": 5,
+     "2021": 12,
+     "2022": 10,
+     "2023": 5,
+     "2024": 8,
+     "2025": 9,
+     "2026": 4
+    },
+    "last": "2026-10-31",
+    "lastTitle": "Dasychira – Bonne nuit, mon amour",
+    "upcoming": [],
+    "location": "New York, New York",
+    "links": [
+     "http://unseel.ie"
+    ]
+   },
+   "soundcloud": "",
+   "sc": null,
+   "status": "active",
+   "years": []
   },
   {
    "key": "xvience",
@@ -1199,12 +1255,47 @@
     240
    ],
    "tracks": 4,
-   "bandcamp": "",
-   "instagram": "",
-   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "bandcamp": "https://zvukolom.bandcamp.com",
+   "instagram": "http://instagram.com/lom.label",
+   "note": "",
    "big": false,
-   "years": [],
-   "status": "unknown"
+   "handNote": "",
+   "guessed": false,
+   "bc": {
+    "total": 40,
+    "albums": 40,
+    "perYear": {
+     "2011": 1,
+     "2012": 2,
+     "2013": 7,
+     "2014": 3,
+     "2015": 4,
+     "2016": 2,
+     "2017": 2,
+     "2018": 2,
+     "2019": 1,
+     "2020": 5,
+     "2021": 1,
+     "2022": 1,
+     "2023": 1,
+     "2024": 4,
+     "2025": 1,
+     "2026": 3
+    },
+    "last": "2026-11-06",
+    "lastTitle": "Viliam Solovic – At least so at last (C&M B-side)",
+    "upcoming": [],
+    "location": "Bratislavský kraj, Slovakia",
+    "links": [
+     "http://lom.audio",
+     "http://facebook.com/lomlabel",
+     "http://instagram.com/lom.label"
+    ]
+   },
+   "soundcloud": "",
+   "sc": null,
+   "status": "active",
+   "years": []
   },
   {
    "key": "roca",
@@ -1435,12 +1526,32 @@
     243
    ],
    "tracks": 2,
-   "bandcamp": "",
+   "bandcamp": "https://divineglintmusic.bandcamp.com",
    "instagram": "",
-   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "note": "",
    "big": false,
-   "years": [],
-   "status": "unknown"
+   "handNote": "",
+   "guessed": false,
+   "bc": {
+    "total": 33,
+    "albums": 25,
+    "perYear": {
+     "2016": 1,
+     "2023": 2,
+     "2024": 8,
+     "2025": 9,
+     "2026": 13
+    },
+    "last": "2026-11-27",
+    "lastTitle": "jb glazer – Ghost 2028",
+    "upcoming": [],
+    "location": "London, UK",
+    "links": []
+   },
+   "soundcloud": "",
+   "sc": null,
+   "status": "active",
+   "years": []
   },
   {
    "key": "iu",
@@ -1674,12 +1785,31 @@
     226
    ],
    "tracks": 2,
-   "bandcamp": "",
+   "bandcamp": "https://o-s-t.bandcamp.com",
    "instagram": "",
-   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "note": "",
    "big": false,
-   "years": [],
-   "status": "unknown"
+   "handNote": "",
+   "guessed": false,
+   "bc": {
+    "total": 17,
+    "albums": 13,
+    "perYear": {
+     "2023": 1,
+     "2024": 1,
+     "2025": 8,
+     "2026": 7
+    },
+    "last": "2026-10-30",
+    "lastTitle": "ANKH – Debut",
+    "upcoming": [],
+    "location": "New York, New York",
+    "links": []
+   },
+   "soundcloud": "",
+   "sc": null,
+   "status": "active",
+   "years": []
   },
   {
    "key": "pampsychia",
@@ -2164,10 +2294,23 @@
    "tracks": 5,
    "bandcamp": "",
    "instagram": "",
-   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "note": "",
    "big": false,
-   "years": [],
-   "status": "unknown"
+   "handNote": "",
+   "guessed": false,
+   "bc": null,
+   "soundcloud": "https://soundcloud.com/color-inc",
+   "sc": {
+    "tracks": 30,
+    "followers": 425,
+    "last": "2026-11-02",
+    "perYear": {
+     "2025": 8,
+     "2026": 22
+    }
+   },
+   "status": "active",
+   "years": []
   },
   {
    "key": "charmlink",
@@ -2579,12 +2722,30 @@
     241
    ],
    "tracks": 2,
-   "bandcamp": "",
+   "bandcamp": "https://mirrrorworld.bandcamp.com",
    "instagram": "",
-   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "note": "",
    "big": false,
-   "years": [],
-   "status": "unknown"
+   "handNote": "",
+   "guessed": false,
+   "bc": {
+    "total": 11,
+    "albums": 7,
+    "perYear": {
+     "2024": 3,
+     "2025": 4,
+     "2026": 4
+    },
+    "last": "2026-06-02",
+    "lastTitle": "Henry Earnest & Ev Carm – Laughing Songs",
+    "upcoming": [],
+    "location": "Dublin, Ireland",
+    "links": []
+   },
+   "soundcloud": "",
+   "sc": null,
+   "status": "active",
+   "years": []
   },
   {
    "key": "mysleepysnail",
@@ -2894,12 +3055,31 @@
     202
    ],
    "tracks": 1,
-   "bandcamp": "",
+   "bandcamp": "https://bienttveuves.bandcamp.com",
    "instagram": "",
-   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "note": "",
    "big": false,
-   "years": [],
-   "status": "unknown"
+   "handNote": "",
+   "guessed": false,
+   "bc": {
+    "total": 5,
+    "albums": 5,
+    "perYear": {
+     "2023": 1,
+     "2024": 2,
+     "2025": 1,
+     "2026": 1
+    },
+    "last": "2026-05-28",
+    "lastTitle": "Rose Felicity – wet songs",
+    "upcoming": [],
+    "location": "Paris, France",
+    "links": []
+   },
+   "soundcloud": "",
+   "sc": null,
+   "status": "active",
+   "years": []
   },
   {
    "key": "blorpus",
@@ -3336,12 +3516,32 @@
     227
    ],
    "tracks": 1,
-   "bandcamp": "",
+   "bandcamp": "https://globalsv.bandcamp.com",
    "instagram": "",
-   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "note": "",
    "big": false,
-   "years": [],
-   "status": "unknown"
+   "handNote": "",
+   "guessed": false,
+   "bc": {
+    "total": 3,
+    "albums": 3,
+    "perYear": {
+     "2023": 1,
+     "2024": 1,
+     "2025": 1
+    },
+    "last": "2025-11-23",
+    "lastTitle": "Oliver Torr – Headstock Comforts",
+    "upcoming": [],
+    "location": "New York, New York",
+    "links": [
+     "https://gsvgsv.xyz/"
+    ]
+   },
+   "soundcloud": "",
+   "sc": null,
+   "status": "quiet",
+   "years": []
   },
   {
    "key": "glamer",
@@ -3351,12 +3551,40 @@
     203
    ],
    "tracks": 1,
-   "bandcamp": "",
-   "instagram": "",
-   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "bandcamp": "https://glam3r.bandcamp.com",
+   "instagram": "https://www.instagram.com/glam3r/",
+   "note": "",
    "big": false,
-   "years": [],
-   "status": "unknown"
+   "handNote": "found from its track's album (hydrarchy remixes, glam3r, Barcelona) — check it's theirs",
+   "guessed": false,
+   "bc": {
+    "total": 7,
+    "albums": 5,
+    "perYear": {
+     "2024": 6,
+     "2026": 1
+    },
+    "last": "2026-09-18",
+    "lastTitle": "Various Artists – Greatest Hits",
+    "upcoming": [],
+    "location": "Barcelona, Spain",
+    "links": [
+     "https://www.instagram.com/glam3r/",
+     "https://soundcloud.com/glam3r"
+    ]
+   },
+   "soundcloud": "https://soundcloud.com/glam3r",
+   "sc": {
+    "tracks": 42,
+    "followers": 217,
+    "last": "2026-09-18",
+    "perYear": {
+     "2024": 17,
+     "2026": 25
+    }
+   },
+   "status": "active",
+   "years": []
   },
   {
    "key": "glarc",
@@ -3513,17 +3741,51 @@
   {
    "key": "kazumichikomatsu",
    "name": "Kazumichi Komatsu",
-   "kind": "label",
+   "kind": "friend",
    "shows": [
     249
    ],
    "tracks": 1,
-   "bandcamp": "",
+   "bandcamp": "https://madegg.bandcamp.com",
    "instagram": "",
-   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "note": "",
    "big": false,
-   "years": [],
-   "status": "unknown"
+   "handNote": "a person — Kazumichi Komatsu = Madegg",
+   "guessed": false,
+   "bc": {
+    "total": 33,
+    "albums": 17,
+    "perYear": {
+     "2010": 2,
+     "2012": 1,
+     "2013": 2,
+     "2015": 2,
+     "2016": 3,
+     "2017": 1,
+     "2018": 5,
+     "2019": 2,
+     "2020": 1,
+     "2021": 2,
+     "2023": 1,
+     "2024": 4,
+     "2025": 3,
+     "2026": 3,
+     "2032": 1
+    },
+    "last": "2026-10-12",
+    "lastTitle": "Madegg – Selected Early Works 2008 - 2013",
+    "upcoming": [
+     "2032-03-01 Johanna – Sleep in a Flame"
+    ],
+    "location": "Japan",
+    "links": [
+     "https://kazumichikomatsu.com/"
+    ]
+   },
+   "soundcloud": "",
+   "sc": null,
+   "status": "active",
+   "years": []
   },
   {
    "key": "kemiallisetystavat",
@@ -3609,17 +3871,29 @@
   {
    "key": "mmmeaningful",
    "name": "M.M.〈Meaningful Music〉 ™",
-   "kind": "label",
+   "kind": "friend",
    "shows": [
     252
    ],
    "tracks": 1,
    "bandcamp": "",
    "instagram": "",
-   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "note": "",
    "big": false,
-   "years": [],
-   "status": "unknown"
+   "handNote": "just Julek (Julek Ploski)",
+   "guessed": false,
+   "bc": null,
+   "soundcloud": "https://soundcloud.com/julekploski",
+   "sc": {
+    "tracks": 73,
+    "followers": 2918,
+    "last": "2026-11-17",
+    "perYear": {
+     "2026": 2
+    }
+   },
+   "status": "active",
+   "years": []
   },
   {
    "key": "molideltro",
@@ -3706,10 +3980,15 @@
    "tracks": 1,
    "bandcamp": "",
    "instagram": "",
-   "note": "Bandcamp: Bandcamp page 404",
+   "note": "",
    "big": false,
-   "years": [],
-   "status": "unknown"
+   "handNote": "not sure what it is — its Bandcamp (musicpackage.bandcamp.com) is gone",
+   "guessed": false,
+   "bc": null,
+   "soundcloud": "",
+   "sc": null,
+   "status": "unknown",
+   "years": []
   },
   {
    "key": "musiquemuscle",
@@ -3880,8 +4159,8 @@
    "note": "Bandcamp page found by its name, not from the tracks — check it is theirs (✎ to change)",
    "big": false,
    "bc": {
-    "total": 66,
-    "albums": 62,
+    "total": 67,
+    "albums": 63,
     "perYear": {
      "2013": 2,
      "2014": 5,
@@ -3896,11 +4175,14 @@
      "2023": 5,
      "2024": 8,
      "2025": 9,
-     "2026": 4
+     "2026": 4,
+     "2027": 1
     },
     "last": "2026-11-20",
     "lastTitle": "AEAEA – Mist",
-    "upcoming": [],
+    "upcoming": [
+     "2027-01-27 Cinna Peyghamy – Remixes for Tombak & Synth"
+    ],
     "location": "New York, New York",
     "links": [
      "http://www.other-people.net",
@@ -3999,10 +4281,15 @@
    "tracks": 1,
    "bandcamp": "",
    "instagram": "",
-   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "note": "",
    "big": false,
-   "years": [],
-   "status": "unknown"
+   "handNote": "not sure what it is (Kemialliset Ystävät – Kasino, #251)",
+   "guessed": false,
+   "bc": null,
+   "soundcloud": "",
+   "sc": null,
+   "status": "unknown",
+   "years": []
   },
   {
    "key": "quantumnatives",
@@ -4432,12 +4719,33 @@
     233
    ],
    "tracks": 1,
-   "bandcamp": "",
-   "instagram": "",
-   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "bandcamp": "https://shiftedsonicencounters.bandcamp.com",
+   "instagram": "https://www.instagram.com/ufonic___/",
+   "note": "",
    "big": false,
-   "years": [],
-   "status": "unknown"
+   "handNote": "its Bandcamp is called Shifted Sonic Encounters (links to ufonic.net)",
+   "guessed": false,
+   "bc": {
+    "total": 3,
+    "albums": 3,
+    "perYear": {
+     "2024": 1,
+     "2025": 1,
+     "2026": 1
+    },
+    "last": "2026-02-23",
+    "lastTitle": "Various Artists – Debris",
+    "upcoming": [],
+    "location": "",
+    "links": [
+     "https://www.ufonic.net/",
+     "https://www.instagram.com/ufonic___/"
+    ]
+   },
+   "soundcloud": "",
+   "sc": null,
+   "status": "active",
+   "years": []
   },
   {
    "key": "ull",
@@ -4542,10 +4850,26 @@
    "tracks": 1,
    "bandcamp": "",
    "instagram": "",
-   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "note": "",
    "big": false,
-   "years": [],
-   "status": "unknown"
+   "handNote": "",
+   "guessed": false,
+   "bc": null,
+   "soundcloud": "https://soundcloud.com/wetimeaudiohouse",
+   "sc": {
+    "tracks": 47,
+    "followers": 323,
+    "last": "2025-08-03",
+    "perYear": {
+     "2021": 18,
+     "2022": 12,
+     "2023": 12,
+     "2024": 2,
+     "2025": 3
+    }
+   },
+   "status": "quiet",
+   "years": []
   },
   {
    "key": "westmineral",
@@ -4636,12 +4960,38 @@
     237
    ],
    "tracks": 1,
-   "bandcamp": "",
-   "instagram": "",
-   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "bandcamp": "https://yegork4.bandcamp.com",
+   "instagram": "https://www.instagram.com/yegorka.de/",
+   "note": "",
    "big": false,
-   "years": [],
-   "status": "unknown"
+   "handNote": "",
+   "guessed": false,
+   "bc": {
+    "total": 25,
+    "albums": 21,
+    "perYear": {
+     "2018": 3,
+     "2019": 3,
+     "2020": 7,
+     "2021": 3,
+     "2022": 3,
+     "2023": 2,
+     "2024": 3,
+     "2026": 1
+    },
+    "last": "2026-04-17",
+    "lastTitle": "bungalovv – bungalovv - Homecoming [YGK025]",
+    "upcoming": [],
+    "location": "Berlin, Germany",
+    "links": [
+     "https://www.instagram.com/yegorka.de/",
+     "http://www.yegorka.de"
+    ]
+   },
+   "soundcloud": "",
+   "sc": null,
+   "status": "active",
+   "years": []
   },
   {
    "key": "yvette",
@@ -4837,13 +5187,173 @@
     202
    ],
    "tracks": 0,
-   "bandcamp": "",
+   "bandcamp": "https://year0001.bandcamp.com",
    "instagram": "",
-   "note": "no Bandcamp found (own shop or another domain?) — ✎ to set it",
+   "note": "",
    "big": false,
-   "years": [],
-   "status": "unknown"
+   "handNote": "",
+   "guessed": false,
+   "bc": {
+    "total": 65,
+    "albums": 39,
+    "perYear": {
+     "2017": 1,
+     "2019": 1,
+     "2020": 3,
+     "2021": 9,
+     "2022": 3,
+     "2023": 5,
+     "2024": 14,
+     "2025": 22,
+     "2026": 7
+    },
+    "last": "2026-11-26",
+    "lastTitle": "Double Virgo – City Zen",
+    "upcoming": [],
+    "location": "Stockholm, Sweden",
+    "links": [
+     "http://year0001.com"
+    ]
+   },
+   "soundcloud": "",
+   "sc": null,
+   "status": "active",
+   "years": []
   }
  ],
- "fixed": {}
+ "fixed": {
+  "soak": {
+   "bandcamp": "https://s0ak.bandcamp.com",
+   "soundcloud": "",
+   "kind": "label",
+   "note": "",
+   "updated": 1796232585406
+  },
+  "muzik": {
+   "bandcamp": "",
+   "soundcloud": "https://soundcloud.com/xross_label",
+   "kind": "label",
+   "note": "now called Xross on SoundCloud (muzik-label.bandcamp.com is gone)",
+   "updated": 1796232585406
+  },
+  "unseelie": {
+   "bandcamp": "https://unseelie-nyc.bandcamp.com",
+   "soundcloud": "",
+   "kind": "label",
+   "note": "",
+   "updated": 1796232585406
+  },
+  "lom": {
+   "bandcamp": "https://zvukolom.bandcamp.com",
+   "soundcloud": "",
+   "kind": "label",
+   "note": "",
+   "updated": 1796232585406
+  },
+  "glint": {
+   "bandcamp": "https://divineglintmusic.bandcamp.com",
+   "soundcloud": "",
+   "kind": "label",
+   "note": "",
+   "updated": 1796232585406
+  },
+  "ost": {
+   "bandcamp": "https://o-s-t.bandcamp.com",
+   "soundcloud": "",
+   "kind": "label",
+   "note": "",
+   "updated": 1796232585406
+  },
+  "colorinc": {
+   "bandcamp": "",
+   "soundcloud": "https://soundcloud.com/color-inc",
+   "kind": "label",
+   "note": "",
+   "updated": 1796232585406
+  },
+  "mirrorworld": {
+   "bandcamp": "https://mirrrorworld.bandcamp.com",
+   "soundcloud": "",
+   "kind": "label",
+   "note": "",
+   "updated": 1796232585406
+  },
+  "bientotveuves": {
+   "bandcamp": "https://bienttveuves.bandcamp.com",
+   "soundcloud": "",
+   "kind": "label",
+   "note": "",
+   "updated": 1796232585406
+  },
+  "gsv": {
+   "bandcamp": "https://globalsv.bandcamp.com",
+   "soundcloud": "",
+   "kind": "label",
+   "note": "",
+   "updated": 1796232585406
+  },
+  "glamer": {
+   "bandcamp": "https://glam3r.bandcamp.com",
+   "soundcloud": "https://soundcloud.com/glam3r",
+   "kind": "label",
+   "note": "found from its track's album (hydrarchy remixes, glam3r, Barcelona) — check it's theirs",
+   "updated": 1796232585406
+  },
+  "kazumichikomatsu": {
+   "bandcamp": "https://madegg.bandcamp.com",
+   "soundcloud": "",
+   "kind": "friend",
+   "note": "a person — Kazumichi Komatsu = Madegg",
+   "updated": 1796232585406
+  },
+  "mmmeaningful": {
+   "bandcamp": "",
+   "soundcloud": "https://soundcloud.com/julekploski",
+   "kind": "friend",
+   "note": "just Julek (Julek Ploski)",
+   "updated": 1796232585406
+  },
+  "musicpackage": {
+   "bandcamp": "",
+   "soundcloud": "",
+   "kind": "label",
+   "note": "not sure what it is — its Bandcamp (musicpackage.bandcamp.com) is gone",
+   "updated": 1796232585406
+  },
+  "puro": {
+   "bandcamp": "",
+   "soundcloud": "",
+   "kind": "label",
+   "note": "not sure what it is (Kemialliset Ystävät – Kasino, #251)",
+   "updated": 1796232585406
+  },
+  "ufonic": {
+   "bandcamp": "https://shiftedsonicencounters.bandcamp.com",
+   "soundcloud": "",
+   "kind": "label",
+   "note": "its Bandcamp is called Shifted Sonic Encounters (links to ufonic.net)",
+   "updated": 1796232585406
+  },
+  "wetimeaudiohouse": {
+   "bandcamp": "",
+   "soundcloud": "https://soundcloud.com/wetimeaudiohouse",
+   "kind": "label",
+   "note": "",
+   "updated": 1796232585406
+  },
+  "yegorka": {
+   "bandcamp": "https://yegork4.bandcamp.com",
+   "soundcloud": "",
+   "kind": "label",
+   "note": "",
+   "updated": 1796232585406
+  },
+  "year1000": {
+   "bandcamp": "https://year0001.bandcamp.com",
+   "soundcloud": "",
+   "kind": "label",
+   "note": "",
+   "updated": 1796232585406
+  }
+ }
 }

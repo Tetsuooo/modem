@@ -971,6 +971,40 @@
    "status": "active"
   },
   {
+   "name": "jonaš gruska",
+   "kind": "friend",
+   "years": [],
+   "bandcamp": "https://jonasgruska.bandcamp.com",
+   "soundcloud": "",
+   "instagram": "",
+   "note": "",
+   "manual": true,
+   "bc": {
+    "total": 15,
+    "albums": 15,
+    "perYear": {
+     "2012": 1,
+     "2013": 2,
+     "2014": 2,
+     "2015": 2,
+     "2016": 3,
+     "2017": 2,
+     "2018": 2,
+     "2026": 1
+    },
+    "last": "2026-05-16",
+    "lastTitle": "Jonáš Gruska – Juggler / ジャグラー",
+    "upcoming": [],
+    "location": "Slovakia",
+    "links": [
+     "http://jonasgru.sk",
+     "http://facebook.com/jonas.gruska",
+     "https://lom.audio"
+    ]
+   },
+   "status": "active"
+  },
+  {
    "name": "Katharsis",
    "kind": "label",
    "years": [
@@ -1782,5 +1816,14 @@
    },
    "status": "active"
   }
- ]
+ ],
+ "manual": {
+  "jonasgruska": {
+   "name": "jonaš gruska",
+   "kind": "friend",
+   "bandcamp": "https://jonasgruska.bandcamp.com",
+   "soundcloud": "",
+   "updated": 1796231912191
+  }
+ }
 }

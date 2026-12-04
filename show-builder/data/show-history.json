@@ -1,5 +1,41 @@
 [
   {
+    "showNumber": "245",
+    "clearedAt": "2026-12-03T13:49:42.513Z",
+    "tracks": [
+      {
+        "title": "8",
+        "artist": "4h4",
+        "url": "https://soundcloud.com/4hal4/flower-symbol"
+      },
+      {
+        "title": "暗十(ANT)",
+        "artist": "YNO",
+        "url": "https://soundcloud.com/user-252471624/ant"
+      },
+      {
+        "title": "this song is cursed be careful",
+        "artist": "student of life 🧬🧪🦠",
+        "url": "https://soundcloud.com/mazin-976721269/this-song-is-cursed-be-careful"
+      },
+      {
+        "title": "02 Lyra's Theme",
+        "artist": "Porkbelly",
+        "url": "https://soundcloud.com/nkieve8/02-lyras-theme-2"
+      },
+      {
+        "title": "07 Delirium",
+        "artist": "orchid",
+        "url": "https://soundcloud.com/nkieve8/07x-7"
+      },
+      {
+        "title": "05 Presence",
+        "artist": "Minoyimn",
+        "url": "https://soundcloud.com/nkieve8/05x-5"
+      }
+    ]
+  },
+  {
     "showNumber": "251",
     "clearedAt": "2026-11-19T16:32:51.741Z",
     "tracks": [
