@@ -78,6 +78,11 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
   `/assets/modem-archive.json` there); nothing in src/ or docs/ changes. No cover (that comes from radioštudent).
 - 2026-12-04: **s1m0nc3ll0's list** (the first) formatted: labels from each release's own Bandcamp
   (JSON-LD publisher / recordLabel) or SoundCloud (label_name / ℗ line); artist's own page with no label = "self-released".
+- **View on page** also fetches each name's small heading picture (`list-logos.js`: Bandcamp "about" photo,
+  else SoundCloud avatar — the same as scripts/build-label-logos.js) into src/assets/label_logos +
+  label-logos.json; the preview serves them from src/, the next build copies them to docs/ (both count
+  as publish output in repo-changes.js). An **empty line** in a list's picks = `<br>&nbsp;` at the end of
+  the line above (the site's scraper drops empty paragraphs).
 - **On the Surface:** Sync, **restart the builder**, Sync again — *then* touch the Year-end list
   (the first Sync still runs the old code).
 

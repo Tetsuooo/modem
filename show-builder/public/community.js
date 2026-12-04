@@ -73,6 +73,20 @@
     return { text: s, label, url };
   }
   const picksOf = (p) => String(p.picks || '').split(/\r?\n/).map(parsePick).filter(Boolean);
+  // the picks with the empty lines between them (one empty line in the post for any run of them,
+  // none at the start or the end) — Matej 2026-12-04: an empty line between a list's sections
+  function postLines(p) {
+    const out = [];
+    let gap = false;
+    for (const line of String(p.picks || '').split(/\r?\n/)) {
+      const k = parsePick(line);
+      if (!k) { gap = out.length > 0; continue; }
+      if (gap) out.push(null);
+      gap = false;
+      out.push(k);
+    }
+    return out;
+  }
 
   // ---------- loading + saving ---------------------------------------------------------
   async function load() {
@@ -229,7 +243,7 @@
         <div><div class="cl-cap">formatted — one per line: <code>Artist - Title (Label) | link</code></div><textarea data-k="picks" rows="12" placeholder="Barker - Stochastic Drift (Smalltown Supersound) | https://sambarker.bandcamp.com/album/stochastic-drift">${esc(p.picks || '')}</textarea></div>
       </div>
       <div class="cl-cap">${picks.length ? `${picks.length} picks, as they'll look:` : 'no formatted picks yet.'}${picks.length && !['formatted', 'published'].includes(p.status) ? ' <span class="cl-warn">— set the status to "formatted" to put them in the post</span>' : ''}</div>
-      <div class="cl-preview">${picks.map((k) => `<div>${k.url ? `<a href="${escAttr(k.url)}" target="_blank" rel="noopener">${esc(k.text)}</a>` : esc(k.text)}${k.label ? ` (${esc(k.label)})` : ''}${k.url ? '' : ' <span class="cl-warn">— no link</span>'}</div>`).join('')}</div>
+      <div class="cl-preview">${postLines(p).map((k) => !k ? '<div>&nbsp;</div>' : `<div>${k.url ? `<a href="${escAttr(k.url)}" target="_blank" rel="noopener">${esc(k.text)}</a>` : esc(k.text)}${k.label ? ` (${esc(k.label)})` : ''}${k.url ? '' : ' <span class="cl-warn">— no link</span>'}</div>`).join('')}</div>
     </div>`;
   }
 
@@ -328,7 +342,10 @@
       try {
         const r = await post('/cl/view', { year: S.year });
         if (!r.ok) throw new Error(r.error);
-        w.location = r.url; el('clViewNote').textContent = '';
+        w.location = r.url;
+        const added = (r.logos || []).filter((l) => l.status === 'new').map((l) => l.name);
+        const none = (r.logos || []).filter((l) => l.status === 'none').map((l) => l.name);
+        el('clViewNote').textContent = [added.length ? `new picture for ${added.join(', ')}` : '', none.length ? `no picture found for ${none.join(', ')}` : ''].filter(Boolean).join(' · ');
       } catch (e) { if (w) w.close(); el('clViewNote').textContent = '✖ ' + (e.message || e); }
     };
     body.querySelectorAll('.cl-post a').forEach((a) => { a.target = '_blank'; a.rel = 'noopener'; });

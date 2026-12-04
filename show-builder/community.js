@@ -65,6 +65,20 @@ function parsePick(line) {
   return { text: s, label, url };
 }
 const picksOf = (p) => String(p.picks || '').split(/\r?\n/).map(parsePick).filter(Boolean);
+// the picks with the empty lines between them (one empty line in the post for any run of them,
+// none at the start or the end) — Matej 2026-12-04: an empty line between a list's sections
+function postLines(p) {
+  const out = [];
+  let gap = false;
+  for (const line of String(p.picks || '').split(/\r?\n/)) {
+    const k = parsePick(line);
+    if (!k) { gap = out.length > 0; continue; }
+    if (gap) out.push(null);
+    gap = false;
+    out.push(k);
+  }
+  return out;
+}
 
 function postHtml(yearData) {
   const people = (yearData.people || []).filter((p) => !p.deleted && ['formatted', 'published'].includes(p.status) && picksOf(p).length)
@@ -74,7 +88,10 @@ function postHtml(yearData) {
   for (const p of people) {
     const link = p.soundcloud || p.bandcamp;
     out.push(`<p><strong>${escapeHtml(p.name)} ////</strong>${link ? `<a href="${escapeHtml(link)}"><strong>///////</strong></a>` : '<strong>///////</strong>'}<strong>///////</strong></p>`);
-    for (const k of picksOf(p)) {
+    for (const k of postLines(p)) {
+      // an empty line = a line break at the end of the line above it: the site's scraper
+      // (scripts/scrape-modem.js cleanBody) drops empty paragraphs, but keeps this
+      if (!k) { out[out.length - 1] = out[out.length - 1].replace(/<\/p>$/, '<br>&nbsp;</p>'); continue; }
       const t = escapeHtml(k.text);
       out.push(`<p>${k.url ? `<a href="${escapeHtml(k.url)}">${t}</a>` : t}${k.label ? ` (${escapeHtml(k.label)})` : ''}</p>`);
     }
@@ -172,7 +189,10 @@ function mount(app) {
       const all = readJson(FILE, {});
       const { html, count } = postHtml(all[year] || emptyYear());
       if (!count) return res.status(400).json({ ok: false, error: 'nobody at "formatted" or "published" yet — nothing to show' });
-      const names = (all[year].people || []).filter((p) => !p.deleted && ['formatted', 'published'].includes(p.status) && picksOf(p).length).map((p) => p.name);
+      const ready = (all[year].people || []).filter((p) => !p.deleted && ['formatted', 'published'].includes(p.status) && picksOf(p).length);
+      const names = ready.map((p) => p.name);
+      // each name's small picture, as the published lists have (list-logos.js) — fetched once
+      const logos = require('./list-logos').ensureLogos(ready);
       const slug = `modem-community-lists-${year}-preview`;
       const page = `<!doctype html><html><head><meta property="og:title" content="${escapeHtml(`modem community lists ${year}`)}"></head><body>
 <div class="field field--name-body field__item">
@@ -189,7 +209,7 @@ ${names.map((n) => `<a href="#">${escapeHtml(n)}</a>`).join('\n')}
       rec.title = `modem community lists ${year} — preview (not on the site yet)`;
       rec.url = '';
       const base = await require('./site-tools').previewDraftRecord(rec);
-      res.json({ ok: true, url: `${base}/${slug}`, count });
+      res.json({ ok: true, url: `${base}/${slug}`, count, logos });
     } catch (e) {
       res.status(500).json({ ok: false, error: String(e.message || e) });
     }

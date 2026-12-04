@@ -16,6 +16,7 @@ const { getArchive } = require('./archive-cache');
 const { playersBySeg, decode } = require('../scripts/track-order');
 
 const DOCS_DIR = path.join(__dirname, '..', 'docs');
+const SRC_ASSETS = path.join(__dirname, '..', 'src', 'assets');
 const LIVE_SITE = 'https://modemodemodem.xyz';
 
 // Same key the site uses to tell "the same name styled differently" apart
@@ -159,7 +160,16 @@ function ensurePreview(port) {
         res.set('Cache-Control', 'no-store').json(data);
       } catch (e) { next(); }
     });
+    // the small pictures next to list headings: the built ones + any fetched for a list not
+    // built yet (list-logos.js writes src/assets — the next build copies them into docs/)
+    app.get('/assets/label-logos.json', (req, res, next) => {
+      try {
+        const read = (f) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : {});
+        res.set('Cache-Control', 'no-store').json({ ...read(path.join(DOCS_DIR, 'assets', 'label-logos.json')), ...read(path.join(SRC_ASSETS, 'label-logos.json')) });
+      } catch (e) { next(); }
+    });
     app.use(express.static(DOCS_DIR, { etag: false, lastModified: false, cacheControl: false }));
+    app.use('/assets/label_logos', express.static(path.join(SRC_ASSETS, 'label_logos'), { etag: false, lastModified: false, cacheControl: false }));
     app.use((req, res) => res.status(404).sendFile(path.join(DOCS_DIR, '404.html')));
     const srv = app.listen(port, '127.0.0.1', () => { previewServer = { srv, port }; resolve(port); });
     srv.on('error', reject);
