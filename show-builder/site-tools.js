@@ -142,10 +142,23 @@ const recordTitle = (r) => r.title || r.slug;
 // script turns /modem-249 into /?/modem-249 for the single-page app — the same
 // fallback here makes show URLs work exactly as they do on the live site.
 let previewServer = null;
+let previewPortWanted = 8091;
+// "View on page" (Community lists → Post HTML, Matej 2026-12-04): a list not posted yet, shown
+// in the local preview as if it were in the archive — served only by the preview, nothing
+// in src/ or docs/ changes. One at a time; null = the archive as built.
+let draftRecord = null;
 function ensurePreview(port) {
   if (previewServer) return Promise.resolve(previewServer.port);
   return new Promise((resolve, reject) => {
     const app = express();
+    app.get('/assets/modem-archive.json', (req, res, next) => {
+      if (!draftRecord) return next();
+      try {
+        const data = JSON.parse(fs.readFileSync(path.join(DOCS_DIR, 'assets', 'modem-archive.json'), 'utf8'));
+        data.records = [...(data.records || []).filter((r) => r.slug !== draftRecord.slug), draftRecord];
+        res.set('Cache-Control', 'no-store').json(data);
+      } catch (e) { next(); }
+    });
     app.use(express.static(DOCS_DIR, { etag: false, lastModified: false, cacheControl: false }));
     app.use((req, res) => res.status(404).sendFile(path.join(DOCS_DIR, '404.html')));
     const srv = app.listen(port, '127.0.0.1', () => { previewServer = { srv, port }; resolve(port); });
@@ -153,8 +166,17 @@ function ensurePreview(port) {
   });
 }
 
+// a draft record into the local preview → its base address
+async function previewDraftRecord(rec) {
+  if (!fs.existsSync(path.join(DOCS_DIR, 'index.html'))) throw new Error('the site has not been built on this computer yet');
+  draftRecord = rec;
+  const port = await ensurePreview(previewPortWanted);
+  return `http://localhost:${port}`;
+}
+
 function mount(app, opts = {}) {
   const previewPort = opts.previewPort || 8091;
+  previewPortWanted = previewPort;
 
   // ---------- /site/records — every show + year-end list, for the picker ----
   app.get('/site/records', (req, res) => {
@@ -236,4 +258,4 @@ function mount(app, opts = {}) {
   });
 }
 
-module.exports = { mount, headingsFor };
+module.exports = { mount, headingsFor, previewDraftRecord };

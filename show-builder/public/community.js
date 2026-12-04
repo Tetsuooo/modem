@@ -306,7 +306,8 @@
       <p class="ye-hint">Everyone at <b>formatted</b> or <b>published</b> with picks goes in, A–Z, in the shape of the 2025 post. ${ready.length} in${waiting.length ? `; still waiting on ${waiting.length} (${waiting.map((p) => esc(p.name)).join(', ')})` : ''}.</p>
       <label class="cl-cap">first line (empty = "★ ${ready.length} labels and friends in alphabetical order and ${ready.length} of their best-of lists in no particular order ★")</label>
       <input id="clIntro" class="sc-input cl-intro" value="${escAttr(S.intro.text || '')}">
-      <div class="cl-bar"><button id="clCopy" class="ye-btn ye-in">Copy HTML</button><span id="clCopied" class="status"></span></div>
+      <div class="cl-bar"><button id="clCopy" class="ye-btn ye-in">Copy HTML</button><span id="clCopied" class="status"></span>
+        <button id="clView" class="ye-btn" title="opens the list the way it will look on the modem site (a local preview — nothing is published)"${ready.length ? '' : ' disabled'}>View on page ↗</button><span id="clViewNote" class="status"></span></div>
       <textarea id="clHtml" class="cl-html" rows="12" readonly>${esc(j.html || '')}</textarea>
       ${S.record && S.year < new Date().getFullYear() ? `<div class="cl-site"><div class="cl-cap">${S.year} is a record of who was asked (${esc(S.record)}) — its list is already on the site, so there's no "Put it on the site" here.</div></div>` : `<div class="cl-site">
         <div class="cl-site-head">Put it on the site</div>
@@ -321,6 +322,15 @@
       <div class="cl-post">${j.html || ''}</div>`;
     el('clIntro').onchange = async (e) => { S.intro = { text: e.target.value }; await post('/cl/intro', { year: S.year, text: e.target.value }); renderPost(); };
     el('clCopy').onclick = async () => { await navigator.clipboard.writeText(el('clHtml').value); el('clCopied').textContent = 'copied ✔'; };
+    el('clView').onclick = async () => {
+      const w = window.open('', '_blank'); // opened at the click, or the browser blocks it
+      el('clViewNote').textContent = 'opening…';
+      try {
+        const r = await post('/cl/view', { year: S.year });
+        if (!r.ok) throw new Error(r.error);
+        w.location = r.url; el('clViewNote').textContent = '';
+      } catch (e) { if (w) w.close(); el('clViewNote').textContent = '✖ ' + (e.message || e); }
+    };
     body.querySelectorAll('.cl-post a').forEach((a) => { a.target = '_blank'; a.rel = 'noopener'; });
     if (!el('clBuild')) return; // (a past year kept as a record: nothing to put on the site)
     el('clPostUrl').onchange = (e) => { try { localStorage.setItem('cl-post-url-' + S.year, e.target.value.trim()); } catch (_) { /* fine */ } };

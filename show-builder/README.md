@@ -72,6 +72,12 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
   "own"), modem's own best-releases picks, modem shows (all years), this year's invite. Filters: made a
   list / picked 2+ / everyone; click a row = per-year picks with links; CSV. Years not in the archive
   yet come from this tab's formatted / published lists. Pick lines without a "(Label)" aren't counted.
+- Post HTML → **View on page ↗** (`POST /cl/view`): the post as the site will show it, before it's on
+  radioštudent — the same HTML read by the site's own scraper (`parsePage`) as a record
+  `modem-community-lists-<year>-preview`, served only by the local preview (site-tools.js swaps it into
+  `/assets/modem-archive.json` there); nothing in src/ or docs/ changes. No cover (that comes from radioštudent).
+- 2026-12-04: **s1m0nc3ll0's list** (the first) formatted: labels from each release's own Bandcamp
+  (JSON-LD publisher / recordLabel) or SoundCloud (label_name / ℗ line); artist's own page with no label = "self-released".
 - **On the Surface:** Sync, **restart the builder**, Sync again — *then* touch the Year-end list
   (the first Sync still runs the old code).
 

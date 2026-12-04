@@ -163,6 +163,38 @@ function mount(app) {
     res.json({ ok: true });
   });
 
+  // "View on page": the post as it will look on the site, before it's on radioštudent — the
+  // same HTML, read by the site's own scraper (scripts/scrape-modem.js parsePage) as if it were
+  // the radioštudent page, and shown in the local preview of the built site (site-tools.js)
+  app.post('/cl/view', async (req, res) => {
+    try {
+      const year = Number((req.body || {}).year) || new Date().getFullYear();
+      const all = readJson(FILE, {});
+      const { html, count } = postHtml(all[year] || emptyYear());
+      if (!count) return res.status(400).json({ ok: false, error: 'nobody at "formatted" or "published" yet — nothing to show' });
+      const names = (all[year].people || []).filter((p) => !p.deleted && ['formatted', 'published'].includes(p.status) && picksOf(p).length).map((p) => p.name);
+      const slug = `modem-community-lists-${year}-preview`;
+      const page = `<!doctype html><html><head><meta property="og:title" content="${escapeHtml(`modem community lists ${year}`)}"></head><body>
+<div class="field field--name-body field__item">
+${html}
+</div>
+<div class="field field--name-field-zalozba">
+${names.map((n) => `<a href="#">${escapeHtml(n)}</a>`).join('\n')}
+</div>
+</body></html>`;
+      const { parsePage } = require('../scripts/scrape-modem.js');
+      const rec = parsePage(slug, page, 'list');
+      const d = new Date();
+      rec.date = `${d.getDate()}. ${d.getMonth() + 1}. ${d.getFullYear()}`;
+      rec.title = `modem community lists ${year} — preview (not on the site yet)`;
+      rec.url = '';
+      const base = await require('./site-tools').previewDraftRecord(rec);
+      res.json({ ok: true, url: `${base}/${slug}`, count });
+    } catch (e) {
+      res.status(500).json({ ok: false, error: String(e.message || e) });
+    }
+  });
+
   app.get('/cl/html', (req, res) => {
     const year = Number(req.query.year) || new Date().getFullYear();
     const all = readJson(FILE, {});
