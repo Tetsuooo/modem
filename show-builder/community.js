@@ -190,7 +190,6 @@ function mount(app) {
       const { html, count } = postHtml(all[year] || emptyYear());
       if (!count) return res.status(400).json({ ok: false, error: 'nobody at "formatted" or "published" yet — nothing to show' });
       const ready = (all[year].people || []).filter((p) => !p.deleted && ['formatted', 'published'].includes(p.status) && picksOf(p).length);
-      const names = ready.map((p) => p.name);
       // each name's small picture, as the published lists have (list-logos.js) — fetched once
       const logos = require('./list-logos').ensureLogos(ready);
       const slug = `modem-community-lists-${year}-preview`;
@@ -198,8 +197,11 @@ function mount(app) {
 <div class="field field--name-body field__item">
 ${html}
 </div>
+<div class="field field--name-field-umetniki">
+${ready.filter((p) => p.kind === 'friend').map((p) => `<a href="#">${escapeHtml(p.name)}</a>`).join('\n')}
+</div>
 <div class="field field--name-field-zalozba">
-${names.map((n) => `<a href="#">${escapeHtml(n)}</a>`).join('\n')}
+${ready.filter((p) => p.kind !== 'friend').map((p) => `<a href="#">${escapeHtml(p.name)}</a>`).join('\n')}
 </div>
 </body></html>`;
       const { parsePage } = require('../scripts/scrape-modem.js');

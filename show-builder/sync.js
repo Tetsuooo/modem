@@ -216,6 +216,37 @@ function mergeYearEnd(local, remote) {
   return out;
 }
 
+// The same name twice in one year (2026-12-05: a Sync brought back 29 people the Surface still
+// had from 12-02 under other ids — the PC had them under new ids, so both stayed): the newest
+// copy stays and takes any field only the other has; the other is marked removed (the same
+// marker ✕ leaves), so it can't come back from the other computer either.
+const nameKey = (s) => String(s || '').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^\p{L}\p{N}]/gu, '');
+const FOLD_FIELDS = ['where', 'whereNote', 'handle', 'notes', 'bandcamp', 'soundcloud', 'raw', 'picks'];
+function foldSameName(people) {
+  const groups = new Map();
+  for (const p of people) {
+    const k = nameKey(p.name);
+    if (p.deleted || !k) continue;
+    if (!groups.has(k)) groups.set(k, []);
+    groups.get(k).push(p);
+  }
+  const replace = new Map(); // id -> new copy
+  const now = Date.now();
+  for (const g of groups.values()) {
+    if (g.length < 2) continue;
+    g.sort((x, z) => (z.updated || 0) - (x.updated || 0));
+    const keep = { ...g[0] };
+    let filled = false;
+    for (const other of g.slice(1)) {
+      for (const f of FOLD_FIELDS) if (!keep[f] && other[f]) { keep[f] = other[f]; filled = true; }
+      replace.set(other.id, { ...other, deleted: true, updated: now });
+    }
+    if (filled) keep.updated = now;
+    replace.set(keep.id, keep);
+  }
+  return people.map((p) => replace.get(p.id) || p);
+}
+
 // year → its people merged one by one (the newer `updated` wins); the intro line likewise
 function mergeCommunity(local, remote) {
   const out = {};
@@ -229,7 +260,7 @@ function mergeCommunity(local, remote) {
       if (!had || (p.updated || 0) > (had.updated || 0)) byId.set(p.id, p);
     }
     const ia = a.intro || { updated: 0 }, ib = b.intro || { updated: 0 };
-    out[y] = { ...b, ...a, people: [...byId.values()], intro: (ia.updated || 0) > (ib.updated || 0) || !b.intro ? ia : ib };
+    out[y] = { ...b, ...a, people: foldSameName([...byId.values()]), intro: (ia.updated || 0) > (ib.updated || 0) || !b.intro ? ia : ib };
   }
   return out;
 }
