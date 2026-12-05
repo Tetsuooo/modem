@@ -2437,16 +2437,16 @@
     "artwork": "https://f4.bcbits.com/img/a2501546216_16.jpg",
     "releaseDate": "2026-07-10",
     "trackCount": 5,
-    "duration": 368,
+    "duration": 1241,
     "type": "EP",
     "tracks": [
      {
       "id": 2039016272,
       "title": "gears inside",
       "artist": "",
-      "url": null,
-      "duration": null,
-      "playable": false
+      "url": "https://prototypemoney.bandcamp.com/track/gears-inside",
+      "duration": 124,
+      "playable": true
      },
      {
       "id": 3056275617,
@@ -2460,25 +2460,25 @@
       "id": 2354937698,
       "title": "off the map",
       "artist": "",
-      "url": null,
-      "duration": null,
-      "playable": false
+      "url": "https://prototypemoney.bandcamp.com/track/off-the-map",
+      "duration": 178,
+      "playable": true
      },
      {
       "id": 170974726,
       "title": "home means home",
       "artist": "",
-      "url": null,
-      "duration": null,
-      "playable": false
+      "url": "https://prototypemoney.bandcamp.com/track/home-means-home",
+      "duration": 365,
+      "playable": true
      },
      {
       "id": 4248948939,
       "title": "mute",
       "artist": "",
-      "url": null,
-      "duration": null,
-      "playable": false
+      "url": "https://prototypemoney.bandcamp.com/track/mute",
+      "duration": 206,
+      "playable": true
      }
     ],
     "shows": [
@@ -3526,6 +3526,92 @@
      "mati 1"
     ],
     "year": 5026
+   },
+   {
+    "key": "sc:t:2449207710",
+    "source": "soundcloud",
+    "kind": "track",
+    "scId": "2449207710",
+    "title": "-",
+    "artist": "guu",
+    "account": "guu",
+    "label": null,
+    "labelFrom": null,
+    "url": "https://soundcloud.com/guu_neru/qycajruof7wa",
+    "artistUrl": "https://soundcloud.com/guu_neru",
+    "labelUrl": null,
+    "artwork": "https://i1.sndcdn.com/artworks-JxbpkiONp5iBTe2Y-spxzyQ-t500x500.jpg",
+    "releaseDate": "2026-12-03",
+    "trackCount": 1,
+    "duration": 175,
+    "type": "single",
+    "tracks": [
+     {
+      "id": 2449207710,
+      "title": "-",
+      "artist": "guu",
+      "url": "https://soundcloud.com/guu_neru/qycajruof7wa",
+      "duration": 175,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 253,
+      "tracks": [
+       "2449207710"
+      ],
+      "draft": true
+     }
+    ],
+    "playedTracks": 1,
+    "credits": [
+     "guu"
+    ],
+    "year": 2026
+   },
+   {
+    "key": "sc:t:2448650376",
+    "source": "soundcloud",
+    "kind": "track",
+    "scId": "2448650376",
+    "title": "-",
+    "artist": "guu",
+    "account": "guu",
+    "label": null,
+    "labelFrom": null,
+    "url": "https://soundcloud.com/guu_neru/mlrqwe3fz88l",
+    "artistUrl": "https://soundcloud.com/guu_neru",
+    "labelUrl": null,
+    "artwork": "https://i1.sndcdn.com/artworks-HBOYb9hCJi438y0D-YD6taw-t500x500.jpg",
+    "releaseDate": "2026-12-02",
+    "trackCount": 1,
+    "duration": 81,
+    "type": "single",
+    "tracks": [
+     {
+      "id": 2448650376,
+      "title": "-",
+      "artist": "guu",
+      "url": "https://soundcloud.com/guu_neru/mlrqwe3fz88l",
+      "duration": 81,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 253,
+      "tracks": [
+       "2448650376"
+      ],
+      "draft": true
+     }
+    ],
+    "playedTracks": 1,
+    "credits": [
+     "guu"
+    ],
+    "year": 2026
    },
    {
     "key": "sc:p:2331758121",
@@ -13449,7 +13535,7 @@
     "source": "bandcamp",
     "kind": "album",
     "albumId": "1335763063",
-    "trackId": "3572842796",
+    "trackId": "492702250",
     "title": "Telegogue",
     "artist": "Charlie Thall",
     "account": "Artetetra",
@@ -13461,7 +13547,7 @@
     "artwork": "https://f4.bcbits.com/img/a1787241538_16.jpg",
     "releaseDate": "2026-07-29",
     "trackCount": 11,
-    "duration": 299,
+    "duration": 1736,
     "type": "LP",
     "tracks": [
      {
@@ -13476,33 +13562,33 @@
       "id": 2692444907,
       "title": "Stevings 7th Stomach",
       "artist": "",
-      "url": null,
-      "duration": null,
-      "playable": false
+      "url": "https://artetetra.bandcamp.com/track/stevings-7th-stomach",
+      "duration": 195,
+      "playable": true
      },
      {
       "id": 2635456567,
       "title": "Meeted My Maker",
       "artist": "",
-      "url": null,
-      "duration": null,
-      "playable": false
+      "url": "https://artetetra.bandcamp.com/track/meeted-my-maker",
+      "duration": 149,
+      "playable": true
      },
      {
       "id": 3470772255,
       "title": "Our Fosters",
       "artist": "",
-      "url": null,
-      "duration": null,
-      "playable": false
+      "url": "https://artetetra.bandcamp.com/track/our-fosters",
+      "duration": 193,
+      "playable": true
      },
      {
       "id": 1328179294,
       "title": "Zoo People",
       "artist": "",
-      "url": null,
-      "duration": null,
-      "playable": false
+      "url": "https://artetetra.bandcamp.com/track/zoo-people",
+      "duration": 141,
+      "playable": true
      },
      {
       "id": 3572842796,
@@ -13516,41 +13602,41 @@
       "id": 834128660,
       "title": "Winning Animation",
       "artist": "",
-      "url": null,
-      "duration": null,
-      "playable": false
+      "url": "https://artetetra.bandcamp.com/track/winning-animation",
+      "duration": 180,
+      "playable": true
      },
      {
       "id": 4290980451,
       "title": "The Earners Cycle",
       "artist": "",
-      "url": null,
-      "duration": null,
-      "playable": false
+      "url": "https://artetetra.bandcamp.com/track/the-earners-cycle",
+      "duration": 138,
+      "playable": true
      },
      {
       "id": 3008144184,
       "title": "Gadget Bastards",
       "artist": "",
-      "url": null,
-      "duration": null,
-      "playable": false
+      "url": "https://artetetra.bandcamp.com/track/gadget-bastards",
+      "duration": 157,
+      "playable": true
      },
      {
       "id": 3432197117,
       "title": "TV Show",
       "artist": "",
-      "url": null,
-      "duration": null,
-      "playable": false
+      "url": "https://artetetra.bandcamp.com/track/tv-show",
+      "duration": 140,
+      "playable": true
      },
      {
       "id": 1087431948,
       "title": "Bella's Swim Trunks",
       "artist": "",
-      "url": null,
-      "duration": null,
-      "playable": false
+      "url": "https://artetetra.bandcamp.com/track/bellas-swim-trunks",
+      "duration": 144,
+      "playable": true
      }
     ],
     "shows": [
@@ -35308,7 +35394,7 @@
    "bc:a:3995800564"
   ],
   "edits": {},
-  "gatheredAt": "2026-12-02T14:55:56.535Z",
+  "gatheredAt": "2026-12-05T09:44:01.812Z",
   "shows": [
    229,
    230,
@@ -35335,9 +35421,13 @@
    251,
    252
   ],
-  "savedAt": 1796319900778,
-  "draftShow": null,
-  "draftSig": "048a6e4a21ee235b"
+  "savedAt": 1796463841812,
+  "draftShow": {
+   "number": 253,
+   "airDate": "7. 12. 2026",
+   "tracks": 2
+  },
+  "draftSig": "2ccea6e90ab2ac7b"
  },
  "aliases": {
   "groups": [
