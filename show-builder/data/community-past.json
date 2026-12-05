@@ -1,1829 +1,1786 @@
 {
- "checkedAt": 1796197449868,
- "rows": [
-  {
-   "name": "111records",
-   "kind": "label",
-   "years": [
-    2023
-   ],
-   "bandcamp": "https://111records.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/111family",
-   "note": "",
-   "bc": {
-    "total": 15,
-    "albums": 12,
-    "perYear": {
-     "2023": 6,
-     "2024": 8,
-     "2025": 1
+  "checkedAt": 1796197449868,
+  "rows": [
+    {
+      "name": "111records",
+      "kind": "label",
+      "years": [
+        2023
+      ],
+      "bandcamp": "https://111records.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/111family",
+      "note": "",
+      "bc": {
+        "total": 15,
+        "albums": 12,
+        "perYear": {
+          "2023": 6,
+          "2024": 8,
+          "2025": 1
+        },
+        "last": "2025-10-16",
+        "lastTitle": "111records – EZMVA2",
+        "upcoming": [],
+        "location": "Budapest, Hungary",
+        "links": [
+          "https://soundcloud.com/111family"
+        ]
+      },
+      "sc": {
+        "tracks": 128,
+        "followers": 1139,
+        "last": "2026-09-15",
+        "perYear": {
+          "2024": 19,
+          "2025": 18,
+          "2026": 3
+        }
+      },
+      "instagram": "",
+      "status": "active"
     },
-    "last": "2025-10-16",
-    "lastTitle": "111records – EZMVA2",
-    "upcoming": [],
-    "location": "Budapest, Hungary",
-    "links": [
-     "https://soundcloud.com/111family"
-    ]
-   },
-   "sc": {
-    "tracks": 128,
-    "followers": 1139,
-    "last": "2026-09-15",
-    "perYear": {
-     "2024": 19,
-     "2025": 18,
-     "2026": 3
+    {
+      "name": "Absurd Trax",
+      "kind": "label",
+      "years": [
+        2022
+      ],
+      "bandcamp": "https://absurdtrax.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/absurd-creation",
+      "note": "",
+      "bc": {
+        "total": 39,
+        "albums": 37,
+        "perYear": {
+          "2018": 7,
+          "2019": 7,
+          "2020": 8,
+          "2021": 7,
+          "2022": 4,
+          "2023": 2,
+          "2024": 2,
+          "2025": 2
+        },
+        "last": "2025-11-28",
+        "lastTitle": "鯖 – 枯渇 [AT-036]",
+        "upcoming": [],
+        "location": "Hong Kong",
+        "links": []
+      },
+      "sc": {
+        "tracks": 320,
+        "followers": 4341,
+        "last": "2025-11-11",
+        "perYear": {
+          "2023": 11,
+          "2024": 14,
+          "2025": 22
+        }
+      },
+      "instagram": "",
+      "status": "quiet"
+    },
+    {
+      "name": "Andy Loebs",
+      "kind": "friend",
+      "years": [
+        2025
+      ],
+      "bandcamp": "https://andyloebs.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/andy-loebs",
+      "note": "",
+      "bc": {
+        "total": 20,
+        "albums": 20,
+        "perYear": {
+          "2016": 1,
+          "2018": 2,
+          "2019": 1,
+          "2020": 5,
+          "2021": 5,
+          "2022": 1,
+          "2023": 2,
+          "2024": 1,
+          "2026": 2
+        },
+        "last": "2026-08-27",
+        "lastTitle": "Andy Loebs – Glide By",
+        "upcoming": [],
+        "location": "New York, New York",
+        "links": []
+      },
+      "sc": {
+        "tracks": 9,
+        "followers": 332,
+        "last": "2023-11-10",
+        "perYear": {
+          "2021": 3,
+          "2022": 2,
+          "2023": 4
+        }
+      },
+      "instagram": "",
+      "status": "active"
+    },
+    {
+      "name": "ArachHE",
+      "kind": "label",
+      "years": [
+        2023
+      ],
+      "bandcamp": "https://arachhe.bandcamp.com",
+      "soundcloud": "",
+      "note": "",
+      "bc": {
+        "total": 21,
+        "albums": 20,
+        "perYear": {
+          "2010": 1,
+          "2012": 2,
+          "2013": 5,
+          "2020": 8,
+          "2021": 1,
+          "2022": 1,
+          "2023": 2,
+          "2024": 1
+        },
+        "last": "2024-06-22",
+        "lastTitle": "Yem gel – Yem gel - 4 3lementals (HE1202401)",
+        "upcoming": [],
+        "location": "UK",
+        "links": []
+      },
+      "instagram": "",
+      "status": "gone"
+    },
+    {
+      "name": "Artetetra",
+      "kind": "label",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bandcamp": "https://artetetra.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/artetetra",
+      "note": "",
+      "bc": {
+        "total": 58,
+        "albums": 57,
+        "perYear": {
+          "2014": 1,
+          "2015": 5,
+          "2016": 6,
+          "2017": 6,
+          "2018": 4,
+          "2019": 2,
+          "2020": 5,
+          "2021": 6,
+          "2022": 5,
+          "2023": 6,
+          "2024": 3,
+          "2025": 4,
+          "2026": 5
+        },
+        "last": "2026-11-13",
+        "lastTitle": "Saturday Night Dengue – Saturday Night Dengue",
+        "upcoming": [],
+        "location": "Milan, Italy",
+        "links": [
+          "https://www.instagram.com/artetetra_records/",
+          "https://www.soundohm.com/label/artetetra"
+        ]
+      },
+      "sc": {
+        "tracks": 144,
+        "followers": 1654,
+        "last": "2026-10-19",
+        "perYear": {
+          "2025": 1,
+          "2026": 31
+        }
+      },
+      "instagram": "https://www.instagram.com/artetetra_records/",
+      "status": "active"
+    },
+    {
+      "name": "Bamboo Shows",
+      "kind": "label",
+      "years": [
+        2025
+      ],
+      "bandcamp": "https://bambooshows.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/bambooshows",
+      "note": "",
+      "bc": {
+        "total": 17,
+        "albums": 17,
+        "perYear": {
+          "2019": 1,
+          "2020": 2,
+          "2021": 2,
+          "2022": 2,
+          "2023": 2,
+          "2024": 4,
+          "2025": 3,
+          "2026": 1
+        },
+        "last": "2026-05-20",
+        "lastTitle": "Apulati Bien – Audiovisual Yonk",
+        "upcoming": [],
+        "location": "Lyon, France",
+        "links": [
+          "http://www.bambooshows.com",
+          "https://soundcloud.com/bambooshows",
+          "https://facebook.com/bambooshows",
+          "https://www.youtube.com/channel/UCmDxEYruiBAjPnnfeCLd3pg",
+          "https://www.instagram.com/erevan_bamboo/"
+        ]
+      },
+      "sc": {
+        "tracks": 332,
+        "followers": 4033,
+        "last": "2026-11-02",
+        "perYear": {
+          "2025": 7,
+          "2026": 20
+        }
+      },
+      "instagram": "https://www.instagram.com/erevan_bamboo/",
+      "status": "active"
+    },
+    {
+      "name": "Benska",
+      "kind": "label",
+      "years": [
+        2022
+      ],
+      "bandcamp": "https://benska.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/radiobenska",
+      "note": "",
+      "bc": {
+        "total": 12,
+        "albums": 8,
+        "perYear": {
+          "2016": 1,
+          "2017": 2,
+          "2018": 1,
+          "2020": 2,
+          "2021": 1,
+          "2023": 4,
+          "2025": 1
+        },
+        "last": "2025-06-03",
+        "lastTitle": "Romanian Soundbath – Let's Find The Time To Get Together Someday Soon",
+        "upcoming": [],
+        "location": "Los Angeles, California",
+        "links": []
+      },
+      "sc": {
+        "tracks": 126,
+        "followers": 702,
+        "last": "2025-07-18",
+        "perYear": {
+          "2023": 4,
+          "2024": 11,
+          "2025": 5
+        }
+      },
+      "instagram": "",
+      "status": "quiet"
+    },
+    {
+      "name": "BFF",
+      "kind": "label",
+      "years": [
+        2024
+      ],
+      "bandcamp": "https://bffmusicbffmusic.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/bffmusicbffmusic",
+      "note": "",
+      "bc": {
+        "total": 13,
+        "albums": 13,
+        "perYear": {
+          "2023": 2,
+          "2024": 4,
+          "2025": 5,
+          "2026": 2
+        },
+        "last": "2026-09-21",
+        "lastTitle": "bogdan sėkalski – Final Boss Poems",
+        "upcoming": [],
+        "location": "Warsaw, Poland",
+        "links": [
+          "https://soundcloud.com/bffmusicbffmusic",
+          "https://www.instagram.com/bffmusic0_0/",
+          "https://www.facebook.com/bffmusicbffmusic"
+        ]
+      },
+      "sc": {
+        "tracks": 120,
+        "followers": 1054,
+        "last": "2026-09-21",
+        "perYear": {
+          "2025": 15,
+          "2026": 22
+        }
+      },
+      "instagram": "https://www.instagram.com/bffmusic0_0/",
+      "status": "active"
+    },
+    {
+      "name": "Blorpus Editions",
+      "kind": "label",
+      "years": [
+        2024
+      ],
+      "bandcamp": "https://blorpuseditions.bandcamp.com",
+      "soundcloud": "",
+      "note": "",
+      "bc": {
+        "total": 58,
+        "albums": 58,
+        "perYear": {
+          "2022": 15,
+          "2023": 14,
+          "2024": 13,
+          "2025": 10,
+          "2026": 6
+        },
+        "last": "2026-09-03",
+        "lastTitle": "Vies – Schaduw / Fleeting Images",
+        "upcoming": [],
+        "location": "Chicago, Illinois",
+        "links": []
+      },
+      "instagram": "",
+      "status": "active"
+    },
+    {
+      "name": "bugtech",
+      "kind": "label",
+      "years": [
+        2023
+      ],
+      "bandcamp": "https://bugtech.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/myelvenspirithatches",
+      "note": "",
+      "bc": {
+        "total": 4,
+        "albums": 4,
+        "perYear": {
+          "2023": 3,
+          "2025": 1
+        },
+        "last": "2025-01-25",
+        "lastTitle": "Various artists – Environ On&On",
+        "upcoming": [],
+        "location": "Seattle, Washington",
+        "links": []
+      },
+      "sc": {
+        "tracks": 29,
+        "followers": 617,
+        "last": "2024-07-02",
+        "perYear": {
+          "2022": 2,
+          "2023": 11,
+          "2024": 1
+        }
+      },
+      "instagram": "",
+      "status": "quiet"
+    },
+    {
+      "name": "Cime",
+      "kind": "label",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "bandcamp": "https://cime-world.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/cime-world",
+      "note": "",
+      "bc": {
+        "total": 12,
+        "albums": 12,
+        "perYear": {
+          "2020": 1,
+          "2021": 2,
+          "2022": 2,
+          "2023": 2,
+          "2024": 2,
+          "2025": 1,
+          "2026": 2
+        },
+        "last": "2026-09-25",
+        "lastTitle": "urge2bite – AG:LX.25.U2B",
+        "upcoming": [],
+        "location": "Leipzig, Germany",
+        "links": [
+          "https://www.instagram.com/cime.world/",
+          "https://soundcloud.com/cime-world"
+        ]
+      },
+      "sc": {
+        "tracks": 145,
+        "followers": 1251,
+        "last": "2026-11-10",
+        "perYear": {
+          "2024": 4,
+          "2025": 33,
+          "2026": 12
+        }
+      },
+      "instagram": "https://www.instagram.com/cime.world/",
+      "status": "active"
+    },
+    {
+      "name": "Clam",
+      "kind": "label",
+      "years": [
+        2023
+      ],
+      "bandcamp": "https://clam-pressure.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/sineraw",
+      "note": "",
+      "bc": {
+        "total": 33,
+        "albums": 32,
+        "perYear": {
+          "2019": 1,
+          "2020": 5,
+          "2021": 5,
+          "2022": 3,
+          "2023": 3,
+          "2024": 4,
+          "2025": 7,
+          "2026": 5
+        },
+        "last": "2026-10-29",
+        "lastTitle": "Dilian – GOLEM",
+        "upcoming": [
+          "2026-12-11 Kuthi Jin – KiNDER PARNAXUS"
+        ],
+        "location": "",
+        "links": [
+          "https://soundcloud.com/clam-pressure,"
+        ]
+      },
+      "sc": {
+        "tracks": 7,
+        "followers": 895,
+        "last": "",
+        "perYear": {}
+      },
+      "instagram": "",
+      "status": "active"
+    },
+    {
+      "name": "Collerette",
+      "kind": "label",
+      "years": [
+        2025
+      ],
+      "bandcamp": "https://collerette.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/collerette",
+      "note": "",
+      "bc": {
+        "total": 2,
+        "albums": 2,
+        "perYear": {
+          "2025": 2
+        },
+        "last": "2025-07-30",
+        "lastTitle": "Betty Hammerschlag – Forever Young",
+        "upcoming": [],
+        "location": "France",
+        "links": [
+          "https://soundcloud.com/collerette"
+        ]
+      },
+      "sc": {
+        "tracks": 22,
+        "followers": 511,
+        "last": "2025-04-13",
+        "perYear": {
+          "2024": 14,
+          "2025": 8
+        }
+      },
+      "instagram": "",
+      "status": "quiet"
+    },
+    {
+      "name": "Copyright420",
+      "kind": "label",
+      "years": [
+        2024
+      ],
+      "bandcamp": "https://copyright420.bandcamp.com",
+      "soundcloud": "",
+      "note": "",
+      "bc": {
+        "total": 92,
+        "albums": 92,
+        "perYear": {
+          "2020": 39,
+          "2021": 21,
+          "2022": 12,
+          "2023": 8,
+          "2024": 3,
+          "2025": 7,
+          "2026": 2
+        },
+        "last": "2026-04-20",
+        "lastTitle": "copyright420.bandcamp.com – *CLICK HERE* Viral Audio clips on copyright420.bandcamp.com Four Hundred & Twenty 2026 Mixtape 1997 Special Edition [420th Anniversary BONUS TRACK Edition].zip",
+        "upcoming": [],
+        "location": "",
+        "links": []
+      },
+      "instagram": "",
+      "status": "active"
+    },
+    {
+      "name": "Daddypower",
+      "kind": "label",
+      "years": [
+        2024
+      ],
+      "bandcamp": "https://daddypower.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/daddypowwer",
+      "note": "",
+      "bc": {
+        "total": 38,
+        "albums": 37,
+        "perYear": {
+          "2011": 1,
+          "2012": 2,
+          "2013": 1,
+          "2014": 1,
+          "2015": 5,
+          "2016": 3,
+          "2017": 2,
+          "2018": 2,
+          "2019": 4,
+          "2020": 2,
+          "2021": 1,
+          "2022": 1,
+          "2023": 1,
+          "2024": 6,
+          "2025": 3,
+          "2026": 3
+        },
+        "last": "2026-11-06",
+        "lastTitle": "文 aa x ato hara – bun",
+        "upcoming": [],
+        "location": "",
+        "links": [
+          "http://soundcloud.com/daddypowwer",
+          "https://daddypower.cc"
+        ]
+      },
+      "sc": {
+        "tracks": 55,
+        "followers": 561,
+        "last": "2018-09-26",
+        "perYear": {
+          "2016": 3,
+          "2017": 46,
+          "2018": 1
+        }
+      },
+      "instagram": "",
+      "status": "active"
+    },
+    {
+      "name": "Exiles",
+      "kind": "label",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "bandcamp": "https://exiles-electronics.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/exiles-electronics",
+      "note": "",
+      "bc": {
+        "total": 93,
+        "albums": 92,
+        "perYear": {
+          "2017": 3,
+          "2018": 10,
+          "2019": 16,
+          "2020": 16,
+          "2021": 12,
+          "2022": 17,
+          "2023": 10,
+          "2024": 4,
+          "2025": 3,
+          "2026": 2
+        },
+        "last": "2026-09-04",
+        "lastTitle": "Natalie Szende – vvvvv",
+        "upcoming": [],
+        "location": "Budapest, Hungary",
+        "links": [
+          "https://www.facebook.com/exileselectronics/",
+          "https://soundcloud.com/exiles-electronics",
+          "https://www.instagram.com/exileselectronics/"
+        ]
+      },
+      "sc": {
+        "tracks": 723,
+        "followers": 3188,
+        "last": "2026-07-03",
+        "perYear": {
+          "2023": 5,
+          "2024": 14,
+          "2025": 12,
+          "2026": 11
+        }
+      },
+      "instagram": "https://www.instagram.com/exileselectronics/",
+      "status": "active"
+    },
+    {
+      "name": "Genot Centre",
+      "kind": "label",
+      "years": [
+        2022
+      ],
+      "bandcamp": "https://genot.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/genotcentre",
+      "note": "",
+      "bc": {
+        "total": 53,
+        "albums": 53,
+        "perYear": {
+          "2015": 5,
+          "2016": 4,
+          "2017": 10,
+          "2018": 14,
+          "2019": 5,
+          "2020": 5,
+          "2021": 4,
+          "2022": 4,
+          "2023": 2
+        },
+        "last": "2023-06-29",
+        "lastTitle": "Bryce Helm – Close You're Eyes Why Smokeing Weed",
+        "upcoming": [],
+        "location": "Prague, Czech Republic",
+        "links": [
+          "https://www.facebook.com/genotcentre",
+          "http://www.soundcloud.com/genotcentre",
+          "https://www.instagram.com/genotcentre/",
+          "https://twitter.com/genotcentre",
+          "https://www.youtube.com/c/GenotCentre"
+        ]
+      },
+      "sc": {
+        "tracks": 196,
+        "followers": 3657,
+        "last": "2023-06-29",
+        "perYear": {
+          "2023": 33
+        }
+      },
+      "instagram": "https://www.instagram.com/genotcentre/",
+      "status": "gone"
+    },
+    {
+      "name": "Gin&Platonic",
+      "kind": "label",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bandcamp": "https://ginandplatonic.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/ginandplatonic",
+      "note": "",
+      "bc": {
+        "total": 32,
+        "albums": 32,
+        "perYear": {
+          "2018": 4,
+          "2019": 6,
+          "2020": 6,
+          "2021": 3,
+          "2022": 3,
+          "2023": 3,
+          "2024": 2,
+          "2025": 4,
+          "2026": 1
+        },
+        "last": "2025-12-27",
+        "lastTitle": "Ursula Sereghy – Unlock",
+        "upcoming": [
+          "2026-12-07 CNDSD – EmptyZip"
+        ],
+        "location": "",
+        "links": [
+          "http://ginandplatonic.online",
+          "https://soundcloud.com/ginandplatonic",
+          "https://www.instagram.com/gin_and_platonic/",
+          "https://www.facebook.com/ginandplatonicmusic/",
+          "https://mastodon.social/@gin_and_platonic"
+        ]
+      },
+      "sc": {
+        "tracks": 175,
+        "followers": 3376,
+        "last": "2026-05-06",
+        "perYear": {
+          "2024": 3,
+          "2025": 18,
+          "2026": 1
+        }
+      },
+      "instagram": "https://www.instagram.com/gin_and_platonic/",
+      "status": "active"
+    },
+    {
+      "name": "Hyperlink",
+      "kind": "label",
+      "years": [
+        2023,
+        2025
+      ],
+      "bandcamp": "https://hyperlinkfr.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/hyperlinkfr",
+      "note": "",
+      "bc": {
+        "total": 14,
+        "albums": 14,
+        "perYear": {
+          "2021": 3,
+          "2022": 2,
+          "2023": 3,
+          "2024": 4,
+          "2025": 1,
+          "2026": 1
+        },
+        "last": "2026-10-02",
+        "lastTitle": "Hyperlink – egoseed - Audire",
+        "upcoming": [],
+        "location": "France",
+        "links": [
+          "https://soundcloud.com/hyperlinkfr",
+          "https://www.facebook.com/hyperlinkfr",
+          "https://www.instagram.com/hyperlinkfr"
+        ]
+      },
+      "sc": {
+        "tracks": 101,
+        "followers": 4184,
+        "last": "2026-08-18",
+        "perYear": {
+          "2024": 14,
+          "2025": 7,
+          "2026": 4
+        }
+      },
+      "instagram": "https://www.instagram.com/hyperlinkfr",
+      "status": "active"
+    },
+    {
+      "name": "i.u",
+      "kind": "label",
+      "years": [
+        2022,
+        2023,
+        2025
+      ],
+      "bandcamp": "https://inunison.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/inunisonlabel",
+      "note": "",
+      "bc": {
+        "total": 12,
+        "albums": 12,
+        "perYear": {
+          "2020": 1,
+          "2021": 3,
+          "2022": 3,
+          "2023": 3,
+          "2025": 1,
+          "2026": 1
+        },
+        "last": "2026-07-29",
+        "lastTitle": "Inferior Design – Inferior Design - Mobile Home Sagas",
+        "upcoming": [],
+        "location": "Brussels, Belgium",
+        "links": [
+          "https://soundcloud.com/inunisonlabel",
+          "https://www.instagram.com/i.u_label/"
+        ]
+      },
+      "sc": {
+        "tracks": 124,
+        "followers": 1100,
+        "last": "2026-07-29",
+        "perYear": {
+          "2023": 13,
+          "2024": 6,
+          "2025": 21,
+          "2026": 10
+        }
+      },
+      "instagram": "https://www.instagram.com/i.u_label/",
+      "status": "active"
+    },
+    {
+      "name": "InnerMost",
+      "kind": "label",
+      "years": [
+        2025
+      ],
+      "bandcamp": "https://inner-most.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/inner-most",
+      "note": "",
+      "bc": {
+        "total": 17,
+        "albums": 13,
+        "perYear": {
+          "2020": 7,
+          "2021": 1,
+          "2022": 3,
+          "2023": 2,
+          "2024": 3,
+          "2025": 1
+        },
+        "last": "2025-05-15",
+        "lastTitle": "Inner Most – Drawerful",
+        "upcoming": [],
+        "location": "Reykjavík, Iceland",
+        "links": [
+          "https://www.inner-most.land/",
+          "https://soundcloud.com/inner-most",
+          "https://www.radionopal.com/?/%252523%2525252Finner-most#/inner-most",
+          "https://www.ninaprotocol.com/profiles/inner-most",
+          "https://freesound.org/people/inner_most_garden/"
+        ]
+      },
+      "sc": {
+        "tracks": 205,
+        "followers": 1672,
+        "last": "2026-10-21",
+        "perYear": {
+          "2023": 1,
+          "2024": 1,
+          "2025": 23,
+          "2026": 9
+        }
+      },
+      "instagram": "",
+      "status": "active"
+    },
+    {
+      "name": "IW",
+      "kind": "label",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bandcamp": "https://internationalwinners.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/international-winners",
+      "note": "",
+      "bc": {
+        "total": 21,
+        "albums": 21,
+        "perYear": {
+          "2017": 1,
+          "2018": 3,
+          "2019": 3,
+          "2020": 2,
+          "2021": 4,
+          "2022": 3,
+          "2023": 1,
+          "2024": 3,
+          "2025": 1
+        },
+        "last": "2025-03-14",
+        "lastTitle": "KUTHI JIN – BACO SACRO ET PROFANO",
+        "upcoming": [],
+        "location": "New York",
+        "links": [
+          "https://soundcloud.com/international-winners"
+        ]
+      },
+      "sc": {
+        "tracks": 305,
+        "followers": 1917,
+        "last": "2026-06-18",
+        "perYear": {
+          "2023": 5,
+          "2024": 17,
+          "2025": 10,
+          "2026": 2
+        }
+      },
+      "instagram": "",
+      "status": "active"
+    },
+    {
+      "name": "Jollies",
+      "kind": "label",
+      "years": [
+        2022
+      ],
+      "bandcamp": "https://jollies.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/jollies_records",
+      "note": "",
+      "bc": {
+        "total": 37,
+        "albums": 37,
+        "perYear": {
+          "2019": 5,
+          "2020": 3,
+          "2021": 6,
+          "2022": 4,
+          "2023": 3,
+          "2024": 5,
+          "2025": 4,
+          "2026": 7
+        },
+        "last": "2026-10-15",
+        "lastTitle": "burça – Rain dance",
+        "upcoming": [],
+        "location": "Brooklyn, New York",
+        "links": [
+          "http://www.jolliesrecords.com/",
+          "https://www.instagram.com/jollies_records/"
+        ]
+      },
+      "sc": {
+        "tracks": 330,
+        "followers": 448,
+        "last": "2026-08-02",
+        "perYear": {
+          "2026": 41
+        }
+      },
+      "instagram": "https://www.instagram.com/jollies_records/",
+      "status": "active"
+    },
+    {
+      "name": "Katharsis",
+      "kind": "label",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "bandcamp": "https://katharsis-label.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/katharsislabel",
+      "note": "",
+      "bc": {
+        "total": 67,
+        "albums": 66,
+        "perYear": {
+          "2020": 6,
+          "2021": 13,
+          "2022": 9,
+          "2023": 11,
+          "2024": 9,
+          "2025": 10,
+          "2026": 9
+        },
+        "last": "2026-10-26",
+        "lastTitle": "icfam – White Moon",
+        "upcoming": [
+          "2026-12-04 Monoconda – SATURA"
+        ],
+        "location": "Copenhagen, Denmark",
+        "links": []
+      },
+      "sc": {
+        "tracks": 542,
+        "followers": 4856,
+        "last": "2026-11-26",
+        "perYear": {
+          "2026": 48
+        }
+      },
+      "instagram": "",
+      "status": "active"
+    },
+    {
+      "name": "Kumo Communication",
+      "kind": "label",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bandcamp": "https://kumocommunication.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/seaketa",
+      "note": "",
+      "bc": {
+        "total": 66,
+        "albums": 56,
+        "perYear": {
+          "2016": 1,
+          "2017": 7,
+          "2018": 7,
+          "2019": 2,
+          "2020": 5,
+          "2021": 4,
+          "2022": 3,
+          "2023": 12,
+          "2024": 10,
+          "2025": 7,
+          "2026": 8
+        },
+        "last": "2026-11-07",
+        "lastTitle": "seaketa – guitar",
+        "upcoming": [],
+        "location": "Japan",
+        "links": [
+          "https://twitter.com/Kumoc_001",
+          "https://twitter.com/seaketaseaketa",
+          "https://www.instagram.com/imseeketa/",
+          "https://soundcloud.com/seaketa"
+        ]
+      },
+      "sc": {
+        "tracks": 85,
+        "followers": 708,
+        "last": "2026-11-23",
+        "perYear": {
+          "2026": 47
+        }
+      },
+      "instagram": "https://www.instagram.com/imseeketa/",
+      "status": "active"
+    },
+    {
+      "name": "mappa",
+      "kind": "label",
+      "years": [
+        2022,
+        2023,
+        2025
+      ],
+      "bandcamp": "https://mappa.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/mappaeditions",
+      "note": "",
+      "bc": {
+        "total": 74,
+        "albums": 74,
+        "perYear": {
+          "2016": 4,
+          "2017": 4,
+          "2018": 3,
+          "2019": 3,
+          "2020": 9,
+          "2021": 6,
+          "2022": 10,
+          "2023": 10,
+          "2024": 9,
+          "2025": 10,
+          "2026": 6
+        },
+        "last": "2026-09-10",
+        "lastTitle": "Various Artists – Synthetic Water Music",
+        "upcoming": [],
+        "location": "Lucenec, Slovakia",
+        "links": [
+          "https://www.instagram.com/___mappa/",
+          "https://soundcloud.com/mappaeditions"
+        ]
+      },
+      "sc": {
+        "tracks": 489,
+        "followers": 891,
+        "last": "2025-11-09",
+        "perYear": {
+          "2025": 49
+        }
+      },
+      "instagram": "https://www.instagram.com/___mappa/",
+      "status": "active"
+    },
+    {
+      "name": "Mizuha 罔象",
+      "kind": "label",
+      "years": [
+        2022
+      ],
+      "bandcamp": "https://mizuhamizuha.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/mizuha-cc",
+      "note": "",
+      "bc": {
+        "total": 28,
+        "albums": 28,
+        "perYear": {
+          "2021": 2,
+          "2022": 3,
+          "2023": 2,
+          "2024": 8,
+          "2025": 5,
+          "2026": 8
+        },
+        "last": "2026-10-09",
+        "lastTitle": "V/A – ISOS five seasons: 夏",
+        "upcoming": [],
+        "location": "Tokyo, Japan",
+        "links": [
+          "https://www.instagram.com/mizuha.cc/",
+          "https://soundcloud.com/mizuha-cc"
+        ]
+      },
+      "sc": {
+        "tracks": 192,
+        "followers": 4316,
+        "last": "2026-09-15",
+        "perYear": {
+          "2026": 39
+        }
+      },
+      "instagram": "https://www.instagram.com/mizuha.cc/",
+      "status": "active"
+    },
+    {
+      "name": "Mondoj",
+      "kind": "label",
+      "years": [
+        2022
+      ],
+      "bandcamp": "https://mondoj.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/mondoj-org",
+      "note": "",
+      "bc": {
+        "total": 32,
+        "albums": 32,
+        "perYear": {
+          "2017": 2,
+          "2018": 4,
+          "2019": 3,
+          "2020": 4,
+          "2021": 5,
+          "2022": 2,
+          "2023": 2,
+          "2024": 5,
+          "2025": 4,
+          "2026": 1
+        },
+        "last": "2026-02-27",
+        "lastTitle": "vic bang – Oda",
+        "upcoming": [],
+        "location": "Warsaw, Poland",
+        "links": [
+          "http://www.mondoj.org",
+          "https://www.instagram.com/mondoj_/",
+          "https://soundcloud.com/mondoj-org"
+        ]
+      },
+      "sc": {
+        "tracks": 23,
+        "followers": 918,
+        "last": "2024-11-12",
+        "perYear": {
+          "2017": 2,
+          "2018": 6,
+          "2019": 3,
+          "2020": 5,
+          "2021": 1,
+          "2022": 1,
+          "2023": 2,
+          "2024": 3
+        }
+      },
+      "instagram": "https://www.instagram.com/mondoj_/",
+      "status": "active"
+    },
+    {
+      "name": "Montage",
+      "kind": "label",
+      "years": [
+        2022
+      ],
+      "bandcamp": "https://m0ntage.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/m0ntage",
+      "note": "",
+      "bc": {
+        "total": 42,
+        "albums": 32,
+        "perYear": {
+          "2016": 1,
+          "2017": 1,
+          "2018": 1,
+          "2019": 6,
+          "2020": 3,
+          "2021": 3,
+          "2022": 5,
+          "2023": 6,
+          "2024": 3,
+          "2025": 8,
+          "2026": 5
+        },
+        "last": "2026-06-24",
+        "lastTitle": "cratje – Music To Hug Your Friends Vol. I",
+        "upcoming": [],
+        "location": "Brussels, Belgium",
+        "links": [
+          "https://www.facebook.com/mntgrecords/"
+        ]
+      },
+      "sc": {
+        "tracks": 212,
+        "followers": 1005,
+        "last": "2026-06-24",
+        "perYear": {
+          "2024": 3,
+          "2025": 31,
+          "2026": 12
+        }
+      },
+      "instagram": "",
+      "status": "active"
+    },
+    {
+      "name": "Most Dismal Swamp",
+      "kind": "label",
+      "years": [
+        2022
+      ],
+      "bandcamp": "https://mostdismalswamp.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/mostdismalswamp",
+      "note": "",
+      "bc": {
+        "total": 8,
+        "albums": 8,
+        "perYear": {
+          "2020": 1,
+          "2021": 4,
+          "2022": 2,
+          "2023": 1
+        },
+        "last": "2023-08-15",
+        "lastTitle": "ENGLAND'S COUNCIL OF LEGISLATION AND GOVERNING BODY OF HYPER REAL SIMULATIONS AND CONSTRUCTS – EUPHORIA",
+        "upcoming": [],
+        "location": "London, UK",
+        "links": []
+      },
+      "sc": {
+        "tracks": 9,
+        "followers": 922,
+        "last": "2023-07-26",
+        "perYear": {
+          "2016": 1,
+          "2020": 2,
+          "2021": 5,
+          "2023": 1
+        }
+      },
+      "instagram": "",
+      "status": "gone"
+    },
+    {
+      "name": "Niansa",
+      "kind": "label",
+      "years": [
+        2024,
+        2025
+      ],
+      "bandcamp": "",
+      "soundcloud": "https://soundcloud.com/niansa",
+      "note": "Ljubljana label + festival (niansa.zone, 2026 edition held); releases not on a Bandcamp of its own",
+      "sc": {
+        "tracks": 48,
+        "followers": 245,
+        "last": "2026-05-12",
+        "perYear": {
+          "2023": 16,
+          "2024": 1,
+          "2025": 2,
+          "2026": 20
+        }
+      },
+      "status": "active"
+    },
+    {
+      "name": "Nonlocal Research",
+      "kind": "label",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bandcamp": "https://nonlocalresearch.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/nonlocalresearch",
+      "note": "",
+      "bc": {
+        "total": 39,
+        "albums": 39,
+        "perYear": {
+          "2013": 1,
+          "2016": 1,
+          "2017": 6,
+          "2018": 3,
+          "2019": 5,
+          "2020": 4,
+          "2021": 3,
+          "2022": 4,
+          "2023": 3,
+          "2024": 4,
+          "2025": 4,
+          "2026": 1
+        },
+        "last": "2026-09-18",
+        "lastTitle": "Pacific Interest – Rasch Rasch",
+        "upcoming": [],
+        "location": "Chigualoco, Chile",
+        "links": []
+      },
+      "sc": {
+        "tracks": 42,
+        "followers": 618,
+        "last": "2025-04-20",
+        "perYear": {
+          "2017": 5,
+          "2018": 8,
+          "2020": 9,
+          "2021": 5,
+          "2024": 12,
+          "2025": 3
+        }
+      },
+      "instagram": "",
+      "status": "active"
+    },
+    {
+      "name": "O A K M I L K",
+      "kind": "friend",
+      "years": [
+        2025
+      ],
+      "bandcamp": "https://oakmilk.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/oakmilk",
+      "note": "",
+      "bc": {
+        "total": 13,
+        "albums": 6,
+        "perYear": {
+          "2016": 1,
+          "2017": 1,
+          "2018": 2,
+          "2019": 2,
+          "2020": 2,
+          "2022": 1,
+          "2023": 1,
+          "2024": 2,
+          "2026": 1
+        },
+        "last": "2026-02-05",
+        "lastTitle": "O A K M I L K – ***hidden__+__valley***",
+        "upcoming": [],
+        "location": "Moroni, Comoros",
+        "links": [
+          "http://www.maximwalker.com/",
+          "https://soundcloud.com/oakmilk"
+        ]
+      },
+      "sc": {
+        "tracks": 38,
+        "followers": 885,
+        "last": "2026-02-01",
+        "perYear": {
+          "2016": 3,
+          "2017": 3,
+          "2018": 5,
+          "2019": 4,
+          "2020": 5,
+          "2022": 1,
+          "2023": 1,
+          "2024": 1,
+          "2026": 9
+        }
+      },
+      "instagram": "",
+      "status": "active"
+    },
+    {
+      "name": "Orange Milk",
+      "kind": "label",
+      "years": [
+        2023,
+        2024
+      ],
+      "bandcamp": "https://orangemilkrecords.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/orangemilk",
+      "note": "",
+      "bc": {
+        "total": 214,
+        "albums": 213,
+        "perYear": {
+          "2011": 7,
+          "2012": 13,
+          "2013": 15,
+          "2014": 10,
+          "2015": 18,
+          "2016": 17,
+          "2017": 21,
+          "2018": 12,
+          "2019": 9,
+          "2020": 17,
+          "2021": 14,
+          "2022": 17,
+          "2023": 16,
+          "2024": 8,
+          "2025": 11,
+          "2026": 9
+        },
+        "last": "2026-10-30",
+        "lastTitle": "Shmu, Andy Loebs, galen tipton – ACROBATS IN THE NIGHT GARDEN",
+        "upcoming": [],
+        "location": "",
+        "links": [
+          "http://www.orangemilkrecords.com",
+          "https://soundcloud.com/orangemilk",
+          "https://www.facebook.com/pages/Orange-Milk-Records/138324672948458",
+          "https://www.instagram.com/orangemilkrecords/",
+          "https://twitter.com/orangemilkrecs"
+        ]
+      },
+      "sc": {
+        "tracks": 398,
+        "followers": 10988,
+        "last": "2025-07-09",
+        "perYear": {
+          "2023": 1,
+          "2024": 7,
+          "2025": 1
+        }
+      },
+      "instagram": "https://www.instagram.com/orangemilkrecords/",
+      "status": "active"
+    },
+    {
+      "name": "Pampsychia",
+      "kind": "label",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bandcamp": "https://pampsychia.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/pampsychia",
+      "note": "",
+      "bc": {
+        "total": 21,
+        "albums": 21,
+        "perYear": {
+          "2018": 2,
+          "2019": 3,
+          "2020": 2,
+          "2021": 4,
+          "2022": 2,
+          "2023": 3,
+          "2024": 3,
+          "2025": 2
+        },
+        "last": "2025-07-09",
+        "lastTitle": "Reptilian Expo – Pozzi Poco Profondi",
+        "upcoming": [],
+        "location": "Italy",
+        "links": [
+          "https://www.instagram.com/pampsychia_editions/",
+          "https://soundcloud.com/pampsychia",
+          "https://www.facebook.com/pampsychiaeditions/"
+        ]
+      },
+      "sc": {
+        "tracks": 125,
+        "followers": 749,
+        "last": "2025-07-02",
+        "perYear": {
+          "2022": 4,
+          "2023": 19,
+          "2024": 6,
+          "2025": 6
+        }
+      },
+      "instagram": "https://www.instagram.com/pampsychia_editions/",
+      "status": "quiet"
+    },
+    {
+      "name": "Patience / Impatience",
+      "kind": "label",
+      "years": [
+        2025
+      ],
+      "bandcamp": "https://patienceimpatience.bandcamp.com",
+      "soundcloud": "",
+      "note": "",
+      "bc": {
+        "total": 23,
+        "albums": 22,
+        "perYear": {
+          "2019": 3,
+          "2020": 1,
+          "2021": 1,
+          "2022": 6,
+          "2023": 3,
+          "2024": 4,
+          "2025": 3,
+          "2026": 2
+        },
+        "last": "2026-11-20",
+        "lastTitle": "B. Close – B. Chamber (Stratum B)",
+        "upcoming": [],
+        "location": "New York, New York",
+        "links": [
+          "https://www.havesomepatience.com/",
+          "https://www.instagram.com/patienceimpatience/"
+        ]
+      },
+      "instagram": "https://www.instagram.com/patienceimpatience/",
+      "status": "active"
+    },
+    {
+      "name": "Pho Bho",
+      "kind": "label",
+      "years": [
+        2024,
+        2025
+      ],
+      "bandcamp": "https://phobhorecords.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/phobhorecords",
+      "note": "",
+      "bc": {
+        "total": 24,
+        "albums": 24,
+        "perYear": {
+          "2020": 2,
+          "2021": 4,
+          "2022": 2,
+          "2023": 3,
+          "2024": 4,
+          "2025": 5,
+          "2026": 4
+        },
+        "last": "2026-07-16",
+        "lastTitle": "V.A. – Pho Beat Bazar Vol. 6",
+        "upcoming": [
+          "2026-12-04 ñami~ñames – llegando a la luna"
+        ],
+        "location": "Turin, Italy",
+        "links": [
+          "https://soundcloud.com/phobhorecords",
+          "https://www.instagram.com/pho_bho_records/"
+        ]
+      },
+      "sc": {
+        "tracks": 190,
+        "followers": 1356,
+        "last": "2026-08-24",
+        "perYear": {
+          "2026": 41
+        }
+      },
+      "instagram": "https://www.instagram.com/pho_bho_records/",
+      "status": "active"
+    },
+    {
+      "name": "Portraiture",
+      "kind": "label",
+      "years": [
+        2025
+      ],
+      "bandcamp": "https://portraitureplatform.bandcamp.com",
+      "soundcloud": "",
+      "note": "",
+      "bc": {
+        "total": 7,
+        "albums": 6,
+        "perYear": {
+          "2025": 3,
+          "2026": 3,
+          "2027": 1
+        },
+        "last": "2026-06-19",
+        "lastTitle": "music lovers anonymous – I painted my fence in the rain so I could do it all over again",
+        "upcoming": [
+          "2027-01-01 Zachary Howenstein – A lamb is a lamb"
+        ],
+        "location": "Kingston, New York",
+        "links": []
+      },
+      "instagram": "",
+      "status": "active"
+    },
+    {
+      "name": "Quantum Natives",
+      "kind": "label",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bandcamp": "https://quantumnatives.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/quantum_natives",
+      "note": "releases mostly on quantumnatives.com (site updated 2026-03); list written by Awe IX",
+      "bc": {
+        "total": 2,
+        "albums": 2,
+        "perYear": {
+          "2020": 1,
+          "2022": 1
+        },
+        "last": "2022-03-04",
+        "lastTitle": "undo despot – A64D",
+        "upcoming": [],
+        "location": "Croydon, UK",
+        "links": [
+          "http://quantumnatives.com/"
+        ]
+      },
+      "sc": {
+        "tracks": 311,
+        "followers": 6708,
+        "last": "2025-01-10",
+        "perYear": {
+          "2021": 28,
+          "2022": 10,
+          "2025": 12
+        }
+      },
+      "instagram": "",
+      "status": "quiet"
+    },
+    {
+      "name": "Riforma",
+      "kind": "label",
+      "years": [
+        2025
+      ],
+      "bandcamp": "https://riforma.bandcamp.com",
+      "soundcloud": "",
+      "note": "",
+      "bc": {
+        "total": 47,
+        "albums": 47,
+        "perYear": {
+          "2020": 4,
+          "2021": 8,
+          "2022": 8,
+          "2023": 5,
+          "2024": 12,
+          "2025": 5,
+          "2026": 5
+        },
+        "last": "2026-11-30",
+        "lastTitle": "Örlygur Steinar Arnalds – að umorða",
+        "upcoming": [],
+        "location": "Italy",
+        "links": [
+          "https://t.me/riformalabel",
+          "http://riformalabel.cargo.site",
+          "http://instagram.com/riformaxxl"
+        ]
+      },
+      "instagram": "http://instagram.com/riformaxxl",
+      "status": "active"
+    },
+    {
+      "name": "Surf",
+      "kind": "label",
+      "years": [
+        2025
+      ],
+      "bandcamp": "",
+      "soundcloud": "https://soundcloud.com/wesurf",
+      "note": "~surf on SoundCloud (a net collective); no Bandcamp of its own found",
+      "sc": {
+        "tracks": 270,
+        "followers": 1782,
+        "last": "2026-09-30",
+        "perYear": {
+          "2025": 10,
+          "2026": 40
+        }
+      },
+      "status": "active"
+    },
+    {
+      "name": "Ukiuki Atama",
+      "kind": "label",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bandcamp": "https://ukiukiatama.bandcamp.com",
+      "soundcloud": "https://soundcloud.com/ukiukiatama",
+      "note": "",
+      "bc": {
+        "total": 74,
+        "albums": 65,
+        "perYear": {
+          "2017": 3,
+          "2018": 8,
+          "2019": 3,
+          "2020": 3,
+          "2021": 10,
+          "2022": 10,
+          "2023": 12,
+          "2024": 7,
+          "2025": 10,
+          "2026": 8
+        },
+        "last": "2026-10-10",
+        "lastTitle": "Rafatisu – bedroomyear",
+        "upcoming": [],
+        "location": "Japan",
+        "links": [
+          "https://soundcloud.com/ukiukiatama",
+          "http://www.instagram.com/ukiukiatama"
+        ]
+      },
+      "sc": {
+        "tracks": 422,
+        "followers": 1095,
+        "last": "2026-10-10",
+        "perYear": {
+          "2026": 50
+        }
+      },
+      "instagram": "http://www.instagram.com/ukiukiatama",
+      "status": "active"
+    },
+    {
+      "name": "xqt",
+      "kind": "friend",
+      "years": [
+        2025
+      ],
+      "bandcamp": "",
+      "soundcloud": "https://soundcloud.com/xqt-me",
+      "note": "a person (DJ), SoundCloud only",
+      "sc": {
+        "tracks": 29,
+        "followers": 340,
+        "last": "2026-07-31",
+        "perYear": {
+          "2025": 27,
+          "2026": 2
+        }
+      },
+      "status": "active"
     }
-   },
-   "instagram": "",
-   "status": "active"
-  },
-  {
-   "name": "Absurd Trax",
-   "kind": "label",
-   "years": [
-    2022
-   ],
-   "bandcamp": "https://absurdtrax.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/absurd-creation",
-   "note": "",
-   "bc": {
-    "total": 39,
-    "albums": 37,
-    "perYear": {
-     "2018": 7,
-     "2019": 7,
-     "2020": 8,
-     "2021": 7,
-     "2022": 4,
-     "2023": 2,
-     "2024": 2,
-     "2025": 2
-    },
-    "last": "2025-11-28",
-    "lastTitle": "鯖 – 枯渇 [AT-036]",
-    "upcoming": [],
-    "location": "Hong Kong",
-    "links": []
-   },
-   "sc": {
-    "tracks": 320,
-    "followers": 4341,
-    "last": "2025-11-11",
-    "perYear": {
-     "2023": 11,
-     "2024": 14,
-     "2025": 22
-    }
-   },
-   "instagram": "",
-   "status": "quiet"
-  },
-  {
-   "name": "Andy Loebs",
-   "kind": "friend",
-   "years": [
-    2025
-   ],
-   "bandcamp": "https://andyloebs.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/andy-loebs",
-   "note": "",
-   "bc": {
-    "total": 20,
-    "albums": 20,
-    "perYear": {
-     "2016": 1,
-     "2018": 2,
-     "2019": 1,
-     "2020": 5,
-     "2021": 5,
-     "2022": 1,
-     "2023": 2,
-     "2024": 1,
-     "2026": 2
-    },
-    "last": "2026-08-27",
-    "lastTitle": "Andy Loebs – Glide By",
-    "upcoming": [],
-    "location": "New York, New York",
-    "links": []
-   },
-   "sc": {
-    "tracks": 9,
-    "followers": 332,
-    "last": "2023-11-10",
-    "perYear": {
-     "2021": 3,
-     "2022": 2,
-     "2023": 4
-    }
-   },
-   "instagram": "",
-   "status": "active"
-  },
-  {
-   "name": "ArachHE",
-   "kind": "label",
-   "years": [
-    2023
-   ],
-   "bandcamp": "https://arachhe.bandcamp.com",
-   "soundcloud": "",
-   "note": "",
-   "bc": {
-    "total": 21,
-    "albums": 20,
-    "perYear": {
-     "2010": 1,
-     "2012": 2,
-     "2013": 5,
-     "2020": 8,
-     "2021": 1,
-     "2022": 1,
-     "2023": 2,
-     "2024": 1
-    },
-    "last": "2024-06-22",
-    "lastTitle": "Yem gel – Yem gel - 4 3lementals (HE1202401)",
-    "upcoming": [],
-    "location": "UK",
-    "links": []
-   },
-   "instagram": "",
-   "status": "gone"
-  },
-  {
-   "name": "Artetetra",
-   "kind": "label",
-   "years": [
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "bandcamp": "https://artetetra.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/artetetra",
-   "note": "",
-   "bc": {
-    "total": 58,
-    "albums": 57,
-    "perYear": {
-     "2014": 1,
-     "2015": 5,
-     "2016": 6,
-     "2017": 6,
-     "2018": 4,
-     "2019": 2,
-     "2020": 5,
-     "2021": 6,
-     "2022": 5,
-     "2023": 6,
-     "2024": 3,
-     "2025": 4,
-     "2026": 5
-    },
-    "last": "2026-11-13",
-    "lastTitle": "Saturday Night Dengue – Saturday Night Dengue",
-    "upcoming": [],
-    "location": "Milan, Italy",
-    "links": [
-     "https://www.instagram.com/artetetra_records/",
-     "https://www.soundohm.com/label/artetetra"
-    ]
-   },
-   "sc": {
-    "tracks": 144,
-    "followers": 1654,
-    "last": "2026-10-19",
-    "perYear": {
-     "2025": 1,
-     "2026": 31
-    }
-   },
-   "instagram": "https://www.instagram.com/artetetra_records/",
-   "status": "active"
-  },
-  {
-   "name": "Bamboo Shows",
-   "kind": "label",
-   "years": [
-    2025
-   ],
-   "bandcamp": "https://bambooshows.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/bambooshows",
-   "note": "",
-   "bc": {
-    "total": 17,
-    "albums": 17,
-    "perYear": {
-     "2019": 1,
-     "2020": 2,
-     "2021": 2,
-     "2022": 2,
-     "2023": 2,
-     "2024": 4,
-     "2025": 3,
-     "2026": 1
-    },
-    "last": "2026-05-20",
-    "lastTitle": "Apulati Bien – Audiovisual Yonk",
-    "upcoming": [],
-    "location": "Lyon, France",
-    "links": [
-     "http://www.bambooshows.com",
-     "https://soundcloud.com/bambooshows",
-     "https://facebook.com/bambooshows",
-     "https://www.youtube.com/channel/UCmDxEYruiBAjPnnfeCLd3pg",
-     "https://www.instagram.com/erevan_bamboo/"
-    ]
-   },
-   "sc": {
-    "tracks": 332,
-    "followers": 4033,
-    "last": "2026-11-02",
-    "perYear": {
-     "2025": 7,
-     "2026": 20
-    }
-   },
-   "instagram": "https://www.instagram.com/erevan_bamboo/",
-   "status": "active"
-  },
-  {
-   "name": "Benska",
-   "kind": "label",
-   "years": [
-    2022
-   ],
-   "bandcamp": "https://benska.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/radiobenska",
-   "note": "",
-   "bc": {
-    "total": 12,
-    "albums": 8,
-    "perYear": {
-     "2016": 1,
-     "2017": 2,
-     "2018": 1,
-     "2020": 2,
-     "2021": 1,
-     "2023": 4,
-     "2025": 1
-    },
-    "last": "2025-06-03",
-    "lastTitle": "Romanian Soundbath – Let's Find The Time To Get Together Someday Soon",
-    "upcoming": [],
-    "location": "Los Angeles, California",
-    "links": []
-   },
-   "sc": {
-    "tracks": 126,
-    "followers": 702,
-    "last": "2025-07-18",
-    "perYear": {
-     "2023": 4,
-     "2024": 11,
-     "2025": 5
-    }
-   },
-   "instagram": "",
-   "status": "quiet"
-  },
-  {
-   "name": "BFF",
-   "kind": "label",
-   "years": [
-    2024
-   ],
-   "bandcamp": "https://bffmusicbffmusic.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/bffmusicbffmusic",
-   "note": "",
-   "bc": {
-    "total": 13,
-    "albums": 13,
-    "perYear": {
-     "2023": 2,
-     "2024": 4,
-     "2025": 5,
-     "2026": 2
-    },
-    "last": "2026-09-21",
-    "lastTitle": "bogdan sėkalski – Final Boss Poems",
-    "upcoming": [],
-    "location": "Warsaw, Poland",
-    "links": [
-     "https://soundcloud.com/bffmusicbffmusic",
-     "https://www.instagram.com/bffmusic0_0/",
-     "https://www.facebook.com/bffmusicbffmusic"
-    ]
-   },
-   "sc": {
-    "tracks": 120,
-    "followers": 1054,
-    "last": "2026-09-21",
-    "perYear": {
-     "2025": 15,
-     "2026": 22
-    }
-   },
-   "instagram": "https://www.instagram.com/bffmusic0_0/",
-   "status": "active"
-  },
-  {
-   "name": "Blorpus Editions",
-   "kind": "label",
-   "years": [
-    2024
-   ],
-   "bandcamp": "https://blorpuseditions.bandcamp.com",
-   "soundcloud": "",
-   "note": "",
-   "bc": {
-    "total": 58,
-    "albums": 58,
-    "perYear": {
-     "2022": 15,
-     "2023": 14,
-     "2024": 13,
-     "2025": 10,
-     "2026": 6
-    },
-    "last": "2026-09-03",
-    "lastTitle": "Vies – Schaduw / Fleeting Images",
-    "upcoming": [],
-    "location": "Chicago, Illinois",
-    "links": []
-   },
-   "instagram": "",
-   "status": "active"
-  },
-  {
-   "name": "bugtech",
-   "kind": "label",
-   "years": [
-    2023
-   ],
-   "bandcamp": "https://bugtech.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/myelvenspirithatches",
-   "note": "",
-   "bc": {
-    "total": 4,
-    "albums": 4,
-    "perYear": {
-     "2023": 3,
-     "2025": 1
-    },
-    "last": "2025-01-25",
-    "lastTitle": "Various artists – Environ On&On",
-    "upcoming": [],
-    "location": "Seattle, Washington",
-    "links": []
-   },
-   "sc": {
-    "tracks": 29,
-    "followers": 617,
-    "last": "2024-07-02",
-    "perYear": {
-     "2022": 2,
-     "2023": 11,
-     "2024": 1
-    }
-   },
-   "instagram": "",
-   "status": "quiet"
-  },
-  {
-   "name": "Cime",
-   "kind": "label",
-   "years": [
-    2023,
-    2024,
-    2025
-   ],
-   "bandcamp": "https://cime-world.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/cime-world",
-   "note": "",
-   "bc": {
-    "total": 12,
-    "albums": 12,
-    "perYear": {
-     "2020": 1,
-     "2021": 2,
-     "2022": 2,
-     "2023": 2,
-     "2024": 2,
-     "2025": 1,
-     "2026": 2
-    },
-    "last": "2026-09-25",
-    "lastTitle": "urge2bite – AG:LX.25.U2B",
-    "upcoming": [],
-    "location": "Leipzig, Germany",
-    "links": [
-     "https://www.instagram.com/cime.world/",
-     "https://soundcloud.com/cime-world"
-    ]
-   },
-   "sc": {
-    "tracks": 145,
-    "followers": 1251,
-    "last": "2026-11-10",
-    "perYear": {
-     "2024": 4,
-     "2025": 33,
-     "2026": 12
-    }
-   },
-   "instagram": "https://www.instagram.com/cime.world/",
-   "status": "active"
-  },
-  {
-   "name": "Clam",
-   "kind": "label",
-   "years": [
-    2023
-   ],
-   "bandcamp": "https://clam-pressure.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/sineraw",
-   "note": "",
-   "bc": {
-    "total": 33,
-    "albums": 32,
-    "perYear": {
-     "2019": 1,
-     "2020": 5,
-     "2021": 5,
-     "2022": 3,
-     "2023": 3,
-     "2024": 4,
-     "2025": 7,
-     "2026": 5
-    },
-    "last": "2026-10-29",
-    "lastTitle": "Dilian – GOLEM",
-    "upcoming": [
-     "2026-12-11 Kuthi Jin – KiNDER PARNAXUS"
-    ],
-    "location": "",
-    "links": [
-     "https://soundcloud.com/clam-pressure,"
-    ]
-   },
-   "sc": {
-    "tracks": 7,
-    "followers": 895,
-    "last": "",
-    "perYear": {}
-   },
-   "instagram": "",
-   "status": "active"
-  },
-  {
-   "name": "Collerette",
-   "kind": "label",
-   "years": [
-    2025
-   ],
-   "bandcamp": "https://collerette.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/collerette",
-   "note": "",
-   "bc": {
-    "total": 2,
-    "albums": 2,
-    "perYear": {
-     "2025": 2
-    },
-    "last": "2025-07-30",
-    "lastTitle": "Betty Hammerschlag – Forever Young",
-    "upcoming": [],
-    "location": "France",
-    "links": [
-     "https://soundcloud.com/collerette"
-    ]
-   },
-   "sc": {
-    "tracks": 22,
-    "followers": 511,
-    "last": "2025-04-13",
-    "perYear": {
-     "2024": 14,
-     "2025": 8
-    }
-   },
-   "instagram": "",
-   "status": "quiet"
-  },
-  {
-   "name": "Copyright420",
-   "kind": "label",
-   "years": [
-    2024
-   ],
-   "bandcamp": "https://copyright420.bandcamp.com",
-   "soundcloud": "",
-   "note": "",
-   "bc": {
-    "total": 92,
-    "albums": 92,
-    "perYear": {
-     "2020": 39,
-     "2021": 21,
-     "2022": 12,
-     "2023": 8,
-     "2024": 3,
-     "2025": 7,
-     "2026": 2
-    },
-    "last": "2026-04-20",
-    "lastTitle": "copyright420.bandcamp.com – *CLICK HERE* Viral Audio clips on copyright420.bandcamp.com Four Hundred & Twenty 2026 Mixtape 1997 Special Edition [420th Anniversary BONUS TRACK Edition].zip",
-    "upcoming": [],
-    "location": "",
-    "links": []
-   },
-   "instagram": "",
-   "status": "active"
-  },
-  {
-   "name": "Daddypower",
-   "kind": "label",
-   "years": [
-    2024
-   ],
-   "bandcamp": "https://daddypower.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/daddypowwer",
-   "note": "",
-   "bc": {
-    "total": 38,
-    "albums": 37,
-    "perYear": {
-     "2011": 1,
-     "2012": 2,
-     "2013": 1,
-     "2014": 1,
-     "2015": 5,
-     "2016": 3,
-     "2017": 2,
-     "2018": 2,
-     "2019": 4,
-     "2020": 2,
-     "2021": 1,
-     "2022": 1,
-     "2023": 1,
-     "2024": 6,
-     "2025": 3,
-     "2026": 3
-    },
-    "last": "2026-11-06",
-    "lastTitle": "文 aa x ato hara – bun",
-    "upcoming": [],
-    "location": "",
-    "links": [
-     "http://soundcloud.com/daddypowwer",
-     "https://daddypower.cc"
-    ]
-   },
-   "sc": {
-    "tracks": 55,
-    "followers": 561,
-    "last": "2018-09-26",
-    "perYear": {
-     "2016": 3,
-     "2017": 46,
-     "2018": 1
-    }
-   },
-   "instagram": "",
-   "status": "active"
-  },
-  {
-   "name": "Exiles",
-   "kind": "label",
-   "years": [
-    2022,
-    2023,
-    2024
-   ],
-   "bandcamp": "https://exiles-electronics.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/exiles-electronics",
-   "note": "",
-   "bc": {
-    "total": 93,
-    "albums": 92,
-    "perYear": {
-     "2017": 3,
-     "2018": 10,
-     "2019": 16,
-     "2020": 16,
-     "2021": 12,
-     "2022": 17,
-     "2023": 10,
-     "2024": 4,
-     "2025": 3,
-     "2026": 2
-    },
-    "last": "2026-09-04",
-    "lastTitle": "Natalie Szende – vvvvv",
-    "upcoming": [],
-    "location": "Budapest, Hungary",
-    "links": [
-     "https://www.facebook.com/exileselectronics/",
-     "https://soundcloud.com/exiles-electronics",
-     "https://www.instagram.com/exileselectronics/"
-    ]
-   },
-   "sc": {
-    "tracks": 723,
-    "followers": 3188,
-    "last": "2026-07-03",
-    "perYear": {
-     "2023": 5,
-     "2024": 14,
-     "2025": 12,
-     "2026": 11
-    }
-   },
-   "instagram": "https://www.instagram.com/exileselectronics/",
-   "status": "active"
-  },
-  {
-   "name": "Genot Centre",
-   "kind": "label",
-   "years": [
-    2022
-   ],
-   "bandcamp": "https://genot.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/genotcentre",
-   "note": "",
-   "bc": {
-    "total": 53,
-    "albums": 53,
-    "perYear": {
-     "2015": 5,
-     "2016": 4,
-     "2017": 10,
-     "2018": 14,
-     "2019": 5,
-     "2020": 5,
-     "2021": 4,
-     "2022": 4,
-     "2023": 2
-    },
-    "last": "2023-06-29",
-    "lastTitle": "Bryce Helm – Close You're Eyes Why Smokeing Weed",
-    "upcoming": [],
-    "location": "Prague, Czech Republic",
-    "links": [
-     "https://www.facebook.com/genotcentre",
-     "http://www.soundcloud.com/genotcentre",
-     "https://www.instagram.com/genotcentre/",
-     "https://twitter.com/genotcentre",
-     "https://www.youtube.com/c/GenotCentre"
-    ]
-   },
-   "sc": {
-    "tracks": 196,
-    "followers": 3657,
-    "last": "2023-06-29",
-    "perYear": {
-     "2023": 33
-    }
-   },
-   "instagram": "https://www.instagram.com/genotcentre/",
-   "status": "gone"
-  },
-  {
-   "name": "Gin&Platonic",
-   "kind": "label",
-   "years": [
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "bandcamp": "https://ginandplatonic.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/ginandplatonic",
-   "note": "",
-   "bc": {
-    "total": 32,
-    "albums": 32,
-    "perYear": {
-     "2018": 4,
-     "2019": 6,
-     "2020": 6,
-     "2021": 3,
-     "2022": 3,
-     "2023": 3,
-     "2024": 2,
-     "2025": 4,
-     "2026": 1
-    },
-    "last": "2025-12-27",
-    "lastTitle": "Ursula Sereghy – Unlock",
-    "upcoming": [
-     "2026-12-07 CNDSD – EmptyZip"
-    ],
-    "location": "",
-    "links": [
-     "http://ginandplatonic.online",
-     "https://soundcloud.com/ginandplatonic",
-     "https://www.instagram.com/gin_and_platonic/",
-     "https://www.facebook.com/ginandplatonicmusic/",
-     "https://mastodon.social/@gin_and_platonic"
-    ]
-   },
-   "sc": {
-    "tracks": 175,
-    "followers": 3376,
-    "last": "2026-05-06",
-    "perYear": {
-     "2024": 3,
-     "2025": 18,
-     "2026": 1
-    }
-   },
-   "instagram": "https://www.instagram.com/gin_and_platonic/",
-   "status": "active"
-  },
-  {
-   "name": "Hyperlink",
-   "kind": "label",
-   "years": [
-    2023,
-    2025
-   ],
-   "bandcamp": "https://hyperlinkfr.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/hyperlinkfr",
-   "note": "",
-   "bc": {
-    "total": 14,
-    "albums": 14,
-    "perYear": {
-     "2021": 3,
-     "2022": 2,
-     "2023": 3,
-     "2024": 4,
-     "2025": 1,
-     "2026": 1
-    },
-    "last": "2026-10-02",
-    "lastTitle": "Hyperlink – egoseed - Audire",
-    "upcoming": [],
-    "location": "France",
-    "links": [
-     "https://soundcloud.com/hyperlinkfr",
-     "https://www.facebook.com/hyperlinkfr",
-     "https://www.instagram.com/hyperlinkfr"
-    ]
-   },
-   "sc": {
-    "tracks": 101,
-    "followers": 4184,
-    "last": "2026-08-18",
-    "perYear": {
-     "2024": 14,
-     "2025": 7,
-     "2026": 4
-    }
-   },
-   "instagram": "https://www.instagram.com/hyperlinkfr",
-   "status": "active"
-  },
-  {
-   "name": "i.u",
-   "kind": "label",
-   "years": [
-    2022,
-    2023,
-    2025
-   ],
-   "bandcamp": "https://inunison.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/inunisonlabel",
-   "note": "",
-   "bc": {
-    "total": 12,
-    "albums": 12,
-    "perYear": {
-     "2020": 1,
-     "2021": 3,
-     "2022": 3,
-     "2023": 3,
-     "2025": 1,
-     "2026": 1
-    },
-    "last": "2026-07-29",
-    "lastTitle": "Inferior Design – Inferior Design - Mobile Home Sagas",
-    "upcoming": [],
-    "location": "Brussels, Belgium",
-    "links": [
-     "https://soundcloud.com/inunisonlabel",
-     "https://www.instagram.com/i.u_label/"
-    ]
-   },
-   "sc": {
-    "tracks": 124,
-    "followers": 1100,
-    "last": "2026-07-29",
-    "perYear": {
-     "2023": 13,
-     "2024": 6,
-     "2025": 21,
-     "2026": 10
-    }
-   },
-   "instagram": "https://www.instagram.com/i.u_label/",
-   "status": "active"
-  },
-  {
-   "name": "InnerMost",
-   "kind": "label",
-   "years": [
-    2025
-   ],
-   "bandcamp": "https://inner-most.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/inner-most",
-   "note": "",
-   "bc": {
-    "total": 17,
-    "albums": 13,
-    "perYear": {
-     "2020": 7,
-     "2021": 1,
-     "2022": 3,
-     "2023": 2,
-     "2024": 3,
-     "2025": 1
-    },
-    "last": "2025-05-15",
-    "lastTitle": "Inner Most – Drawerful",
-    "upcoming": [],
-    "location": "Reykjavík, Iceland",
-    "links": [
-     "https://www.inner-most.land/",
-     "https://soundcloud.com/inner-most",
-     "https://www.radionopal.com/?/%252523%2525252Finner-most#/inner-most",
-     "https://www.ninaprotocol.com/profiles/inner-most",
-     "https://freesound.org/people/inner_most_garden/"
-    ]
-   },
-   "sc": {
-    "tracks": 205,
-    "followers": 1672,
-    "last": "2026-10-21",
-    "perYear": {
-     "2023": 1,
-     "2024": 1,
-     "2025": 23,
-     "2026": 9
-    }
-   },
-   "instagram": "",
-   "status": "active"
-  },
-  {
-   "name": "IW",
-   "kind": "label",
-   "years": [
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "bandcamp": "https://internationalwinners.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/international-winners",
-   "note": "",
-   "bc": {
-    "total": 21,
-    "albums": 21,
-    "perYear": {
-     "2017": 1,
-     "2018": 3,
-     "2019": 3,
-     "2020": 2,
-     "2021": 4,
-     "2022": 3,
-     "2023": 1,
-     "2024": 3,
-     "2025": 1
-    },
-    "last": "2025-03-14",
-    "lastTitle": "KUTHI JIN – BACO SACRO ET PROFANO",
-    "upcoming": [],
-    "location": "New York",
-    "links": [
-     "https://soundcloud.com/international-winners"
-    ]
-   },
-   "sc": {
-    "tracks": 305,
-    "followers": 1917,
-    "last": "2026-06-18",
-    "perYear": {
-     "2023": 5,
-     "2024": 17,
-     "2025": 10,
-     "2026": 2
-    }
-   },
-   "instagram": "",
-   "status": "active"
-  },
-  {
-   "name": "Jollies",
-   "kind": "label",
-   "years": [
-    2022
-   ],
-   "bandcamp": "https://jollies.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/jollies_records",
-   "note": "",
-   "bc": {
-    "total": 37,
-    "albums": 37,
-    "perYear": {
-     "2019": 5,
-     "2020": 3,
-     "2021": 6,
-     "2022": 4,
-     "2023": 3,
-     "2024": 5,
-     "2025": 4,
-     "2026": 7
-    },
-    "last": "2026-10-15",
-    "lastTitle": "burça – Rain dance",
-    "upcoming": [],
-    "location": "Brooklyn, New York",
-    "links": [
-     "http://www.jolliesrecords.com/",
-     "https://www.instagram.com/jollies_records/"
-    ]
-   },
-   "sc": {
-    "tracks": 330,
-    "followers": 448,
-    "last": "2026-08-02",
-    "perYear": {
-     "2026": 41
-    }
-   },
-   "instagram": "https://www.instagram.com/jollies_records/",
-   "status": "active"
-  },
-  {
-   "name": "jonaš gruska",
-   "kind": "friend",
-   "years": [],
-   "bandcamp": "https://jonasgruska.bandcamp.com",
-   "soundcloud": "",
-   "instagram": "",
-   "note": "",
-   "manual": true,
-   "bc": {
-    "total": 15,
-    "albums": 15,
-    "perYear": {
-     "2012": 1,
-     "2013": 2,
-     "2014": 2,
-     "2015": 2,
-     "2016": 3,
-     "2017": 2,
-     "2018": 2,
-     "2026": 1
-    },
-    "last": "2026-05-16",
-    "lastTitle": "Jonáš Gruska – Juggler / ジャグラー",
-    "upcoming": [],
-    "location": "Slovakia",
-    "links": [
-     "http://jonasgru.sk",
-     "http://facebook.com/jonas.gruska",
-     "https://lom.audio"
-    ]
-   },
-   "status": "active"
-  },
-  {
-   "name": "Katharsis",
-   "kind": "label",
-   "years": [
-    2023,
-    2024,
-    2025
-   ],
-   "bandcamp": "https://katharsis-label.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/katharsislabel",
-   "note": "",
-   "bc": {
-    "total": 67,
-    "albums": 66,
-    "perYear": {
-     "2020": 6,
-     "2021": 13,
-     "2022": 9,
-     "2023": 11,
-     "2024": 9,
-     "2025": 10,
-     "2026": 9
-    },
-    "last": "2026-10-26",
-    "lastTitle": "icfam – White Moon",
-    "upcoming": [
-     "2026-12-04 Monoconda – SATURA"
-    ],
-    "location": "Copenhagen, Denmark",
-    "links": []
-   },
-   "sc": {
-    "tracks": 542,
-    "followers": 4856,
-    "last": "2026-11-26",
-    "perYear": {
-     "2026": 48
-    }
-   },
-   "instagram": "",
-   "status": "active"
-  },
-  {
-   "name": "Kumo Communication",
-   "kind": "label",
-   "years": [
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "bandcamp": "https://kumocommunication.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/seaketa",
-   "note": "",
-   "bc": {
-    "total": 66,
-    "albums": 56,
-    "perYear": {
-     "2016": 1,
-     "2017": 7,
-     "2018": 7,
-     "2019": 2,
-     "2020": 5,
-     "2021": 4,
-     "2022": 3,
-     "2023": 12,
-     "2024": 10,
-     "2025": 7,
-     "2026": 8
-    },
-    "last": "2026-11-07",
-    "lastTitle": "seaketa – guitar",
-    "upcoming": [],
-    "location": "Japan",
-    "links": [
-     "https://twitter.com/Kumoc_001",
-     "https://twitter.com/seaketaseaketa",
-     "https://www.instagram.com/imseeketa/",
-     "https://soundcloud.com/seaketa"
-    ]
-   },
-   "sc": {
-    "tracks": 85,
-    "followers": 708,
-    "last": "2026-11-23",
-    "perYear": {
-     "2026": 47
-    }
-   },
-   "instagram": "https://www.instagram.com/imseeketa/",
-   "status": "active"
-  },
-  {
-   "name": "mappa",
-   "kind": "label",
-   "years": [
-    2022,
-    2023,
-    2025
-   ],
-   "bandcamp": "https://mappa.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/mappaeditions",
-   "note": "",
-   "bc": {
-    "total": 74,
-    "albums": 74,
-    "perYear": {
-     "2016": 4,
-     "2017": 4,
-     "2018": 3,
-     "2019": 3,
-     "2020": 9,
-     "2021": 6,
-     "2022": 10,
-     "2023": 10,
-     "2024": 9,
-     "2025": 10,
-     "2026": 6
-    },
-    "last": "2026-09-10",
-    "lastTitle": "Various Artists – Synthetic Water Music",
-    "upcoming": [],
-    "location": "Lucenec, Slovakia",
-    "links": [
-     "https://www.instagram.com/___mappa/",
-     "https://soundcloud.com/mappaeditions"
-    ]
-   },
-   "sc": {
-    "tracks": 489,
-    "followers": 891,
-    "last": "2025-11-09",
-    "perYear": {
-     "2025": 49
-    }
-   },
-   "instagram": "https://www.instagram.com/___mappa/",
-   "status": "active"
-  },
-  {
-   "name": "Mizuha 罔象",
-   "kind": "label",
-   "years": [
-    2022
-   ],
-   "bandcamp": "https://mizuhamizuha.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/mizuha-cc",
-   "note": "",
-   "bc": {
-    "total": 28,
-    "albums": 28,
-    "perYear": {
-     "2021": 2,
-     "2022": 3,
-     "2023": 2,
-     "2024": 8,
-     "2025": 5,
-     "2026": 8
-    },
-    "last": "2026-10-09",
-    "lastTitle": "V/A – ISOS five seasons: 夏",
-    "upcoming": [],
-    "location": "Tokyo, Japan",
-    "links": [
-     "https://www.instagram.com/mizuha.cc/",
-     "https://soundcloud.com/mizuha-cc"
-    ]
-   },
-   "sc": {
-    "tracks": 192,
-    "followers": 4316,
-    "last": "2026-09-15",
-    "perYear": {
-     "2026": 39
-    }
-   },
-   "instagram": "https://www.instagram.com/mizuha.cc/",
-   "status": "active"
-  },
-  {
-   "name": "Mondoj",
-   "kind": "label",
-   "years": [
-    2022
-   ],
-   "bandcamp": "https://mondoj.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/mondoj-org",
-   "note": "",
-   "bc": {
-    "total": 32,
-    "albums": 32,
-    "perYear": {
-     "2017": 2,
-     "2018": 4,
-     "2019": 3,
-     "2020": 4,
-     "2021": 5,
-     "2022": 2,
-     "2023": 2,
-     "2024": 5,
-     "2025": 4,
-     "2026": 1
-    },
-    "last": "2026-02-27",
-    "lastTitle": "vic bang – Oda",
-    "upcoming": [],
-    "location": "Warsaw, Poland",
-    "links": [
-     "http://www.mondoj.org",
-     "https://www.instagram.com/mondoj_/",
-     "https://soundcloud.com/mondoj-org"
-    ]
-   },
-   "sc": {
-    "tracks": 23,
-    "followers": 918,
-    "last": "2024-11-12",
-    "perYear": {
-     "2017": 2,
-     "2018": 6,
-     "2019": 3,
-     "2020": 5,
-     "2021": 1,
-     "2022": 1,
-     "2023": 2,
-     "2024": 3
-    }
-   },
-   "instagram": "https://www.instagram.com/mondoj_/",
-   "status": "active"
-  },
-  {
-   "name": "Montage",
-   "kind": "label",
-   "years": [
-    2022
-   ],
-   "bandcamp": "https://m0ntage.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/m0ntage",
-   "note": "",
-   "bc": {
-    "total": 42,
-    "albums": 32,
-    "perYear": {
-     "2016": 1,
-     "2017": 1,
-     "2018": 1,
-     "2019": 6,
-     "2020": 3,
-     "2021": 3,
-     "2022": 5,
-     "2023": 6,
-     "2024": 3,
-     "2025": 8,
-     "2026": 5
-    },
-    "last": "2026-06-24",
-    "lastTitle": "cratje – Music To Hug Your Friends Vol. I",
-    "upcoming": [],
-    "location": "Brussels, Belgium",
-    "links": [
-     "https://www.facebook.com/mntgrecords/"
-    ]
-   },
-   "sc": {
-    "tracks": 212,
-    "followers": 1005,
-    "last": "2026-06-24",
-    "perYear": {
-     "2024": 3,
-     "2025": 31,
-     "2026": 12
-    }
-   },
-   "instagram": "",
-   "status": "active"
-  },
-  {
-   "name": "Most Dismal Swamp",
-   "kind": "label",
-   "years": [
-    2022
-   ],
-   "bandcamp": "https://mostdismalswamp.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/mostdismalswamp",
-   "note": "",
-   "bc": {
-    "total": 8,
-    "albums": 8,
-    "perYear": {
-     "2020": 1,
-     "2021": 4,
-     "2022": 2,
-     "2023": 1
-    },
-    "last": "2023-08-15",
-    "lastTitle": "ENGLAND'S COUNCIL OF LEGISLATION AND GOVERNING BODY OF HYPER REAL SIMULATIONS AND CONSTRUCTS – EUPHORIA",
-    "upcoming": [],
-    "location": "London, UK",
-    "links": []
-   },
-   "sc": {
-    "tracks": 9,
-    "followers": 922,
-    "last": "2023-07-26",
-    "perYear": {
-     "2016": 1,
-     "2020": 2,
-     "2021": 5,
-     "2023": 1
-    }
-   },
-   "instagram": "",
-   "status": "gone"
-  },
-  {
-   "name": "Niansa",
-   "kind": "label",
-   "years": [
-    2024,
-    2025
-   ],
-   "bandcamp": "",
-   "soundcloud": "https://soundcloud.com/niansa",
-   "note": "Ljubljana label + festival (niansa.zone, 2026 edition held); releases not on a Bandcamp of its own",
-   "sc": {
-    "tracks": 48,
-    "followers": 245,
-    "last": "2026-05-12",
-    "perYear": {
-     "2023": 16,
-     "2024": 1,
-     "2025": 2,
-     "2026": 20
-    }
-   },
-   "status": "active"
-  },
-  {
-   "name": "Nonlocal Research",
-   "kind": "label",
-   "years": [
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "bandcamp": "https://nonlocalresearch.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/nonlocalresearch",
-   "note": "",
-   "bc": {
-    "total": 39,
-    "albums": 39,
-    "perYear": {
-     "2013": 1,
-     "2016": 1,
-     "2017": 6,
-     "2018": 3,
-     "2019": 5,
-     "2020": 4,
-     "2021": 3,
-     "2022": 4,
-     "2023": 3,
-     "2024": 4,
-     "2025": 4,
-     "2026": 1
-    },
-    "last": "2026-09-18",
-    "lastTitle": "Pacific Interest – Rasch Rasch",
-    "upcoming": [],
-    "location": "Chigualoco, Chile",
-    "links": []
-   },
-   "sc": {
-    "tracks": 42,
-    "followers": 618,
-    "last": "2025-04-20",
-    "perYear": {
-     "2017": 5,
-     "2018": 8,
-     "2020": 9,
-     "2021": 5,
-     "2024": 12,
-     "2025": 3
-    }
-   },
-   "instagram": "",
-   "status": "active"
-  },
-  {
-   "name": "O A K M I L K",
-   "kind": "friend",
-   "years": [
-    2025
-   ],
-   "bandcamp": "https://oakmilk.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/oakmilk",
-   "note": "",
-   "bc": {
-    "total": 13,
-    "albums": 6,
-    "perYear": {
-     "2016": 1,
-     "2017": 1,
-     "2018": 2,
-     "2019": 2,
-     "2020": 2,
-     "2022": 1,
-     "2023": 1,
-     "2024": 2,
-     "2026": 1
-    },
-    "last": "2026-02-05",
-    "lastTitle": "O A K M I L K – ***hidden__+__valley***",
-    "upcoming": [],
-    "location": "Moroni, Comoros",
-    "links": [
-     "http://www.maximwalker.com/",
-     "https://soundcloud.com/oakmilk"
-    ]
-   },
-   "sc": {
-    "tracks": 38,
-    "followers": 885,
-    "last": "2026-02-01",
-    "perYear": {
-     "2016": 3,
-     "2017": 3,
-     "2018": 5,
-     "2019": 4,
-     "2020": 5,
-     "2022": 1,
-     "2023": 1,
-     "2024": 1,
-     "2026": 9
-    }
-   },
-   "instagram": "",
-   "status": "active"
-  },
-  {
-   "name": "Orange Milk",
-   "kind": "label",
-   "years": [
-    2023,
-    2024
-   ],
-   "bandcamp": "https://orangemilkrecords.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/orangemilk",
-   "note": "",
-   "bc": {
-    "total": 214,
-    "albums": 213,
-    "perYear": {
-     "2011": 7,
-     "2012": 13,
-     "2013": 15,
-     "2014": 10,
-     "2015": 18,
-     "2016": 17,
-     "2017": 21,
-     "2018": 12,
-     "2019": 9,
-     "2020": 17,
-     "2021": 14,
-     "2022": 17,
-     "2023": 16,
-     "2024": 8,
-     "2025": 11,
-     "2026": 9
-    },
-    "last": "2026-10-30",
-    "lastTitle": "Shmu, Andy Loebs, galen tipton – ACROBATS IN THE NIGHT GARDEN",
-    "upcoming": [],
-    "location": "",
-    "links": [
-     "http://www.orangemilkrecords.com",
-     "https://soundcloud.com/orangemilk",
-     "https://www.facebook.com/pages/Orange-Milk-Records/138324672948458",
-     "https://www.instagram.com/orangemilkrecords/",
-     "https://twitter.com/orangemilkrecs"
-    ]
-   },
-   "sc": {
-    "tracks": 398,
-    "followers": 10988,
-    "last": "2025-07-09",
-    "perYear": {
-     "2023": 1,
-     "2024": 7,
-     "2025": 1
-    }
-   },
-   "instagram": "https://www.instagram.com/orangemilkrecords/",
-   "status": "active"
-  },
-  {
-   "name": "Pampsychia",
-   "kind": "label",
-   "years": [
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "bandcamp": "https://pampsychia.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/pampsychia",
-   "note": "",
-   "bc": {
-    "total": 21,
-    "albums": 21,
-    "perYear": {
-     "2018": 2,
-     "2019": 3,
-     "2020": 2,
-     "2021": 4,
-     "2022": 2,
-     "2023": 3,
-     "2024": 3,
-     "2025": 2
-    },
-    "last": "2025-07-09",
-    "lastTitle": "Reptilian Expo – Pozzi Poco Profondi",
-    "upcoming": [],
-    "location": "Italy",
-    "links": [
-     "https://www.instagram.com/pampsychia_editions/",
-     "https://soundcloud.com/pampsychia",
-     "https://www.facebook.com/pampsychiaeditions/"
-    ]
-   },
-   "sc": {
-    "tracks": 125,
-    "followers": 749,
-    "last": "2025-07-02",
-    "perYear": {
-     "2022": 4,
-     "2023": 19,
-     "2024": 6,
-     "2025": 6
-    }
-   },
-   "instagram": "https://www.instagram.com/pampsychia_editions/",
-   "status": "quiet"
-  },
-  {
-   "name": "Patience / Impatience",
-   "kind": "label",
-   "years": [
-    2025
-   ],
-   "bandcamp": "https://patienceimpatience.bandcamp.com",
-   "soundcloud": "",
-   "note": "",
-   "bc": {
-    "total": 23,
-    "albums": 22,
-    "perYear": {
-     "2019": 3,
-     "2020": 1,
-     "2021": 1,
-     "2022": 6,
-     "2023": 3,
-     "2024": 4,
-     "2025": 3,
-     "2026": 2
-    },
-    "last": "2026-11-20",
-    "lastTitle": "B. Close – B. Chamber (Stratum B)",
-    "upcoming": [],
-    "location": "New York, New York",
-    "links": [
-     "https://www.havesomepatience.com/",
-     "https://www.instagram.com/patienceimpatience/"
-    ]
-   },
-   "instagram": "https://www.instagram.com/patienceimpatience/",
-   "status": "active"
-  },
-  {
-   "name": "Pho Bho",
-   "kind": "label",
-   "years": [
-    2024,
-    2025
-   ],
-   "bandcamp": "https://phobhorecords.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/phobhorecords",
-   "note": "",
-   "bc": {
-    "total": 24,
-    "albums": 24,
-    "perYear": {
-     "2020": 2,
-     "2021": 4,
-     "2022": 2,
-     "2023": 3,
-     "2024": 4,
-     "2025": 5,
-     "2026": 4
-    },
-    "last": "2026-07-16",
-    "lastTitle": "V.A. – Pho Beat Bazar Vol. 6",
-    "upcoming": [
-     "2026-12-04 ñami~ñames – llegando a la luna"
-    ],
-    "location": "Turin, Italy",
-    "links": [
-     "https://soundcloud.com/phobhorecords",
-     "https://www.instagram.com/pho_bho_records/"
-    ]
-   },
-   "sc": {
-    "tracks": 190,
-    "followers": 1356,
-    "last": "2026-08-24",
-    "perYear": {
-     "2026": 41
-    }
-   },
-   "instagram": "https://www.instagram.com/pho_bho_records/",
-   "status": "active"
-  },
-  {
-   "name": "Portraiture",
-   "kind": "label",
-   "years": [
-    2025
-   ],
-   "bandcamp": "https://portraitureplatform.bandcamp.com",
-   "soundcloud": "",
-   "note": "",
-   "bc": {
-    "total": 7,
-    "albums": 6,
-    "perYear": {
-     "2025": 3,
-     "2026": 3,
-     "2027": 1
-    },
-    "last": "2026-06-19",
-    "lastTitle": "music lovers anonymous – I painted my fence in the rain so I could do it all over again",
-    "upcoming": [
-     "2027-01-01 Zachary Howenstein – A lamb is a lamb"
-    ],
-    "location": "Kingston, New York",
-    "links": []
-   },
-   "instagram": "",
-   "status": "active"
-  },
-  {
-   "name": "Quantum Natives",
-   "kind": "label",
-   "years": [
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "bandcamp": "https://quantumnatives.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/quantum_natives",
-   "note": "releases mostly on quantumnatives.com (site updated 2026-03); list written by Awe IX",
-   "bc": {
-    "total": 2,
-    "albums": 2,
-    "perYear": {
-     "2020": 1,
-     "2022": 1
-    },
-    "last": "2022-03-04",
-    "lastTitle": "undo despot – A64D",
-    "upcoming": [],
-    "location": "Croydon, UK",
-    "links": [
-     "http://quantumnatives.com/"
-    ]
-   },
-   "sc": {
-    "tracks": 311,
-    "followers": 6708,
-    "last": "2025-01-10",
-    "perYear": {
-     "2021": 28,
-     "2022": 10,
-     "2025": 12
-    }
-   },
-   "instagram": "",
-   "status": "quiet"
-  },
-  {
-   "name": "Riforma",
-   "kind": "label",
-   "years": [
-    2025
-   ],
-   "bandcamp": "https://riforma.bandcamp.com",
-   "soundcloud": "",
-   "note": "",
-   "bc": {
-    "total": 47,
-    "albums": 47,
-    "perYear": {
-     "2020": 4,
-     "2021": 8,
-     "2022": 8,
-     "2023": 5,
-     "2024": 12,
-     "2025": 5,
-     "2026": 5
-    },
-    "last": "2026-11-30",
-    "lastTitle": "Örlygur Steinar Arnalds – að umorða",
-    "upcoming": [],
-    "location": "Italy",
-    "links": [
-     "https://t.me/riformalabel",
-     "http://riformalabel.cargo.site",
-     "http://instagram.com/riformaxxl"
-    ]
-   },
-   "instagram": "http://instagram.com/riformaxxl",
-   "status": "active"
-  },
-  {
-   "name": "Surf",
-   "kind": "label",
-   "years": [
-    2025
-   ],
-   "bandcamp": "",
-   "soundcloud": "https://soundcloud.com/wesurf",
-   "note": "~surf on SoundCloud (a net collective); no Bandcamp of its own found",
-   "sc": {
-    "tracks": 270,
-    "followers": 1782,
-    "last": "2026-09-30",
-    "perYear": {
-     "2025": 10,
-     "2026": 40
-    }
-   },
-   "status": "active"
-  },
-  {
-   "name": "Ukiuki Atama",
-   "kind": "label",
-   "years": [
-    2022,
-    2023,
-    2024,
-    2025
-   ],
-   "bandcamp": "https://ukiukiatama.bandcamp.com",
-   "soundcloud": "https://soundcloud.com/ukiukiatama",
-   "note": "",
-   "bc": {
-    "total": 74,
-    "albums": 65,
-    "perYear": {
-     "2017": 3,
-     "2018": 8,
-     "2019": 3,
-     "2020": 3,
-     "2021": 10,
-     "2022": 10,
-     "2023": 12,
-     "2024": 7,
-     "2025": 10,
-     "2026": 8
-    },
-    "last": "2026-10-10",
-    "lastTitle": "Rafatisu – bedroomyear",
-    "upcoming": [],
-    "location": "Japan",
-    "links": [
-     "https://soundcloud.com/ukiukiatama",
-     "http://www.instagram.com/ukiukiatama"
-    ]
-   },
-   "sc": {
-    "tracks": 422,
-    "followers": 1095,
-    "last": "2026-10-10",
-    "perYear": {
-     "2026": 50
-    }
-   },
-   "instagram": "http://www.instagram.com/ukiukiatama",
-   "status": "active"
-  },
-  {
-   "name": "xqt",
-   "kind": "friend",
-   "years": [
-    2025
-   ],
-   "bandcamp": "",
-   "soundcloud": "https://soundcloud.com/xqt-me",
-   "note": "a person (DJ), SoundCloud only",
-   "sc": {
-    "tracks": 29,
-    "followers": 340,
-    "last": "2026-07-31",
-    "perYear": {
-     "2025": 27,
-     "2026": 2
-    }
-   },
-   "status": "active"
-  }
- ],
- "manual": {
-  "jonasgruska": {
-   "name": "jonaš gruska",
-   "kind": "friend",
-   "bandcamp": "https://jonasgruska.bandcamp.com",
-   "soundcloud": "",
-   "updated": 1796231912191
-  }
- }
+  ]
 }
