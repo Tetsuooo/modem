@@ -10,6 +10,24 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
 
 ---
 
+## Where we left off (2026-12-06: Spares)
+
+- **Spares — tracks kept for a later show** (Download & Arrange, under "Your show"). A good
+  week can bring more than the hour holds: **later** on a track (or tick several → **keep N
+  for later**) takes it out of the show and into Spares; **↑ into the show** brings it back
+  (at the end), now or in two weeks; × forgets it. Ctrl+Z undoes any of these.
+  - Each spare shows where it came from (the show # it was arranged for, and the date) and
+    its length; the sidebar shows the spares' total next to the show's.
+  - The downloaded files simply stay in `downloads/` and the spares play from there. A
+    spare the other computer kept shows "not downloaded here" until it's back in a show
+    and you click **Download selected**.
+  - **Start fresh leaves Spares alone**, and Scan marks a track that's in your spares
+    ("⤵ in your spares"); ticking it there puts it in the show (and out of Spares).
+  - Kept in `data/spares.json` (synced: per track, the newer change wins, so one put back
+    into a show on one computer doesn't come back from the other) and
+    `data/spares-local.json` (this computer's files per spare, git-ignored). Server:
+    `spares.js`; Sync: `mergeSpares` in `sync.js`.
+
 ## Where we left off (2026-12-02, night: Sync of the Year-end list + Community lists)
 
 - **Year-end picks had stopped travelling** (only since the morning of 12-02): `data/year-end.json`
@@ -829,7 +847,7 @@ builder" in it (or close the window and run `start.bat`).
 | Tab | What it's for |
 |---|---|
 | **Scan** | SoundCloud reposts + Bandcamp wishlist/library from the last 14 days. Tick what you want. |
-| **Download & Arrange** | "Your show": order (drag, the ▲▼ buttons, or tick several and move them together), artist/label names, headings, download (only what isn't downloaded yet), play. Each Bandcamp track has a **SoundCloud** line (see below). |
+| **Download & Arrange** | "Your show": order (drag, the ▲▼ buttons, or tick several and move them together), artist/label names, headings, download (only what isn't downloaded yet), play. Each Bandcamp track has a **SoundCloud** line (see below). **Spares** underneath: tracks kept for a later show ("later" on a track). |
 | **Publish & Edit** | Show #, **air date**, generate the radioštudent HTML, preview, **publish to the site**. |
 | **Mix** | Timeline mix + export (.wav/.mp3). |
 | **Covers** | Cover generator. **Export PNG** also keeps a copy for the site. |
@@ -1242,6 +1260,7 @@ Same file format as the site's own `/admin` page and its pencils, so any of them
 | Current show (tracks, order, names, SoundCloud picks, show #, air date) | `data/shared-draft.json` | **Sync** |
 | Used tracks, past-shows history | `data/used-tracks.json`, `data/show-history.json` | **Sync** |
 | Year-end list (releases, picks, order, name fixes) | `data/year-end.json` | **Sync** (newest per year wins) |
+| Spares (tracks kept for a later show) | `data/spares.json` | **Sync** (per track, the newer change wins); their files: `downloads/`, not synced |
 | SoundCloud decisions (backlog tab) | `scripts/approvals.json` | **Publish site edits** or your next show publish (then Sync/pull on the other one) |
 | Tag merges/edits, heading + track edits | `src/assets/overrides.json` | **Publish site edits** or your next show publish |
 | Downloads, mix, cover layers, exported cover | `downloads/`, `data/current-draft.json` | not synced — machine-local |

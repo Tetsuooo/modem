@@ -54,7 +54,7 @@ const { getArchive } = require('./archive-cache');
 // what a refusal below stopped on, for the page to commit or put back.
 const repoChanges = require('./repo-changes');
 const { EXPECTED_DIRTY, LIST_SLUG_PATTERN } = repoChanges;
-const SYNC_ONLY = ['show-builder/data/year-end.json', 'show-builder/data/community.json', 'show-builder/data/community-past.json', 'show-builder/data/community-shows.json', 'show-builder/data/shared-draft.json', 'show-builder/data/show-history.json'];
+const SYNC_ONLY = ['show-builder/data/year-end.json', 'show-builder/data/community.json', 'show-builder/data/community-past.json', 'show-builder/data/community-shows.json', 'show-builder/data/shared-draft.json', 'show-builder/data/show-history.json', 'show-builder/data/spares.json'];
 
 const REPO_ROOT = path.join(__dirname, '..');
 // The newest Python 3.11+ on the computer, not just whatever "python" is (python.js —
@@ -130,6 +130,8 @@ const healthApi = health.mount(app);
 // show / commit / put back what a publish stopped on (/repo-changes/*)
 repoChanges.mount(app, { isBusy: () => !!(publishJob && publishJob.running) });
 siteTools.mount(app, { previewPort: Number(process.env.PREVIEW_PORT) || 8091 });
+// Arrange's Spares: tracks kept for a later show (spares.js)
+require('./spares').mount(app, { matchManifest });
 
 // ---------- /scan ----------------------------------------------------------
 app.post('/scan', (req, res) => {

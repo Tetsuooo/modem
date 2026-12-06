@@ -67,7 +67,9 @@ const COMMUNITY_REL = 'show-builder/data/community.json';
 const COMMUNITY_PAST_REL = 'show-builder/data/community-past.json';
 const COMMUNITY_SHOWS_FILE = path.join(DATA_DIR, 'community-shows.json');
 const COMMUNITY_SHOWS_REL = 'show-builder/data/community-shows.json';
-const MANAGED_RELS = [USED_REL, SHARED_DRAFT_REL, SHOW_HISTORY_REL, YEAR_END_REL, COMMUNITY_REL, COMMUNITY_PAST_REL, COMMUNITY_SHOWS_REL];
+const SPARES_REL = 'show-builder/data/spares.json';
+const { mergeSpares, SPARES_FILE } = require('./spares');
+const MANAGED_RELS = [USED_REL, SHARED_DRAFT_REL, SHOW_HISTORY_REL, YEAR_END_REL, COMMUNITY_REL, COMMUNITY_PAST_REL, COMMUNITY_SHOWS_REL, SPARES_REL];
 
 // community-shows.json ("From the shows"): the newer copy (check or hand-set link) wins,
 // and what was set by hand (✎) on either machine is kept — per label, the newer edit, with
@@ -100,7 +102,7 @@ function readJson(file, fallback) {
 // The Year-end and Community files are written by their tabs with 1-space indents: kept that
 // way here, or every Sync re-indented the whole (1 MB) year-end list and committed it even
 // when nothing had changed (2026-12-02).
-const ONE_SPACE = new Set([YEAR_END_FILE, COMMUNITY_FILE, COMMUNITY_PAST_FILE, COMMUNITY_SHOWS_FILE]);
+const ONE_SPACE = new Set([YEAR_END_FILE, COMMUNITY_FILE, COMMUNITY_PAST_FILE, COMMUNITY_SHOWS_FILE, SPARES_FILE]);
 function writeJson(file, data) {
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, JSON.stringify(data, null, ONE_SPACE.has(file) ? 1 : 2));
@@ -314,6 +316,7 @@ function runSync() {
     const localCommunity = readJson(COMMUNITY_FILE, {});
     const localPast = readJson(COMMUNITY_PAST_FILE, null);
     const localShows = readJson(COMMUNITY_SHOWS_FILE, null);
+    const localSpares = readJson(SPARES_FILE, null);
 
     // Only two things leave the archive modified: a publish run that wasn't
     // pushed, or a save on the main dev server's local preview (/admin there).
@@ -346,6 +349,7 @@ function runSync() {
     const remoteCommunity = readAtRef('origin/main', COMMUNITY_REL, {});
     const remotePast = readAtRef('origin/main', COMMUNITY_PAST_REL, null);
     const remoteShows = readAtRef('origin/main', COMMUNITY_SHOWS_REL, null);
+    const remoteSpares = readAtRef('origin/main', SPARES_REL, null);
 
     const mergedUsed = [...new Set([...localUsed, ...remoteUsed])].sort();
     const mergedShared = pickNewest(localShared, remoteShared);
@@ -392,6 +396,8 @@ function runSync() {
     if (mergedPast) writeJson(COMMUNITY_PAST_FILE, mergedPast);
     const mergedShows = mergeCommunityShows(localShows, remoteShows);
     if (mergedShows) writeJson(COMMUNITY_SHOWS_FILE, mergedShows);
+    const mergedSpares = mergeSpares(localSpares, remoteSpares);
+    if (mergedSpares) writeJson(SPARES_FILE, mergedSpares);
 
     // Only add paths that actually exist on disk — SHARED_DRAFT_FILE won't
     // if this is the very first sync ever and no draft has been saved yet
@@ -402,7 +408,7 @@ function runSync() {
       git(['add', '--', ...paths]);
       const status = git(['status', '--short', '--', ...paths]);
       if (status.trim()) {
-        git(['commit', '-m', 'show-builder: sync used-tracks + draft + history + year-end list + community lists [skip ci]']);
+        git(['commit', '-m', 'show-builder: sync used-tracks + draft + history + year-end list + community lists + spares [skip ci]']);
         git(['push']);
         pushed = true;
       }

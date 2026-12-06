@@ -250,6 +250,21 @@
     font-size: 12px; color: #c7d4f0;
   }
   .pick-bar[hidden] { display: none; }
+  /* Arrange: Spares — tracks kept for a later show (renderSpares()) */
+  .spares-box { margin-top: 26px; padding-top: 14px; border-top: 1px dashed #34353f; }
+  .spares-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
+  .spares-head h2 { margin: 0; }
+  .spares-sub { font-size: 12px; color: #8a8b98; }
+  .spare-item .row { border: 1px dashed #34353f; margin-bottom: 6px; background: #16171c; }
+  .spare-item .row:hover { background: #1c1d24; }
+  .spare-item .player-row { margin-top: -4px; }
+  .spare-label { color: #6f7080; }
+  .spare-from { font-size: 11px; color: #6f7080; flex: none; white-space: nowrap; }
+  .spare-btn { background: none; border: 1px solid #34353f; color: #8a8b98; font-size: 11px; padding: 1px 7px; border-radius: 999px; cursor: pointer; flex: none; }
+  .spare-btn:hover { color: #ffd166; border-color: #8a7a3a; }
+  #selected.compact .spare-btn { padding: 0 5px; }
+  .spares-summary { margin-top: 2px; color: #b9a46a; }
+  .row .spare-flag { font-size: 11px; color: #ffd166; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .pick-bar .move-btn { color: #c7d4f0; font-size: 13px; }
   .pick-count { font-weight: 600; margin-right: 6px; }
   .pick-hint { color: #7a9bd0; margin-left: auto; font-size: 11px; }
@@ -575,6 +590,7 @@
       <aside class="arrange-sidebar">
         <div class="arrange-sidebar-label">Show length</div>
         <div id="showDuration" class="status"></div>
+        <div id="sparesSummary" class="status spares-summary" hidden title="tracks kept for a later show — under the list"></div>
         <div class="undo-redo-row">
           <button id="undoBtn" disabled title="undo (Ctrl+Z)">↶ Undo</button>
           <button id="redoBtn" disabled title="redo (Ctrl+Y)">↷ Redo</button>
@@ -608,6 +624,7 @@
           <button id="openCoversBtn" title="downloads/_covers">Open covers folder</button>
         </div>
         <div id="downloadLog" class="log"></div>
+        <div id="sparesBox" class="spares-box"></div>
       </div>
     </div>
   </section>
@@ -839,7 +856,7 @@ let redoStack = [];
 const UNDO_STACK_LIMIT = 50;
 
 function snapshotShowState() {
-  return JSON.parse(JSON.stringify({ selected, coverLayers, mixClips, coverAdjust }));
+  return JSON.parse(JSON.stringify({ selected, coverLayers, mixClips, coverAdjust, spares }));
 }
 
 // Call BEFORE mutating selected/coverLayers/mixClips/coverAdjust, from
@@ -856,6 +873,7 @@ function restoreShowState(snap) {
   coverLayers = snap.coverLayers;
   mixClips = snap.mixClips;
   coverAdjust = snap.coverAdjust;
+  if (snap.spares) { spares = snap.spares; saveSpares(); }
   el('coverContrast').value = coverAdjust.contrast;
   el('coverBrightness').value = coverAdjust.brightness;
   el('coverSaturation').value = coverAdjust.saturation;
@@ -1343,6 +1361,7 @@ function renderScanResults() {
             ${playlistNote(it)}
             ${ageFlagNote(it)}
             ${duplicateNote(it)}
+            ${isSpare(it.key) ? '<div class="spare-flag" title="kept in Arrange → Spares; ticking it here puts it in the show">⤵ in your spares</div>' : ''}
             ${embedFlagNote(it)}
           </div>
           <span class="date">${fmtDate(it.date)}</span>
@@ -1555,6 +1574,128 @@ function removePicked() {
   renderSelected(); renderScanResults(); saveDraft();
 }
 
+// ---------- Spares (Matej, 2026-12-06) — tracks kept for a later show ----------
+// "Sometimes it's a really good week that offers so much music … and the week after that will
+// have more room": "later" on a row (or tick several → "keep for later") moves tracks out of the show
+// into Spares, under the list; "↑ into the show" brings one back, in this show or a later one.
+// Kept apart from the draft (data/spares.json, spares.js), so Start fresh leaves them alone;
+// Sync takes them to the other computer. Downloaded files stay as they are in downloads/.
+let spares = [];
+let sparesLoaded = false;
+let lastSparesSig = null;
+
+async function loadSpares() {
+  try {
+    const j = await (await fetch('/spares')).json();
+    if (j.ok) { spares = j.items || []; sparesLoaded = true; lastSparesSig = null; }
+  } catch (e) { /* keeps what it had */ }
+  // one that's in the show already (the other computer put it back) isn't a spare any more
+  const inShow = new Set(selected.map((it) => it.key));
+  if (spares.some((s) => inShow.has(s.key))) { spares = spares.filter((s) => !inShow.has(s.key)); saveSpares(); }
+  renderSpares();
+  renderScanResults();
+}
+async function saveSpares() {
+  if (!sparesLoaded) return; // never write an empty list over one that just didn't load
+  try {
+    await fetch('/spares', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ items: spares }) });
+  } catch (e) { /* best-effort */ }
+}
+window.syncHooks = window.syncHooks || [];
+window.syncHooks.push({ before: saveSpares, after: loadSpares });
+
+const isSpare = (key) => spares.some((s) => s.key === key);
+
+function moveToSpares(keys) {
+  const gone = new Set(keys);
+  const moving = selected.filter((it) => gone.has(it.key));
+  if (!moving.length) return;
+  pushUndoSnapshot();
+  const fromShow = el('showNumber').value.trim() || null;
+  const spareAt = Date.now();
+  // newest on top
+  spares = moving.map((it) => ({ ...JSON.parse(JSON.stringify(it)), spareAt, fromShow }))
+    .concat(spares.filter((s) => !gone.has(s.key)));
+  selected = selected.filter((it) => !gone.has(it.key));
+  // its cover layer goes, as with ×
+  coverLayers = coverLayers.filter((l) => !gone.has(l.key));
+  keys.forEach((k) => pickedKeys.delete(k));
+  renderCoverLayerList();
+  scheduleCoverRender();
+  renderSelected(); renderScanResults(); saveDraft(); saveSpares();
+}
+
+function spareIntoShow(key) {
+  const s = spares.find((x) => x.key === key);
+  if (!s) return;
+  pushUndoSnapshot();
+  const { spareAt, fromShow, updated, ...it } = s;
+  if (!isSelected(key)) selected.push(it);
+  spares = spares.filter((x) => x.key !== key);
+  renderSelected(); renderScanResults(); saveDraft(); saveSpares();
+  const row = el('selected').querySelector(`.selected-item[data-key="${CSS.escape(key)}"]`);
+  if (row) row.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+}
+
+function dropSpare(key) {
+  if (!isSpare(key)) return;
+  pushUndoSnapshot();
+  spares = spares.filter((x) => x.key !== key);
+  renderSpares(); renderScanResults(); saveSpares();
+}
+
+function sparesLength() {
+  let total = 0, unknown = 0;
+  spares.forEach((s) => { const d = itemDurationSeconds(s); if (d == null) unknown++; else total += d; });
+  return { total, unknown };
+}
+
+function renderSpares() {
+  const box = el('sparesBox');
+  if (!box) return;
+  const { total, unknown } = sparesLength();
+  const lenText = spares.length ? `${spares.length} track${spares.length > 1 ? 's' : ''} · ${formatDurationLong(total)}${unknown ? ` (+${unknown} unknown length)` : ''}` : '';
+  const side = el('sparesSummary');
+  if (side) { side.textContent = spares.length ? 'Spares: ' + lenText : ''; side.hidden = !spares.length; }
+  // rebuilt only when the spares themselves change — renderSelected() calls this on every edit
+  // above, and a rebuild would stop a spare that's playing
+  const sig = JSON.stringify(spares.map((s) => [s.key, (s._download && s._download.files) || null, s.duration, s.fromShow]));
+  if (sig === lastSparesSig) return;
+  lastSparesSig = sig;
+  releaseTrackPlayers(box);
+  const head = `<div class="spares-head">
+      <h2>Spares</h2>
+      <span class="spares-sub">${spares.length ? `kept for a later show · ${lenText}` : 'tracks that don’t fit this show wait here for a later one — “later” on a track above, or tick several → “keep for later”'}</span>
+    </div>`;
+  if (!spares.length) { box.innerHTML = head; return; }
+  box.innerHTML = head + spares.map((s) => {
+    const files = (s._download && s._download.files) || [];
+    const artists = namesOf(s, 'artist').join(' & ');
+    const labels = namesOf(s, 'label').join(' / ');
+    const when = s.spareAt ? fmtDate(s.spareAt) : '';
+    const from = [s.fromShow ? '#' + s.fromShow : '', when].filter(Boolean).join(' · ');
+    return `<div class="spare-item" data-key="${escAttr(s.key)}">
+      <div class="row">
+        <span class="tag ${SOURCE_TAG[s.source] || ''}">${SOURCE_TAG[s.source] || ''}</span>
+        <img src="${escAttr(s.artwork || '')}" loading="lazy" onerror="this.style.visibility='hidden'">
+        <div class="meta">
+          <div class="title">${esc(s.title)}</div>
+          <div class="artist">${esc(artists)}${labels ? ` <span class="spare-label">· ${esc(labels)}</span>` : ''}</div>
+        </div>
+        ${from ? `<span class="spare-from" title="kept for later${s.fromShow ? ' while arranging show #' + escAttr(s.fromShow) : ''}${when ? ', ' + escAttr(when) : ''}">${esc(from)}</span>` : ''}
+        ${durationCell(s)}
+        ${files.length ? '' : '<span class="badge pending" title="not downloaded on this computer — “Download selected” fetches it once it’s back in the show">not downloaded here</span>'}
+        <button class="pill-btn spare-in" data-key="${escAttr(s.key)}" title="back into the show, at the end">↑ into the show</button>
+        <button class="remove spare-del" data-key="${escAttr(s.key)}" title="forget it (Ctrl+Z brings it back)">×</button>
+      </div>
+      ${files.length ? `<div class="player-row">${files.map((f) => trackPlayerHtml(downloadedFileUrl(f))).join('')}</div>` : ''}
+    </div>`;
+  }).join('');
+  wireTrackPlayers(box);
+  box.querySelectorAll('.spare-in').forEach((b) => b.addEventListener('click', () => spareIntoShow(b.dataset.key)));
+  box.querySelectorAll('.spare-del').forEach((b) => b.addEventListener('click', () => dropSpare(b.dataset.key)));
+}
+
 // Ticks, the bar above the list and the move buttons' enabled state — without rebuilding
 // the rows (renderSelected() calls this too, after it does).
 function refreshPickUi() {
@@ -1583,11 +1724,13 @@ function refreshPickUi() {
     ${can.together ? '' : '<button class="pill-btn" data-act="gather" title="put them next to each other, where the first one is">gather</button>'}
     ${n > 1 ? '<button class="pill-btn" data-act="group" title="one heading for these tracks, like a compilation — they’re put next to each other; edit the heading in the bar above them">group</button>' : ''}
     ${selected.some((it) => pickedKeys.has(it.key) && it.groupKey) ? '<button class="pill-btn" data-act="ungroup" title="take the ticked tracks out of their group — each gets its own heading again">ungroup</button>' : ''}
+    <button class="pill-btn" data-act="spare" title="out of this show, into Spares (under the list) — for a later show">keep ${n} for later</button>
     <button class="pill-btn" data-act="remove" title="take them out of the show (Ctrl+Z brings them back)">remove ${n}</button>
     <button class="pill-btn" data-act="clear" title="untick all (Esc)">untick</button>
     <span class="pick-hint">drag one to move them all · shift-click ticks a range</span>`;
   bar.querySelectorAll('.move-btn').forEach((b) => b.addEventListener('click', () => movePicked(b.dataset.dir)));
   bar.querySelector('[data-act="remove"]').addEventListener('click', removePicked);
+  bar.querySelector('[data-act="spare"]').addEventListener('click', () => moveToSpares([...pickedKeys]));
   bar.querySelector('[data-act="clear"]').addEventListener('click', () => { pickedKeys.clear(); refreshPickUi(); });
   const g = bar.querySelector('[data-act="gather"]');
   if (g) g.addEventListener('click', () => movePicked('gather'));
@@ -1780,6 +1923,8 @@ function renderSelected() {
   const inShow = new Set(selected.map((it) => it.key));
   pickedKeys = new Set([...pickedKeys].filter((k) => inShow.has(k)));
   updateDownloadButton();
+  if (spares.some((s) => inShow.has(s.key))) { spares = spares.filter((s) => !inShow.has(s.key)); saveSpares(); }
+  renderSpares();
 
   const box = el('selected');
   // This rebuild (box.innerHTML = ...) below recreates every row's DOM,
@@ -1861,6 +2006,7 @@ function renderSelected() {
           <button class="move-btn" data-index="${i}" data-dir="down" title="move down" ${i === selected.length - 1 ? 'disabled' : ''}>▼</button>
           <button class="move-btn" data-index="${i}" data-dir="bottom" title="move to bottom" ${i === selected.length - 1 ? 'disabled' : ''}>⇓</button>
         </div>
+        <button class="spare-btn" data-key="${escAttr(it.key)}" title="keep for a later show — moves it to Spares, under the list">later</button>
         <button class="remove" data-index="${i}" title="remove">×</button>
       </div>
       ${playerRow(it)}
@@ -1922,6 +2068,10 @@ function renderSelected() {
     renderCoverLayerList();
     scheduleCoverRender();
     renderSelected(); renderScanResults(); saveDraft();
+  }));
+  box.querySelectorAll('.spare-btn').forEach((b) => b.addEventListener('click', () => {
+    const key = b.dataset.key;
+    moveToSpares(pickedKeys.size > 1 && pickedKeys.has(key) ? [...pickedKeys] : [key]);
   }));
   box.querySelectorAll('.file-drop-btn').forEach((b) => b.addEventListener('click', () => {
     const it = selected.find((s) => s.key === b.dataset.key);
@@ -5378,7 +5528,7 @@ async function loadShowHistory() {
 // The track list gets archived to show-history.json first (if there's
 // anything to archive) so clearing isn't a full wipe, just a fresh start.
 async function clearDraftClick() {
-  if (!confirm('Start a new show? This clears the current track list, mix, and cover layers on this machine. Past-shows history and already-downloaded files are not affected.')) return;
+  if (!confirm('Start a new show? This clears the current track list, mix, and cover layers on this machine. Past-shows history, Spares and already-downloaded files are not affected.')) return;
   if (selected.length) {
     try {
       const r = await fetch('/show-history', {
@@ -5452,6 +5602,7 @@ el('clearDraftBtn').addEventListener('click', clearDraftClick);
 loadArtistLabelNames();
 loadShowHistory();
 loadDraft().then(() => {
+  loadSpares();
   loadLastScan(); // after the draft: the rows show which tracks are in "Your show" already
   // Generate HTML asked for a restart first (the page reloads on the new server): carry on
   let again = false;
