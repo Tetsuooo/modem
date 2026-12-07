@@ -5,7 +5,7 @@
     "total": 274,
     "shows": 253,
     "lists": 21,
-    "withSoundcloud": 250,
+    "withSoundcloud": 251,
     "lastScraped": [
       "modem-253"
     ],
@@ -26,7 +26,12 @@
       "date": "7. 12. 2026",
       "cover": "/assets/modem_covers/modem253.webp",
       "mp3": null,
-      "soundcloud": null,
+      "soundcloud": {
+        "track": "https://soundcloud.com/modemodemodem/modem-253",
+        "api": "https://api.soundcloud.com/tracks/2451442095",
+        "title": "modem ///253 by modem",
+        "artwork": "https://i1.sndcdn.com/artworks-K2DeDQM3EyEJOKOF-adHINg-t500x500.jpg"
+      },
       "artists": [
         {
           "name": "yubae suzui",
