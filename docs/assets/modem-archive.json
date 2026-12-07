@@ -1,22 +1,298 @@
 {
-  "generatedAt": "2026-11-22T10:20:33.010Z",
+  "generatedAt": "2026-12-07T09:03:20.263Z",
   "source": "https://radiostudent.si/glasba/modem",
   "counts": {
-    "total": 273,
-    "shows": 252,
+    "total": 274,
+    "shows": 253,
     "lists": 21,
     "withSoundcloud": 250,
     "lastScraped": [
-      "modem-252"
+      "modem-253"
     ],
-    "tracks": 4684,
-    "scMatched": 1638,
+    "tracks": 4706,
+    "scMatched": 1650,
     "tagMerges": 171,
     "tagEdits": 190,
     "segEdits": 84,
     "orderEdits": 0
   },
   "records": [
+    {
+      "type": "show",
+      "slug": "modem-253",
+      "number": 253,
+      "title": "modem ///253",
+      "url": "https://radiostudent.si/glasba/modem/modem-253",
+      "date": "7. 12. 2026",
+      "cover": "/assets/modem_covers/modem253.webp",
+      "mp3": null,
+      "soundcloud": null,
+      "artists": [
+        {
+          "name": "yubae suzui",
+          "url": null,
+          "seg": 0
+        },
+        {
+          "name": "djytb",
+          "url": null,
+          "seg": 1
+        },
+        {
+          "name": "Computer man",
+          "url": null,
+          "seg": 1
+        },
+        {
+          "name": "Mifu",
+          "url": null,
+          "seg": 1
+        },
+        {
+          "name": "julek ploski",
+          "url": null,
+          "seg": 1
+        },
+        {
+          "name": "Glint",
+          "url": null,
+          "seg": 1
+        },
+        {
+          "name": "myohmy",
+          "url": null,
+          "seg": 1
+        },
+        {
+          "name": "blue steel",
+          "url": null,
+          "seg": 1
+        },
+        {
+          "name": "love life all the time",
+          "url": null,
+          "seg": 2
+        },
+        {
+          "name": "monker178",
+          "url": null,
+          "seg": 2
+        },
+        {
+          "name": "LLC",
+          "url": null,
+          "seg": 3
+        },
+        {
+          "name": "imuhki",
+          "url": null,
+          "seg": 4
+        },
+        {
+          "name": "志見祥",
+          "url": null,
+          "seg": 5
+        },
+        {
+          "name": "(13)",
+          "url": null,
+          "seg": 6
+        },
+        {
+          "name": "dj kune",
+          "url": null,
+          "seg": 7
+        },
+        {
+          "name": "guu",
+          "url": null,
+          "seg": 8
+        },
+        {
+          "name": "Cryptovolans",
+          "url": null,
+          "seg": 9
+        },
+        {
+          "name": "ity",
+          "url": null,
+          "seg": 10
+        },
+        {
+          "name": "vånda",
+          "url": null,
+          "seg": 11
+        },
+        {
+          "name": "MASSI",
+          "url": null,
+          "seg": 11
+        },
+        {
+          "name": "boyhoodie",
+          "url": null,
+          "seg": 11
+        },
+        {
+          "name": "egoseed",
+          "url": null,
+          "seg": 12
+        },
+        {
+          "name": "Broshuda",
+          "url": null,
+          "seg": 13
+        },
+        {
+          "name": "Joshua Chuquimia Crampton",
+          "url": null,
+          "seg": 14
+        },
+        {
+          "name": "NOT399093",
+          "url": null,
+          "seg": 15
+        }
+      ],
+      "labels": [
+        {
+          "name": "Orange Milk Records",
+          "url": null,
+          "seg": 0
+        },
+        {
+          "name": "i.u",
+          "url": null,
+          "seg": 1
+        },
+        {
+          "name": "TAX FREE RECORDS",
+          "url": null,
+          "seg": 6
+        },
+        {
+          "name": "Seedlink⁺",
+          "url": null,
+          "seg": 10
+        },
+        {
+          "name": "RIFORMA",
+          "url": null,
+          "seg": 15
+        }
+      ],
+      "embeds": [
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=3488410627/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=608987555/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=small/bgcol=ffffff/linkcol=0687f5/track=2318799678/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=small/bgcol=ffffff/linkcol=0687f5/track=81983681/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=small/bgcol=ffffff/linkcol=0687f5/track=2009561648/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=small/bgcol=ffffff/linkcol=0687f5/track=829948963/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=small/bgcol=ffffff/linkcol=0687f5/track=3213191067/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=small/bgcol=ffffff/linkcol=0687f5/track=2300119456/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=small/bgcol=ffffff/linkcol=0687f5/track=2945657847/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=366181556/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2013159171/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=894385124/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=3531947897/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=3916481018/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=668780914/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=2776495973/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=3641470742/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=315842142/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2873678279/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=750017718/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2512365278/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=1778429045/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=665483743/transparent=true/"
+        },
+        {
+          "kind": "soundcloud",
+          "src": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2447760942&show_artwork=true"
+        },
+        {
+          "kind": "soundcloud",
+          "src": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2442137079&show_artwork=true"
+        },
+        {
+          "kind": "soundcloud",
+          "src": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2450016375&show_artwork=true"
+        },
+        {
+          "kind": "soundcloud",
+          "src": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2391609222&show_artwork=true"
+        },
+        {
+          "kind": "soundcloud",
+          "src": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2449207710&show_artwork=true"
+        },
+        {
+          "kind": "soundcloud",
+          "src": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2441993736&show_artwork=true"
+        },
+        {
+          "kind": "soundcloud",
+          "src": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2243016665&show_artwork=true"
+        }
+      ],
+      "segments": [
+        "yubae suzui",
+        "i.u",
+        "love life all the time & monker178",
+        "LLC",
+        "imuhki",
+        "志見祥",
+        "(13)",
+        "dj kune",
+        "guu",
+        "Cryptovolans",
+        "ity",
+        "vånda & MASSI & boyhoodie",
+        "egoseed",
+        "Broshuda",
+        "Joshua Chuquimia Crampton",
+        "NOT399093"
+      ],
+      "bodyHtml": "<p data-seg=\"0\" class=\"seg-marker\">yubae suzui ///////</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=3488410627/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=608987555/transparent=true/\"><a href=\"https://orangemilkrecords.bandcamp.com/track/hammesu\">Hammesu by yubae suzui</a></iframe></p>\n<p data-seg=\"1\" class=\"seg-marker\">i.u ///////</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=small/bgcol=ffffff/linkcol=0687f5/track=2318799678/transparent=true/\"><a href=\"https://inunison.bandcamp.com/track/djytb-underground\">djytb - underground by djytb</a></iframe> <iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=small/bgcol=ffffff/linkcol=0687f5/track=81983681/transparent=true/\"><a href=\"https://inunison.bandcamp.com/track/computer-man-butterfilled\">Computer Man - Butterfilled by Computer man</a></iframe> <iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=small/bgcol=ffffff/linkcol=0687f5/track=2009561648/transparent=true/\"><a href=\"https://inunison.bandcamp.com/track/mifu-how-to-stop-floating-as-a-satellite-sub-ita\">Mifu - How to stop floating as a satellite (sub ita) by Mifu</a></iframe> <iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=small/bgcol=ffffff/linkcol=0687f5/track=829948963/transparent=true/\"><a href=\"https://inunison.bandcamp.com/track/julek-ploski-hamlet\">Julek Ploski - Hamlet by julek ploski</a></iframe> <iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=small/bgcol=ffffff/linkcol=0687f5/track=3213191067/transparent=true/\"><a href=\"https://inunison.bandcamp.com/track/glint-love-triangle\">Glint - Love Triangle by Glint</a></iframe> <iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=small/bgcol=ffffff/linkcol=0687f5/track=2300119456/transparent=true/\"><a href=\"https://inunison.bandcamp.com/track/myohmy-rohsie\">myohmy - rohsie by myohmy</a></iframe> <iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=small/bgcol=ffffff/linkcol=0687f5/track=2945657847/transparent=true/\"><a href=\"https://inunison.bandcamp.com/track/blue-steel-misery-quiet\">blue steel - Misery, Quiet... by blue steel</a></iframe></p>\n<p data-seg=\"2\" class=\"seg-marker\">love life all the time &amp; monker178 ///////</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=366181556/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2013159171/transparent=true/\"><a href=\"https://lovelifeallthetime.bandcamp.com/track/rvre-bliss-feat-monker178\">☯ rvre bliss ☯ feat. monker178 ☯ by love life all the time &amp; monker178</a></iframe></p>\n<p data-seg=\"3\" class=\"seg-marker\">LLC ///////</p>\n<p><iframe width=\"100%\" height=\"400\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2447760942&show_artwork=true\"></iframe></p>\n<p data-seg=\"4\" class=\"seg-marker\">imuhki ///////</p>\n<p><iframe width=\"100%\" height=\"400\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2442137079&show_artwork=true\"></iframe></p>\n<p data-seg=\"5\" class=\"seg-marker\">志見祥 ///////</p>\n<p><iframe width=\"100%\" height=\"400\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2450016375&show_artwork=true\"></iframe></p>\n<p data-seg=\"6\" class=\"seg-marker\">(13) ///////</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=894385124/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=3531947897/transparent=true/\"><a href=\"https://taxfreerecords.bandcamp.com/track/lei-o-la-sorella\">Lei o la sorella by (13)</a></iframe></p>\n<p data-seg=\"7\" class=\"seg-marker\">dj kune ///////</p>\n<p><iframe width=\"100%\" height=\"400\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2391609222&show_artwork=true\"></iframe></p>\n<p data-seg=\"8\" class=\"seg-marker\">guu ///////</p>\n<p><iframe width=\"100%\" height=\"400\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2449207710&show_artwork=true\"></iframe></p>\n<p data-seg=\"9\" class=\"seg-marker\">Cryptovolans ///////</p>\n<p><iframe width=\"100%\" height=\"400\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2441993736&show_artwork=true\"></iframe></p>\n<p data-seg=\"10\" class=\"seg-marker\">ity ///////</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=3916481018/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=668780914/transparent=true/\"><a href=\"https://ity-sound.bandcamp.com/track/village-fire\">Village Fire by ity</a></iframe></p>\n<p data-seg=\"11\" class=\"seg-marker\">vånda &amp; MASSI &amp; boyhoodie ///////</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=2776495973/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=3641470742/transparent=true/\"><a href=\"https://vanda100.bandcamp.com/track/i-disappeared-ft-massi-boyhoodie\">i disappeared (ft. MASSI &amp; boyhoodie) by vånda &amp; MASSI &amp; boyhoodie</a></iframe></p>\n<p data-seg=\"12\" class=\"seg-marker\">egoseed ///////</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=315842142/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2873678279/transparent=true/\"><a href=\"https://hyperlinkfr.bandcamp.com/track/lifewaster\">egoseed - Lifewaster by egoseed</a></iframe></p>\n<p data-seg=\"13\" class=\"seg-marker\">Broshuda ///////</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=750017718/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2512365278/transparent=true/\"><a href=\"https://broshudadrips.bandcamp.com/track/fox-potion\">Fox Potion by Broshuda</a></iframe></p>\n<p data-seg=\"14\" class=\"seg-marker\">Joshua Chuquimia Crampton ///////</p>\n<p><iframe width=\"100%\" height=\"400\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2243016665&show_artwork=true\"></iframe></p>\n<p data-seg=\"15\" class=\"seg-marker\">NOT399093 ///////</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=1778429045/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=665483743/transparent=true/\"><a href=\"https://riforma.bandcamp.com/track/pherro\">PHERRO by NOT399093</a></iframe></p>",
+      "searchText": "modem ///253 \n 7. 12. 2026 \n yubae suzui djytb Computer man Mifu julek ploski Glint myohmy blue steel love life all the time monker178 LLC imuhki 志見祥 (13) dj kune guu Cryptovolans ity vånda MASSI boyhoodie egoseed Broshuda Joshua Chuquimia Crampton NOT399093 \n Orange Milk Records i.u TAX FREE RECORDS Seedlink⁺ RIFORMA \n yubae suzui /////// Hammesu by yubae suzui i.u /////// djytb - underground by djytb Computer Man - Butterfilled by Computer man Mifu - How to stop floating as a satellite (sub ita) by Mifu Julek Ploski - Hamlet by julek ploski Glint - Love Triangle by Glint myohmy - rohsie by myohmy blue steel - Misery, Quiet... by blue steel love life all the time & monker178 /////// ☯ rvre bliss ☯ feat. monker178 ☯ by love life all the time & monker178 LLC /////// imuhki /////// 志見祥 /////// (13) /////// Lei o la sorella by (13) dj kune /////// guu /////// Cryptovolans /////// ity /////// Village Fire by ity vånda & MASSI & boyhoodie /////// i disappeared (ft. MASSI & boyhoodie) by vånda & MASSI & boyhoodie egoseed /////// egoseed - Lifewaster by egoseed Broshuda /////// Fox Potion by Broshuda Joshua Chuquimia Crampton /////// NOT399093 /////// PHERRO by NOT399093",
+      "origin": "show-builder"
+    },
     {
       "type": "show",
       "slug": "modem-252",
@@ -78064,6 +78340,32 @@
       "searchText": "robot hero \n ₍^. .^₎⟆ \n ₍^. .^₎⟆ \n modem 241 \n 241"
     },
     {
+      "key": "bc:894385124:3531947897",
+      "kind": "bandcamp",
+      "title": "Lei o la sorella",
+      "artist": "(13)",
+      "artUrl": "https://f4.bcbits.com/img/a3758392852_16.jpg",
+      "link": "https://taxfreerecords.bandcamp.com/track/lei-o-la-sorella",
+      "duration": 95,
+      "album": "La Città dei Pini Marittimi",
+      "albumUrl": "https://taxfreerecords.bandcamp.com/album/la-citt-dei-pini-marittimi",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=894385124/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=3531947897/transparent=true/",
+      "shows": [
+        {
+          "number": 253,
+          "slug": "modem-253",
+          "date": "7. 12. 2026",
+          "type": "show",
+          "seg": 6,
+          "segLabel": "(13)",
+          "labels": [
+            "TAX FREE RECORDS"
+          ]
+        }
+      ],
+      "searchText": "Lei o la sorella \n (13) \n (13) \n modem 253 \n 253"
+    },
+    {
       "key": "bc:3296784655:3069298533",
       "kind": "bandcamp",
       "title": "L'Été (Version Complète)",
@@ -93680,6 +93982,36 @@
       "scPlayArtist": "BFF Music"
     },
     {
+      "key": "bc:2191371049:2945657847",
+      "kind": "bandcamp",
+      "title": "Misery, Quiet...",
+      "artist": "blue steel",
+      "artUrl": "https://f4.bcbits.com/img/a3528422283_16.jpg",
+      "link": "https://inunison.bandcamp.com/track/blue-steel-misery-quiet",
+      "duration": 152,
+      "album": "Eraser Anthems (V/A)",
+      "albumUrl": "https://inunison.bandcamp.com/album/eraser-anthems-v-a",
+      "comp": true,
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=small/bgcol=ffffff/linkcol=0687f5/track=2945657847/transparent=true/",
+      "shows": [
+        {
+          "number": 253,
+          "slug": "modem-253",
+          "date": "7. 12. 2026",
+          "type": "show",
+          "seg": 1,
+          "segLabel": "i.u",
+          "labels": [
+            "i.u"
+          ]
+        }
+      ],
+      "searchText": "Misery, Quiet... \n blue steel \n i.u \n modem 253 \n 253 \n blue steel - Misery, Quiet... \n i.u",
+      "scPlay": 2449347450,
+      "scPlayTitle": "blue steel - Misery, Quiet...",
+      "scPlayArtist": "i.u"
+    },
+    {
       "key": "bc:-:20145552",
       "kind": "bandcamp",
       "title": "Pixie Chant (tïti-täta-tëte-tütu)",
@@ -95315,6 +95647,30 @@
         }
       ],
       "searchText": "Face2 / Voices \n Broshuda \n RDK Island \n modem 70 \n 70"
+    },
+    {
+      "key": "bc:750017718:2512365278",
+      "kind": "bandcamp",
+      "title": "Fox Potion",
+      "artist": "Broshuda",
+      "artUrl": "https://f4.bcbits.com/img/a1607378236_16.jpg",
+      "link": "https://broshudadrips.bandcamp.com/track/fox-potion",
+      "duration": 177,
+      "album": "Rarities",
+      "albumUrl": "https://broshudadrips.bandcamp.com/album/rarities",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=750017718/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2512365278/transparent=true/",
+      "shows": [
+        {
+          "number": 253,
+          "slug": "modem-253",
+          "date": "7. 12. 2026",
+          "type": "show",
+          "seg": 13,
+          "segLabel": "Broshuda",
+          "labels": []
+        }
+      ],
+      "searchText": "Fox Potion \n Broshuda \n Broshuda \n modem 253 \n 253"
     },
     {
       "key": "bc:1019603903:3063633675",
@@ -99924,6 +100280,36 @@
       "searchText": "All that hath remained of Computer man \n Computer man \n Computer man \n modem 250 \n 250"
     },
     {
+      "key": "bc:2191371049:81983681",
+      "kind": "bandcamp",
+      "title": "Butterfilled",
+      "artist": "Computer Man",
+      "artUrl": "https://f4.bcbits.com/img/a3528422283_16.jpg",
+      "link": "https://inunison.bandcamp.com/track/computer-man-butterfilled",
+      "duration": 165,
+      "album": "Eraser Anthems (V/A)",
+      "albumUrl": "https://inunison.bandcamp.com/album/eraser-anthems-v-a",
+      "comp": true,
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=small/bgcol=ffffff/linkcol=0687f5/track=81983681/transparent=true/",
+      "shows": [
+        {
+          "number": 253,
+          "slug": "modem-253",
+          "date": "7. 12. 2026",
+          "type": "show",
+          "seg": 1,
+          "segLabel": "i.u",
+          "labels": [
+            "i.u"
+          ]
+        }
+      ],
+      "searchText": "Butterfilled \n Computer Man \n i.u \n modem 253 \n 253 \n Computer Man - Butterfilled \n i.u",
+      "scPlay": 2449347414,
+      "scPlayTitle": "Computer Man - Butterfilled",
+      "scPlayArtist": "i.u"
+    },
+    {
       "key": "bc:3236728623:726661423",
       "kind": "bandcamp",
       "title": "Day of sunlight park bench",
@@ -101666,6 +102052,30 @@
         }
       ],
       "searchText": "Board Room (Unmastered version) \n Cryptovolans \n Cryptovolans \n modem 126 \n 126"
+    },
+    {
+      "key": "sc:2441993736",
+      "kind": "soundcloud",
+      "title": "Gulp Swamp ~ Escapement (Chicory: A Musical Tale)",
+      "artist": "Cryptovolans",
+      "artUrl": "https://i1.sndcdn.com/artworks-WkL98vrLzPF8HQyF-1JkSMg-t500x500.jpg",
+      "link": "https://soundcloud.com/cryptovolans",
+      "duration": null,
+      "album": null,
+      "albumUrl": null,
+      "embedSrc": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2441993736&show_artwork=true",
+      "shows": [
+        {
+          "number": 253,
+          "slug": "modem-253",
+          "date": "7. 12. 2026",
+          "type": "show",
+          "seg": 9,
+          "segLabel": "Cryptovolans",
+          "labels": []
+        }
+      ],
+      "searchText": "Gulp Swamp ~ Escapement (Chicory: A Musical Tale) \n Cryptovolans \n Cryptovolans \n modem 253 \n 253"
     },
     {
       "key": "bc:2672683725:970510077",
@@ -107484,6 +107894,30 @@
       "scPlayArtist": "111family"
     },
     {
+      "key": "sc:2391609222",
+      "kind": "soundcloud",
+      "title": "260817-003440-10s",
+      "artist": "dj kune",
+      "artUrl": "https://i1.sndcdn.com/avatars-O9RBdDkXa7oIJwtV-ESNK7g-t500x500.jpg",
+      "link": "https://soundcloud.com/dj_kune",
+      "duration": null,
+      "album": null,
+      "albumUrl": null,
+      "embedSrc": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2391609222&show_artwork=true",
+      "shows": [
+        {
+          "number": 253,
+          "slug": "modem-253",
+          "date": "7. 12. 2026",
+          "type": "show",
+          "seg": 7,
+          "segLabel": "dj kune",
+          "labels": []
+        }
+      ],
+      "searchText": "260817-003440-10s \n dj kune \n dj kune \n modem 253 \n 253"
+    },
+    {
       "key": "sc:1192164229",
       "kind": "soundcloud",
       "title": "'ROUND HERE FUNK",
@@ -108912,6 +109346,36 @@
         }
       ],
       "searchText": "revival \n djytb \n i.u \n modem 170 \n 170"
+    },
+    {
+      "key": "bc:2191371049:2318799678",
+      "kind": "bandcamp",
+      "title": "underground",
+      "artist": "djytb",
+      "artUrl": "https://f4.bcbits.com/img/a3528422283_16.jpg",
+      "link": "https://inunison.bandcamp.com/track/djytb-underground",
+      "duration": 67,
+      "album": "Eraser Anthems (V/A)",
+      "albumUrl": "https://inunison.bandcamp.com/album/eraser-anthems-v-a",
+      "comp": true,
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=small/bgcol=ffffff/linkcol=0687f5/track=2318799678/transparent=true/",
+      "shows": [
+        {
+          "number": 253,
+          "slug": "modem-253",
+          "date": "7. 12. 2026",
+          "type": "show",
+          "seg": 1,
+          "segLabel": "i.u",
+          "labels": [
+            "i.u"
+          ]
+        }
+      ],
+      "searchText": "underground \n djytb \n i.u \n modem 253 \n 253 \n djytb - underground \n i.u",
+      "scPlay": 2449347402,
+      "scPlayTitle": "djytb - underground",
+      "scPlayArtist": "i.u"
     },
     {
       "key": "bc:3932261500:957456601",
@@ -111195,6 +111659,33 @@
         }
       ],
       "searchText": "Its forgiven \n egoseed \n egoseed \n modem 189 \n 189"
+    },
+    {
+      "key": "bc:315842142:2873678279",
+      "kind": "bandcamp",
+      "title": "Lifewaster",
+      "artist": "egoseed",
+      "artUrl": "https://f4.bcbits.com/img/a4202672701_16.jpg",
+      "link": "https://hyperlinkfr.bandcamp.com/track/lifewaster",
+      "duration": 118,
+      "album": "egoseed - Audire",
+      "albumUrl": "https://hyperlinkfr.bandcamp.com/album/egoseed-audire",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=315842142/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2873678279/transparent=true/",
+      "shows": [
+        {
+          "number": 253,
+          "slug": "modem-253",
+          "date": "7. 12. 2026",
+          "type": "show",
+          "seg": 12,
+          "segLabel": "egoseed",
+          "labels": []
+        }
+      ],
+      "searchText": "Lifewaster \n egoseed \n egoseed \n modem 253 \n 253 \n egoseed - Life waster \n HYPERLINK",
+      "scPlay": 2383658655,
+      "scPlayTitle": "egoseed - Life waster",
+      "scPlayArtist": "HYPERLINK"
     },
     {
       "key": "sc:1897370298",
@@ -122205,6 +122696,36 @@
       "scPlayArtist": "Deleted"
     },
     {
+      "key": "bc:2191371049:3213191067",
+      "kind": "bandcamp",
+      "title": "Love Triangle",
+      "artist": "Glint",
+      "artUrl": "https://f4.bcbits.com/img/a3528422283_16.jpg",
+      "link": "https://inunison.bandcamp.com/track/glint-love-triangle",
+      "duration": 164,
+      "album": "Eraser Anthems (V/A)",
+      "albumUrl": "https://inunison.bandcamp.com/album/eraser-anthems-v-a",
+      "comp": true,
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=small/bgcol=ffffff/linkcol=0687f5/track=3213191067/transparent=true/",
+      "shows": [
+        {
+          "number": 253,
+          "slug": "modem-253",
+          "date": "7. 12. 2026",
+          "type": "show",
+          "seg": 1,
+          "segLabel": "i.u",
+          "labels": [
+            "i.u"
+          ]
+        }
+      ],
+      "searchText": "Love Triangle \n Glint \n i.u \n modem 253 \n 253 \n Glint - Love Triangle \n i.u",
+      "scPlay": 2449347411,
+      "scPlayTitle": "Glint - Love Triangle",
+      "scPlayArtist": "i.u"
+    },
+    {
       "key": "bc:1391974853:1546441704",
       "kind": "bandcamp",
       "title": "one day",
@@ -124203,6 +124724,30 @@
       "scPlay": 838051795,
       "scPlayTitle": "gurtle - fzzz",
       "scPlayArtist": "RESEARCHCORE"
+    },
+    {
+      "key": "sc:2449207710",
+      "kind": "soundcloud",
+      "title": "-",
+      "artist": "guu",
+      "artUrl": "https://i1.sndcdn.com/artworks-JxbpkiONp5iBTe2Y-spxzyQ-t500x500.jpg",
+      "link": "https://soundcloud.com/guu_neru",
+      "duration": null,
+      "album": null,
+      "albumUrl": null,
+      "embedSrc": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2449207710&show_artwork=true",
+      "shows": [
+        {
+          "number": 253,
+          "slug": "modem-253",
+          "date": "7. 12. 2026",
+          "type": "show",
+          "seg": 8,
+          "segLabel": "guu",
+          "labels": []
+        }
+      ],
+      "searchText": "- \n guu \n guu \n modem 253 \n 253"
     },
     {
       "key": "sc:2368104062",
@@ -128612,6 +129157,30 @@
       "searchText": "...traveler contest by xfchiba, phantafiy, nic and renoncemtn \n imago meri \n imago meri \n modem 215 \n 215"
     },
     {
+      "key": "sc:2442137079",
+      "kind": "soundcloud",
+      "title": "‎",
+      "artist": "imuhki",
+      "artUrl": "https://i1.sndcdn.com/artworks-d53ZJQQ7QLzE2b4m-6H7sAA-t500x500.jpg",
+      "link": "https://soundcloud.com/imuhki",
+      "duration": null,
+      "album": null,
+      "albumUrl": null,
+      "embedSrc": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2442137079&show_artwork=true",
+      "shows": [
+        {
+          "number": 253,
+          "slug": "modem-253",
+          "date": "7. 12. 2026",
+          "type": "show",
+          "seg": 4,
+          "segLabel": "imuhki",
+          "labels": []
+        }
+      ],
+      "searchText": "‎ \n imuhki \n imuhki \n modem 253 \n 253"
+    },
+    {
       "key": "sc:2440743408",
       "kind": "soundcloud",
       "title": "‎",
@@ -130699,6 +131268,35 @@
       "scPlay": 2396232462,
       "scPlayTitle": "Ity - Trik Owl",
       "scPlayArtist": "gud serben"
+    },
+    {
+      "key": "bc:3916481018:668780914",
+      "kind": "bandcamp",
+      "title": "Village Fire",
+      "artist": "ity",
+      "artUrl": "https://f4.bcbits.com/img/a3148809707_16.jpg",
+      "link": "https://ity-sound.bandcamp.com/track/village-fire",
+      "duration": 131,
+      "album": "Imaginarium",
+      "albumUrl": "https://ity-sound.bandcamp.com/album/imaginarium",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=3916481018/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=668780914/transparent=true/",
+      "shows": [
+        {
+          "number": 253,
+          "slug": "modem-253",
+          "date": "7. 12. 2026",
+          "type": "show",
+          "seg": 10,
+          "segLabel": "ity",
+          "labels": [
+            "Seedlink⁺"
+          ]
+        }
+      ],
+      "searchText": "Village Fire \n ity \n ity \n modem 253 \n 253 \n ity - Village Fire \n Seedlink⁺",
+      "scPlay": 2443618782,
+      "scPlayTitle": "ity - Village Fire",
+      "scPlayArtist": "Seedlink⁺"
     },
     {
       "key": "bc:1717817074:4173139788",
@@ -134110,6 +134708,30 @@
       "searchText": "Profundo Amor \n Joshua Chuquimia Crampton \n Joshua Chuquimia Crampton \n modem 168 \n 168"
     },
     {
+      "key": "sc:2243016665",
+      "kind": "soundcloud",
+      "title": "Quatro Horizontes",
+      "artist": "Joshua Chuquimia Crampton",
+      "artUrl": "https://i1.sndcdn.com/artworks-Cy2uyY553Vv5rjr7-lTzGXA-t500x500.jpg",
+      "link": "https://soundcloud.com/joshua-chuquimia-crampton",
+      "duration": null,
+      "album": null,
+      "albumUrl": null,
+      "embedSrc": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2243016665&show_artwork=true",
+      "shows": [
+        {
+          "number": 253,
+          "slug": "modem-253",
+          "date": "7. 12. 2026",
+          "type": "show",
+          "seg": 14,
+          "segLabel": "Joshua Chuquimia Crampton",
+          "labels": []
+        }
+      ],
+      "searchText": "Quatro Horizontes \n Joshua Chuquimia Crampton \n Joshua Chuquimia Crampton \n modem 253 \n 253"
+    },
+    {
       "key": "bc:2776630556:3401412706",
       "kind": "bandcamp",
       "title": "Taqini (Juntxs)",
@@ -134967,6 +135589,36 @@
         }
       ],
       "searchText": "Give Up Channel \n Julek ploski"
+    },
+    {
+      "key": "bc:2191371049:829948963",
+      "kind": "bandcamp",
+      "title": "Hamlet",
+      "artist": "Julek Ploski",
+      "artUrl": "https://f4.bcbits.com/img/a3528422283_16.jpg",
+      "link": "https://inunison.bandcamp.com/track/julek-ploski-hamlet",
+      "duration": 175,
+      "album": "Eraser Anthems (V/A)",
+      "albumUrl": "https://inunison.bandcamp.com/album/eraser-anthems-v-a",
+      "comp": true,
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=small/bgcol=ffffff/linkcol=0687f5/track=829948963/transparent=true/",
+      "shows": [
+        {
+          "number": 253,
+          "slug": "modem-253",
+          "date": "7. 12. 2026",
+          "type": "show",
+          "seg": 1,
+          "segLabel": "i.u",
+          "labels": [
+            "i.u"
+          ]
+        }
+      ],
+      "searchText": "Hamlet \n Julek Ploski \n i.u \n modem 253 \n 253 \n Julek Ploski - Hamlet \n i.u",
+      "scPlay": 2449347426,
+      "scPlayTitle": "Julek Ploski - Hamlet",
+      "scPlayArtist": "i.u"
     },
     {
       "key": "bc:3592288423:2486242702",
@@ -144298,6 +144950,30 @@
       "searchText": "k.k. nova ! \n living room 𝘶𝘭𝘵𝘳𝘢 \n living room 𝘶𝘭𝘵𝘳𝘢 \n modem 110 \n 110"
     },
     {
+      "key": "sc:2447760942",
+      "kind": "soundcloud",
+      "title": "town, flow of time, people",
+      "artist": "LLC",
+      "artUrl": "https://i1.sndcdn.com/artworks-ywvJ8EUWEdI2U1bz-7uG3IA-t500x500.jpg",
+      "link": "https://soundcloud.com/centralboatclub",
+      "duration": null,
+      "album": null,
+      "albumUrl": null,
+      "embedSrc": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2447760942&show_artwork=true",
+      "shows": [
+        {
+          "number": 253,
+          "slug": "modem-253",
+          "date": "7. 12. 2026",
+          "type": "show",
+          "seg": 3,
+          "segLabel": "LLC",
+          "labels": []
+        }
+      ],
+      "searchText": "town, flow of time, people \n LLC \n LLC \n modem 253 \n 253"
+    },
+    {
       "key": "bc:-:1484504893",
       "kind": "bandcamp",
       "title": "Dream Detective",
@@ -145408,6 +146084,33 @@
         }
       ],
       "searchText": "[GNM036] Stationery \n love life all the time"
+    },
+    {
+      "key": "bc:366181556:2013159171",
+      "kind": "bandcamp",
+      "title": "☯ rvre bliss ☯ feat. monker178 ☯",
+      "artist": "love life all the time",
+      "artUrl": "https://f4.bcbits.com/img/a520712846_16.jpg",
+      "link": "https://lovelifeallthetime.bandcamp.com/track/rvre-bliss-feat-monker178",
+      "duration": 161,
+      "album": "☯ love life all the time ☯",
+      "albumUrl": "https://lovelifeallthetime.bandcamp.com/album/love-life-all-the-time",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=366181556/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2013159171/transparent=true/",
+      "shows": [
+        {
+          "number": 253,
+          "slug": "modem-253",
+          "date": "7. 12. 2026",
+          "type": "show",
+          "seg": 2,
+          "segLabel": "love life all the time & monker178",
+          "labels": []
+        }
+      ],
+      "searchText": "☯ rvre bliss ☯ feat. monker178 ☯ \n love life all the time \n love life all the time & monker178 \n modem 253 \n 253",
+      "scPlay": 2448316860,
+      "scPlayTitle": "☯ rvre bliss ☯ feat. monker178 ☯",
+      "scPlayArtist": "love life all the time"
     },
     {
       "key": "bc:1497852095:2744028165",
@@ -151049,6 +151752,36 @@
       "scPlay": 2305297841
     },
     {
+      "key": "bc:2191371049:2009561648",
+      "kind": "bandcamp",
+      "title": "How to stop floating as a satellite (sub ita)",
+      "artist": "Mifu",
+      "artUrl": "https://f4.bcbits.com/img/a3528422283_16.jpg",
+      "link": "https://inunison.bandcamp.com/track/mifu-how-to-stop-floating-as-a-satellite-sub-ita",
+      "duration": 194,
+      "album": "Eraser Anthems (V/A)",
+      "albumUrl": "https://inunison.bandcamp.com/album/eraser-anthems-v-a",
+      "comp": true,
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=small/bgcol=ffffff/linkcol=0687f5/track=2009561648/transparent=true/",
+      "shows": [
+        {
+          "number": 253,
+          "slug": "modem-253",
+          "date": "7. 12. 2026",
+          "type": "show",
+          "seg": 1,
+          "segLabel": "i.u",
+          "labels": [
+            "i.u"
+          ]
+        }
+      ],
+      "searchText": "How to stop floating as a satellite (sub ita) \n Mifu \n i.u \n modem 253 \n 253 \n Mifu - How to stop floating as a satellite (sub ita) \n i.u",
+      "scPlay": 2449347420,
+      "scPlayTitle": "Mifu - How to stop floating as a satellite (sub ita)",
+      "scPlayArtist": "i.u"
+    },
+    {
       "key": "bc:-:1016098732",
       "kind": "bandcamp",
       "title": "Look! The Path of Freedom! It won’t be visible for long.. Hurry up!",
@@ -155740,6 +156473,36 @@
       "searchText": "B4 Motion Sound Picture \n mykesrhiza \n mykesrhiza \n modem 202 \n 202"
     },
     {
+      "key": "bc:2191371049:2300119456",
+      "kind": "bandcamp",
+      "title": "rohsie",
+      "artist": "myohmy",
+      "artUrl": "https://f4.bcbits.com/img/a3528422283_16.jpg",
+      "link": "https://inunison.bandcamp.com/track/myohmy-rohsie",
+      "duration": 207,
+      "album": "Eraser Anthems (V/A)",
+      "albumUrl": "https://inunison.bandcamp.com/album/eraser-anthems-v-a",
+      "comp": true,
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=small/bgcol=ffffff/linkcol=0687f5/track=2300119456/transparent=true/",
+      "shows": [
+        {
+          "number": 253,
+          "slug": "modem-253",
+          "date": "7. 12. 2026",
+          "type": "show",
+          "seg": 1,
+          "segLabel": "i.u",
+          "labels": [
+            "i.u"
+          ]
+        }
+      ],
+      "searchText": "rohsie \n myohmy \n i.u \n modem 253 \n 253 \n myohmy - rohsie \n i.u",
+      "scPlay": 2449347438,
+      "scPlayTitle": "myohmy - rohsie",
+      "scPlayArtist": "i.u"
+    },
+    {
       "key": "bc:4049850019:3091121407",
       "kind": "bandcamp",
       "title": "Cinnamon Tropics",
@@ -158138,6 +158901,35 @@
         }
       ],
       "searchText": "Rule 184 \n Nonlocal Society \n Nonlocal Society \n modem 99 \n 99"
+    },
+    {
+      "key": "bc:1778429045:665483743",
+      "kind": "bandcamp",
+      "title": "PHERRO",
+      "artist": "NOT399093",
+      "artUrl": "https://f4.bcbits.com/img/a671047307_16.jpg",
+      "link": "https://riforma.bandcamp.com/track/pherro",
+      "duration": 308,
+      "album": "Online Oracle",
+      "albumUrl": "https://riforma.bandcamp.com/album/online-oracle",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=1778429045/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=665483743/transparent=true/",
+      "shows": [
+        {
+          "number": 253,
+          "slug": "modem-253",
+          "date": "7. 12. 2026",
+          "type": "show",
+          "seg": 15,
+          "segLabel": "NOT399093",
+          "labels": [
+            "RIFORMA"
+          ]
+        }
+      ],
+      "searchText": "PHERRO \n NOT399093 \n NOT399093 \n modem 253 \n 253 \n PHERRO \n Riforma",
+      "scPlay": 2395514502,
+      "scPlayTitle": "PHERRO",
+      "scPlayArtist": "Riforma"
     },
     {
       "key": "bc:874357205:-",
@@ -189891,6 +190683,33 @@
       "scPlayArtist": "XVIENCE"
     },
     {
+      "key": "bc:2776495973:3641470742",
+      "kind": "bandcamp",
+      "title": "i disappeared (ft. MASSI & boyhoodie)",
+      "artist": "vånda",
+      "artUrl": "https://f4.bcbits.com/img/a2210741184_16.jpg",
+      "link": "https://vanda100.bandcamp.com/track/i-disappeared-ft-massi-boyhoodie",
+      "duration": 161,
+      "album": "water strider",
+      "albumUrl": "https://vanda100.bandcamp.com/album/water-strider",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=2776495973/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=3641470742/transparent=true/",
+      "shows": [
+        {
+          "number": 253,
+          "slug": "modem-253",
+          "date": "7. 12. 2026",
+          "type": "show",
+          "seg": 11,
+          "segLabel": "vånda & MASSI & boyhoodie",
+          "labels": []
+        }
+      ],
+      "searchText": "i disappeared (ft. MASSI & boyhoodie) \n vånda \n vånda & MASSI & boyhoodie \n modem 253 \n 253 \n i disappeared w/ massi & boyhoodie \n vånda",
+      "scPlay": 2340555092,
+      "scPlayTitle": "i disappeared w/ massi & boyhoodie",
+      "scPlayArtist": "vånda"
+    },
+    {
       "key": "bc:3612135359:3589003804",
       "kind": "bandcamp",
       "title": "line dried bed sheets ft. tina",
@@ -199829,6 +200648,32 @@
       "searchText": "SPA007: Yre Den - pointGlare \n Yre Den \n SPA \n modem 107 \n 107"
     },
     {
+      "key": "bc:3488410627:608987555",
+      "kind": "bandcamp",
+      "title": "Hammesu",
+      "artist": "yubae suzui",
+      "artUrl": "https://f4.bcbits.com/img/a630126080_16.jpg",
+      "link": "https://orangemilkrecords.bandcamp.com/track/hammesu",
+      "duration": 270,
+      "album": "Cuava Na Neke",
+      "albumUrl": "https://orangemilkrecords.bandcamp.com/album/cuava-na-neke",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=3488410627/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=608987555/transparent=true/",
+      "shows": [
+        {
+          "number": 253,
+          "slug": "modem-253",
+          "date": "7. 12. 2026",
+          "type": "show",
+          "seg": 0,
+          "segLabel": "yubae suzui",
+          "labels": [
+            "Orange Milk Records"
+          ]
+        }
+      ],
+      "searchText": "Hammesu \n yubae suzui \n yubae suzui \n modem 253 \n 253"
+    },
+    {
       "key": "bc:3229092903:3867732132",
       "kind": "bandcamp",
       "title": "YVKINOBEATS4Xmas",
@@ -202098,6 +202943,30 @@
       "searchText": "ishisumou \n 志見祥 \n 志見祥 \n modem 224 \n 224"
     },
     {
+      "key": "sc:2450016375",
+      "kind": "soundcloud",
+      "title": "memo pad",
+      "artist": "志見祥",
+      "artUrl": "https://i1.sndcdn.com/artworks-b9RVRbHuz7voRyC7-a4ggLw-t500x500.jpg",
+      "link": "https://soundcloud.com/shimisyooo",
+      "duration": null,
+      "album": null,
+      "albumUrl": null,
+      "embedSrc": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2450016375&show_artwork=true",
+      "shows": [
+        {
+          "number": 253,
+          "slug": "modem-253",
+          "date": "7. 12. 2026",
+          "type": "show",
+          "seg": 5,
+          "segLabel": "志見祥",
+          "labels": []
+        }
+      ],
+      "searchText": "memo pad \n 志見祥 \n 志見祥 \n modem 253 \n 253"
+    },
+    {
       "key": "sc:2380211571",
       "kind": "soundcloud",
       "title": "Sound Composition Film 001",
@@ -202539,5 +203408,5 @@
       "searchText": "Nazo House \n 食品まつり a.k.a. foodman \n Diskotopia \n modem 26 \n 26"
     }
   ],
-  "tracksGeneratedAt": "2026-11-22T10:20:33.010Z"
+  "tracksGeneratedAt": "2026-12-07T09:03:20.263Z"
 }
