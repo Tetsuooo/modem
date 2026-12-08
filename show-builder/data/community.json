@@ -1007,8 +1007,9 @@
     "soundcloud": "https://soundcloud.com/cime-world",
     "raw": "",
     "picks": "",
-    "updated": 1796289303573,
-    "whereNote": ""
+    "updated": 1796752594673,
+    "whereNote": "",
+    "deleted": true
    },
    {
     "id": "mx68400mwtmj",
@@ -1438,7 +1439,8 @@
     "soundcloud": "",
     "raw": "",
     "picks": "",
-    "updated": 1796231559493
+    "updated": 1796752604596,
+    "deleted": true
    },
    {
     "id": "mx6dyd3v6mk6",
@@ -2098,7 +2100,8 @@
     "soundcloud": "https://soundcloud.com/radiobenska",
     "raw": "",
     "picks": "",
-    "updated": 1796729895801
+    "updated": 1796752597876,
+    "deleted": true
    },
    {
     "id": "mxeml89vxx4z",
