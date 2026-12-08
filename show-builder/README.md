@@ -10,6 +10,30 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
 
 ---
 
+## Where we left off (2026-12-08: Sync runs by itself)
+
+- **Why lists didn't show up on the Surface:** nothing was broken. They only travelled when
+  **Sync** was clicked on *both* computers: the PC's Sync of 12-07 10:19 carried Ukiuki Atama,
+  but the Surface hadn't synced since 07:07, and the PC hadn't synced s1m0nc3ll0's update.
+- **Now the page syncs by itself:** a few seconds after it opens, when you come back to it
+  (another window, the computer waking up), a minute after you change something that travels
+  (community lists, year-end list, spares, the show), and every 10 minutes while it's open.
+  Next to the button: "synced by itself 17:20". It waits while you're typing (20 s of quiet in
+  a text field) and during a publish (the server refuses `/sync` then). An automatic one that
+  fails only says so next to the button and tries again a few minutes later; the **Sync**
+  button works as before. Tabs re-draw only when something came in.
+- **The show between the computers is safer:** Sync used to keep whichever show was saved
+  last, by the draft file's time, and the page saves on opening, so a computer opened with an
+  old show could overwrite the other one's. Now:
+  - `savedAt` in `data/current-draft.json` moves only when the show really changes
+    (`draft-portable.js`: what the page fills in by itself doesn't count);
+  - Sync compares both with the show as *this computer's* last Sync left it
+    (`data/.cache/draft-at-last-sync.json`, git's copy before the first one): the computer
+    that changed it wins; only if both did, the newer edit wins (`pickDraft` in `sync.js`).
+- Tested with two builders syncing through a local copy of the repo: an old show on the
+  "Surface" took the PC's newer one (not the other way round), a track removed there reached
+  the PC, a community label added there showed up in the PC's open tab, typing held it back.
+
 ## Where we left off (2026-12-06: Spares)
 
 - **Spares — tracks kept for a later show** (Download & Arrange, under "Your show"). A good
@@ -1266,7 +1290,9 @@ Same file format as the site's own `/admin` page and its pencils, so any of them
 | Downloads, mix, cover layers, exported cover | `downloads/`, `data/current-draft.json` | not synced — machine-local |
 | SoundCloud search cache, candidate list | `scripts/.cache/`, `scripts/sc-match-candidates.json` | not synced — rebuilt per machine |
 
-**Sync** never fails on unsaved-to-the-site decisions: if both machines changed
+**Sync runs by itself** while the builder's page is open (since 2026-12-08: on opening, on
+coming back to the page, a minute after a change, every 10 minutes); the button syncs right
+away. **Sync** never fails on unsaved-to-the-site decisions: if both machines changed
 `approvals.json`/`overrides.json`, Sync merges them entry by entry and keeps this machine's
 edits waiting for its next publish. Sync stops (with an explanation) only if the site's
 archive is modified on this machine — a publish run that wasn't pushed (finish it with

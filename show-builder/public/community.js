@@ -93,8 +93,8 @@
   }
 
   // ---------- loading + saving ---------------------------------------------------------
-  async function load() {
-    const j = await fetch('/cl/state?year=' + S.year).then((r) => r.json());
+  async function load(given) {
+    const j = given || await fetch('/cl/state?year=' + S.year).then((r) => r.json());
     S.years = j.years; S.people = j.people || []; S.intro = j.intro || { text: '' }; S.past = j.past || { rows: [] }; S.fromShows = j.fromShows || { rows: [] }; S.contacts = j.contacts || []; S.record = j.record || '';
     S.loaded = true;
     render();
@@ -116,7 +116,15 @@
         if (S.pending.size && !S.flushing) break; // the builder isn't taking it: kept, tried again later
       }
     },
-    after: async () => { if (S.loaded) await load(); },
+    // read again — and re-drawn only if something came in (Sync also runs by itself now, and a
+    // re-draw for nothing would close what's open and move the page)
+    after: async () => {
+      if (!S.loaded) return;
+      const j = await fetch('/cl/state?year=' + S.year).then((r) => r.json());
+      const sig = (x) => JSON.stringify([x.people || [], x.intro || null, x.years || null]);
+      if (sig(j) === sig({ people: S.people, intro: S.intro, years: S.years })) return;
+      await load(j);
+    },
   });
   window.addEventListener('beforeunload', (e) => { if (S.pending.size) { e.preventDefault(); e.returnValue = ''; } });
   // one request at a time, carrying everything waiting (adding last years' people = 40 at once)

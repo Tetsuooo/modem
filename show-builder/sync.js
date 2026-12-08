@@ -53,6 +53,7 @@ const DATA_DIR = path.join(__dirname, 'data');
 const DRAFT_FILE = path.join(DATA_DIR, 'current-draft.json');
 const USED_FILE = path.join(DATA_DIR, 'used-tracks.json');
 const SHARED_DRAFT_FILE = path.join(DATA_DIR, 'shared-draft.json');
+const DRAFT_BASE_FILE = path.join(DATA_DIR, '.cache', 'draft-at-last-sync.json'); // see pickDraft()
 const SHOW_HISTORY_FILE = path.join(DATA_DIR, 'show-history.json');
 const YEAR_END_FILE = path.join(DATA_DIR, 'year-end.json');
 const COMMUNITY_FILE = path.join(DATA_DIR, 'community.json');
@@ -157,8 +158,10 @@ function localSharedDraft() {
     const { _download, ...rest } = it;
     return rest;
   });
-  let savedAt = 0;
-  try { savedAt = fs.statSync(DRAFT_FILE).mtimeMs; } catch (e) { /* no draft yet */ }
+  // when the show itself last changed (server.js /draft); the file's time for a draft saved
+  // before 2026-12-08
+  let savedAt = draft.savedAt || 0;
+  if (!savedAt) { try { savedAt = fs.statSync(DRAFT_FILE).mtimeMs; } catch (e) { /* no draft yet */ } }
   return {
     selected, showNumber: draft.showNumber || null, airDate: draft.airDate || null,
     generatedHtml: draft.generatedHtml || null, htmlEdited: !!draft.htmlEdited,
@@ -207,6 +210,22 @@ function pickNewest(a, b) {
   if (!a) return b;
   if (!b) return a;
   return (a.savedAt || 0) >= (b.savedAt || 0) ? a : b;
+}
+
+// The show: the computer that changed it since this computer's last Sync wins — `base` is the
+// show as that Sync left it (git HEAD's shared-draft.json). Only when both changed it does the
+// newer edit win. (2026-12-08, as Sync started running by itself: newest-by-time alone let a
+// computer opened with an old show overwrite the other one's, the page's own saves on opening
+// made it look newest.)
+const { portableSig } = require('./draft-portable');
+function pickDraft(base, local, remote) {
+  if (!local) return remote;
+  if (!remote) return local;
+  const b = portableSig(base), l = portableSig(local), r = portableSig(remote);
+  if (l === r) return pickNewest(local, remote);
+  if (b && l === b) return remote; // only the other computer changed it
+  if (b && r === b) return local; // only this one did
+  return pickNewest(local, remote);
 }
 
 // year → the newer of the two copies of that year (by its savedAt)
@@ -352,7 +371,9 @@ function runSync() {
     const remoteSpares = readAtRef('origin/main', SPARES_REL, null);
 
     const mergedUsed = [...new Set([...localUsed, ...remoteUsed])].sort();
-    const mergedShared = pickNewest(localShared, remoteShared);
+    // the show as this computer's last Sync left it (kept per computer: a publish's pull moves
+    // git's HEAD without the page taking the show in); git's copy before the first such Sync
+    const mergedShared = pickDraft(readJson(DRAFT_BASE_FILE, null) || readAtRef('HEAD', SHARED_DRAFT_REL, null), localShared, remoteShared);
     const mergedHistory = mergeHistory(localHistory, remoteHistory);
     const mergedYearEnd = mergeYearEnd(localYearEnd, remoteYearEnd);
     const mergedCommunity = mergeCommunity(localCommunity, remoteCommunity);
@@ -389,7 +410,7 @@ function runSync() {
     }
 
     writeJson(USED_FILE, mergedUsed);
-    if (mergedShared) writeJson(SHARED_DRAFT_FILE, mergedShared);
+    if (mergedShared) { writeJson(SHARED_DRAFT_FILE, mergedShared); writeJson(DRAFT_BASE_FILE, mergedShared); }
     writeJson(SHOW_HISTORY_FILE, mergedHistory);
     if (Object.keys(mergedYearEnd).length) writeJson(YEAR_END_FILE, mergedYearEnd);
     if (Object.keys(mergedCommunity).length) writeJson(COMMUNITY_FILE, mergedCommunity);

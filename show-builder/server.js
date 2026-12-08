@@ -263,8 +263,18 @@ app.post('/release-label', (req, res) => {
 app.get('/draft', (req, res) => {
   res.json(readJson(DRAFT_FILE, { selected: [], order: [], generatedHtml: null }));
 });
+// savedAt = when the part of the show that travels with Sync last really changed (Sync keeps the
+// newer show by it). It was the file's own time, and every save moved it — the page saves on
+// opening, so a computer just opened with an older show could win and overwrite the other
+// one's (2026-12-08, before Sync started running by itself).
+const { portableSig } = require('./draft-portable');
 app.post('/draft', (req, res) => {
-  writeJson(DRAFT_FILE, req.body || {});
+  const next = { ...(req.body || {}) };
+  const prev = readJson(DRAFT_FILE, null);
+  let prevSavedAt = prev && prev.savedAt;
+  if (prev && !prevSavedAt) { try { prevSavedAt = fs.statSync(DRAFT_FILE).mtimeMs; } catch (e) { /* none */ } }
+  next.savedAt = prev && prevSavedAt && portableSig(prev) === portableSig(next) ? prevSavedAt : Date.now();
+  writeJson(DRAFT_FILE, next);
   res.json({ ok: true });
 });
 
@@ -310,6 +320,8 @@ app.post('/sc-tracklist', (req, res) => {
 // operations, not a multi-minute pipeline like /publish-run, so no job+poll
 // pattern is needed here.
 app.post('/sync', (req, res) => {
+  // never in the middle of a publish (the page's automatic Sync asks every few minutes)
+  if (publishJob && publishJob.running) return res.status(409).json({ ok: false, busy: true, error: 'a publish is running — Sync waits for it' });
   const result = runSync();
   // the pull can bring new builder code, which this running server won't use until it restarts
   if (result.ok) result.restartNeeded = healthApi.restartNeeded();

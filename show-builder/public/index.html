@@ -5443,28 +5443,107 @@ el('restartBannerBtn').addEventListener('click', () => {
 window.syncHooks = window.syncHooks || [];
 window.beforeSync = () => Promise.all(window.syncHooks.map((h) => Promise.resolve().then(h.before).catch(() => {})));
 window.afterSync = () => Promise.all(window.syncHooks.map((h) => Promise.resolve().then(h.after).catch(() => {})));
-async function runSyncClick() {
+// Sync runs by itself too (Matej, 2026-12-08: "why are updates to these lists not showing up on
+// my Surface? make sure these get synced"): they only travelled when Sync was clicked on BOTH
+// computers. Now the page syncs a few seconds after it opens, when you come back to it, a
+// minute after you change something that travels (lists, year-end, spares, the show), and
+// every 10 minutes while it's open. Never while you're typing, never during a publish; a
+// failed automatic one only says so next to the button and tries again later. The button
+// still works as before (and waits for an automatic one that's running).
+let syncInFlight = null;
+let lastSyncAt = 0;
+let lastKeyAt = 0;
+let autoSyncTimer = null;
+let autoSyncDue = 0;
+let autoSyncAfterSave = false; // the waiting one is "a minute after a save" (each new save moves it on)
+let lastSyncedSaveAt = 0;
+document.addEventListener('keydown', () => { lastKeyAt = Date.now(); }, true);
+const hhmm = () => new Date().toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' });
+
+async function doSync(auto) {
   const btn = el('syncBtn');
   const status = el('syncStatus');
   btn.disabled = true;
-  status.textContent = 'syncing…';
+  status.textContent = auto ? 'syncing by itself…' : 'syncing…';
   try {
     await window.beforeSync();
     const r = await fetch('/sync', { method: 'POST' });
     const j = await r.json();
-    if (!j.ok) throw new Error(j.error || 'sync failed');
+    if (!j.ok) { const e = new Error(j.error || 'sync failed'); e.busy = !!j.busy; throw e; }
     await window.afterSync(); // "synced" only once the tabs show the merged files
     if (j.shared) applySyncedDraft(j.shared);
     if (j.history) renderHistory(j.history);
     if (j.restartNeeded) el('restartBanner').hidden = false; else await checkRestartNeeded();
-    status.textContent = j.pushed ? 'synced ✓ (pushed)' : 'synced ✓ (up to date)';
+    lastSyncAt = Date.now();
+    status.textContent = auto ? `synced by itself ${hhmm()}` : 'synced ✓' + (j.pushed ? ' (sent)' : ' (up to date)');
+    status.title = 'Sync runs by itself every few minutes and after changes; the button syncs right now';
   } catch (e) {
-    status.textContent = 'sync failed — see the message above';
-    el('errorsBox').innerHTML = `<div class="errors">sync failed: ${esc(e.message || e)}</div>`;
+    if (auto) {
+      // quiet: a note next to the button, and another try in a few minutes
+      status.textContent = e.busy ? 'sync waits for the publish' : `didn’t sync by itself (${hhmm()}) — trying again soon`;
+      status.title = String(e.message || e);
+      scheduleAutoSync(e.busy ? 60e3 : 3 * 60e3);
+    } else {
+      status.textContent = 'sync failed — see the message above';
+      el('errorsBox').innerHTML = `<div class="errors">sync failed: ${esc(e.message || e)}</div>`;
+    }
   } finally {
     btn.disabled = false;
   }
 }
+async function runSyncClick() {
+  if (syncInFlight) await syncInFlight.catch(() => {});
+  syncInFlight = doSync(false);
+  try { await syncInFlight; } finally { syncInFlight = null; }
+}
+// typing in a field (a list, a name): wait until it's been quiet for 20 s
+function userIsTyping() {
+  const a = document.activeElement;
+  const field = a && (a.tagName === 'TEXTAREA' || (a.tagName === 'INPUT' && !/^(checkbox|radio|button|range|file)$/i.test(a.type)) || a.isContentEditable);
+  return field && Date.now() - lastKeyAt < 20e3;
+}
+async function autoSync() {
+  if (autoSyncTimer) clearTimeout(autoSyncTimer);
+  autoSyncTimer = null;
+  if (document.hidden) return; // it runs when you come back to the page
+  if (syncInFlight) { scheduleAutoSync(30e3); return; }
+  if (userIsTyping()) { scheduleAutoSync(20e3); return; }
+  const startedAt = Date.now();
+  syncInFlight = doSync(true);
+  try { await syncInFlight; } finally { syncInFlight = null; }
+  // something saved while it ran may have just missed it
+  if (lastSyncedSaveAt > startedAt) scheduleAutoSync(60e3, true);
+}
+// A sooner one is never pushed back by a later one (the page's own saves while it opens used
+// to keep moving the first Sync on); only "a minute after a save" moves on with each save.
+function scheduleAutoSync(ms, afterSave) {
+  const due = Date.now() + ms;
+  if (autoSyncTimer) {
+    if (afterSave ? !autoSyncAfterSave && autoSyncDue <= due : autoSyncDue <= due) return;
+    clearTimeout(autoSyncTimer);
+  }
+  autoSyncDue = due;
+  autoSyncAfterSave = !!afterSave;
+  autoSyncTimer = setTimeout(autoSync, ms);
+}
+// something that travels was just saved: sync a minute later (each new save moves it on)
+const SYNCED_SAVES = /^\/(draft|spares|show-history|cl\/|ye\/)/;
+const plainFetch = window.fetch.bind(window);
+window.fetch = (url, opts) => {
+  const p = plainFetch(url, opts);
+  try {
+    const path = typeof url === 'string' ? url : (url && url.url) || '';
+    if (opts && opts.method && opts.method !== 'GET' && SYNCED_SAVES.test(path.replace(/^https?:\/\/[^/]+/, ''))) {
+      p.then((r) => { if (r.ok) { lastSyncedSaveAt = Date.now(); scheduleAutoSync(60e3, true); } }).catch(() => {});
+    }
+  } catch (e) { /* never in the way of the request itself */ }
+  return p;
+};
+// back to the page (another window, the computer woke up): sync if the last one is 2+ min old
+function syncIfStale() { if (!document.hidden && Date.now() - lastSyncAt > 2 * 60e3) scheduleAutoSync(1500); }
+document.addEventListener('visibilitychange', syncIfStale);
+window.addEventListener('focus', syncIfStale);
+setInterval(() => { if (!document.hidden && Date.now() - lastSyncAt > 10 * 60e3) scheduleAutoSync(500); }, 60e3);
 
 // Merge the incoming portable draft into the live UI state, by key —
 // preserves this machine's own `_download` for any track it's already
@@ -5472,6 +5551,14 @@ async function runSyncClick() {
 // second ago. mixClips/coverLayers are untouched — they're machine-local
 // (see sync.js's header comment) and never part of the synced payload.
 function applySyncedDraft(shared) {
+  const strip = (list) => JSON.stringify((list || []).map(({ _download, ...rest }) => rest));
+  const sameShow = strip(shared.selected) === strip(selected)
+    && (shared.showNumber || '') === (el('showNumber').value || '')
+    && (shared.airDate || '') === (el('airDate').value || '')
+    && (!shared.generatedHtml || shared.generatedHtml === el('outputText').value)
+    && (!shared.artistList || shared.artistList === el('listOutputText').value)
+    && (!shared.scTracklist || shared.scTracklist === el('scListText').value);
+  if (sameShow) return;
   const localByKey = new Map(selected.map((it) => [it.key, it]));
   selected = (shared.selected || []).map((incoming) => {
     const local = localByKey.get(incoming.key);
@@ -5603,6 +5690,7 @@ loadArtistLabelNames();
 loadShowHistory();
 loadDraft().then(() => {
   loadSpares();
+  scheduleAutoSync(8000); // Sync by itself (see autoSync())
   loadLastScan(); // after the draft: the rows show which tracks are in "Your show" already
   // Generate HTML asked for a restart first (the page reloads on the new server): carry on
   let again = false;
