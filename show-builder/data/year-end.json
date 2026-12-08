@@ -2,6 +2,195 @@
  "2026": {
   "candidates": [
    {
+    "key": "bc:a:2191371049",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "2191371049",
+    "trackId": "3395970240",
+    "title": "Eraser Anthems (V/A)",
+    "artist": "i.u",
+    "account": "i.u",
+    "label": "i.u",
+    "labelFrom": "tag",
+    "url": "https://inunison.bandcamp.com/album/eraser-anthems-v-a",
+    "artistUrl": "https://inunison.bandcamp.com",
+    "labelUrl": "https://inunison.bandcamp.com",
+    "artwork": "https://f4.bcbits.com/img/a3528422283_16.jpg",
+    "releaseDate": "2026-12-03",
+    "trackCount": 17,
+    "duration": 3186,
+    "type": "comp",
+    "tracks": [
+     {
+      "id": 3395970240,
+      "title": "ana jikia - ukangasvla",
+      "artist": "",
+      "url": "https://inunison.bandcamp.com/track/ana-jikia-ukangasvla",
+      "duration": 138,
+      "playable": true
+     },
+     {
+      "id": 2318799678,
+      "title": "djytb - underground",
+      "artist": "",
+      "url": "https://inunison.bandcamp.com/track/djytb-underground",
+      "duration": 67,
+      "playable": true
+     },
+     {
+      "id": 81983681,
+      "title": "Computer Man - Butterfilled",
+      "artist": "",
+      "url": "https://inunison.bandcamp.com/track/computer-man-butterfilled",
+      "duration": 165,
+      "playable": true
+     },
+     {
+      "id": 2009561648,
+      "title": "Mifu - How to stop floating as a satellite (sub ita)",
+      "artist": "",
+      "url": "https://inunison.bandcamp.com/track/mifu-how-to-stop-floating-as-a-satellite-sub-ita",
+      "duration": 194,
+      "playable": true
+     },
+     {
+      "id": 15860450,
+      "title": "Deva - Mom's Eternal Waves of Love",
+      "artist": "",
+      "url": "https://inunison.bandcamp.com/track/deva-moms-eternal-waves-of-love",
+      "duration": 213,
+      "playable": true
+     },
+     {
+      "id": 3213191067,
+      "title": "Glint - Love Triangle",
+      "artist": "",
+      "url": "https://inunison.bandcamp.com/track/glint-love-triangle",
+      "duration": 164,
+      "playable": true
+     },
+     {
+      "id": 2945657847,
+      "title": "blue steel - Misery, Quiet...",
+      "artist": "",
+      "url": "https://inunison.bandcamp.com/track/blue-steel-misery-quiet",
+      "duration": 152,
+      "playable": true
+     },
+     {
+      "id": 2300119456,
+      "title": "myohmy - rohsie",
+      "artist": "",
+      "url": "https://inunison.bandcamp.com/track/myohmy-rohsie",
+      "duration": 207,
+      "playable": true
+     },
+     {
+      "id": 3434303895,
+      "title": "Inferior Design - toheavennback",
+      "artist": "",
+      "url": "https://inunison.bandcamp.com/track/inferior-design-toheavennback",
+      "duration": 231,
+      "playable": true
+     },
+     {
+      "id": 3581492467,
+      "title": "飛行猬 - Phantasm Park",
+      "artist": "",
+      "url": "https://inunison.bandcamp.com/track/phantasm-park",
+      "duration": 203,
+      "playable": true
+     },
+     {
+      "id": 1297160306,
+      "title": "ehh hahah - kurz",
+      "artist": "",
+      "url": "https://inunison.bandcamp.com/track/ehh-hahah-kurz",
+      "duration": 288,
+      "playable": true
+     },
+     {
+      "id": 829948963,
+      "title": "Julek Ploski - Hamlet",
+      "artist": "",
+      "url": "https://inunison.bandcamp.com/track/julek-ploski-hamlet",
+      "duration": 175,
+      "playable": true
+     },
+     {
+      "id": 3860429505,
+      "title": "Minoyimn - Cloud Chamber",
+      "artist": "",
+      "url": "https://inunison.bandcamp.com/track/minoyimn-cloud-chamber",
+      "duration": 176,
+      "playable": true
+     },
+     {
+      "id": 4144630955,
+      "title": "Movulango - on the beach im happy",
+      "artist": "",
+      "url": "https://inunison.bandcamp.com/track/movulango-on-the-beach-im-happy",
+      "duration": 249,
+      "playable": true
+     },
+     {
+      "id": 838278171,
+      "title": "usof - jagged",
+      "artist": "",
+      "url": "https://inunison.bandcamp.com/track/usof-jagged",
+      "duration": 193,
+      "playable": true
+     },
+     {
+      "id": 2937764441,
+      "title": "Sophitia - Lullaby",
+      "artist": "",
+      "url": "https://inunison.bandcamp.com/track/sophitia-lullaby",
+      "duration": 141,
+      "playable": true
+     },
+     {
+      "id": 1560553187,
+      "title": "Jorbiest - glow up",
+      "artist": "",
+      "url": "https://inunison.bandcamp.com/track/jorbiest-glow-up",
+      "duration": 230,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 253,
+      "tracks": [
+       "2318799678",
+       "81983681",
+       "2009561648",
+       "829948963",
+       "3213191067",
+       "2300119456",
+       "2945657847"
+      ]
+     }
+    ],
+    "playedTracks": 7,
+    "credits": [
+     "djytb",
+     "Computer Man",
+     "Mifu",
+     "Julek Ploski",
+     "Glint",
+     "myohmy",
+     "blue steel"
+    ],
+    "year": 2026,
+    "scProfiles": [
+     {
+      "name": "i.u",
+      "url": "https://soundcloud.com/inunisonlabel"
+     }
+    ]
+   },
+   {
     "key": "bc:a:1054807429",
     "source": "bandcamp",
     "kind": "album",
@@ -3528,30 +3717,127 @@
     "year": 5026
    },
    {
-    "key": "sc:t:2449207710",
+    "key": "sc:p:2339672175",
     "source": "soundcloud",
-    "kind": "track",
-    "scId": "2449207710",
-    "title": "-",
-    "artist": "guu",
-    "account": "guu",
+    "kind": "set",
+    "scId": "2339672175",
+    "setType": "album",
+    "title": "logg",
+    "artist": "志見祥",
+    "account": "志見祥",
     "label": null,
     "labelFrom": null,
-    "url": "https://soundcloud.com/guu_neru/qycajruof7wa",
-    "artistUrl": "https://soundcloud.com/guu_neru",
+    "url": "https://soundcloud.com/shimisyooo/sets/logg",
+    "artistUrl": "https://soundcloud.com/shimisyooo",
     "labelUrl": null,
-    "artwork": "https://i1.sndcdn.com/artworks-JxbpkiONp5iBTe2Y-spxzyQ-t500x500.jpg",
-    "releaseDate": "2026-12-03",
-    "trackCount": 1,
-    "duration": 175,
-    "type": "single",
+    "artwork": "https://i1.sndcdn.com/artworks-b9RVRbHuz7voRyC7-a4ggLw-t500x500.jpg",
+    "releaseDate": "2026-12-04",
+    "trackCount": 13,
+    "duration": 1677,
+    "type": "LP",
     "tracks": [
      {
-      "id": 2449207710,
-      "title": "-",
-      "artist": "guu",
-      "url": "https://soundcloud.com/guu_neru/qycajruof7wa",
-      "duration": 175,
+      "id": 2450016375,
+      "title": "memo pad",
+      "artist": "志見祥",
+      "url": "https://soundcloud.com/shimisyooo/memo-pad-9",
+      "duration": 139,
+      "playable": true
+     },
+     {
+      "id": 2450016387,
+      "title": "dorodango",
+      "artist": "志見祥",
+      "url": "https://soundcloud.com/shimisyooo/dorodango-8",
+      "duration": 164,
+      "playable": true
+     },
+     {
+      "id": 2450016384,
+      "title": "data",
+      "artist": "志見祥",
+      "url": "https://soundcloud.com/shimisyooo/files-7",
+      "duration": 79,
+      "playable": true
+     },
+     {
+      "id": 2450016351,
+      "title": "today",
+      "artist": "志見祥",
+      "url": "https://soundcloud.com/shimisyooo/today-1",
+      "duration": 192,
+      "playable": true
+     },
+     {
+      "id": 2450016366,
+      "title": "daily activity",
+      "artist": "志見祥",
+      "url": "https://soundcloud.com/shimisyooo/daily-activity-2",
+      "duration": 91,
+      "playable": true
+     },
+     {
+      "id": 2450016357,
+      "title": "yyyyes",
+      "artist": "志見祥",
+      "url": "https://soundcloud.com/shimisyooo/yyyyes-10",
+      "duration": 89,
+      "playable": true
+     },
+     {
+      "id": 2450016354,
+      "title": "shape of voice",
+      "artist": "志見祥",
+      "url": "https://soundcloud.com/shimisyooo/shape-of-voice-11",
+      "duration": 174,
+      "playable": true
+     },
+     {
+      "id": 2450016369,
+      "title": "damage",
+      "artist": "志見祥",
+      "url": "https://soundcloud.com/shimisyooo/damage-6",
+      "duration": 64,
+      "playable": true
+     },
+     {
+      "id": 2450016363,
+      "title": "to be continue",
+      "artist": "志見祥",
+      "url": "https://soundcloud.com/shimisyooo/to-be-continue-5",
+      "duration": 116,
+      "playable": true
+     },
+     {
+      "id": 2450016378,
+      "title": "unbound",
+      "artist": "志見祥",
+      "url": "https://soundcloud.com/shimisyooo/unbound-4",
+      "duration": 78,
+      "playable": true
+     },
+     {
+      "id": 2450016372,
+      "title": "dawn",
+      "artist": "志見祥",
+      "url": "https://soundcloud.com/shimisyooo/dawn-3",
+      "duration": 108,
+      "playable": true
+     },
+     {
+      "id": 2450016381,
+      "title": "chronology",
+      "artist": "志見祥",
+      "url": "https://soundcloud.com/shimisyooo/chronology-12",
+      "duration": 159,
+      "playable": true
+     },
+     {
+      "id": 2450016360,
+      "title": "nightfall",
+      "artist": "志見祥",
+      "url": "https://soundcloud.com/shimisyooo/nightfall-13",
+      "duration": 226,
       "playable": true
      }
     ],
@@ -3559,41 +3845,1065 @@
      {
       "number": 253,
       "tracks": [
-       "2449207710"
-      ],
-      "draft": true
+       "2450016375"
+      ]
      }
     ],
     "playedTracks": 1,
     "credits": [
-     "guu"
+     "志見祥"
     ],
     "year": 2026
    },
    {
-    "key": "sc:t:2448650376",
+    "key": "bc:a:3488410627",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "3488410627",
+    "trackId": "608987555",
+    "title": "Cuava Na Neke",
+    "artist": "yubae suzui",
+    "account": "Orange Milk Records",
+    "label": "Orange Milk Records",
+    "labelFrom": "tag",
+    "url": "https://orangemilkrecords.bandcamp.com/album/cuava-na-neke",
+    "artistUrl": null,
+    "labelUrl": "https://orangemilkrecords.bandcamp.com",
+    "artwork": "https://f4.bcbits.com/img/a630126080_16.jpg",
+    "releaseDate": "2026-12-03",
+    "trackCount": 5,
+    "duration": 803,
+    "type": "EP",
+    "tracks": [
+     {
+      "id": 608987555,
+      "title": "Hammesu",
+      "artist": "",
+      "url": "https://orangemilkrecords.bandcamp.com/track/hammesu",
+      "duration": 270,
+      "playable": true
+     },
+     {
+      "id": 3758983835,
+      "title": "Ha",
+      "artist": "",
+      "url": "https://orangemilkrecords.bandcamp.com/track/ha",
+      "duration": 122,
+      "playable": true
+     },
+     {
+      "id": 3970806605,
+      "title": "Faa",
+      "artist": "",
+      "url": "https://orangemilkrecords.bandcamp.com/track/faa",
+      "duration": 140,
+      "playable": true
+     },
+     {
+      "id": 2710902236,
+      "title": "Laviki",
+      "artist": "",
+      "url": "https://orangemilkrecords.bandcamp.com/track/laviki",
+      "duration": 126,
+      "playable": true
+     },
+     {
+      "id": 779643409,
+      "title": "Godi",
+      "artist": "",
+      "url": "https://orangemilkrecords.bandcamp.com/track/godi",
+      "duration": 145,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 253,
+      "tracks": [
+       "608987555"
+      ]
+     }
+    ],
+    "playedTracks": 1,
+    "credits": [
+     "yubae suzui"
+    ],
+    "year": 2026
+   },
+   {
+    "key": "sc:t:2243016665",
     "source": "soundcloud",
     "kind": "track",
-    "scId": "2448650376",
-    "title": "-",
-    "artist": "guu",
-    "account": "guu",
+    "scId": "2243016665",
+    "title": "Quatro Horizontes",
+    "artist": "Joshua Chuquimia Crampton",
+    "account": "Joshua Chuquimia Crampton",
     "label": null,
     "labelFrom": null,
-    "url": "https://soundcloud.com/guu_neru/mlrqwe3fz88l",
-    "artistUrl": "https://soundcloud.com/guu_neru",
+    "url": "https://soundcloud.com/joshua-chuquimia-crampton/cuatro-horizontes-mastered",
+    "artistUrl": "https://soundcloud.com/joshua-chuquimia-crampton",
     "labelUrl": null,
-    "artwork": "https://i1.sndcdn.com/artworks-HBOYb9hCJi438y0D-YD6taw-t500x500.jpg",
-    "releaseDate": "2026-12-02",
+    "artwork": "https://i1.sndcdn.com/artworks-Cy2uyY553Vv5rjr7-lTzGXA-t500x500.jpg",
+    "releaseDate": "2026-12-03",
     "trackCount": 1,
-    "duration": 81,
+    "duration": 202,
     "type": "single",
     "tracks": [
      {
-      "id": 2448650376,
-      "title": "-",
-      "artist": "guu",
-      "url": "https://soundcloud.com/guu_neru/mlrqwe3fz88l",
+      "id": 2243016665,
+      "title": "Quatro Horizontes",
+      "artist": "",
+      "url": "https://soundcloud.com/joshua-chuquimia-crampton/cuatro-horizontes-mastered",
+      "duration": 202,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 253,
+      "tracks": [
+       "2243016665"
+      ]
+     }
+    ],
+    "playedTracks": 1,
+    "credits": [
+     "Joshua Chuquimia Crampton"
+    ],
+    "year": 2026
+   },
+   {
+    "key": "bc:a:366181556",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "366181556",
+    "trackId": "1326138539",
+    "title": "☯ love life all the time ☯",
+    "artist": "love life all the time",
+    "account": "love life all the time",
+    "label": null,
+    "labelFrom": null,
+    "url": "https://lovelifeallthetime.bandcamp.com/album/love-life-all-the-time",
+    "artistUrl": "https://lovelifeallthetime.bandcamp.com",
+    "labelUrl": null,
+    "artwork": "https://f4.bcbits.com/img/a544950175_16.jpg",
+    "releaseDate": "2026-12-01",
+    "trackCount": 5,
+    "duration": 949,
+    "type": "EP",
+    "tracks": [
+     {
+      "id": 2013159171,
+      "title": "☯ rvre bliss ☯ feat. monker178 ☯",
+      "artist": "",
+      "url": "https://lovelifeallthetime.bandcamp.com/track/rvre-bliss-feat-monker178",
+      "duration": 161,
+      "playable": true
+     },
+     {
+      "id": 1326138539,
+      "title": "☯ perfectly geeked ☯",
+      "artist": "",
+      "url": "https://lovelifeallthetime.bandcamp.com/track/perfectly-geeked",
+      "duration": 150,
+      "playable": true
+     },
+     {
+      "id": 739100142,
+      "title": "☯ 808s and nightmares ☯",
+      "artist": "",
+      "url": "https://lovelifeallthetime.bandcamp.com/track/808s-and-nightmares",
+      "duration": 214,
+      "playable": true
+     },
+     {
+      "id": 373969788,
+      "title": "☯ hate me ☯",
+      "artist": "",
+      "url": "https://lovelifeallthetime.bandcamp.com/track/hate-me",
+      "duration": 261,
+      "playable": true
+     },
+     {
+      "id": 2574423778,
+      "title": "☯ oxygen therapy ☯",
+      "artist": "",
+      "url": "https://lovelifeallthetime.bandcamp.com/track/oxygen-therapy",
+      "duration": 163,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 253,
+      "tracks": [
+       "2013159171"
+      ]
+     }
+    ],
+    "playedTracks": 1,
+    "credits": [
+     "love life all the time"
+    ],
+    "year": 2026,
+    "scProfiles": [
+     {
+      "name": "love life all the time",
+      "url": "https://soundcloud.com/lovelifeallthetime"
+     }
+    ]
+   },
+   {
+    "key": "sc:p:2337554352",
+    "source": "soundcloud",
+    "kind": "set",
+    "scId": "2337554352",
+    "setType": "album",
+    "title": "deep night sky lullabies. I'm dancing, so goodnight, you pale moon!",
+    "artist": "LLC",
+    "account": "LLC",
+    "label": null,
+    "labelFrom": null,
+    "url": "https://soundcloud.com/centralboatclub/sets/deep-night-sky-lullabies-im",
+    "artistUrl": "https://soundcloud.com/centralboatclub",
+    "labelUrl": null,
+    "artwork": "https://i1.sndcdn.com/artworks-ywvJ8EUWEdI2U1bz-7uG3IA-t500x500.jpg",
+    "releaseDate": "2026-11-30",
+    "trackCount": 3,
+    "duration": 458,
+    "type": "LP",
+    "tracks": [
+     {
+      "id": 2447760936,
+      "title": "bridge over water",
+      "artist": "LLC",
+      "url": "https://soundcloud.com/centralboatclub/bridge-over-water-1",
+      "duration": 131,
+      "playable": true
+     },
+     {
+      "id": 2447760942,
+      "title": "town, flow of time, people",
+      "artist": "LLC",
+      "url": "https://soundcloud.com/centralboatclub/town-flow-of-time-people-2",
+      "duration": 144,
+      "playable": true
+     },
+     {
+      "id": 2447760939,
+      "title": "dream weaver",
+      "artist": "LLC",
+      "url": "https://soundcloud.com/centralboatclub/dream-weaver-3",
+      "duration": 183,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 253,
+      "tracks": [
+       "2447760942"
+      ]
+     }
+    ],
+    "playedTracks": 1,
+    "credits": [
+     "LLC"
+    ],
+    "year": 2026
+   },
+   {
+    "key": "bc:a:750017718",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "750017718",
+    "trackId": "2512365278",
+    "title": "Rarities",
+    "artist": "Broshuda",
+    "account": "Broshuda",
+    "label": null,
+    "labelFrom": null,
+    "url": "https://broshudadrips.bandcamp.com/album/rarities",
+    "artistUrl": "https://broshudadrips.bandcamp.com",
+    "labelUrl": null,
+    "artwork": "https://f4.bcbits.com/img/a1607378236_16.jpg",
+    "releaseDate": "2026-11-26",
+    "trackCount": 13,
+    "duration": 3194,
+    "type": "LP",
+    "tracks": [
+     {
+      "id": 2512365278,
+      "title": "Fox Potion",
+      "artist": "",
+      "url": "https://broshudadrips.bandcamp.com/track/fox-potion",
+      "duration": 177,
+      "playable": true
+     },
+     {
+      "id": 79007582,
+      "title": "Zepter",
+      "artist": "",
+      "url": "https://broshudadrips.bandcamp.com/track/zepter",
+      "duration": 246,
+      "playable": true
+     },
+     {
+      "id": 2832227702,
+      "title": "Manga Smurf Rdm",
+      "artist": "",
+      "url": "https://broshudadrips.bandcamp.com/track/manga-smurf-rdm-2",
+      "duration": 197,
+      "playable": true
+     },
+     {
+      "id": 3964988692,
+      "title": "Gem Slp",
+      "artist": "",
+      "url": "https://broshudadrips.bandcamp.com/track/gem-slp-2",
+      "duration": 300,
+      "playable": true
+     },
+     {
+      "id": 3658612611,
+      "title": "YASB (Club Mix)",
+      "artist": "",
+      "url": "https://broshudadrips.bandcamp.com/track/yasb-club-mix-2",
+      "duration": 192,
+      "playable": true
+     },
+     {
+      "id": 993408686,
+      "title": "Bilgi Sento Tool",
+      "artist": "",
+      "url": "https://broshudadrips.bandcamp.com/track/bilgi-sento-tool-2",
+      "duration": 214,
+      "playable": true
+     },
+     {
+      "id": 1524677816,
+      "title": "Satta Rdm",
+      "artist": "",
+      "url": "https://broshudadrips.bandcamp.com/track/satta-rdm-2",
+      "duration": 358,
+      "playable": true
+     },
+     {
+      "id": 163669452,
+      "title": "Cherry Wine",
+      "artist": "",
+      "url": "https://broshudadrips.bandcamp.com/track/cherry-wine-2",
+      "duration": 124,
+      "playable": true
+     },
+     {
+      "id": 1690928515,
+      "title": "Third Part",
+      "artist": "",
+      "url": "https://broshudadrips.bandcamp.com/track/third-part-2",
+      "duration": 259,
+      "playable": true
+     },
+     {
+      "id": 1254761665,
+      "title": "Noritake Dub",
+      "artist": "",
+      "url": "https://broshudadrips.bandcamp.com/track/noritake-dub-2",
+      "duration": 150,
+      "playable": true
+     },
+     {
+      "id": 1262298110,
+      "title": "Spectres",
+      "artist": "",
+      "url": "https://broshudadrips.bandcamp.com/track/spectres-2",
+      "duration": 208,
+      "playable": true
+     },
+     {
+      "id": 1445452355,
+      "title": "Puerta",
+      "artist": "",
+      "url": "https://broshudadrips.bandcamp.com/track/puerta-2",
+      "duration": 198,
+      "playable": true
+     },
+     {
+      "id": 1720795156,
+      "title": "Gestural Indifferences",
+      "artist": "",
+      "url": "https://broshudadrips.bandcamp.com/track/gestural-indifferences-2",
+      "duration": 571,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 253,
+      "tracks": [
+       "2512365278"
+      ]
+     }
+    ],
+    "playedTracks": 1,
+    "credits": [
+     "Broshuda"
+    ],
+    "year": 2026
+   },
+   {
+    "key": "bc:a:894385124",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "894385124",
+    "trackId": "3429382510",
+    "title": "La Città dei Pini Marittimi",
+    "artist": "(13)",
+    "account": "TAX FREE RECORDS",
+    "label": "TAX FREE RECORDS",
+    "labelFrom": "tag",
+    "url": "https://taxfreerecords.bandcamp.com/album/la-citt-dei-pini-marittimi",
+    "artistUrl": null,
+    "labelUrl": "https://taxfreerecords.bandcamp.com",
+    "artwork": "https://f4.bcbits.com/img/a3758392852_16.jpg",
+    "releaseDate": "2026-11-24",
+    "trackCount": 47,
+    "duration": 3502,
+    "type": "LP",
+    "tracks": [
+     {
+      "id": 4188391183,
+      "title": "VHS Intro II",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/vhs-intro-ii",
+      "duration": 16,
+      "playable": true
+     },
+     {
+      "id": 1774119929,
+      "title": "Colt",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/colt",
+      "duration": 79,
+      "playable": true
+     },
+     {
+      "id": 2972136784,
+      "title": "Totem di pietra",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/totem-di-pietra",
+      "duration": 93,
+      "playable": true
+     },
+     {
+      "id": 3429382510,
+      "title": "La ballata dell’impiccato",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/la-ballata-dell-impiccato",
+      "duration": 31,
+      "playable": true
+     },
+     {
+      "id": 1335863587,
+      "title": "Il bar dell’RCA",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/il-bar-dell-rca",
+      "duration": 109,
+      "playable": true
+     },
+     {
+      "id": 2062330386,
+      "title": "Il palazzinaro",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/il-palazzinaro",
+      "duration": 105,
+      "playable": true
+     },
+     {
+      "id": 2947709587,
+      "title": "Il batterista di borgata",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/il-batterista-di-borgata",
+      "duration": 78,
+      "playable": true
+     },
+     {
+      "id": 3584267217,
+      "title": "E se fosse vero?",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/e-se-fosse-vero",
+      "duration": 171,
+      "playable": true
+     },
+     {
+      "id": 317690522,
+      "title": "Il nuovo giovane",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/il-nuovo-giovane",
+      "duration": 43,
+      "playable": true
+     },
+     {
+      "id": 1055589045,
+      "title": "Piombo",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/piombo",
+      "duration": 81,
+      "playable": true
+     },
+     {
+      "id": 736937861,
+      "title": "La questione sociale",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/la-questione-sociale",
+      "duration": 108,
+      "playable": true
+     },
+     {
+      "id": 3421442129,
+      "title": "VHS Intro III",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/vhs-intro-iii",
+      "duration": 12,
+      "playable": true
+     },
+     {
+      "id": 1175196568,
+      "title": "Vetrine",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/vetrine",
+      "duration": 62,
+      "playable": true
+     },
+     {
+      "id": 820285522,
+      "title": "Bolle spaziali II",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/bolle-spaziali-ii",
+      "duration": 16,
+      "playable": true
+     },
+     {
+      "id": 102066598,
+      "title": "Otto spicci",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/otto-spicci",
+      "duration": 81,
+      "playable": true
+     },
+     {
+      "id": 3365497070,
+      "title": "La tabaccaia",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/la-tabaccaia",
+      "duration": 116,
+      "playable": true
+     },
+     {
+      "id": 3531947897,
+      "title": "Lei o la sorella",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/lei-o-la-sorella",
+      "duration": 95,
+      "playable": true
+     },
+     {
+      "id": 2310888886,
+      "title": "Alta società",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/alta-societ",
+      "duration": 109,
+      "playable": true
+     },
+     {
+      "id": 1458637542,
+      "title": "VHS Intro I",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/vhs-intro-i",
+      "duration": 12,
+      "playable": true
+     },
+     {
+      "id": 3303211242,
+      "title": "Miraggio acquatico",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/miraggio-acquatico",
+      "duration": 103,
+      "playable": true
+     },
+     {
+      "id": 2463084831,
+      "title": "Punta Raisi",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/punta-raisi",
+      "duration": 136,
+      "playable": true
+     },
+     {
+      "id": 2136705930,
+      "title": "Fatti vivo, o fatti morto",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/fatti-vivo-o-fatti-morto",
+      "duration": 106,
+      "playable": true
+     },
+     {
+      "id": 3630621837,
+      "title": "U purpu",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/u-purpu",
+      "duration": 24,
+      "playable": true
+     },
+     {
+      "id": 2057806428,
+      "title": "GTV",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/gtv",
+      "duration": 129,
+      "playable": true
+     },
+     {
+      "id": 3316674941,
+      "title": "Alle calcagna",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/alle-calcagna",
+      "duration": 95,
+      "playable": true
+     },
+     {
+      "id": 2180740885,
+      "title": "Digos",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/digos",
+      "duration": 83,
+      "playable": true
+     },
+     {
+      "id": 305988583,
+      "title": "24 ore",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/24-ore",
+      "duration": 19,
+      "playable": true
+     },
+     {
+      "id": 1533108404,
+      "title": "Back to Punta Raisi",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/back-to-punta-raisi",
+      "duration": 81,
+      "playable": true
+     },
+     {
+      "id": 3622332891,
+      "title": "VHS Intro IV",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/vhs-intro-iv",
+      "duration": 11,
+      "playable": true
+     },
+     {
+      "id": 1563683368,
+      "title": "Bolle spaziali III",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/bolle-spaziali-iii",
+      "duration": 38,
+      "playable": true
+     },
+     {
+      "id": 1036717499,
+      "title": "Modularia II",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/modularia-ii",
+      "duration": 126,
+      "playable": true
+     },
+     {
+      "id": 2989922160,
+      "title": "Abarth",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/abarth",
+      "duration": 50,
+      "playable": true
+     },
+     {
+      "id": 3999939601,
+      "title": "Ama er core",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/ama-er-core",
+      "duration": 64,
+      "playable": true
+     },
+     {
+      "id": 722457940,
+      "title": "Messe beat",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/messe-beat",
+      "duration": 99,
+      "playable": true
+     },
+     {
+      "id": 1924366169,
+      "title": "Liturgica",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/liturgica",
+      "duration": 77,
+      "playable": true
+     },
+     {
+      "id": 2668566984,
+      "title": "San Luca",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/san-luca",
+      "duration": 46,
+      "playable": true
+     },
+     {
+      "id": 2344715664,
+      "title": "Tributo a Fulci",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/tributo-a-fulci",
+      "duration": 60,
+      "playable": true
+     },
+     {
+      "id": 3812154377,
+      "title": "Peggio di Satana",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/peggio-di-satana",
+      "duration": 87,
+      "playable": true
+     },
+     {
+      "id": 4159836734,
+      "title": "Progressivo",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/progressivo",
+      "duration": 81,
+      "playable": true
+     },
+     {
+      "id": 706111011,
+      "title": "VHS Intro V",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/vhs-intro-v",
+      "duration": 21,
+      "playable": true
+     },
+     {
+      "id": 3327520497,
+      "title": "Bolle spaziali IV",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/bolle-spaziali-iv",
+      "duration": 33,
+      "playable": true
+     },
+     {
+      "id": 1418265676,
+      "title": "Modularia III",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/modularia-iii",
+      "duration": 72,
+      "playable": true
+     },
+     {
+      "id": 1072572042,
+      "title": "Denti",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/denti",
+      "duration": 99,
+      "playable": true
+     },
+     {
+      "id": 3568223849,
+      "title": "Tema indiano",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/tema-indiano",
+      "duration": 51,
+      "playable": true
+     },
+     {
+      "id": 3822563869,
+      "title": "Serpe a sonagli",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/serpe-a-sonagli",
+      "duration": 37,
+      "playable": true
+     },
+     {
+      "id": 4086699488,
+      "title": "Winchester",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/winchester",
+      "duration": 146,
+      "playable": true
+     },
+     {
+      "id": 1909326947,
+      "title": "Party in ambasciata",
+      "artist": "",
+      "url": "https://taxfreerecords.bandcamp.com/track/party-in-ambasciata",
+      "duration": 111,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 253,
+      "tracks": [
+       "3531947897"
+      ]
+     }
+    ],
+    "playedTracks": 1,
+    "credits": [
+     "(13)"
+    ],
+    "year": 2026
+   },
+   {
+    "key": "bc:a:3916481018",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "3916481018",
+    "trackId": "1295491164",
+    "title": "Imaginarium",
+    "artist": "ity",
+    "account": "ity",
+    "label": "Seedlink⁺",
+    "labelFrom": "tag",
+    "url": "https://ity-sound.bandcamp.com/album/imaginarium",
+    "artistUrl": "https://ity-sound.bandcamp.com",
+    "labelUrl": null,
+    "artwork": "https://f4.bcbits.com/img/a3148809707_16.jpg",
+    "releaseDate": "2026-11-24",
+    "trackCount": 12,
+    "duration": 1901,
+    "type": "LP",
+    "tracks": [
+     {
+      "id": 668780914,
+      "title": "Village Fire",
+      "artist": "",
+      "url": "https://ity-sound.bandcamp.com/track/village-fire",
+      "duration": 131,
+      "playable": true
+     },
+     {
+      "id": 3179788227,
+      "title": "A Picture You Will Never Forget",
+      "artist": "",
+      "url": "https://ity-sound.bandcamp.com/track/a-picture-you-will-never-forget",
+      "duration": 213,
+      "playable": true
+     },
+     {
+      "id": 979000053,
+      "title": "Fun",
+      "artist": "",
+      "url": "https://ity-sound.bandcamp.com/track/fun-2",
+      "duration": 153,
+      "playable": true
+     },
+     {
+      "id": 1329593803,
+      "title": "On The Run",
+      "artist": "",
+      "url": "https://ity-sound.bandcamp.com/track/on-the-run-3",
+      "duration": 146,
+      "playable": true
+     },
+     {
+      "id": 734026607,
+      "title": "Mall Sleep",
+      "artist": "",
+      "url": "https://ity-sound.bandcamp.com/track/mall-sleep",
+      "duration": 201,
+      "playable": true
+     },
+     {
+      "id": 1412768315,
+      "title": "Radar Two (feat. Wiry)",
+      "artist": "",
+      "url": "https://ity-sound.bandcamp.com/track/radar-two-feat-wiry-2",
+      "duration": 193,
+      "playable": true
+     },
+     {
+      "id": 1047157416,
+      "title": "Bore-Out (prod Go Me)",
+      "artist": "",
+      "url": "https://ity-sound.bandcamp.com/track/bore-out-prod-go-me",
+      "duration": 127,
+      "playable": true
+     },
+     {
+      "id": 509848586,
+      "title": "Imaginarium Theme",
+      "artist": "",
+      "url": "https://ity-sound.bandcamp.com/track/imaginarium-theme",
+      "duration": 37,
+      "playable": true
+     },
+     {
+      "id": 1921928385,
+      "title": "Penguin King",
+      "artist": "",
+      "url": "https://ity-sound.bandcamp.com/track/penguin-king-2",
+      "duration": 243,
+      "playable": true
+     },
+     {
+      "id": 3960224400,
+      "title": "Sominex [100%Sleep]",
+      "artist": "",
+      "url": "https://ity-sound.bandcamp.com/track/sominex-100-sleep",
+      "duration": 107,
+      "playable": true
+     },
+     {
+      "id": 1295491164,
+      "title": "Tiger Chain",
+      "artist": "",
+      "url": "https://ity-sound.bandcamp.com/track/tiger-chain",
+      "duration": 145,
+      "playable": true
+     },
+     {
+      "id": 33039813,
+      "title": "Cabinet (feat. Pebblle)",
+      "artist": "",
+      "url": "https://ity-sound.bandcamp.com/track/cabinet-feat-pebblle",
+      "duration": 205,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 253,
+      "tracks": [
+       "668780914"
+      ]
+     }
+    ],
+    "playedTracks": 1,
+    "credits": [
+     "ity"
+    ],
+    "year": 2026,
+    "scProfiles": [
+     {
+      "name": "Seedlink⁺",
+      "url": "https://soundcloud.com/seedlink_plus"
+     }
+    ]
+   },
+   {
+    "key": "bc:a:2776495973",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "2776495973",
+    "trackId": "3431688648",
+    "title": "water strider",
+    "artist": "vånda",
+    "account": "vånda",
+    "label": null,
+    "labelFrom": null,
+    "url": "https://vanda100.bandcamp.com/album/water-strider",
+    "artistUrl": "https://vanda100.bandcamp.com",
+    "labelUrl": null,
+    "artwork": "https://f4.bcbits.com/img/a2210741184_16.jpg",
+    "releaseDate": "2026-11-21",
+    "trackCount": 11,
+    "duration": 1633,
+    "type": "LP",
+    "tracks": [
+     {
+      "id": 3431688648,
+      "title": "exp (ft. rit & syra)",
+      "artist": "",
+      "url": "https://vanda100.bandcamp.com/track/exp-ft-rit-syra",
+      "duration": 84,
+      "playable": true
+     },
+     {
+      "id": 2522760676,
+      "title": "vehicles / for once",
+      "artist": "",
+      "url": "https://vanda100.bandcamp.com/track/vehicles-for-once",
+      "duration": 128,
+      "playable": true
+     },
+     {
+      "id": 3641470742,
+      "title": "i disappeared (ft. MASSI & boyhoodie)",
+      "artist": "",
+      "url": "https://vanda100.bandcamp.com/track/i-disappeared-ft-massi-boyhoodie",
+      "duration": 161,
+      "playable": true
+     },
+     {
+      "id": 657244292,
+      "title": "gifted gloves",
+      "artist": "",
+      "url": "https://vanda100.bandcamp.com/track/gifted-gloves",
+      "duration": 118,
+      "playable": true
+     },
+     {
+      "id": 250467008,
+      "title": "latticed heaths",
+      "artist": "",
+      "url": "https://vanda100.bandcamp.com/track/latticed-heaths",
+      "duration": 118,
+      "playable": true
+     },
+     {
+      "id": 1513049522,
+      "title": "rosemary (ft. kiyana) [album version]",
+      "artist": "",
+      "url": "https://vanda100.bandcamp.com/track/rosemary-ft-kiyana-album-version",
+      "duration": 250,
+      "playable": true
+     },
+     {
+      "id": 997254209,
+      "title": "lifeguard (ft. grpm1lk)",
+      "artist": "",
+      "url": "https://vanda100.bandcamp.com/track/lifeguard-ft-grpm1lk",
+      "duration": 185,
+      "playable": true
+     },
+     {
+      "id": 592154796,
+      "title": "daisy's farewell (ft. kiyana) [album version]",
+      "artist": "",
+      "url": "https://vanda100.bandcamp.com/track/daisys-farewell-ft-kiyana-album-version",
+      "duration": 94,
+      "playable": true
+     },
+     {
+      "id": 276035228,
+      "title": "i want to be human (instrumental)",
+      "artist": "",
+      "url": "https://vanda100.bandcamp.com/track/i-want-to-be-human-instrumental",
+      "duration": 181,
+      "playable": true
+     },
+     {
+      "id": 2889521132,
+      "title": "hollow",
+      "artist": "",
+      "url": "https://vanda100.bandcamp.com/track/hollow",
+      "duration": 233,
+      "playable": true
+     },
+     {
+      "id": 3911086758,
+      "title": "exilim",
+      "artist": "",
+      "url": "https://vanda100.bandcamp.com/track/exilim",
       "duration": 81,
       "playable": true
      }
@@ -3602,14 +4912,103 @@
      {
       "number": 253,
       "tracks": [
-       "2448650376"
-      ],
-      "draft": true
+       "3641470742"
+      ]
      }
     ],
     "playedTracks": 1,
     "credits": [
-     "guu"
+     "vånda"
+    ],
+    "year": 2026,
+    "scProfiles": [
+     {
+      "name": "vånda",
+      "url": "https://soundcloud.com/vanda100"
+     }
+    ]
+   },
+   {
+    "key": "sc:t:2442137079",
+    "source": "soundcloud",
+    "kind": "track",
+    "scId": "2442137079",
+    "title": "",
+    "artist": "imuhki",
+    "account": "imuhki",
+    "label": null,
+    "labelFrom": null,
+    "url": "https://soundcloud.com/imuhki/c2whguy6ublu",
+    "artistUrl": "https://soundcloud.com/imuhki",
+    "labelUrl": null,
+    "artwork": "https://i1.sndcdn.com/artworks-d53ZJQQ7QLzE2b4m-6H7sAA-t500x500.jpg",
+    "releaseDate": "2026-11-21",
+    "trackCount": 1,
+    "duration": 120,
+    "type": "single",
+    "tracks": [
+     {
+      "id": 2442137079,
+      "title": "",
+      "artist": "imuhki",
+      "url": "https://soundcloud.com/imuhki/c2whguy6ublu",
+      "duration": 120,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 253,
+      "tracks": [
+       "2442137079"
+      ]
+     }
+    ],
+    "playedTracks": 1,
+    "credits": [
+     "imuhki"
+    ],
+    "year": 2026
+   },
+   {
+    "key": "sc:t:2441993736",
+    "source": "soundcloud",
+    "kind": "track",
+    "scId": "2441993736",
+    "title": "Gulp Swamp ~ Escapement (Chicory: A Musical Tale)",
+    "artist": "Cryptovolans",
+    "account": "Cryptovolans",
+    "label": null,
+    "labelFrom": null,
+    "url": "https://soundcloud.com/cryptovolans/gulp-swamp-escapement-chicory",
+    "artistUrl": "https://soundcloud.com/cryptovolans",
+    "labelUrl": null,
+    "artwork": "https://i1.sndcdn.com/artworks-WkL98vrLzPF8HQyF-1JkSMg-t500x500.jpg",
+    "releaseDate": "2026-11-20",
+    "trackCount": 1,
+    "duration": 256,
+    "type": "single",
+    "tracks": [
+     {
+      "id": 2441993736,
+      "title": "Gulp Swamp ~ Escapement (Chicory: A Musical Tale)",
+      "artist": "Cryptovolans",
+      "url": "https://soundcloud.com/cryptovolans/gulp-swamp-escapement-chicory",
+      "duration": 256,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 253,
+      "tracks": [
+       "2441993736"
+      ]
+     }
+    ],
+    "playedTracks": 1,
+    "credits": [
+     "Cryptovolans"
     ],
     "year": 2026
    },
@@ -4144,7 +5543,7 @@
     "kind": "track",
     "scId": "2435929770",
     "title": "Last summer in Bermuda !",
-    "artist": ".ant. adventure. . ...ᐟ tenuta",
+    "artist": "'ant. adventure. . ...ᐟ tenuta",
     "account": "ant. adventure.ᐟ",
     "label": null,
     "labelFrom": null,
@@ -4160,7 +5559,7 @@
      {
       "id": 2435929770,
       "title": "Last summer in Bermuda !",
-      "artist": ".ant. adventure. . ...ᐟ tenuta",
+      "artist": "'ant. adventure. . ...ᐟ tenuta",
       "url": "https://soundcloud.com/anteaterworld/last-summer-in-bermuda",
       "duration": 149,
       "playable": true
@@ -4219,97 +5618,6 @@
     "playedTracks": 1,
     "credits": [
      "tomato-mart up'on thyme"
-    ],
-    "year": 2026
-   },
-   {
-    "key": "sc:p:2325969312",
-    "source": "soundcloud",
-    "kind": "set",
-    "scId": "2325969312",
-    "setType": "ep",
-    "title": "soundsuites",
-    "artist": "parka neko michra",
-    "account": "parka neko michra",
-    "label": null,
-    "labelFrom": null,
-    "url": "https://soundcloud.com/parka-neko-michra/sets/soundsuites-ep",
-    "artistUrl": "https://soundcloud.com/parka-neko-michra",
-    "labelUrl": null,
-    "artwork": "https://i1.sndcdn.com/artworks-7cDa76120N7BGPXW-oX2UTA-t500x500.jpg",
-    "releaseDate": "2026-11-07",
-    "trackCount": 7,
-    "duration": 1004,
-    "type": "EP",
-    "tracks": [
-     {
-      "id": 2418520782,
-      "title": "intrapersonal",
-      "artist": "parka neko michra",
-      "url": "https://soundcloud.com/parka-neko-michra/intrapersonal",
-      "duration": 167,
-      "playable": true
-     },
-     {
-      "id": 2418999171,
-      "title": "sea men",
-      "artist": "parka neko michra",
-      "url": "https://soundcloud.com/parka-neko-michra/sea-men",
-      "duration": 135,
-      "playable": true
-     },
-     {
-      "id": 2423383458,
-      "title": "make me feel",
-      "artist": "parka neko michra",
-      "url": "https://soundcloud.com/parka-neko-michra/make-me-feel",
-      "duration": 192,
-      "playable": true
-     },
-     {
-      "id": 2424445089,
-      "title": "filter nautilus",
-      "artist": "parka neko michra",
-      "url": "https://soundcloud.com/parka-neko-michra/nautilu",
-      "duration": 116,
-      "playable": true
-     },
-     {
-      "id": 2433909657,
-      "title": "lumen",
-      "artist": "parka neko michra",
-      "url": "https://soundcloud.com/parka-neko-michra/lumen",
-      "duration": 226,
-      "playable": true
-     },
-     {
-      "id": 2433918771,
-      "title": null,
-      "artist": "",
-      "url": null,
-      "duration": null,
-      "playable": true
-     },
-     {
-      "id": 2433928566,
-      "title": null,
-      "artist": "",
-      "url": null,
-      "duration": null,
-      "playable": true
-     }
-    ],
-    "shows": [
-     {
-      "number": 250,
-      "tracks": [
-       "2418520782"
-      ]
-     }
-    ],
-    "playedTracks": 1,
-    "credits": [
-     "parka neko michra"
     ],
     "year": 2026
    },
@@ -5106,8 +6414,8 @@
     "kind": "track",
     "scId": "2432890002",
     "title": "WOW!!!! So many Golden Chests!!!!!!!!!!!!!!!!!!!",
-    "artist": "𝒞. 𝐹.",
-    "account": "𝒞. 𝐹.",
+    "artist": "𝒞𝒾𝑜𝒸𝒾𝒶𝓇𝒾𝒶𝓃 𝐹𝑜𝓁𝓀𝓈𝓉𝒶𝓇",
+    "account": "𝒞𝒾𝑜𝒸𝒾𝒶𝓇𝒾𝒶𝓃 𝐹𝑜𝓁𝓀𝓈𝓉𝒶𝓇",
     "label": null,
     "labelFrom": null,
     "url": "https://soundcloud.com/ciociarianfolkstar00/wow-so-many-golden-chests",
@@ -5183,6 +6491,135 @@
      "mażagħżugħa"
     ],
     "year": 2026
+   },
+   {
+    "key": "bc:a:1778429045",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "1778429045",
+    "trackId": "665483743",
+    "title": "Online Oracle",
+    "artist": "NOT399093",
+    "account": "RIFORMA",
+    "label": "RIFORMA",
+    "labelFrom": "tag",
+    "url": "https://riforma.bandcamp.com/album/online-oracle",
+    "artistUrl": null,
+    "labelUrl": "https://riforma.bandcamp.com",
+    "artwork": "https://f4.bcbits.com/img/a671047307_16.jpg",
+    "releaseDate": "2026-11-02",
+    "trackCount": 11,
+    "duration": 3310,
+    "type": "LP",
+    "tracks": [
+     {
+      "id": 2070290970,
+      "title": "go_to_pieces",
+      "artist": "",
+      "url": "https://riforma.bandcamp.com/track/go-to-pieces",
+      "duration": 158,
+      "playable": true
+     },
+     {
+      "id": 665483743,
+      "title": "PHERRO",
+      "artist": "",
+      "url": "https://riforma.bandcamp.com/track/pherro",
+      "duration": 308,
+      "playable": true
+     },
+     {
+      "id": 4049837782,
+      "title": "no alias no alias",
+      "artist": "",
+      "url": "https://riforma.bandcamp.com/track/no-alias-no-alias",
+      "duration": 298,
+      "playable": true
+     },
+     {
+      "id": 1697358597,
+      "title": "Eyes Rosa [feat. lengling]",
+      "artist": "",
+      "url": "https://riforma.bandcamp.com/track/eyes-rosa-feat-lengling",
+      "duration": 332,
+      "playable": true
+     },
+     {
+      "id": 3746685636,
+      "title": "coated, blurred",
+      "artist": "",
+      "url": "https://riforma.bandcamp.com/track/coated-blurred",
+      "duration": 285,
+      "playable": true
+     },
+     {
+      "id": 3530891704,
+      "title": "DON✚RUST",
+      "artist": "",
+      "url": "https://riforma.bandcamp.com/track/don-rust",
+      "duration": 342,
+      "playable": true
+     },
+     {
+      "id": 2457601579,
+      "title": "imagine a place with no empty spaces",
+      "artist": "",
+      "url": "https://riforma.bandcamp.com/track/imagine-a-place-with-no-empty-spaces",
+      "duration": 304,
+      "playable": true
+     },
+     {
+      "id": 1311049565,
+      "title": "SPSB",
+      "artist": "",
+      "url": "https://riforma.bandcamp.com/track/spsb",
+      "duration": 276,
+      "playable": true
+     },
+     {
+      "id": 2767521078,
+      "title": "Fermo Perpetuo (Lexxi Tales pt.1)",
+      "artist": "",
+      "url": "https://riforma.bandcamp.com/track/fermo-perpetuo-lexxi-tales-pt-1",
+      "duration": 351,
+      "playable": true
+     },
+     {
+      "id": 4054201284,
+      "title": "Giungla Astrale (Lexxi Tales pt.2)",
+      "artist": "",
+      "url": "https://riforma.bandcamp.com/track/giungla-astrale-lexxi-tales-pt-2",
+      "duration": 366,
+      "playable": true
+     },
+     {
+      "id": 1156592955,
+      "title": "solo un riflesso nell'acqua",
+      "artist": "",
+      "url": "https://riforma.bandcamp.com/track/solo-un-riflesso-nellacqua",
+      "duration": 290,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 253,
+      "tracks": [
+       "665483743"
+      ]
+     }
+    ],
+    "playedTracks": 1,
+    "credits": [
+     "NOT399093"
+    ],
+    "year": 2026,
+    "scProfiles": [
+     {
+      "name": "Riforma",
+      "url": "https://soundcloud.com/riforma"
+     }
+    ]
    },
    {
     "key": "sc:t:2430758991",
@@ -6362,6 +7799,79 @@
     "year": 2026
    },
    {
+    "key": "bc:a:3148654056",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "3148654056",
+    "trackId": "203138771",
+    "title": "ToySoldier - Recital",
+    "artist": "ToySoldier",
+    "account": "Muzik",
+    "label": "Muzik",
+    "labelFrom": "tag",
+    "url": "https://muzik-label.bandcamp.com/album/toysoldier-recital",
+    "artistUrl": null,
+    "labelUrl": "https://muzik-label.bandcamp.com",
+    "artwork": "https://f4.bcbits.com/img/a1846361508_16.jpg",
+    "releaseDate": "2026-10-20",
+    "trackCount": 4,
+    "duration": 471,
+    "type": "EP",
+    "tracks": [
+     {
+      "id": 203138771,
+      "title": "Forgiveness",
+      "artist": "",
+      "url": "https://muzik-label.bandcamp.com/track/forgiveness",
+      "duration": 97,
+      "playable": true
+     },
+     {
+      "id": 635235998,
+      "title": "Take Me Home",
+      "artist": "",
+      "url": "https://muzik-label.bandcamp.com/track/take-me-home",
+      "duration": 136,
+      "playable": true
+     },
+     {
+      "id": 934501000,
+      "title": "Burdened by images",
+      "artist": "",
+      "url": "https://muzik-label.bandcamp.com/track/burdened-by-images",
+      "duration": 104,
+      "playable": true
+     },
+     {
+      "id": 2853326965,
+      "title": "Terminal Beach",
+      "artist": "",
+      "url": "https://muzik-label.bandcamp.com/track/terminal-beach",
+      "duration": 134,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 250,
+      "tracks": [
+       "635235998"
+      ]
+     }
+    ],
+    "playedTracks": 1,
+    "credits": [
+     "ToySoldier"
+    ],
+    "year": 2026,
+    "scProfiles": [
+     {
+      "name": "Muzik",
+      "url": "https://soundcloud.com/muzik_label"
+     }
+    ]
+   },
+   {
     "key": "bc:a:3007317970",
     "source": "bandcamp",
     "kind": "album",
@@ -7211,6 +8721,48 @@
     "year": 2026
    },
    {
+    "key": "sc:t:2418520782",
+    "source": "soundcloud",
+    "kind": "track",
+    "scId": "2418520782",
+    "title": "intrapersonal",
+    "artist": "parka neko michra",
+    "account": "parka neko michra",
+    "label": null,
+    "labelFrom": null,
+    "url": "https://soundcloud.com/parka-neko-michra/intrapersonal",
+    "artistUrl": "https://soundcloud.com/parka-neko-michra",
+    "labelUrl": null,
+    "artwork": "https://i1.sndcdn.com/artworks-CTIx9yn7kAHPk9rI-fzp2Kg-t500x500.jpg",
+    "releaseDate": "2026-10-14",
+    "trackCount": 1,
+    "duration": 167,
+    "type": "single",
+    "tracks": [
+     {
+      "id": 2418520782,
+      "title": "intrapersonal",
+      "artist": "parka neko michra",
+      "url": "https://soundcloud.com/parka-neko-michra/intrapersonal",
+      "duration": 167,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 250,
+      "tracks": [
+       "2418520782"
+      ]
+     }
+    ],
+    "playedTracks": 1,
+    "credits": [
+     "parka neko michra"
+    ],
+    "year": 2026
+   },
+   {
     "key": "bc:a:3008188927",
     "source": "bandcamp",
     "kind": "album",
@@ -7720,7 +9272,7 @@
     "url": "https://soundcloud.com/valuablescholar/staircase",
     "artistUrl": "https://soundcloud.com/valuablescholar",
     "labelUrl": null,
-    "artwork": "https://i1.sndcdn.com/artworks-OrYWr7jkav3aMrUb-4e1oGw-t500x500.jpg",
+    "artwork": "https://i1.sndcdn.com/artworks-MSEfb79O8QrtGywD-RdnoUQ-t500x500.jpg",
     "releaseDate": "2026-10-10",
     "trackCount": 1,
     "duration": 116,
@@ -7729,7 +9281,7 @@
      {
       "id": 2416561878,
       "title": "Staircase",
-      "artist": "",
+      "artist": "ValuableScholar",
       "url": "https://soundcloud.com/valuablescholar/staircase",
       "duration": 116,
       "playable": true
@@ -7756,7 +9308,7 @@
     "scId": "2416445697",
     "title": "figuring out who i am٩(̾●̮̮̃̾•̃̾)۶٩(̾●̮̮̃̾•̃̾)۶٩(̾●̮̮̃̾•̃̾)۶٩(̾●̮̮̃̾•̃̾)۶٩(̾●̮̮̃̾•̃̾)۶٩(̾●̮̮̃̾•̃̾)۶٩(̾●̮̮̃̾•̃̾)۶becoming something new before time gets me i like to get hypnotized c[○┬●]כ c[○┬●]כ c[○┬●]כ c[○┬●]כ c[○┬●]כ c[○┬●] nice playtime buddyt",
     "artist": "supersheep",
-    "account": "supersheep(◡̀_◡́҂)",
+    "account": "supersheep𓆙𓆙𓆙𖠌",
     "label": null,
     "labelFrom": null,
     "url": "https://soundcloud.com/supersheepworms/figuring-out-who-i-am-o-o-o-o",
@@ -7960,48 +9512,6 @@
     "year": 2026
    },
    {
-    "key": "sc:t:2413343829",
-    "source": "soundcloud",
-    "kind": "track",
-    "scId": "2413343829",
-    "title": "ti ne veš kje je tvoje mesto cluny",
-    "artist": "rne",
-    "account": "rne",
-    "label": null,
-    "labelFrom": null,
-    "url": "https://soundcloud.com/burekzazajtrk/ti-ne-ves-kje-je-tvoje-mesto",
-    "artistUrl": "https://soundcloud.com/burekzazajtrk",
-    "labelUrl": null,
-    "artwork": "https://i1.sndcdn.com/artworks-XzZuKDQYHy9SpUXL-bGLqMQ-t500x500.jpg",
-    "releaseDate": "2026-10-05",
-    "trackCount": 1,
-    "duration": 121,
-    "type": "single",
-    "tracks": [
-     {
-      "id": 2413343829,
-      "title": "ti ne veš kje je tvoje mesto cluny",
-      "artist": "rne",
-      "url": "https://soundcloud.com/burekzazajtrk/ti-ne-ves-kje-je-tvoje-mesto",
-      "duration": 121,
-      "playable": true
-     }
-    ],
-    "shows": [
-     {
-      "number": 249,
-      "tracks": [
-       "2413343829"
-      ]
-     }
-    ],
-    "playedTracks": 1,
-    "credits": [
-     "rne"
-    ],
-    "year": 2026
-   },
-   {
     "key": "bc:a:1518172827",
     "source": "bandcamp",
     "kind": "album",
@@ -8167,6 +9677,87 @@
      {
       "name": "~surf",
       "url": "https://soundcloud.com/wesurf"
+     }
+    ]
+   },
+   {
+    "key": "bc:a:315842142",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "315842142",
+    "trackId": "757837991",
+    "title": "egoseed - Audire",
+    "artist": "Hyperlink",
+    "account": "Hyperlink",
+    "label": null,
+    "labelFrom": null,
+    "url": "https://hyperlinkfr.bandcamp.com/album/egoseed-audire",
+    "artistUrl": "https://hyperlinkfr.bandcamp.com",
+    "labelUrl": null,
+    "artwork": "https://f4.bcbits.com/img/a4202672701_16.jpg",
+    "releaseDate": "2026-10-02",
+    "trackCount": 5,
+    "duration": 724,
+    "type": "EP",
+    "tracks": [
+     {
+      "id": 2873678279,
+      "title": "egoseed - Lifewaster",
+      "artist": "egoseed",
+      "url": "https://hyperlinkfr.bandcamp.com/track/lifewaster",
+      "duration": 118,
+      "playable": true
+     },
+     {
+      "id": 1464346051,
+      "title": "egoseed, Anima - Final fear plus",
+      "artist": "egoseed, Anima",
+      "url": "https://hyperlinkfr.bandcamp.com/track/final-fear-plus",
+      "duration": 171,
+      "playable": true
+     },
+     {
+      "id": 138792473,
+      "title": "egoseed, Anima - Go down",
+      "artist": "egoseed, Anima",
+      "url": "https://hyperlinkfr.bandcamp.com/track/go-down",
+      "duration": 129,
+      "playable": true
+     },
+     {
+      "id": 757837991,
+      "title": "egoseed - Lonely girl simulator n°3",
+      "artist": "egoseed",
+      "url": "https://hyperlinkfr.bandcamp.com/track/lonely-girl-simulator-n-3",
+      "duration": 153,
+      "playable": true
+     },
+     {
+      "id": 1810176071,
+      "title": "egoseed - Jaded",
+      "artist": "egoseed",
+      "url": "https://hyperlinkfr.bandcamp.com/track/jaded",
+      "duration": 153,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 253,
+      "tracks": [
+       "2873678279"
+      ]
+     }
+    ],
+    "playedTracks": 1,
+    "credits": [
+     "egoseed"
+    ],
+    "year": 2026,
+    "scProfiles": [
+     {
+      "name": "HYPERLINK",
+      "url": "https://soundcloud.com/hyperlinkfr"
      }
     ]
    },
@@ -9030,48 +10621,6 @@
     "year": 2026
    },
    {
-    "key": "sc:t:2404811436",
-    "source": "soundcloud",
-    "kind": "track",
-    "scId": "2404811436",
-    "title": "yume",
-    "artist": "jumango",
-    "account": "jumango",
-    "label": null,
-    "labelFrom": null,
-    "url": "https://soundcloud.com/jumang4423/yuumee",
-    "artistUrl": "https://soundcloud.com/jumang4423",
-    "labelUrl": null,
-    "artwork": "https://i1.sndcdn.com/artworks-jdyniPGVZzAu9ULy-i0FHpQ-t500x500.jpg",
-    "releaseDate": "2026-09-21",
-    "trackCount": 1,
-    "duration": 157,
-    "type": "single",
-    "tracks": [
-     {
-      "id": 2404811436,
-      "title": "yume",
-      "artist": "jumango",
-      "url": "https://soundcloud.com/jumang4423/yuumee",
-      "duration": 157,
-      "playable": true
-     }
-    ],
-    "shows": [
-     {
-      "number": 248,
-      "tracks": [
-       "2404811436"
-      ]
-     }
-    ],
-    "playedTracks": 1,
-    "credits": [
-     "jumango"
-    ],
-    "year": 2026
-   },
-   {
     "key": "sc:t:2405000943",
     "source": "soundcloud",
     "kind": "track",
@@ -9421,10 +10970,10 @@
      },
      {
       "id": 2395721016,
-      "title": null,
-      "artist": "",
-      "url": null,
-      "duration": null,
+      "title": "Nogitsune's Letter",
+      "artist": "ant. adventure.ᐟ ixosyd",
+      "url": "https://soundcloud.com/anteaterworld/grab-the-snipping-snippers",
+      "duration": 63,
       "playable": true
      }
     ],
@@ -10614,6 +12163,48 @@
     "playedTracks": 1,
     "credits": [
      "YNO"
+    ],
+    "year": 2026
+   },
+   {
+    "key": "sc:t:2391609222",
+    "source": "soundcloud",
+    "kind": "track",
+    "scId": "2391609222",
+    "title": "260817-003440-10s",
+    "artist": "dj kune",
+    "account": "dj kune",
+    "label": null,
+    "labelFrom": null,
+    "url": "https://soundcloud.com/dj_kune/260817-003440-10s",
+    "artistUrl": "https://soundcloud.com/dj_kune",
+    "labelUrl": null,
+    "artwork": "https://i1.sndcdn.com/avatars-O9RBdDkXa7oIJwtV-ESNK7g-t500x500.jpg",
+    "releaseDate": "2026-08-31",
+    "trackCount": 1,
+    "duration": 10,
+    "type": "single",
+    "tracks": [
+     {
+      "id": 2391609222,
+      "title": "260817-003440-10s",
+      "artist": "dj kune",
+      "url": "https://soundcloud.com/dj_kune/260817-003440-10s",
+      "duration": 10,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 253,
+      "tracks": [
+       "2391609222"
+      ]
+     }
+    ],
+    "playedTracks": 1,
+    "credits": [
+     "dj kune"
     ],
     "year": 2026
    },
@@ -12374,18 +13965,18 @@
      },
      {
       "id": 2377106660,
-      "title": null,
-      "artist": "",
-      "url": null,
-      "duration": null,
+      "title": "Passports Please-Now Boarding",
+      "artist": "Connect the Dots",
+      "url": "https://soundcloud.com/connecthedot/passports-please-now-boarding",
+      "duration": 160,
       "playable": true
      },
      {
       "id": 2377106672,
-      "title": null,
-      "artist": "",
-      "url": null,
-      "duration": null,
+      "title": "See you soon, Somewhere",
+      "artist": "Connect the Dots",
+      "url": "https://soundcloud.com/connecthedot/see-you-soon-somewhere",
+      "duration": 230,
       "playable": true
      }
     ],
@@ -15550,8 +17141,8 @@
     "account": "z",
     "label": null,
     "labelFrom": null,
-    "url": "https://soundcloud.com/zombiebasketball/ad21412412",
-    "artistUrl": "https://soundcloud.com/zombiebasketball",
+    "url": "https://soundcloud.com/z00o1/ad21412412",
+    "artistUrl": "https://soundcloud.com/z00o1",
     "labelUrl": null,
     "artwork": "https://i1.sndcdn.com/artworks-cGUCv14KArzjAzcI-PJDyWQ-t500x500.jpg",
     "releaseDate": "2026-07-08",
@@ -15563,7 +17154,7 @@
       "id": 2355928262,
       "title": "🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸",
       "artist": "zombie basketball",
-      "url": "https://soundcloud.com/zombiebasketball/ad21412412",
+      "url": "https://soundcloud.com/z00o1/ad21412412",
       "duration": 66,
       "playable": true
      }
@@ -19697,45 +21288,6 @@
     ]
    },
    {
-    "key": "bc:a:3799102483",
-    "source": "bandcamp",
-    "kind": "album",
-    "albumId": "3799102483",
-    "trackId": "810807776",
-    "title": "Anything I touch I bruised",
-    "artist": "Bruised SpringsTeen feat. DJ Torpedo",
-    "account": "Señor Service",
-    "label": "Señor Service",
-    "labelFrom": "account",
-    "url": "https://senorservice.bandcamp.com/album/anything-i-touch-i-bruised",
-    "artistUrl": null,
-    "labelUrl": "https://senorservice.bandcamp.com",
-    "artwork": "https://f4.bcbits.com/img/a1595912289_16.jpg",
-    "releaseDate": "2026-05-22",
-    "trackCount": 1,
-    "duration": 110,
-    "type": "single",
-    "tracks": [
-     {
-      "id": 810807776,
-      "title": "Anything I touch I bruised",
-      "artist": "",
-      "url": "https://senorservice.bandcamp.com/track/anything-i-touch-i-bruised",
-      "duration": 110,
-      "playable": true
-     }
-    ],
-    "shows": [
-     {
-      "number": 239,
-      "tracks": []
-     }
-    ],
-    "playedTracks": 1,
-    "credits": [],
-    "year": 2026
-   },
-   {
     "key": "bc:a:461624552",
     "source": "bandcamp",
     "kind": "album",
@@ -21271,77 +22823,6 @@
       "artist": "",
       "url": "https://awaport.bandcamp.com/track/charades-your-iphone-8-is-dead-remix",
       "duration": 182,
-      "playable": true
-     }
-    ],
-    "shows": [
-     {
-      "number": 238,
-      "tracks": []
-     }
-    ],
-    "playedTracks": 1,
-    "credits": [],
-    "year": 2026
-   },
-   {
-    "key": "bc:a:2082944026",
-    "source": "bandcamp",
-    "kind": "album",
-    "albumId": "2082944026",
-    "trackId": "4098358853",
-    "title": "orc tape to drop fw this tape dude seriously fw this tape why not man just fw it fr🧟🏀TEAMZOMBIE tape to drop (((( ( (( ( im movin wayy SHOUTOUT 3c for the cover we gon do this n im not failin yeh go follow my ig",
-    "artist": "Zombie Basketball",
-    "account": "Zombie Basketball",
-    "label": null,
-    "labelFrom": null,
-    "url": "https://zombiebasketball.bandcamp.com/album/orc-tape-to-drop-fw-this-tape-dude-seriously-fw-this-tape-why-not-man-just-fw-it-fr-teamzombie-tape-to-drop-im-movin-wayy-shoutout-3c-for-the-cover-we-gon-do-this-n-im-not-failin-yeh-go-follow-my",
-    "artistUrl": "https://zombiebasketball.bandcamp.com",
-    "labelUrl": null,
-    "artwork": "https://f4.bcbits.com/img/a3092807528_16.jpg",
-    "releaseDate": "2026-05-01",
-    "trackCount": 5,
-    "duration": 455,
-    "type": "EP",
-    "tracks": [
-     {
-      "id": 4098358853,
-      "title": "frankenstein emojis. Prod Me Page 6 | Fright Images | Free Vectors, Stock Photos & PSD The Frankenstein emoji represents a green, scary creature symbolizing monsters, horror, and scientific experimentation. The Frankenstein emoji depicts a green, monstr",
-      "artist": "",
-      "url": "https://zombiebasketball.bandcamp.com/track/frankenstein-emojis-prod-me-page-6-fright-images-free-vectors-stock-photos-psd-the-frankenstein-emoji-represents-a-green-scary-creature-symbolizing-monsters-horror-and-scientific-experimentation",
-      "duration": 130,
-      "playable": true
-     },
-     {
-      "id": 24207116,
-      "title": "i b lookinu p my name but non really come up so it dont rlly matter ngl im js seeing wassup w wtv used tk's mel go fw traykoolin go fw me https://instagram.com/orchead420 https://www.instagram.com/traykoolinn",
-      "artist": "",
-      "url": "https://zombiebasketball.bandcamp.com/track/i-b-lookinu-p-my-name-but-non-really-come-up-so-it-dont-rlly-matter-ngl-im-js-seeing-wassup-w-wtv-used-tks-mel-go-fw-traykoolin-go-fw-me-https-instagram-com-orchead420-https-www-instagram-com-tra",
-      "duration": 87,
-      "playable": true
-     },
-     {
-      "id": 202663914,
-      "title": "mino xae is a multifaceted societal issue plaguing every1 around me n i hav my faults but u need to understand there is a zenith of negativity trapped within an individual undercover in a virtual society anyways big rochead420 go fw me",
-      "artist": "",
-      "url": "https://zombiebasketball.bandcamp.com/track/mino-xae-is-a-multifaceted-societal-issue-plaguing-every1-around-me-n-i-hav-my-faults-but-u-need-to-understand-there-is-a-zenith-of-negativity-trapped-within-an-individual-undercover-in-a-virtual",
-      "duration": 89,
-      "playable": true
-     },
-     {
-      "id": 2708686198,
-      "title": "﴾◣.,,.◢﴿ - ion kno what to name this i was laid up out the crib texting santana tellin him to send me somn to drop shoutout big bro for clutching it up for me this prod me n him go fw my bro thats day 1 ong",
-      "artist": "",
-      "url": "https://zombiebasketball.bandcamp.com/track/ion-kno-what-to-name-this-i-was-laid-up-out-the-crib-texting-santana-tellin-him-to-send-me-somn-to-drop-shoutout-big-bro-for-clutching-it-up-for-me-this-prod-me-n-him-go-fw-my-bro-thats-day-1-ong",
-      "duration": 65,
-      "playable": true
-     },
-     {
-      "id": 2013764059,
-      "title": "6fig - mouth box (Prod orc n kita) https://www.instagram.com/6figpunkin/ + https://www.instagram.com/orchead420/ + https://www.instagram.com/kita1x/",
-      "artist": "",
-      "url": "https://zombiebasketball.bandcamp.com/track/6fig-mouth-box-prod-orc-n-kita-https-www-instagram-com-6figpunkin-https-www-instagram-com-orchead420-https-www-instagram-com-kita1x",
-      "duration": 84,
       "playable": true
      }
     ],
@@ -24546,66 +26027,66 @@
      },
      {
       "id": 2292672185,
-      "title": null,
-      "artist": "",
-      "url": null,
-      "duration": null,
+      "title": "noooo",
+      "artist": "志見祥",
+      "url": "https://soundcloud.com/shimisyooo/noooo-6",
+      "duration": 70,
       "playable": true
      },
      {
       "id": 2292672173,
-      "title": null,
-      "artist": "",
-      "url": null,
-      "duration": null,
+      "title": "shape",
+      "artist": "志見祥",
+      "url": "https://soundcloud.com/shimisyooo/shape-7",
+      "duration": 174,
       "playable": true
      },
      {
       "id": 2292672170,
-      "title": null,
-      "artist": "",
-      "url": null,
-      "duration": null,
+      "title": "debug",
+      "artist": "志見祥",
+      "url": "https://soundcloud.com/shimisyooo/debug-8",
+      "duration": 70,
       "playable": true
      },
      {
       "id": 2292672191,
-      "title": null,
-      "artist": "",
-      "url": null,
-      "duration": null,
+      "title": "continue",
+      "artist": "志見祥",
+      "url": "https://soundcloud.com/shimisyooo/continue-9",
+      "duration": 116,
       "playable": true
      },
      {
       "id": 2292672176,
-      "title": null,
-      "artist": "",
-      "url": null,
-      "duration": null,
+      "title": "book",
+      "artist": "志見祥",
+      "url": "https://soundcloud.com/shimisyooo/book-10",
+      "duration": 99,
       "playable": true
      },
      {
       "id": 2292672161,
-      "title": null,
-      "artist": "",
-      "url": null,
-      "duration": null,
+      "title": "asa",
+      "artist": "志見祥",
+      "url": "https://soundcloud.com/shimisyooo/asa-11",
+      "duration": 111,
       "playable": true
      },
      {
       "id": 2292672182,
-      "title": null,
-      "artist": "",
-      "url": null,
-      "duration": null,
+      "title": "timeline",
+      "artist": "志見祥",
+      "url": "https://soundcloud.com/shimisyooo/timeline-12",
+      "duration": 76,
       "playable": true
      },
      {
       "id": 2292672158,
-      "title": null,
-      "artist": "",
-      "url": null,
-      "duration": null,
+      "title": "yugure",
+      "artist": "志見祥",
+      "url": "https://soundcloud.com/shimisyooo/yugure-13",
+      "duration": 226,
       "playable": true
      }
     ],
@@ -24662,49 +26143,6 @@
     "playedTracks": 1,
     "credits": [
      "coldplushtoy"
-    ],
-    "year": 2026
-   },
-   {
-    "key": "bc:t:4097474195",
-    "source": "bandcamp",
-    "kind": "track",
-    "albumId": null,
-    "trackId": "4097474195",
-    "title": "orchead420 - #robots",
-    "artist": "orchead420",
-    "account": "Zombie Basketball",
-    "label": "Zombie Basketball",
-    "labelFrom": "account",
-    "url": "https://zombiebasketball.bandcamp.com/track/robots",
-    "artistUrl": null,
-    "labelUrl": "https://zombiebasketball.bandcamp.com",
-    "artwork": "https://f4.bcbits.com/img/a1379247329_16.jpg",
-    "releaseDate": "2026-03-26",
-    "trackCount": 1,
-    "duration": 140,
-    "type": "single",
-    "tracks": [
-     {
-      "id": 4097474195,
-      "title": "orchead420 - #robots",
-      "artist": "orchead420",
-      "url": "https://zombiebasketball.bandcamp.com/track/robots",
-      "duration": 140,
-      "playable": true
-     }
-    ],
-    "shows": [
-     {
-      "number": 236,
-      "tracks": [
-       "4097474195"
-      ]
-     }
-    ],
-    "playedTracks": 1,
-    "credits": [
-     "orchead420"
     ],
     "year": 2026
    },
@@ -24885,8 +26323,8 @@
     "trackId": "1028339051",
     "title": "\"lyserian little one screams their heart out until breathing becomes merely a suggestion\"",
     "artist": "eileen & norway",
-    "account": "focusupo",
-    "label": "focusupo",
+    "account": "allofitsflowers",
+    "label": "allofitsflowers",
     "labelFrom": "account",
     "url": "https://focusupo.bandcamp.com/album/lyserian-little-one-screams-their-heart-out-until-breathing-becomes-merely-a-suggestion",
     "artistUrl": null,
@@ -30124,8 +31562,8 @@
     "account": "z",
     "label": null,
     "labelFrom": null,
-    "url": "https://soundcloud.com/zombiebasketball/camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo",
-    "artistUrl": "https://soundcloud.com/zombiebasketball",
+    "url": "https://soundcloud.com/z00o1/camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo",
+    "artistUrl": "https://soundcloud.com/z00o1",
     "labelUrl": null,
     "artwork": "https://i1.sndcdn.com/artworks-I7TTIwGBoyDCG8lb-XNixeg-t500x500.png",
     "releaseDate": "2026-01-18",
@@ -30137,7 +31575,7 @@
       "id": 2249862890,
       "title": "camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆",
       "artist": "zombie basketball",
-      "url": "https://soundcloud.com/zombiebasketball/camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo",
+      "url": "https://soundcloud.com/z00o1/camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo",
       "duration": 135,
       "playable": true
      }
@@ -30250,8 +31688,8 @@
     "account": "z",
     "label": null,
     "labelFrom": null,
-    "url": "https://soundcloud.com/zombiebasketball/zombie-basketball",
-    "artistUrl": "https://soundcloud.com/zombiebasketball",
+    "url": "https://soundcloud.com/z00o1/zombie-basketball",
+    "artistUrl": "https://soundcloud.com/z00o1",
     "labelUrl": null,
     "artwork": "https://i1.sndcdn.com/artworks-09vuq3WMDmdWTxg2-tObtaQ-t500x500.jpg",
     "releaseDate": "2026-01-16",
@@ -30263,7 +31701,7 @@
       "id": 2248834373,
       "title": "zombie basketball basketball",
       "artist": "zombie basketball",
-      "url": "https://soundcloud.com/zombiebasketball/zombie-basketball",
+      "url": "https://soundcloud.com/z00o1/zombie-basketball",
       "duration": 116,
       "playable": true
      }
@@ -33792,8 +35230,8 @@
     "trackId": "3325070566",
     "title": "Ornamental Hermits",
     "artist": "C.D. Noé",
-    "account": "iriai verden",
-    "label": "iriai verden",
+    "account": "iriai verlag",
+    "label": "iriai verlag",
     "labelFrom": "account",
     "url": "https://iriai.bandcamp.com/album/ornamental-hermits",
     "artistUrl": null,
@@ -35117,159 +36555,71 @@
     "year": 2016
    },
    {
-    "key": "bc:a:2191371049",
-    "source": "bandcamp",
-    "kind": "album",
-    "albumId": "2191371049",
-    "trackId": "3395970240",
-    "title": "Eraser Anthems (V/A)",
-    "artist": "i.u",
-    "account": "i.u",
+    "key": "sc:p:2294591778",
+    "source": "soundcloud",
+    "kind": "set",
+    "scId": "2294591778",
+    "setType": "album",
+    "title": "Inferior Design - deugnietn",
+    "artist": "Xross",
+    "account": "Xross",
     "label": null,
     "labelFrom": null,
-    "url": "https://inunison.bandcamp.com/album/eraser-anthems-v-a",
-    "artistUrl": "https://inunison.bandcamp.com",
+    "url": "https://soundcloud.com/xross_label/sets/inferior-design-deugnietn",
+    "artistUrl": "https://soundcloud.com/xross_label",
     "labelUrl": null,
-    "artwork": "https://f4.bcbits.com/img/a3528422283_16.jpg",
-    "releaseDate": "2026-12-03",
-    "trackCount": 17,
-    "duration": 3186,
-    "type": "comp",
+    "artwork": "https://i1.sndcdn.com/artworks-HSEH7HJP5dbIBJr1-zR4QMw-t500x500.jpg",
+    "releaseDate": "2026-09-05",
+    "trackCount": 6,
+    "duration": 942,
+    "type": "LP",
     "tracks": [
      {
-      "id": 3395970240,
-      "title": "ana jikia - ukangasvla",
-      "artist": "",
-      "url": "https://inunison.bandcamp.com/track/ana-jikia-ukangasvla",
-      "duration": 138,
+      "id": 2395037583,
+      "title": "COME OUT TO PLAY!",
+      "artist": "Inferior Design",
+      "url": "https://soundcloud.com/xross_label/1-come-out-to-play",
+      "duration": 172,
       "playable": true
      },
      {
-      "id": 2318799678,
-      "title": "djytb - underground",
-      "artist": "",
-      "url": "https://inunison.bandcamp.com/track/djytb-underground",
-      "duration": 67,
+      "id": 2395037490,
+      "title": "ᠻ⨍ꪶꫀᦓᦓᦓᦓᦓꫀꪀ.._ꪻ᥅ꫀꪀ..ᛕ. ᛕ   --- ꫀ᥅",
+      "artist": "Inferior Design",
+      "url": "https://soundcloud.com/xross_label/2a1",
+      "duration": 167,
       "playable": true
      },
      {
-      "id": 81983681,
-      "title": "Computer Man - Butterfilled",
-      "artist": "",
-      "url": "https://inunison.bandcamp.com/track/computer-man-butterfilled",
-      "duration": 165,
+      "id": 2395037391,
+      "title": "veel ꔛഒ⋆𝓹𝓲𝓮𝓭𝓫œ𝓾𝓯⊹✦œꮺ⌕gehaaaaa_vroeger",
+      "artist": "Inferior Design",
+      "url": "https://soundcloud.com/xross_label/3-veel-piedboeuf-oe",
+      "duration": 90,
       "playable": true
      },
      {
-      "id": 2009561648,
-      "title": "Mifu - How to stop floating as a satellite (sub ita)",
-      "artist": "",
-      "url": "https://inunison.bandcamp.com/track/mifu-how-to-stop-floating-as-a-satellite-sub-ita",
-      "duration": 194,
+      "id": 2395037220,
+      "title": "⁉︎ I'll Be Late...",
+      "artist": "Inferior Design",
+      "url": "https://soundcloud.com/xross_label/4-ill-be-late",
+      "duration": 122,
       "playable": true
      },
      {
-      "id": 15860450,
-      "title": "Deva - Mom's Eternal Waves of Love",
-      "artist": "",
-      "url": "https://inunison.bandcamp.com/track/deva-moms-eternal-waves-of-love",
-      "duration": 213,
+      "id": 2395037124,
+      "title": "𐀪♢",
+      "artist": "Inferior Design",
+      "url": "https://soundcloud.com/xross_label/5a1",
+      "duration": 232,
       "playable": true
      },
      {
-      "id": 3213191067,
-      "title": "Glint - Love Triangle",
-      "artist": "",
-      "url": "https://inunison.bandcamp.com/track/glint-love-triangle",
-      "duration": 164,
-      "playable": true
-     },
-     {
-      "id": 2945657847,
-      "title": "blue steel - Misery, Quiet...",
-      "artist": "",
-      "url": "https://inunison.bandcamp.com/track/blue-steel-misery-quiet",
-      "duration": 152,
-      "playable": true
-     },
-     {
-      "id": 2300119456,
-      "title": "myohmy - rohsie",
-      "artist": "",
-      "url": "https://inunison.bandcamp.com/track/myohmy-rohsie",
-      "duration": 207,
-      "playable": true
-     },
-     {
-      "id": 3434303895,
-      "title": "Inferior Design - toheavennback",
-      "artist": "",
-      "url": "https://inunison.bandcamp.com/track/inferior-design-toheavennback",
-      "duration": 231,
-      "playable": true
-     },
-     {
-      "id": 3581492467,
-      "title": "飛行猬 - Phantasm Park",
-      "artist": "",
-      "url": "https://inunison.bandcamp.com/track/phantasm-park",
-      "duration": 203,
-      "playable": true
-     },
-     {
-      "id": 1297160306,
-      "title": "ehh hahah - kurz",
-      "artist": "",
-      "url": "https://inunison.bandcamp.com/track/ehh-hahah-kurz",
-      "duration": 288,
-      "playable": true
-     },
-     {
-      "id": 829948963,
-      "title": "Julek Ploski - Hamlet",
-      "artist": "",
-      "url": "https://inunison.bandcamp.com/track/julek-ploski-hamlet",
-      "duration": 175,
-      "playable": true
-     },
-     {
-      "id": 3860429505,
-      "title": "Minoyimn - Cloud Chamber",
-      "artist": "",
-      "url": "https://inunison.bandcamp.com/track/minoyimn-cloud-chamber",
-      "duration": 176,
-      "playable": true
-     },
-     {
-      "id": 4144630955,
-      "title": "Movulango - on the beach im happy",
-      "artist": "",
-      "url": "https://inunison.bandcamp.com/track/movulango-on-the-beach-im-happy",
-      "duration": 249,
-      "playable": true
-     },
-     {
-      "id": 838278171,
-      "title": "usof - jagged",
-      "artist": "",
-      "url": "https://inunison.bandcamp.com/track/usof-jagged",
-      "duration": 193,
-      "playable": true
-     },
-     {
-      "id": 2937764441,
-      "title": "Sophitia - Lullaby",
-      "artist": "",
-      "url": "https://inunison.bandcamp.com/track/sophitia-lullaby",
-      "duration": 141,
-      "playable": true
-     },
-     {
-      "id": 1560553187,
-      "title": "Jorbiest - glow up",
-      "artist": "",
-      "url": "https://inunison.bandcamp.com/track/jorbiest-glow-up",
-      "duration": 230,
+      "id": 2395037040,
+      "title": "blik op oneindig",
+      "artist": "Inferior Design",
+      "url": "https://soundcloud.com/xross_label/6-blik-op-oneindig",
+      "duration": 160,
       "playable": true
      }
     ],
@@ -35334,7 +36684,11 @@
    "bc:a:598821762": "in",
    "bc:a:3995800564": "in",
    "sc:p:2271140696": "in",
-   "bc:a:2191371049": "in"
+   "bc:a:2191371049": "in",
+   "bc:a:3488410627": "in",
+   "bc:a:366181556": "in",
+   "bc:a:1930122305": "in",
+   "sc:p:2294591778": "in"
   },
   "order": [
    "bc:a:4163463262",
@@ -35343,10 +36697,10 @@
    "bc:a:2112714760",
    "bc:a:754563394",
    "bc:a:968084798",
-   "bc:a:1245262590",
    "bc:a:2508841876",
    "bc:a:4215731890",
    "bc:a:4187872915",
+   "sc:p:2294591778",
    "bc:a:3661532075",
    "sc:p:2285442951",
    "bc:a:430878210",
@@ -35355,46 +36709,50 @@
    "sc:p:2331758121",
    "bc:a:3211619469",
    "bc:a:2012030593",
+   "bc:a:3309943983",
+   "bc:a:1295454538",
+   "bc:a:3008188927",
+   "bc:a:1119139300",
    "bc:a:3880270804",
    "bc:a:2480980952",
-   "bc:a:3198824310",
-   "sc:p:2279718836",
-   "bc:a:1295454538",
-   "bc:a:3309943983",
-   "bc:a:3008188927",
-   "bc:a:3007317970",
    "bc:a:3881606648",
+   "bc:a:3007317970",
+   "bc:a:3198824310",
    "bc:a:3470721751",
    "bc:a:860889532",
-   "bc:a:1119139300",
+   "sc:p:2279718836",
    "bc:a:2114147120",
-   "bc:a:720533525",
-   "bc:a:839427358",
+   "bc:a:1136624974",
    "bc:a:213601897",
    "bc:a:3651519720",
+   "bc:a:1604024973",
    "bc:a:2631693765",
    "bc:a:29051778",
-   "bc:a:1604024973",
+   "bc:a:1245262590",
    "bc:a:668453289",
    "bc:a:1878880625",
    "bc:a:147029047",
    "bc:a:2191371049",
    "sc:p:2271140696",
    "bc:a:705312098",
-   "bc:a:1136624974",
    "bc:a:3263860235",
-   "sc:p:2213736998",
+   "bc:a:366181556",
+   "bc:a:3488410627",
    "bc:a:1279628895",
+   "sc:p:2213736998",
    "bc:a:1335763063",
    "bc:a:1834293393",
    "sc:p:2277741116",
    "bc:a:598821762",
    "bc:a:42204836",
    "bc:a:2185131822",
-   "bc:a:3995800564"
+   "bc:a:3995800564",
+   "bc:a:839427358",
+   "bc:a:1930122305",
+   "bc:a:720533525"
   ],
   "edits": {},
-  "gatheredAt": "2026-12-05T09:44:01.812Z",
+  "gatheredAt": "2026-12-08T07:05:49.195Z",
   "shows": [
    229,
    230,
@@ -35419,15 +36777,12 @@
    249,
    250,
    251,
-   252
+   252,
+   253
   ],
-  "savedAt": 1796463841812,
-  "draftShow": {
-   "number": 253,
-   "airDate": "7. 12. 2026",
-   "tracks": 2
-  },
-  "draftSig": "2ccea6e90ab2ac7b"
+  "savedAt": 1796722489667,
+  "draftShow": null,
+  "draftSig": "a12e870c07fe3fda"
  },
  "aliases": {
   "groups": [
