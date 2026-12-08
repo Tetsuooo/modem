@@ -1037,8 +1037,9 @@
     "soundcloud": "https://soundcloud.com/collerette",
     "raw": "",
     "picks": "",
-    "updated": 1796289303573,
-    "whereNote": ""
+    "updated": 1796748059744,
+    "whereNote": "",
+    "deleted": true
    },
    {
     "id": "mx6844y7zd5e",
@@ -2126,7 +2127,8 @@
     "soundcloud": "",
     "raw": "",
     "picks": "",
-    "updated": 1796729895801
+    "updated": 1796748075605,
+    "deleted": true
    },
    {
     "id": "mxeml89vjk3r",
