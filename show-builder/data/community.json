@@ -884,14 +884,14 @@
     "status": "sent",
     "name": "soak",
     "kind": "label",
-    "where": "",
+    "where": "instagram (modem)",
     "handle": "",
     "notes": "never on a list, played in 5 shows",
     "bandcamp": "",
     "soundcloud": "",
     "raw": "",
     "picks": "",
-    "updated": 1796748797585
+    "updated": 1796750306655
    },
    {
     "id": "mx5wo0khrjro",
@@ -1147,17 +1147,17 @@
    },
    {
     "id": "mx68d2gy8ksc",
-    "status": "todo",
-    "name": "Muzik",
+    "status": "sent",
+    "name": "Xross  (fka Muzik)",
     "kind": "label",
-    "where": "",
+    "where": "soundcloud",
     "handle": "",
     "notes": "never on a list, played in 3 shows",
     "bandcamp": "",
     "soundcloud": "",
     "raw": "",
     "picks": "",
-    "updated": 1796222270916
+    "updated": 1796750269614
    },
    {
     "id": "mx68jwfktsej",
@@ -1445,28 +1445,28 @@
     "status": "sent",
     "name": "sair",
     "kind": "label",
-    "where": "",
+    "where": "instagram (modem)",
     "handle": "https://www.instagram.com/sairqx/",
     "notes": "never on a list, played in 1 show",
     "bandcamp": "https://ssair.bandcamp.com",
     "soundcloud": "",
     "raw": "",
     "picks": "",
-    "updated": 1796748588884
+    "updated": 1796750309343
    },
    {
     "id": "mx6e0dwxe2i3",
     "status": "sent",
     "name": "co:clear",
     "kind": "label",
-    "where": "",
+    "where": "instagram (modem)",
     "handle": "https://www.instagram.com/coclear_/",
     "notes": "never on a list, played in 1 show",
     "bandcamp": "https://coclear.bandcamp.com",
     "soundcloud": "",
     "raw": "",
     "picks": "",
-    "updated": 1796748898556
+    "updated": 1796750290009
    },
    {
     "id": "mx6e3soscmu2",
@@ -2012,7 +2012,7 @@
     "status": "sent",
     "name": "Transatlantic",
     "kind": "label",
-    "where": "",
+    "where": "instagram (modem)",
     "whereNote": "",
     "handle": "https://www.instagram.com/transatlantic.earth/",
     "notes": "never on a list, played in 2 shows",
@@ -2020,14 +2020,14 @@
     "soundcloud": "",
     "raw": "",
     "picks": "",
-    "updated": 1796749676440
+    "updated": 1796750315794
    },
    {
     "id": "mxembtzc9mju",
     "status": "sent",
     "name": "Color:inc",
     "kind": "label",
-    "where": "",
+    "where": "soundcloud",
     "whereNote": "",
     "handle": "",
     "notes": "never on a list, played in 1 show",
@@ -2035,7 +2035,7 @@
     "soundcloud": "https://soundcloud.com/color-inc",
     "raw": "",
     "picks": "",
-    "updated": 1796750050626
+    "updated": 1796750286492
    },
    {
     "id": "mxemklibsnnw",
@@ -2199,7 +2199,7 @@
     "status": "sent",
     "name": "ursula sereghy",
     "kind": "label",
-    "where": "",
+    "where": "instagram (modem)",
     "whereNote": "",
     "handle": "",
     "notes": "",
@@ -2207,7 +2207,7 @@
     "soundcloud": "",
     "raw": "",
     "picks": "",
-    "updated": 1796749873315
+    "updated": 1796750273821
    }
   ],
   "intro": {
