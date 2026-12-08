@@ -1072,7 +1072,7 @@
    },
    {
     "id": "mx684kff94ik",
-    "status": "todo",
+    "status": "sent",
     "name": "Hyperlink",
     "kind": "label",
     "where": "instagram (modem)",
@@ -1082,7 +1082,7 @@
     "soundcloud": "https://soundcloud.com/hyperlinkfr",
     "raw": "",
     "picks": "",
-    "updated": 1796289303573,
+    "updated": 1796748187760,
     "whereNote": ""
    },
    {
@@ -2174,7 +2174,8 @@
     "soundcloud": "https://soundcloud.com/mizuha-cc",
     "raw": "",
     "picks": "",
-    "updated": 1796729895801
+    "updated": 1796748235220,
+    "deleted": true
    },
    {
     "id": "mxeml89wo2tm",
