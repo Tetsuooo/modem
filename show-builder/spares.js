@@ -84,22 +84,17 @@ function mount(app, { matchManifest }) {
   });
 }
 
-// Sync: per track, the newer `updated` wins (a removal too); the order is this computer's,
-// with anything only the other computer has added at the end in its order
+// Sync: per track, the newer `updated` wins (a removal too). The order is GitHub's, with what
+// only this computer has on top (newest first, as kept) — it was this computer's order, and two
+// computers with the same spares in another order swapped them on every Sync (2026-12-08).
 function mergeSpares(local, remote) {
   if (!local) return remote;
   if (!remote) return local;
-  const r = new Map((remote.items || []).map((s) => [s.key, s]));
-  const out = [];
-  const seen = new Set();
-  for (const s of local.items || []) {
-    const o = r.get(s.key);
-    // a tie keeps GitHub's copy (no swapping back and forth on every Sync)
-    out.push(o && (o.updated || 0) >= (s.updated || 0) ? o : s);
-    seen.add(s.key);
-  }
-  for (const s of remote.items || []) if (!seen.has(s.key)) out.push(s);
-  return { ...remote, ...local, items: out };
+  const l = new Map((local.items || []).map((s) => [s.key, s]));
+  const r = new Set((remote.items || []).map((s) => s.key));
+  const newer = (s) => { const o = l.get(s.key); return o && (o.updated || 0) > (s.updated || 0) ? o : s; }; // a tie: GitHub's
+  const out = [...(local.items || []).filter((s) => !r.has(s.key)), ...(remote.items || []).map(newer)];
+  return { ...local, ...remote, items: out };
 }
 
 module.exports = { mount, mergeSpares, SPARES_FILE };

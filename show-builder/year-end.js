@@ -9,7 +9,9 @@
 //   decisions   { key: 'in' | 'out' }   (written by the tab)
 //   order       [key, …] — the ranked list, best first (written by the tab)
 //   edits       { key: { artist, title, label } } — names fixed by hand for the list
-//   gatheredAt, shows, savedAt (ms — Sync keeps the newer copy of each year)
+//   gatheredAt, shows, savedAt (ms, any change)
+//   picksAt     ms — when the picks / order / names were last changed by hand (the tab);
+//               Sync merges a year piece by piece with it (sync.js mergeYearEnd)
 // and, for every year, data/year-end.json → aliases: { groups: [[name, name, …], …], savedAt }
 // — names that are one artist ("Computer man = Computer doctor = Dj-c"): the tab groups
 // their releases together. Sync treats it like a year (newer copy wins).
@@ -176,17 +178,22 @@ function mount(app) {
   // The tab's picks + order. Only these two fields — the candidates are the gather
   // job's (read again here, so a gather that finished meanwhile isn't undone).
   app.post('/ye/save', (req, res) => {
-    const { year, decisions, order, edits } = req.body || {};
+    const { year, decisions, order, edits, basePicks } = req.body || {};
     if (!Number(year)) return res.status(400).json({ ok: false, error: 'no year' });
     const all = readAll();
     const y = { ...emptyYear(), ...(all[year] || {}) };
+    // A tab that loaded the list before its picks changed (a Sync brought the other computer's)
+    // would save its old picks over them: refused, the tab reads the list again and asks
+    // (2026-12-08 — the Surface's picks were lost once already that day).
+    if (basePicks != null && (y.picksAt || 0) !== Number(basePicks)) return res.json({ ok: false, stale: true, error: 'the list changed since this tab read it' });
     if (decisions && typeof decisions === 'object') y.decisions = decisions;
     if (Array.isArray(order)) y.order = order;
     if (edits && typeof edits === 'object') y.edits = edits;
     y.savedAt = Date.now();
+    y.picksAt = y.savedAt;
     all[year] = y;
     writeAll(all);
-    res.json({ ok: true, savedAt: y.savedAt });
+    res.json({ ok: true, savedAt: y.savedAt, picksAt: y.picksAt });
   });
 
   app.post('/ye/gather', (req, res) => {

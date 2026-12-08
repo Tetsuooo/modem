@@ -78,9 +78,13 @@
   }
   async function saveNow(at) {
     try {
-      const j = await post('/ye/save', { year: S.year, decisions: S.decisions, order: S.order, edits: S.edits });
+      const j = await post('/ye/save', { year: S.year, decisions: S.decisions, order: S.order, edits: S.edits, basePicks: S.picksAt || 0 });
+      // the list changed underneath (the other computer's picks came in with a Sync): read it
+      // again; these changes stay in this browser and the yellow box asks what to keep
+      if (j.stale) { await load(S.year); return; }
       if (!j.ok) throw new Error(j.error || 'not saved');
       S.savedAt = j.savedAt;
+      S.picksAt = j.picksAt || 0;
       dropPending(at);
       if (el('yeSaved')) el('yeSaved').textContent = 'saved';
     } catch (e) {
@@ -146,7 +150,7 @@
 
   async function load(year, got) {
     const j = got || await fetch('/ye/state?year=' + year).then((r) => r.json());
-    S.year = j.year; S.data = j; S.listSize = j.listSize || 50; S.savedAt = j.savedAt || 0; S.rawAliases = j.aliases || null;
+    S.year = j.year; S.data = j; S.listSize = j.listSize || 50; S.savedAt = j.savedAt || 0; S.picksAt = j.picksAt || 0; S.rawAliases = j.aliases || null;
     S.byKey = new Map((j.candidates || []).map((c) => [c.key, c]));
     S.decisions = j.decisions || {}; S.order = j.order || []; S.edits = j.edits || {}; S.editing = null;
     setAliases(j.aliases);

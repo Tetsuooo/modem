@@ -54,6 +54,7 @@ const DRAFT_FILE = path.join(DATA_DIR, 'current-draft.json');
 const USED_FILE = path.join(DATA_DIR, 'used-tracks.json');
 const SHARED_DRAFT_FILE = path.join(DATA_DIR, 'shared-draft.json');
 const DRAFT_BASE_FILE = path.join(DATA_DIR, '.cache', 'draft-at-last-sync.json'); // see pickDraft()
+const YEAR_END_BASE_FILE = path.join(DATA_DIR, '.cache', 'year-end-at-last-sync.json'); // see mergeYearEnd()
 const SHOW_HISTORY_FILE = path.join(DATA_DIR, 'show-history.json');
 const YEAR_END_FILE = path.join(DATA_DIR, 'year-end.json');
 const COMMUNITY_FILE = path.join(DATA_DIR, 'community.json');
@@ -171,6 +172,24 @@ function localSharedDraft() {
   };
 }
 
+// The other computer's show, when Sync takes it, goes into this computer's draft here — not only
+// into the open page (applySyncedDraft). A Sync without the page (Health, or by hand) left the
+// draft as it was, and the next Sync took that old show for a change made here (2026-12-08).
+// This computer's downloads per track, its mix and covers stay.
+function takeInShow(shared) {
+  const draft = readJson(DRAFT_FILE, null);
+  if (!draft || portableSig(draft) === portableSig(shared)) return;
+  const mine = new Map((draft.selected || []).map((it) => [it.key, it]));
+  const next = { ...draft };
+  for (const k of ['showNumber', 'airDate', 'generatedHtml', 'htmlEdited', 'artistList', 'artistListEdited', 'scTracklist', 'scTracklistEdited']) next[k] = shared[k] === undefined ? null : shared[k];
+  next.selected = (shared.selected || []).map((it) => {
+    const had = mine.get(it.key);
+    return had && had._download ? { ...it, _download: had._download } : it;
+  });
+  next.savedAt = shared.savedAt || Date.now();
+  writeJson(DRAFT_FILE, next);
+}
+
 // raw contents of these repo files (null = not there), also written to
 // data/.cache/sync-backups/<time>/ — the last 20 syncs are kept
 function backUpLocal(rels) {
@@ -229,10 +248,57 @@ function pickDraft(base, local, remote) {
 }
 
 // year → the newer of the two copies of that year (by its savedAt)
-function mergeYearEnd(local, remote) {
+// A year of the Year-end list, merged piece by piece (2026-12-08). It used to be the newer copy
+// of the whole year, by savedAt — and the tab's own re-gather (after a show changes) moves
+// savedAt, so the PC's untouched list, re-gathered at 17:17, replaced the Surface's picks and
+// order from 12:21. Now, against `base` (the year as this computer's last Sync left it):
+//   picks (decisions, edits: release by release) and the order: the computer that changed them
+//     wins; changed on both, the newer hand edit (picksAt) wins;
+//   the gathered releases (candidates, shows, gatheredAt, draftSig, draftShow): the newer
+//     gather, plus releases only the other copy has that were added by hand or are picked.
+const GATHER_FIELDS = ['candidates', 'shows', 'gatheredAt', 'draftSig', 'draftShow'];
+const same = (a, b) => JSON.stringify(a === undefined ? null : a) === JSON.stringify(b === undefined ? null : b);
+function merge3keys(base, local, remote, localWins) {
+  base = base || {}; local = local || {}; remote = remote || {};
+  const out = {};
+  for (const k of new Set([...Object.keys(local), ...Object.keys(remote)])) {
+    const l = local[k], r = remote[k], b = base[k];
+    const v = same(l, r) ? l : same(l, b) ? r : same(r, b) ? l : localWins ? l : r;
+    if (v !== undefined) out[k] = v;
+  }
+  return out;
+}
+function mergeYear(base, local, remote) {
+  if (!local) return remote;
+  if (!remote) return local;
+  base = base || {};
+  const pAt = (y) => y.picksAt || y.savedAt || 0;
+  const localWins = pAt(local) >= pAt(remote); // only for something changed on both
+  const out = { ...remote, ...local };
+  // the releases: the newer gather, with what only the other copy has and is worth keeping
+  const gAt = (y) => Date.parse(y.gatheredAt || '') || 0;
+  const [g, other] = gAt(local) >= gAt(remote) ? [local, remote] : [remote, local];
+  for (const f of GATHER_FIELDS) out[f] = g[f];
+  out.decisions = merge3keys(base.decisions, local.decisions, remote.decisions, localWins);
+  out.edits = merge3keys(base.edits, local.edits, remote.edits, localWins);
+  const lo = local.order || [], ro = remote.order || [], bo = base.order || [];
+  out.order = same(lo, ro) ? lo : same(lo, bo) ? ro : same(ro, bo) ? lo : localWins ? lo : ro;
+  const have = new Set((out.candidates || []).map((c) => c.key));
+  const wanted = new Set([...Object.keys(out.decisions), ...out.order]);
+  for (const c of other.candidates || []) {
+    if (!have.has(c.key) && (c.addedByHand || wanted.has(c.key))) { out.candidates = [...(out.candidates || []), c]; have.add(c.key); }
+  }
+  out.savedAt = Math.max(local.savedAt || 0, remote.savedAt || 0);
+  const picks = (y) => JSON.stringify([y.decisions || {}, y.edits || {}, y.order || []]);
+  out.picksAt = picks(out) === picks(local) ? local.picksAt || 0 : picks(out) === picks(remote) ? remote.picksAt || 0 : Math.max(pAt(local), pAt(remote));
+  return out;
+}
+function mergeYearEnd(local, remote, base) {
   const out = {};
   for (const y of new Set([...Object.keys(local || {}), ...Object.keys(remote || {})])) {
-    out[y] = pickNewest((local || {})[y], (remote || {})[y]);
+    const l = (local || {})[y], r = (remote || {})[y];
+    // aliases (one artist under several names) is one hand-edited piece: the newer copy
+    out[y] = y === 'aliases' ? pickNewest(l, r) : mergeYear((base || {})[y], l, r);
   }
   return out;
 }
@@ -375,7 +441,9 @@ function runSync() {
     // git's HEAD without the page taking the show in); git's copy before the first such Sync
     const mergedShared = pickDraft(readJson(DRAFT_BASE_FILE, null) || readAtRef('HEAD', SHARED_DRAFT_REL, null), localShared, remoteShared);
     const mergedHistory = mergeHistory(localHistory, remoteHistory);
-    const mergedYearEnd = mergeYearEnd(localYearEnd, remoteYearEnd);
+    // the list as this computer's last Sync left it (per computer, like the show's); git's copy before
+    const yearEndBase = readJson(YEAR_END_BASE_FILE, null) || readAtRef('HEAD', YEAR_END_REL, {});
+    const mergedYearEnd = mergeYearEnd(localYearEnd, remoteYearEnd, yearEndBase);
     const mergedCommunity = mergeCommunity(localCommunity, remoteCommunity);
     // the newer check's rows, with the labels/friends added or taken out by hand on either machine
     const mergedPast = !localPast ? remotePast : !remotePast ? localPast : (localPast.checkedAt || 0) > (remotePast.checkedAt || 0)
@@ -410,9 +478,9 @@ function runSync() {
     }
 
     writeJson(USED_FILE, mergedUsed);
-    if (mergedShared) { writeJson(SHARED_DRAFT_FILE, mergedShared); writeJson(DRAFT_BASE_FILE, mergedShared); }
+    if (mergedShared) { writeJson(SHARED_DRAFT_FILE, mergedShared); writeJson(DRAFT_BASE_FILE, mergedShared); takeInShow(mergedShared); }
     writeJson(SHOW_HISTORY_FILE, mergedHistory);
-    if (Object.keys(mergedYearEnd).length) writeJson(YEAR_END_FILE, mergedYearEnd);
+    if (Object.keys(mergedYearEnd).length) { writeJson(YEAR_END_FILE, mergedYearEnd); writeJson(YEAR_END_BASE_FILE, mergedYearEnd); }
     if (Object.keys(mergedCommunity).length) writeJson(COMMUNITY_FILE, mergedCommunity);
     if (mergedPast) writeJson(COMMUNITY_PAST_FILE, mergedPast);
     const mergedShows = mergeCommunityShows(localShows, remoteShows);

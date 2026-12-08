@@ -5533,7 +5533,9 @@ window.fetch = (url, opts) => {
   const p = plainFetch(url, opts);
   try {
     const path = typeof url === 'string' ? url : (url && url.url) || '';
-    if (opts && opts.method && opts.method !== 'GET' && SYNCED_SAVES.test(path.replace(/^https?:\/\/[^/]+/, ''))) {
+    // saves made while a Sync runs are the Sync's own (taking in what came) — they don't ask
+    // for another one (2026-12-08: they did, and the two computers synced each other every minute)
+    if (!syncInFlight && opts && opts.method && opts.method !== 'GET' && SYNCED_SAVES.test(path.replace(/^https?:\/\/[^/]+/, ''))) {
       p.then((r) => { if (r.ok) { lastSyncedSaveAt = Date.now(); scheduleAutoSync(60e3, true); } }).catch(() => {});
     }
   } catch (e) { /* never in the way of the request itself */ }
