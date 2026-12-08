@@ -1279,21 +1279,21 @@
    },
    {
     "id": "mx68k74hqi1n",
-    "status": "todo",
+    "status": "sent",
     "name": "Orange Milk",
     "kind": "label",
-    "where": "",
+    "where": "mail",
     "handle": "https://www.instagram.com/orangemilkrecords/",
     "notes": "on the 2023, 2024 lists",
     "bandcamp": "https://orangemilkrecords.bandcamp.com",
     "soundcloud": "https://soundcloud.com/orangemilk",
     "raw": "",
     "picks": "",
-    "updated": 1796222603539
+    "updated": 1796751922713
    },
    {
     "id": "mx68k7im8sh0",
-    "status": "sent",
+    "status": "yes",
     "name": "Pampsychia",
     "kind": "label",
     "where": "messenger",
@@ -1303,7 +1303,7 @@
     "soundcloud": "https://soundcloud.com/pampsychia",
     "raw": "",
     "picks": "",
-    "updated": 1796303373112,
+    "updated": 1796752020850,
     "whereNote": "Riccardo Patrone"
    },
    {
@@ -2010,7 +2010,7 @@
    },
    {
     "id": "mxem5vplhusx",
-    "status": "sent",
+    "status": "yes",
     "name": "Transatlantic",
     "kind": "label",
     "where": "instagram (modem)",
@@ -2021,7 +2021,7 @@
     "soundcloud": "",
     "raw": "",
     "picks": "",
-    "updated": 1796750315794
+    "updated": 1796751900511
    },
    {
     "id": "mxembtzc9mju",
