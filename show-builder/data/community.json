@@ -2042,7 +2042,7 @@
    },
    {
     "id": "mxemklibsnnw",
-    "status": "sent",
+    "status": "received",
     "name": "Pacific City Sound Visions",
     "kind": "label",
     "where": "",
@@ -2053,7 +2053,7 @@
     "soundcloud": "",
     "raw": "",
     "picks": "",
-    "updated": 1796752586010
+    "updated": 1796795164728
    },
    {
     "id": "mxeml89nc82u",
@@ -2153,7 +2153,7 @@
    },
    {
     "id": "mxeml89w47id",
-    "status": "sent",
+    "status": "yes",
     "name": "Jollies",
     "kind": "label",
     "where": "",
@@ -2164,7 +2164,7 @@
     "soundcloud": "https://soundcloud.com/jollies_records",
     "raw": "",
     "picks": "",
-    "updated": 1796752249921
+    "updated": 1796795155785
    },
    {
     "id": "mxeml89w1jgt",
@@ -2200,7 +2200,7 @@
    },
    {
     "id": "mxemorgaqwyn",
-    "status": "sent",
+    "status": "yes",
     "name": "ursula sereghy",
     "kind": "label",
     "where": "instagram (modem)",
@@ -2211,7 +2211,7 @@
     "soundcloud": "",
     "raw": "",
     "picks": "",
-    "updated": 1796750273821
+    "updated": 1796795149028
    },
    {
     "id": "mxezepyfrdt2",
