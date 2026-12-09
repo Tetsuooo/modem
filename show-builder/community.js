@@ -87,7 +87,9 @@ function postHtml(yearData) {
   const out = [`<p><strong>${escapeHtml(intro)}</strong></p>`];
   for (const p of people) {
     const link = p.soundcloud || p.bandcamp;
-    out.push(`<p><strong>${escapeHtml(p.name)} ////</strong>${link ? `<a href="${escapeHtml(link)}"><strong>///////</strong></a>` : '<strong>///////</strong>'}<strong>///////</strong></p>`);
+    // the linked run is 14 slashes (was 7) so the link is easier to spot — Matej 2026-12-09
+    const run = '//////////////';
+    out.push(`<p><strong>${escapeHtml(p.name)} ////</strong>${link ? `<a href="${escapeHtml(link)}"><strong>${run}</strong></a>` : `<strong>${run}</strong>`}<strong>////</strong></p>`);
     for (const k of postLines(p)) {
       // an empty line = a line break at the end of the line above it: the site's scraper
       // (scripts/scrape-modem.js cleanBody) drops empty paragraphs, but keeps this
