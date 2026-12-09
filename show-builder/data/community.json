@@ -2042,7 +2042,7 @@
    },
    {
     "id": "mxemklibsnnw",
-    "status": "received",
+    "status": "formatted",
     "name": "Pacific City Sound Visions",
     "kind": "label",
     "where": "",
@@ -2051,9 +2051,9 @@
     "notes": "never on a list, played in 4 shows",
     "bandcamp": "https://pacificcitysoundvisions.bandcamp.com",
     "soundcloud": "",
-    "raw": "",
-    "picks": "",
-    "updated": 1796795164728
+    "raw": "Vladimir Horunzhy - Elves Soundtrack (Terror Vision)\n\nWu Mei - Red Silk Wrong (China Record)\n\nAmedeo Minghi - Il Fantastico Mundo (PDU)\n\nMother Love Bone - Stargazer (Stardog Records)\n\nL Ron. Hubbard- Slaves of Sleep and Masters of Sleep,\nBook On Tape, Read by Rene Auberjonois (Bridge Audio)\n\nMirage - Crystal Silence (Spirit Music Inc.)\n\nCrow Dog’s Paradise - Songs of the Sioux (Elektra)\n\nEvelinde Trenkner - Enesco Sonata No. 3/ Five Arabesques (ORION)\n\nJerry Goldsmith - Criminal Law Soundtrack (Varese Sarabande)\n\nAnita Mui - Female Like (Capital Hong Kong)",
+    "picks": "Vladimir Horunzhy - Elves Soundtrack (Terror Vision)\nWu Mei - Red Silk Wrong (China Record)\nAmedeo Minghi - Il Fantastico Mundo (PDU)\nMother Love Bone - Stargazer (Stardog Records)\nL. Ron Hubbard - Slaves of Sleep and Masters of Sleep, book on tape, read by Rene Auberjonois (Bridge Audio)\nMirage - Crystal Silence (Spirit Music Inc.)\nCrow Dog’s Paradise - Songs of the Sioux (Elektra)\nEvelinde Trenkner - Enesco Sonata No. 3 / Five Arabesques (ORION)\nJerry Goldsmith - Criminal Law Soundtrack (Varese Sarabande)\nAnita Mui - Female Like (Capital Hong Kong)",
+    "updated": 1796796117095
    },
    {
     "id": "mxeml89nc82u",
