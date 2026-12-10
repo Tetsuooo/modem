@@ -924,7 +924,7 @@
    },
    {
     "id": "mx683nkdayk5",
-    "status": "yes",
+    "status": "formatted",
     "name": "Artetetra",
     "kind": "label",
     "where": "telegram",
@@ -932,9 +932,9 @@
     "notes": "on the 2022, 2023, 2024, 2025 lists",
     "bandcamp": "https://artetetra.bandcamp.com",
     "soundcloud": "https://soundcloud.com/artetetra",
-    "raw": "",
-    "picks": "",
-    "updated": 1796296549139,
+    "raw": "Remember The Garden by xàr num\nGOLEM by Dilian\nTulei by Tulei\nFusion by Nuke Watch\nNo Ritmo da Terra by Antropoceno\nJoskussaaret by Kemialliset Ystävät\nAventüren by Baldruin\nMutualkind by Asa Tone\nArthur Fischl Conducts the Music of Carl Stone by Carl Stone\nArteria by Aryo Adhianto\nFull Serpent by Dialect\nHere in the Future, Waiting for You by HMOT\nPrymat by Tercet Imperial\nSham by Sham \nGlide By by Andy Loebs\nLife Extension by Canva6\nORO O SPINE by Voronhil\nSigma by Antonio Raia",
+    "picks": "xàr num - Remember The Garden\nDilian - GOLEM (CLAM) | https://clam-pressure.bandcamp.com/album/golem\nTulei - Tulei | https://tulei.bandcamp.com/album/tulei\nNuke Watch - Fusion (Sagome) | https://sagome.bandcamp.com/album/fusion\nAntropoceno - No Ritmo da Terra | https://sonhostomamconta.bandcamp.com/album/no-ritmo-da-terra\nKemialliset Ystävät - Joskussaaret | https://kemiallisetystavat.bandcamp.com/album/joskussaaret\nBaldruin - Aventüren (Kythibong) | https://baldruin.bandcamp.com/album/avent-ren\nAsa Tone - Mutualkind (Music From Memory) | https://asatone.bandcamp.com/album/mutualkind\nCarl Stone - Arthur Fischl Conducts the Music of Carl Stone (Unseen Worlds) | https://carlstone.bandcamp.com/album/arthur-fischl-conducts-the-music-of-carl-stone\nAryo Adhianto - Arteria (DIVISI62) | https://divisi62.bandcamp.com/album/arteria\nDialect - Full Serpent (RVNG Intl.) | https://dialect-trax.bandcamp.com/album/full-serpent\nHMOT - Here in the Future, Waiting for You (Hive Mind Records) | https://hmotclub.bandcamp.com/album/here-in-the-future-waiting-for-you\nTercet Imperial - Prymat (Instant Classic) | https://instantclassic.bandcamp.com/album/prymat\nSham - Sham\nAndy Loebs - Glide By (Orange Milk Records) | https://andyloebs.bandcamp.com/album/glide-by-2\nCanva6 - Life Extension (Presto!?) | https://prestorecords.bandcamp.com/album/life-extension\nVoronhil - ORO O SPINE (CLAM) | https://clam-pressure.bandcamp.com/album/oro-o-spine\nAntonio Raia - Sigma (Kohlhaas) | https://antonioraia.bandcamp.com/album/sigma",
+    "updated": 1796929142973,
     "whereNote": "25AV"
    },
    {
@@ -1148,7 +1148,7 @@
    },
    {
     "id": "mx68d2gy8ksc",
-    "status": "sent",
+    "status": "yes",
     "name": "Xross  (fka Muzik)",
     "kind": "label",
     "where": "soundcloud",
@@ -1158,7 +1158,7 @@
     "soundcloud": "",
     "raw": "",
     "picks": "",
-    "updated": 1796750269614
+    "updated": 1796821180054
    },
    {
     "id": "mx68jwfktsej",
