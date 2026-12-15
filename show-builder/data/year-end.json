@@ -36897,6 +36897,80 @@
     "playedTracks": 0,
     "addedByHand": true,
     "year": 2026
+   },
+   {
+    "key": "bc:a:2445551320",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "2445551320",
+    "trackId": "4246580773",
+    "title": "Fentastik Summer Drafts",
+    "artist": "Bruised SpringsTeen",
+    "account": "Bruised SpringsTeen",
+    "label": null,
+    "labelFrom": null,
+    "url": "https://bruisedst.bandcamp.com/album/fentastik-summer-drafts",
+    "artistUrl": "https://bruisedst.bandcamp.com",
+    "labelUrl": null,
+    "artwork": "https://f4.bcbits.com/img/a957176657_16.jpg",
+    "releaseDate": "2026-11-04",
+    "trackCount": 6,
+    "duration": 741,
+    "type": "EP",
+    "tracks": [
+     {
+      "id": 4246580773,
+      "title": "slipping through",
+      "artist": "",
+      "url": "https://bruisedst.bandcamp.com/track/slipping-through",
+      "duration": 117,
+      "playable": true
+     },
+     {
+      "id": 2278679226,
+      "title": "oh my",
+      "artist": "",
+      "url": "https://bruisedst.bandcamp.com/track/oh-my",
+      "duration": 111,
+      "playable": true
+     },
+     {
+      "id": 3872747695,
+      "title": "96",
+      "artist": "",
+      "url": "https://bruisedst.bandcamp.com/track/96",
+      "duration": 131,
+      "playable": true
+     },
+     {
+      "id": 80422047,
+      "title": "Moving sidewalks",
+      "artist": "",
+      "url": "https://bruisedst.bandcamp.com/track/moving-sidewalks",
+      "duration": 120,
+      "playable": true
+     },
+     {
+      "id": 70148071,
+      "title": "Headwind",
+      "artist": "",
+      "url": "https://bruisedst.bandcamp.com/track/headwind",
+      "duration": 155,
+      "playable": true
+     },
+     {
+      "id": 2854088125,
+      "title": "U",
+      "artist": "",
+      "url": "https://bruisedst.bandcamp.com/track/u-2",
+      "duration": 107,
+      "playable": true
+     }
+    ],
+    "shows": [],
+    "playedTracks": 0,
+    "addedByHand": true,
+    "year": 2026
    }
   ],
   "decisions": {
@@ -37058,10 +37132,10 @@
    252,
    253
   ],
-  "savedAt": 1796753207869,
+  "savedAt": 1797346141728,
   "draftShow": null,
   "draftSig": "a12e870c07fe3fda",
-  "picksAt": 1796753207869
+  "picksAt": 1797346141728
  },
  "aliases": {
   "groups": [
