@@ -36971,6 +36971,72 @@
     "playedTracks": 0,
     "addedByHand": true,
     "year": 2026
+   },
+   {
+    "key": "bc:a:2040588694",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "2040588694",
+    "trackId": "3290647673",
+    "title": "roleplay : interactive minds",
+    "artist": "261ssh",
+    "account": "261ssh",
+    "label": null,
+    "labelFrom": null,
+    "url": "https://261ssh.bandcamp.com/album/roleplay-interactive-minds",
+    "artistUrl": "https://261ssh.bandcamp.com",
+    "labelUrl": null,
+    "artwork": "https://f4.bcbits.com/img/a1188902901_16.jpg",
+    "releaseDate": "2026-12-11",
+    "trackCount": 5,
+    "duration": 899,
+    "type": "EP",
+    "tracks": [
+     {
+      "id": 3290647673,
+      "title": "puzzle KIT",
+      "artist": "",
+      "url": "https://261ssh.bandcamp.com/track/puzzle-kit",
+      "duration": 168,
+      "playable": true
+     },
+     {
+      "id": 2357763036,
+      "title": "domino island",
+      "artist": "",
+      "url": "https://261ssh.bandcamp.com/track/domino-island",
+      "duration": 143,
+      "playable": true
+     },
+     {
+      "id": 3569998934,
+      "title": "roleplay : interactive minds",
+      "artist": "",
+      "url": "https://261ssh.bandcamp.com/track/roleplay-interactive-minds",
+      "duration": 245,
+      "playable": true
+     },
+     {
+      "id": 773383922,
+      "title": "live and GO",
+      "artist": "",
+      "url": "https://261ssh.bandcamp.com/track/live-and-go",
+      "duration": 156,
+      "playable": true
+     },
+     {
+      "id": 506212133,
+      "title": "eternity, forever",
+      "artist": "",
+      "url": "https://261ssh.bandcamp.com/track/eternity-forever",
+      "duration": 187,
+      "playable": true
+     }
+    ],
+    "shows": [],
+    "playedTracks": 0,
+    "addedByHand": true,
+    "year": 2026
    }
   ],
   "decisions": {
@@ -37036,7 +37102,9 @@
    "bc:a:3313272727": "in",
    "bc:a:345707839": "in",
    "bc:a:3457656995": "in",
-   "bc:a:3151470256": "in"
+   "bc:a:3151470256": "in",
+   "bc:a:2040588694": "in",
+   "bc:a:2445551320": "in"
   },
   "order": [
    "bc:a:4163463262",
@@ -37089,6 +37157,8 @@
    "bc:a:1335763063",
    "bc:a:1279628895",
    "bc:a:2776417967",
+   "bc:a:2040588694",
+   "bc:a:2445551320",
    "bc:a:3313272727",
    "bc:a:3151470256",
    "bc:a:3457656995",
@@ -37132,10 +37202,10 @@
    252,
    253
   ],
-  "savedAt": 1797346141728,
+  "savedAt": 1797346209602,
   "draftShow": null,
   "draftSig": "a12e870c07fe3fda",
-  "picksAt": 1797346141728
+  "picksAt": 1797346209602
  },
  "aliases": {
   "groups": [
