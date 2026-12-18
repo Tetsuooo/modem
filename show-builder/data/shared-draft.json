@@ -223,6 +223,28 @@
       "trackId": 1041892373,
       "duration": 74,
       "featured": false
+    },
+    {
+      "label": "HEAT CRIMES",
+      "headingSource": "artist",
+      "groupHeading": "NASDAQ",
+      "source": "bandcamp-wishlist",
+      "key": "bc:75660063",
+      "title": "𒑍𒑡𒒩 𒔷𒓟𒊹",
+      "artist": "NASDAQ",
+      "url": "https://heatcrimes.bandcamp.com/track/--10",
+      "artwork": "https://f4.bcbits.com/img/a1480481779_9.jpg",
+      "date": "15 Dec 2026 14:25:27 GMT",
+      "releaseDate": "10 Dec 2026 00:00:00 GMT",
+      "previouslyPlayed": null,
+      "groupKey": "bc:1595819511",
+      "groupLabel": "NASDAQ",
+      "fromRelease": "bc:1595819511",
+      "labelChecked": true,
+      "albumId": 1595819511,
+      "trackId": 75660063,
+      "duration": 72,
+      "featured": false
     }
   ],
   "showNumber": "254",
@@ -233,6 +255,6 @@
   "artistListEdited": false,
   "scTracklist": null,
   "scTracklistEdited": false,
-  "savedAt": 1797596770803,
+  "savedAt": 1797596798465,
   "builderRunning": "5035336"
 }
