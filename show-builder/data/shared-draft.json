@@ -267,6 +267,31 @@
       "trackId": 2278679226,
       "duration": 111,
       "featured": false
+    },
+    {
+      "label": "",
+      "headingSource": "artist",
+      "groupHeading": "Alley Catss",
+      "source": "bandcamp-wishlist",
+      "key": "bc:3700146941",
+      "title": "stupor",
+      "artist": "Alley Catss",
+      "url": "https://alleycatss.bandcamp.com/album/stupor",
+      "artwork": "https://f4.bcbits.com/img/a2841552704_9.jpg",
+      "date": "15 Dec 2026 13:32:05 GMT",
+      "albumId": 3700146941,
+      "trackId": 2965639639,
+      "releaseDate": "15 Dec 2026 00:00:00 GMT",
+      "labelChecked": true,
+      "tracks": [
+        {
+          "id": 2965639639,
+          "title": "stupor",
+          "artist": null,
+          "url": "https://alleycatss.bandcamp.com/track/stupor",
+          "duration": 774
+        }
+      ]
     }
   ],
   "showNumber": "254",
@@ -277,6 +302,6 @@
   "artistListEdited": false,
   "scTracklist": null,
   "scTracklistEdited": false,
-  "savedAt": 1797597572517,
+  "savedAt": 1797598166381,
   "builderRunning": "5035336"
 }
