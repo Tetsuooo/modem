@@ -367,10 +367,10 @@
       "headingSource": "artist",
       "groupHeading": "Tachyon",
       "source": "bandcamp-wishlist",
-      "key": "bc:158782646",
-      "title": "Magic hand signs for finding hidden land mines",
+      "key": "bc:178016115",
+      "title": "On the top of a grassy mound, a morning star lays on the ground",
       "artist": "Tachyon",
-      "url": "https://tachyon6.bandcamp.com/track/magic-hand-signs-for-finding-hidden-land-mines",
+      "url": "https://tachyon6.bandcamp.com/track/on-the-top-of-a-grassy-mound-a-morning-star-lays-on-the-ground",
       "artwork": "https://f4.bcbits.com/img/a2162865285_9.jpg",
       "date": "18 Dec 2026 13:02:18 GMT",
       "releaseDate": "23 Nov 2026 00:00:00 GMT",
@@ -380,8 +380,8 @@
       "fromRelease": "bc:1119353745",
       "labelChecked": true,
       "albumId": 1119353745,
-      "trackId": 158782646,
-      "duration": 193,
+      "trackId": 178016115,
+      "duration": 235,
       "featured": false
     }
   ],
@@ -393,6 +393,6 @@
   "artistListEdited": false,
   "scTracklist": null,
   "scTracklistEdited": false,
-  "savedAt": 1797599236412,
+  "savedAt": 1797599318678,
   "builderRunning": "5035336"
 }
