@@ -314,6 +314,31 @@
       "trackId": 62393585,
       "duration": 73,
       "featured": false
+    },
+    {
+      "label": "",
+      "headingSource": "artist",
+      "groupHeading": "YS",
+      "source": "bandcamp-wishlist",
+      "key": "bc:3096290933",
+      "title": "Serial Killer Starter Pack",
+      "artist": "YS",
+      "url": "https://yriisamoilove.bandcamp.com/album/serial-killer-starter-pack",
+      "artwork": "https://f4.bcbits.com/img/a4100263738_9.jpg",
+      "date": "15 Dec 2026 14:25:01 GMT",
+      "albumId": 3096290933,
+      "trackId": 4055447897,
+      "releaseDate": "10 Dec 2026 09:43:01 GMT",
+      "labelChecked": true,
+      "tracks": [
+        {
+          "id": 4055447897,
+          "title": "Serial Killer Starter Pack",
+          "artist": null,
+          "url": "https://yriisamoilove.bandcamp.com/track/serial-killer-starter-pack-2",
+          "duration": 900
+        }
+      ]
     }
   ],
   "showNumber": "254",
@@ -324,6 +349,6 @@
   "artistListEdited": false,
   "scTracklist": null,
   "scTracklistEdited": false,
-  "savedAt": 1797598338323,
+  "savedAt": 1797598448226,
   "builderRunning": "5035336"
 }
