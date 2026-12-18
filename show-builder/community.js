@@ -87,8 +87,8 @@ function postHtml(yearData) {
   const out = [`<p><strong>${escapeHtml(intro)}</strong></p>`];
   for (const p of people) {
     const link = p.soundcloud || p.bandcamp;
-    // the linked run is 14 slashes (was 7) so the link is easier to spot — Matej 2026-12-09
-    const run = '//////////////';
+    // the linked run is 30 slashes (7, then 14 on 12-09) so the link is easy to spot — Matej 2026-12-18
+    const run = '/'.repeat(30);
     out.push(`<p><strong>${escapeHtml(p.name)} ////</strong>${link ? `<a href="${escapeHtml(link)}"><strong>${run}</strong></a>` : `<strong>${run}</strong>`}<strong>////</strong></p>`);
     for (const k of postLines(p)) {
       // an empty line = a line break at the end of the line above it: the site's scraper
