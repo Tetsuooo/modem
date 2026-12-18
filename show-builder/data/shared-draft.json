@@ -251,10 +251,10 @@
       "headingSource": "artist",
       "groupHeading": "Bruised SpringsTeen",
       "source": "bandcamp-wishlist",
-      "key": "bc:80422047",
-      "title": "Moving sidewalks",
+      "key": "bc:2278679226",
+      "title": "oh my",
       "artist": "Bruised SpringsTeen",
-      "url": "https://bruisedst.bandcamp.com/track/moving-sidewalks",
+      "url": "https://bruisedst.bandcamp.com/track/oh-my",
       "artwork": "https://f4.bcbits.com/img/a0957176657_9.jpg",
       "date": "15 Dec 2026 14:17:08 GMT",
       "releaseDate": "04 Nov 2026 00:00:00 GMT",
@@ -264,8 +264,8 @@
       "fromRelease": "bc:2445551320",
       "labelChecked": true,
       "albumId": 2445551320,
-      "trackId": 80422047,
-      "duration": 120,
+      "trackId": 2278679226,
+      "duration": 111,
       "featured": false
     }
   ],
@@ -277,6 +277,6 @@
   "artistListEdited": false,
   "scTracklist": null,
   "scTracklistEdited": false,
-  "savedAt": 1797597231949,
+  "savedAt": 1797597572517,
   "builderRunning": "5035336"
 }
