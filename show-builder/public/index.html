@@ -1155,7 +1155,7 @@ async function playSingleTrackPreview(frame, item) {
     const audio = frame.querySelector('audio');
     if (audio) {
       audio.play().catch(() => {});
-      audio.addEventListener('ended', () => advanceToNextSubtrack(frame));
+      audio.addEventListener('ended', () => advanceToNextSubtrack(audio.closest('.preview-frame') || frame)); // (it may have moved: renderScanResults())
     }
   } catch (e) {
     // Falls back quietly in the UI on purpose (a 404 because the server
@@ -1336,8 +1336,21 @@ function renderSubtracks(parent) {
 
 function renderScanResults() {
   const box = el('scanResults');
+  // Open previews survive the rebuild (Matej, 2026-12-18: "some tracks seem to simply stop on
+  // their own" — Sync runs by itself every few minutes and redraws this list, which threw away the
+  // player mid-track). Their nodes are lifted out and put into the new list's frame of the same
+  // track in this same task, so the <audio> (and its hls.js) never notices it moved.
+  const keptPreviews = new Map();
+  box.querySelectorAll('.preview-frame[data-key]:not([hidden])').forEach((f) => {
+    if (f.childNodes.length && !keptPreviews.has(f.dataset.key)) keptPreviews.set(f.dataset.key, [...f.childNodes].map((n) => f.removeChild(n)));
+  });
+  const restorePreviews = () => keptPreviews.forEach((nodes, key) => {
+    const f = box.querySelector(`.preview-frame[data-key="${cssEsc(key)}"]`);
+    if (f) { f.hidden = false; nodes.forEach((n) => f.appendChild(n)); return; }
+    nodes.forEach((n) => { const d = document.createElement('div'); d.appendChild(n); releaseTrackPlayers(d); });
+  });
   releaseTrackPlayers(box);
-  if (!scanResults.length) { box.innerHTML = '<div class="empty">No results yet.</div>'; return; }
+  if (!scanResults.length) { box.innerHTML = '<div class="empty">No results yet.</div>'; restorePreviews(); return; }
   const groups = { soundcloud: [], 'bandcamp-wishlist': [], 'bandcamp-library': [] };
   scanResults.forEach((it) => { if (groups[it.source]) groups[it.source].push(it); });
   let html = '';
@@ -1375,6 +1388,7 @@ function renderScanResults() {
   }
   box.innerHTML = html || '<div class="empty">Nothing in the last 14 days.</div>';
   wireScanResultRows(box);
+  restorePreviews();
   refreshScanTicks();
 }
 
@@ -1585,6 +1599,7 @@ let sparesLoaded = false;
 let lastSparesSig = null;
 
 async function loadSpares() {
+  const before = JSON.stringify(spares.map((s) => s.key));
   try {
     const j = await (await fetch('/spares')).json();
     if (j.ok) { spares = j.items || []; sparesLoaded = true; lastSparesSig = null; }
@@ -1593,7 +1608,8 @@ async function loadSpares() {
   const inShow = new Set(selected.map((it) => it.key));
   if (spares.some((s) => inShow.has(s.key))) { spares = spares.filter((s) => !inShow.has(s.key)); saveSpares(); }
   renderSpares();
-  renderScanResults();
+  // the Scan list only shows "in your spares" — redraw it only if that changed (every Sync calls this)
+  if (JSON.stringify(spares.map((s) => s.key)) !== before) renderScanResults();
 }
 async function saveSpares() {
   if (!sparesLoaded) return; // never write an empty list over one that just didn't load
