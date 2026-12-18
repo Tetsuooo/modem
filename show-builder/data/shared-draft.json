@@ -179,6 +179,28 @@
       "trackCount": null,
       "duration": 118,
       "labelChecked": true
+    },
+    {
+      "label": "",
+      "headingSource": "artist",
+      "groupHeading": "261ssh",
+      "source": "bandcamp-wishlist",
+      "key": "bc:2357763036",
+      "title": "domino island",
+      "artist": "261ssh",
+      "url": "https://261ssh.bandcamp.com/track/domino-island",
+      "artwork": "https://f4.bcbits.com/img/a1188902901_9.jpg",
+      "date": "15 Dec 2026 14:31:07 GMT",
+      "releaseDate": "11 Dec 2026 00:00:00 GMT",
+      "previouslyPlayed": null,
+      "groupKey": "bc:2040588694",
+      "groupLabel": "261ssh",
+      "fromRelease": "bc:2040588694",
+      "labelChecked": true,
+      "albumId": 2040588694,
+      "trackId": 2357763036,
+      "duration": 143,
+      "featured": false
     }
   ],
   "showNumber": "254",
@@ -189,6 +211,6 @@
   "artistListEdited": false,
   "scTracklist": null,
   "scTracklistEdited": false,
-  "savedAt": 1797596207888,
+  "savedAt": 1797596484363,
   "builderRunning": "8fa215d"
 }
