@@ -165,6 +165,7 @@ function checkReleaseStatus(item) {
 // their own page — once: the dates are kept in .cache/bc-release-dates.json (a date still in the
 // future is looked at again after a day, in case it moved).
 const LOOKBACK_DAYS = 180;
+const RELEASE_INFO_CACHE = 'bc-releases'; // scanWishlistAndLibrary(): each release page's details
 const RELEASE_CACHE = 'bc-release-dates';
 function releaseDateOf(item, cache) {
   const key = String(item.tralbum_id);
@@ -199,7 +200,7 @@ function fetchItems(endpoint, sourceLabel, fanId, cutoffDate) {
       const body = curlPostJson(`https://bandcamp.com/api/fancollection/1/${endpoint}`, {
         fan_id: fanId,
         older_than_token: olderThanToken,
-        count: 20,
+        count: 100, // 100 a call (was 20: 14 calls for the wishlist's half year, now 2-3)
       });
       try { data = JSON.parse(body); } catch (e) { if (attempt === 3) throw new Error(`Bandcamp ${endpoint}: no answer (tried 4 times)`); }
     }
@@ -244,7 +245,29 @@ function scanWishlistAndLibrary(cutoffDate) {
   const wishlist = fetchItems('wishlist_items', 'bandcamp-wishlist', fanId, cutoffDate);
   const library = fetchItems('collection_items', 'bandcamp-library', fanId, cutoffDate);
   const items = [...wishlist, ...library];
-  for (const item of items) checkReleaseStatus(item);
+  // Each release's page (tracks, label, release date) is read once and kept for 30 days in
+  // .cache/bc-releases.json — a rescan only reads pages it hasn't seen (Matej, 2026-12-19: "does
+  // rescanning need to always take that long?"). A pre-order is read every time: its tracks
+  // come out one by one.
+  const cache = cacheGet(RELEASE_INFO_CACHE) || {};
+  const now = Date.now();
+  for (const k of Object.keys(cache)) if (now - cache[k].at > 30 * 864e5) delete cache[k];
+  for (const item of items) {
+    const hit = cache[item.key];
+    if (hit && !hit.info.preorder) {
+      const { label, ...rest } = hit.info;
+      Object.assign(item, rest);
+      if (!item.label) item.label = label || null;
+      continue;
+    }
+    checkReleaseStatus(item);
+    if (item.labelChecked) {
+      const info = {};
+      for (const f of ['releaseDate', 'label', 'labelChecked', 'preorder', 'tracksPublished', 'tracksTotal', 'tracks', 'duration']) if (item[f] !== undefined) info[f] = item[f];
+      cache[item.key] = { info, at: now };
+    }
+  }
+  cacheSet(RELEASE_INFO_CACHE, cache);
   return items;
 }
 
