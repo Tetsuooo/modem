@@ -29,6 +29,16 @@ function getFanId(force) {
   return fanId;
 }
 
+// When it came into the list. The library is in BUYING order, and an item's `added` there is when
+// it was first wishlisted — something wishlisted on 3 Dec and bought on 9 Dec said "3 Dec", fell
+// before the 14 days, and stopped the whole library scan right at the top (Matej, 2026-12-19:
+// "the recent scan missed a new addition to the bandcamp library"). So the library goes by
+// `purchased`; the wishlist by `added`, as before.
+function whenOf(item, sourceLabel) {
+  const d = sourceLabel === 'bandcamp-library' ? (item.purchased || item.updated || item.added) : item.added;
+  return d || item.added;
+}
+
 function mapItem(item, sourceLabel) {
   const isAlbum = item.tralbum_type === 'a';
   return {
@@ -39,7 +49,7 @@ function mapItem(item, sourceLabel) {
 
     url: item.item_url,
     artwork: item.item_art_url || null,
-    date: item.added,
+    date: whenOf(item, sourceLabel),
     albumId: isAlbum ? item.tralbum_id : null,
     trackId: isAlbum ? item.featured_track || null : item.tralbum_id,
     // Bandcamp's own label field — only some releases fill it (e.g. "Drag City Records");
@@ -166,7 +176,7 @@ function fetchItems(endpoint, sourceLabel, fanId, cutoffDate) {
     if (!items.length) break;
     let hitOld = false;
     for (const item of items) {
-      const added = new Date(item.added);
+      const added = new Date(whenOf(item, sourceLabel));
       if (added < cutoffDate) {
         hitOld = true;
         break;
