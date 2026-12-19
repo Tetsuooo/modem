@@ -1,22 +1,332 @@
 {
-  "generatedAt": "2026-12-07T09:03:20.263Z",
+  "generatedAt": "2026-12-19T13:28:27.678Z",
   "source": "https://radiostudent.si/glasba/modem",
   "counts": {
-    "total": 274,
-    "shows": 253,
+    "total": 275,
+    "shows": 254,
     "lists": 21,
-    "withSoundcloud": 251,
+    "withSoundcloud": 252,
     "lastScraped": [
-      "modem-253"
+      "modem-254"
     ],
-    "tracks": 4706,
-    "scMatched": 1650,
+    "tracks": 4730,
+    "scMatched": 1658,
     "tagMerges": 171,
     "tagEdits": 190,
     "segEdits": 84,
     "orderEdits": 0
   },
   "records": [
+    {
+      "type": "show",
+      "slug": "modem-254",
+      "number": 254,
+      "title": "modem ///254",
+      "url": "https://radiostudent.si/glasba/modem/modem-254",
+      "date": "21. 12. 2026",
+      "cover": "/assets/modem_covers/modem254.webp",
+      "mp3": null,
+      "soundcloud": {
+        "track": "https://soundcloud.com/modemodemodem/modem-254",
+        "api": "https://api.soundcloud.com/tracks/2460144324",
+        "title": "modem ///254 by modem",
+        "artwork": "https://i1.sndcdn.com/artworks-1FEuqVOixv6QtdMK-rzY5qA-t500x500.jpg"
+      },
+      "artists": [
+        {
+          "name": "261ssh",
+          "url": null,
+          "seg": 0
+        },
+        {
+          "name": "MASSI",
+          "url": null,
+          "seg": 1
+        },
+        {
+          "name": "ixosyd",
+          "url": null,
+          "seg": 1
+        },
+        {
+          "name": "iyrliaes",
+          "url": null,
+          "seg": 1
+        },
+        {
+          "name": "Tachyon",
+          "url": null,
+          "seg": 2
+        },
+        {
+          "name": "Bruised SpringsTeen",
+          "url": null,
+          "seg": 3
+        },
+        {
+          "name": "ñami~ñames",
+          "url": null,
+          "seg": 4
+        },
+        {
+          "name": "Kid Kozmoe",
+          "url": null,
+          "seg": 5
+        },
+        {
+          "name": "YNO",
+          "url": null,
+          "seg": 6
+        },
+        {
+          "name": "guu",
+          "url": null,
+          "seg": 7
+        },
+        {
+          "name": "01f9d9",
+          "url": null,
+          "seg": 8
+        },
+        {
+          "name": "asciiwings",
+          "url": null,
+          "seg": 9
+        },
+        {
+          "name": "serpuline",
+          "url": null,
+          "seg": 10
+        },
+        {
+          "name": "mouse man 2",
+          "url": null,
+          "seg": 11
+        },
+        {
+          "name": "human pachinko",
+          "url": null,
+          "seg": 12
+        },
+        {
+          "name": "I am so high",
+          "url": null,
+          "seg": 13
+        },
+        {
+          "name": "‣ dogbite ☆ ˾ₑₜₑᵣₙₐₗ ₛₒₗₐᵣ",
+          "url": null,
+          "seg": 14
+        },
+        {
+          "name": "Apulati Bien",
+          "url": null,
+          "seg": 15
+        },
+        {
+          "name": "lifesteal",
+          "url": null,
+          "seg": 16
+        },
+        {
+          "name": "NASDAQ",
+          "url": null,
+          "seg": 17
+        },
+        {
+          "name": "Kuthi Jin",
+          "url": null,
+          "seg": 18
+        },
+        {
+          "name": "CNDSD",
+          "url": null,
+          "seg": 19
+        },
+        {
+          "name": "YS",
+          "url": null,
+          "seg": 20
+        },
+        {
+          "name": "Alley Catss",
+          "url": null,
+          "seg": 21
+        }
+      ],
+      "labels": [
+        {
+          "name": "qaher",
+          "url": null,
+          "seg": 1
+        },
+        {
+          "name": "PHO BHO",
+          "url": null,
+          "seg": 4
+        },
+        {
+          "name": "Istotne Nagr.",
+          "url": null,
+          "seg": 5
+        },
+        {
+          "name": "Olive",
+          "url": null,
+          "seg": 8
+        },
+        {
+          "name": "Bamboo Shows",
+          "url": null,
+          "seg": 15
+        },
+        {
+          "name": "ABY55",
+          "url": null,
+          "seg": 16
+        },
+        {
+          "name": "HEAT CRIMES",
+          "url": null,
+          "seg": 17
+        },
+        {
+          "name": "CLAM",
+          "url": null,
+          "seg": 18
+        },
+        {
+          "name": "Gin&Platonic",
+          "url": null,
+          "seg": 19
+        }
+      ],
+      "embeds": [
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=2040588694/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2357763036/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=1383732955/size=small/bgcol=ffffff/linkcol=0687f5/track=2631051724/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=1383732955/size=small/bgcol=ffffff/linkcol=0687f5/track=1761472303/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=1383732955/size=small/bgcol=ffffff/linkcol=0687f5/track=944115878/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=1119353745/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=178016115/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=2445551320/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=80422047/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=2549322310/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=3470047934/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=2543923336/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=3990916860/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=3624201682/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=62393585/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=1449918688/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2159524546/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=4149284413/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2573873314/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=1595819511/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=75660063/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=2738839802/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=1041892373/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=3971355096/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2849252629/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=3096290933/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=4055447897/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=3700146941/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2965639639/transparent=true/"
+        },
+        {
+          "kind": "soundcloud",
+          "src": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2456662998&show_artwork=true"
+        },
+        {
+          "kind": "soundcloud",
+          "src": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2457948153&show_artwork=true"
+        },
+        {
+          "kind": "soundcloud",
+          "src": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2457579501&show_artwork=true"
+        },
+        {
+          "kind": "soundcloud",
+          "src": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2453591886&show_artwork=true"
+        },
+        {
+          "kind": "soundcloud",
+          "src": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2338303343&show_artwork=true"
+        },
+        {
+          "kind": "soundcloud",
+          "src": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2421141705&show_artwork=true"
+        },
+        {
+          "kind": "soundcloud",
+          "src": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2452220499&show_artwork=true"
+        },
+        {
+          "kind": "soundcloud",
+          "src": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2453797164&show_artwork=true"
+        }
+      ],
+      "segments": [
+        "261ssh",
+        "qaher",
+        "Tachyon",
+        "Bruised SpringsTeen",
+        "PHO BHO",
+        "Istotne Nagr.",
+        "YNO",
+        "guu",
+        "01f9d9",
+        "asciiwings",
+        "serpuline",
+        "mouse man 2",
+        "human pachinko",
+        "I am so high",
+        "‣ dogbite ☆ ˾ₑₜₑᵣₙₐₗ ₛₒₗₐᵣ",
+        "Apulati Bien",
+        "lifesteal",
+        "HEAT CRIMES",
+        "CLAM",
+        "Gin&Platonic",
+        "YS",
+        "Alley Catss"
+      ],
+      "bodyHtml": "<p data-seg=\"0\" class=\"seg-marker\">261ssh ///////</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=2040588694/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2357763036/transparent=true/\"><a href=\"https://261ssh.bandcamp.com/track/domino-island\">domino island by 261ssh</a></iframe></p>\n<p data-seg=\"1\" class=\"seg-marker\">qaher ///////</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=1383732955/size=small/bgcol=ffffff/linkcol=0687f5/track=2631051724/transparent=true/\"><a href=\"https://qaher.bandcamp.com/track/bonus-track-fishing-trip\">MASSI - [bonus track] fishing trip by MASSI</a></iframe> <iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=1383732955/size=small/bgcol=ffffff/linkcol=0687f5/track=1761472303/transparent=true/\"><a href=\"https://qaher.bandcamp.com/track/counting\">ixosyd - counting by ixosyd</a></iframe> <iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=1383732955/size=small/bgcol=ffffff/linkcol=0687f5/track=944115878/transparent=true/\"><a href=\"https://qaher.bandcamp.com/track/felting\">iyrliaes - felting by iyrliaes</a></iframe></p>\n<p data-seg=\"2\" class=\"seg-marker\">Tachyon ///////</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=1119353745/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=178016115/transparent=true/\"><a href=\"https://tachyon6.bandcamp.com/track/on-the-top-of-a-grassy-mound-a-morning-star-lays-on-the-ground\">On the top of a grassy mound, a morning star lays on the ground by Tachyon</a></iframe></p>\n<p data-seg=\"3\" class=\"seg-marker\">Bruised SpringsTeen ///////</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=2445551320/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=80422047/transparent=true/\"><a href=\"https://bruisedst.bandcamp.com/track/moving-sidewalks\">Moving sidewalks by Bruised SpringsTeen</a></iframe></p>\n<p data-seg=\"4\" class=\"seg-marker\">PHO BHO ///////</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=2549322310/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=3470047934/transparent=true/\"><a href=\"https://phobhorecords.bandcamp.com/track/trapecio-volante\">Trapecio volante by ñami~ñames</a></iframe></p>\n<p data-seg=\"5\" class=\"seg-marker\">Istotne Nagr. ///////</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=2543923336/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=3990916860/transparent=true/\"><a href=\"https://istotne-nagr.bandcamp.com/track/kid-kozmoe-rumble-in-the-chicken-farm\">Kid Kozmoe - Rumble In The Chicken Farm by Kid Kozmoe</a></iframe></p>\n<p data-seg=\"6\" class=\"seg-marker\">YNO ///////</p>\n<p><iframe width=\"100%\" height=\"400\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2456662998&show_artwork=true\"></iframe></p>\n<p data-seg=\"7\" class=\"seg-marker\">guu ///////</p>\n<p><iframe width=\"100%\" height=\"400\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2457948153&show_artwork=true\"></iframe></p>\n<p data-seg=\"8\" class=\"seg-marker\">01f9d9 ///////</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=3624201682/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=62393585/transparent=true/\"><a href=\"https://iseebugs.bandcamp.com/track/audio-2\">audio 2 by 01f9d9</a></iframe></p>\n<p data-seg=\"9\" class=\"seg-marker\">asciiwings ///////</p>\n<p><iframe width=\"100%\" height=\"400\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2457579501&show_artwork=true\"></iframe></p>\n<p data-seg=\"10\" class=\"seg-marker\">serpuline ///////</p>\n<p><iframe width=\"100%\" height=\"400\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2453591886&show_artwork=true\"></iframe></p>\n<p data-seg=\"11\" class=\"seg-marker\">mouse man 2 ///////</p>\n<p><iframe width=\"100%\" height=\"400\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2338303343&show_artwork=true\"></iframe></p>\n<p data-seg=\"12\" class=\"seg-marker\">human pachinko ///////</p>\n<p><iframe width=\"100%\" height=\"400\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2421141705&show_artwork=true\"></iframe></p>\n<p data-seg=\"13\" class=\"seg-marker\">I am so high ///////</p>\n<p><iframe width=\"100%\" height=\"400\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2452220499&show_artwork=true\"></iframe></p>\n<p data-seg=\"14\" class=\"seg-marker\">‣ dogbite ☆ ˾ₑₜₑᵣₙₐₗ ₛₒₗₐᵣ ///////</p>\n<p><iframe width=\"100%\" height=\"400\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2453797164&show_artwork=true\"></iframe></p>\n<p data-seg=\"15\" class=\"seg-marker\">Apulati Bien ///////</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=1449918688/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2159524546/transparent=true/\"><a href=\"https://bambooshows.bandcamp.com/track/despierta-cuando-el-eje-de-los-astros-entra-en-simetri-a\">Despierta cuando el eje de los astros entra en simetría by Apulati Bien</a></iframe></p>\n<p data-seg=\"16\" class=\"seg-marker\">lifesteal ///////</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=4149284413/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2573873314/transparent=true/\"><a href=\"https://aby55.bandcamp.com/track/ennuch\">ennuch by lifesteal</a></iframe></p>\n<p data-seg=\"17\" class=\"seg-marker\">HEAT CRIMES ///////</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=1595819511/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=75660063/transparent=true/\"><a href=\"https://heatcrimes.bandcamp.com/track/--10\">𒑍𒑡𒒩 𒔷𒓟𒊹 by NASDAQ</a></iframe></p>\n<p data-seg=\"18\" class=\"seg-marker\">CLAM ///////</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=2738839802/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=1041892373/transparent=true/\"><a href=\"https://clam-pressure.bandcamp.com/track/sai-pon-ritmi\">SAI PON RITMI by Kuthi Jin</a></iframe></p>\n<p data-seg=\"19\" class=\"seg-marker\">Gin&amp;Platonic ///////</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=3971355096/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2849252629/transparent=true/\"><a href=\"https://ginandplatonic.bandcamp.com/track/gno-at-mine\">GNO At Mine by CNDSD</a></iframe></p>\n<p data-seg=\"20\" class=\"seg-marker\">YS ///////</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=3096290933/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=4055447897/transparent=true/\"><a href=\"https://yriisamoilove.bandcamp.com/album/serial-killer-starter-pack\">Serial Killer Starter Pack by YS</a></iframe></p>\n<p data-seg=\"21\" class=\"seg-marker\">Alley Catss ///////</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=3700146941/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2965639639/transparent=true/\"><a href=\"https://alleycatss.bandcamp.com/album/stupor\">stupor by Alley Catss</a></iframe></p>",
+      "searchText": "modem ///254 \n 21. 12. 2026 \n 261ssh MASSI ixosyd iyrliaes Tachyon Bruised SpringsTeen ñami~ñames Kid Kozmoe YNO guu 01f9d9 asciiwings serpuline mouse man 2 human pachinko I am so high ‣ dogbite ☆ ˾ₑₜₑᵣₙₐₗ ₛₒₗₐᵣ Apulati Bien lifesteal NASDAQ Kuthi Jin CNDSD YS Alley Catss \n qaher PHO BHO Istotne Nagr. Olive Bamboo Shows ABY55 HEAT CRIMES CLAM Gin&Platonic \n 261ssh /////// domino island by 261ssh qaher /////// MASSI - [bonus track] fishing trip by MASSI ixosyd - counting by ixosyd iyrliaes - felting by iyrliaes Tachyon /////// On the top of a grassy mound, a morning star lays on the ground by Tachyon Bruised SpringsTeen /////// Moving sidewalks by Bruised SpringsTeen PHO BHO /////// Trapecio volante by ñami~ñames Istotne Nagr. /////// Kid Kozmoe - Rumble In The Chicken Farm by Kid Kozmoe YNO /////// guu /////// 01f9d9 /////// audio 2 by 01f9d9 asciiwings /////// serpuline /////// mouse man 2 /////// human pachinko /////// I am so high /////// ‣ dogbite ☆ ˾ₑₜₑᵣₙₐₗ ₛₒₗₐᵣ /////// Apulati Bien /////// Despierta cuando el eje de los astros entra en simetría by Apulati Bien lifesteal /////// ennuch by lifesteal HEAT CRIMES /////// 𒑍𒑡𒒩 𒔷𒓟𒊹 by NASDAQ CLAM /////// SAI PON RITMI by Kuthi Jin Gin&Platonic /////// GNO At Mine by CNDSD YS /////// Serial Killer Starter Pack by YS Alley Catss /////// stupor by Alley Catss",
+      "origin": "show-builder"
+    },
     {
       "type": "show",
       "slug": "modem-253",
@@ -78618,6 +78928,30 @@
       "searchText": "ᵐᵘˢⁱᶜˢʸᵐᵖᵗᵒᵐ - ₘₐₓᵢₘᵤₘ ᴄʜᴀɴɴᴇʟ ʟᴀᴛᴇʀᴀʟ ꜰɪᴇʟᴅ ɪɴᴇʟᴀꜱᴛɪᴄ ꜱᴄᴀᴛᴛᴇʀɪɴɢ ʟᴇɴɢᴛʜ \n ‣ dogbite ☆ ˾ₑₜₑᵣₙₐₗ ₛₒₗₐᵣ 𝓌ₒᵤₙ𝒹 ┚ \n ‣ dogbite ☆ ˾ₑₜₑᵣₙₐₗ ₛₒₗₐᵣ 𝓌ₒᵤₙ𝒹 ┚ \n modem 243 \n 243"
     },
     {
+      "key": "sc:2453797164",
+      "kind": "soundcloud",
+      "title": "wither+",
+      "artist": "‣ dogbite ☆ ˾ₑₜₑᵣₙₐₗ ₛₒₗₐᵣ 𝓌ₒᵤₙ𝒹 ┚",
+      "artUrl": "https://i1.sndcdn.com/artworks-zWFnkoykscnE48Sc-u5Dwkw-t500x500.jpg",
+      "link": "https://soundcloud.com/denkori",
+      "duration": null,
+      "album": null,
+      "albumUrl": null,
+      "embedSrc": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2453797164&show_artwork=true",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 14,
+          "segLabel": "‣ dogbite ☆ ˾ₑₜₑᵣₙₐₗ ₛₒₗₐᵣ",
+          "labels": []
+        }
+      ],
+      "searchText": "wither+ \n ‣ dogbite ☆ ˾ₑₜₑᵣₙₐₗ ₛₒₗₐᵣ 𝓌ₒᵤₙ𝒹 ┚ \n ‣ dogbite ☆ ˾ₑₜₑᵣₙₐₗ ₛₒₗₐᵣ \n modem 254 \n 254"
+    },
+    {
       "key": "sc:2078704768",
       "kind": "soundcloud",
       "title": "t h e me     (2013)",
@@ -79553,6 +79887,35 @@
         }
       ],
       "searchText": "ₑm⃣ⁱ  ᵗ⃝ ᵗₑ𝘳 \n 00ff1a \n 00ff1a \n modem 121 \n 121"
+    },
+    {
+      "key": "bc:3624201682:62393585",
+      "kind": "bandcamp",
+      "title": "audio 2",
+      "artist": "01f9d9",
+      "artUrl": "https://f4.bcbits.com/img/a725054036_16.jpg",
+      "link": "https://iseebugs.bandcamp.com/track/audio-2",
+      "duration": 73,
+      "album": "103025",
+      "albumUrl": "https://iseebugs.bandcamp.com/album/103025",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=3624201682/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=62393585/transparent=true/",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 8,
+          "segLabel": "01f9d9",
+          "labels": [
+            "Olive"
+          ]
+        }
+      ],
+      "searchText": "audio 2 \n 01f9d9 \n 01f9d9 \n modem 254 \n 254 \n audio 2 soupe et danse - 10_30_25, 1.10 AM \n 01f9d9",
+      "scPlay": 2202086523,
+      "scPlayTitle": "audio 2 soupe et danse - 10_30_25, 1.10 AM",
+      "scPlayArtist": "01f9d9"
     },
     {
       "key": "bc:3598153815:404410463",
@@ -80614,6 +80977,33 @@
         }
       ],
       "searchText": "r e c i d i v i s t \n 250666 \n 250666 \n modem 109 \n 109"
+    },
+    {
+      "key": "bc:2040588694:2357763036",
+      "kind": "bandcamp",
+      "title": "domino island",
+      "artist": "261ssh",
+      "artUrl": "https://f4.bcbits.com/img/a1188902901_16.jpg",
+      "link": "https://261ssh.bandcamp.com/track/domino-island",
+      "duration": 143,
+      "album": "roleplay : interactive minds",
+      "albumUrl": "https://261ssh.bandcamp.com/album/roleplay-interactive-minds",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=2040588694/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2357763036/transparent=true/",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 0,
+          "segLabel": "261ssh",
+          "labels": []
+        }
+      ],
+      "searchText": "domino island \n 261ssh \n 261ssh \n modem 254 \n 254",
+      "scPlay": 2454520272,
+      "scPlayTitle": "domino island",
+      "scPlayArtist": "261ssh"
     },
     {
       "key": "bc:3336581632:481389711",
@@ -85459,6 +85849,30 @@
       "scPlayArtist": "Midlife Music"
     },
     {
+      "key": "bc:3700146941:2965639639",
+      "kind": "bandcamp",
+      "title": "stupor",
+      "artist": "Alley Catss",
+      "artUrl": "https://f4.bcbits.com/img/a2841552704_16.jpg",
+      "link": "https://alleycatss.bandcamp.com/track/stupor",
+      "duration": 774,
+      "album": "stupor",
+      "albumUrl": "https://alleycatss.bandcamp.com/album/stupor",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=3700146941/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2965639639/transparent=true/",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 21,
+          "segLabel": "Alley Catss",
+          "labels": []
+        }
+      ],
+      "searchText": "stupor \n Alley Catss \n Alley Catss \n modem 254 \n 254"
+    },
+    {
       "key": "bc:727570836:2296689766",
       "kind": "bandcamp",
       "title": "Teil 9",
@@ -87586,6 +88000,35 @@
       "scPlayArtist": "Promesses"
     },
     {
+      "key": "bc:1449918688:2159524546",
+      "kind": "bandcamp",
+      "title": "Despierta cuando el eje de los astros entra en simetría",
+      "artist": "Apulati Bien",
+      "artUrl": "https://f4.bcbits.com/img/a3432762537_16.jpg",
+      "link": "https://bambooshows.bandcamp.com/track/despierta-cuando-el-eje-de-los-astros-entra-en-simetri-a",
+      "duration": 196,
+      "album": "Audiovisual Yonk",
+      "albumUrl": "https://bambooshows.bandcamp.com/album/audiovisual-yonk",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=1449918688/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2159524546/transparent=true/",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 15,
+          "segLabel": "Apulati Bien",
+          "labels": [
+            "Bamboo Shows"
+          ]
+        }
+      ],
+      "searchText": "Despierta cuando el eje de los astros entra en simetría \n Apulati Bien \n Apulati Bien \n modem 254 \n 254 \n Apulati Bien - 01. Despierta cuando el eje de los astros entra en simetría [BSLP013] \n Bamboo Shows",
+      "scPlay": 2315645984,
+      "scPlayTitle": "Apulati Bien - 01. Despierta cuando el eje de los astros entra en simetría [BSLP013]",
+      "scPlayArtist": "Bamboo Shows"
+    },
+    {
       "key": "bc:3056705743:1232861925",
       "kind": "bandcamp",
       "title": "ERE RER",
@@ -88308,6 +88751,30 @@
         }
       ],
       "searchText": "6 - 28 - 22 \n asciiwings \n asciiwings \n modem 142 \n 142"
+    },
+    {
+      "key": "sc:2457579501",
+      "kind": "soundcloud",
+      "title": "6 - 29 - 24",
+      "artist": "asciiwings",
+      "artUrl": "https://i1.sndcdn.com/artworks-wfL6LqEJ9UCPpQWK-3raAoA-t500x500.jpg",
+      "link": "https://soundcloud.com/asciiwings",
+      "duration": null,
+      "album": null,
+      "albumUrl": null,
+      "embedSrc": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2457579501&show_artwork=true",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 9,
+          "segLabel": "asciiwings",
+          "labels": []
+        }
+      ],
+      "searchText": "6 - 29 - 24 \n asciiwings \n asciiwings \n modem 254 \n 254"
     },
     {
       "key": "sc:1312264672",
@@ -95815,6 +96282,30 @@
       "searchText": "Bro Skyler & Joane Shuda \n Broshuda & Joane Skyler \n Sonic Router \n modem 9 \n 9"
     },
     {
+      "key": "bc:2445551320:80422047",
+      "kind": "bandcamp",
+      "title": "Moving sidewalks",
+      "artist": "Bruised SpringsTeen",
+      "artUrl": "https://f4.bcbits.com/img/a957176657_16.jpg",
+      "link": "https://bruisedst.bandcamp.com/track/moving-sidewalks",
+      "duration": 120,
+      "album": "Fentastik Summer Drafts",
+      "albumUrl": "https://bruisedst.bandcamp.com/album/fentastik-summer-drafts",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=2445551320/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=80422047/transparent=true/",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 3,
+          "segLabel": "Bruised SpringsTeen",
+          "labels": []
+        }
+      ],
+      "searchText": "Moving sidewalks \n Bruised SpringsTeen \n Bruised SpringsTeen \n modem 254 \n 254"
+    },
+    {
       "key": "bc:3290257084:2898873888",
       "kind": "bandcamp",
       "title": "slowly fading away࿐༉",
@@ -99486,6 +99977,32 @@
       "scPlay": 1278714088,
       "scPlayTitle": "Clue Faxe - Picnic at Precipice",
       "scPlayArtist": "embalming lately"
+    },
+    {
+      "key": "bc:3971355096:2849252629",
+      "kind": "bandcamp",
+      "title": "GNO At Mine",
+      "artist": "CNDSD",
+      "artUrl": "https://f4.bcbits.com/img/a2716700533_16.jpg",
+      "link": "https://ginandplatonic.bandcamp.com/track/gno-at-mine",
+      "duration": 156,
+      "album": "EmptyZip",
+      "albumUrl": "https://ginandplatonic.bandcamp.com/album/emptyzip",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=3971355096/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2849252629/transparent=true/",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 19,
+          "segLabel": "Gin&Platonic",
+          "labels": [
+            "Gin&Platonic"
+          ]
+        }
+      ],
+      "searchText": "GNO At Mine \n CNDSD \n Gin&Platonic \n modem 254 \n 254"
     },
     {
       "key": "bc:2916795485:-",
@@ -124731,6 +125248,30 @@
       "scPlayArtist": "RESEARCHCORE"
     },
     {
+      "key": "sc:2457948153",
+      "kind": "soundcloud",
+      "title": "-",
+      "artist": "guu",
+      "artUrl": "https://i1.sndcdn.com/artworks-LW8p4KvRVMpFzu90-5C3Zlw-t500x500.jpg",
+      "link": "https://soundcloud.com/guu_neru",
+      "duration": null,
+      "album": null,
+      "albumUrl": null,
+      "embedSrc": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2457948153&show_artwork=true",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 7,
+          "segLabel": "guu",
+          "labels": []
+        }
+      ],
+      "searchText": "- \n guu \n guu \n modem 254 \n 254"
+    },
+    {
       "key": "sc:2449207710",
       "kind": "soundcloud",
       "title": "-",
@@ -127483,6 +128024,30 @@
       "searchText": "Zerbricht Fels \n Hui \n Jollies \n modem 243 \n 243"
     },
     {
+      "key": "sc:2421141705",
+      "kind": "soundcloud",
+      "title": "tgwog supersheep 130 cmaj (1) | | | | new account i believe ijn this hi love everyone. ☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️",
+      "artist": "human pachinko",
+      "artUrl": "https://i1.sndcdn.com/artworks-Rk8rmTpwq4ZIVrTD-Ti3BrA-t500x500.jpg",
+      "link": "https://soundcloud.com/humanpachinko",
+      "duration": null,
+      "album": null,
+      "albumUrl": null,
+      "embedSrc": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2421141705&show_artwork=true",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 12,
+          "segLabel": "human pachinko",
+          "labels": []
+        }
+      ],
+      "searchText": "tgwog supersheep 130 cmaj (1) | | | | new account i believe ijn this hi love everyone. ☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️☃️ \n human pachinko \n human pachinko \n modem 254 \n 254"
+    },
+    {
       "key": "sc:1314552736",
       "kind": "soundcloud",
       "title": "Running In A Poncho",
@@ -127799,6 +128364,30 @@
       "scPlay": 550582143,
       "scPlayTitle": "I am just a Pupil - Sonate Opus 10 (GEN033)",
       "scPlayArtist": "Genot Centre ✝2015-2023✝"
+    },
+    {
+      "key": "sc:2452220499",
+      "kind": "soundcloud",
+      "title": "ow . . .",
+      "artist": "I am so high",
+      "artUrl": "https://i1.sndcdn.com/artworks-MPQkXFjZ9AjE2qcm-5FA2aA-t500x500.jpg",
+      "link": "https://soundcloud.com/user-75992988",
+      "duration": null,
+      "album": null,
+      "albumUrl": null,
+      "embedSrc": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2452220499&show_artwork=true",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 13,
+          "segLabel": "I am so high",
+          "labels": []
+        }
+      ],
+      "searchText": "ow . . . \n I am so high \n I am so high \n modem 254 \n 254"
     },
     {
       "key": "bc:4037844909:561580685",
@@ -131468,6 +132057,35 @@
       "searchText": "Best wishes \n ixosyd \n ixosyd \n modem 240 \n 240"
     },
     {
+      "key": "bc:1383732955:1761472303",
+      "kind": "bandcamp",
+      "title": "counting",
+      "artist": "ixosyd",
+      "artUrl": "https://f4.bcbits.com/img/a890892918_16.jpg",
+      "link": "https://qaher.bandcamp.com/track/counting",
+      "duration": 121,
+      "album": "qaher [extension]",
+      "albumUrl": "https://qaher.bandcamp.com/album/qaher-extension",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=1383732955/size=small/bgcol=ffffff/linkcol=0687f5/track=1761472303/transparent=true/",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 1,
+          "segLabel": "qaher",
+          "labels": [
+            "qaher"
+          ]
+        }
+      ],
+      "searchText": "counting \n ixosyd \n qaher \n modem 254 \n 254 \n counting \n skii",
+      "scPlay": 2362671698,
+      "scPlayTitle": "counting",
+      "scPlayArtist": "skii"
+    },
+    {
       "key": "sc:2401253412",
       "kind": "soundcloud",
       "title": "snail posie",
@@ -131522,6 +132140,35 @@
       "scPlay": 522667650,
       "scPlayTitle": "Iya-T – dExTroverts {colliseums}",
       "scPlayArtist": "Residual FX"
+    },
+    {
+      "key": "bc:1383732955:944115878",
+      "kind": "bandcamp",
+      "title": "felting",
+      "artist": "iyrliaes",
+      "artUrl": "https://f4.bcbits.com/img/a890892918_16.jpg",
+      "link": "https://qaher.bandcamp.com/track/felting",
+      "duration": 207,
+      "album": "qaher [extension]",
+      "albumUrl": "https://qaher.bandcamp.com/album/qaher-extension",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=1383732955/size=small/bgcol=ffffff/linkcol=0687f5/track=944115878/transparent=true/",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 1,
+          "segLabel": "qaher",
+          "labels": [
+            "qaher"
+          ]
+        }
+      ],
+      "searchText": "felting \n iyrliaes \n qaher \n modem 254 \n 254 \n felting \n skii",
+      "scPlay": 2362671701,
+      "scPlayTitle": "felting",
+      "scPlayArtist": "skii"
     },
     {
       "key": "bc:720533525:1640904365",
@@ -138971,6 +139618,33 @@
       "searchText": "last day of school \n Kiche \n MONTAGE \n modem 216 \n 216"
     },
     {
+      "key": "bc:2543923336:3990916860",
+      "kind": "bandcamp",
+      "title": "Rumble In The Chicken Farm",
+      "artist": "Kid Kozmoe",
+      "artUrl": "https://f4.bcbits.com/img/a1632628424_16.jpg",
+      "link": "https://istotne-nagr.bandcamp.com/track/kid-kozmoe-rumble-in-the-chicken-farm",
+      "duration": 133,
+      "album": "Silly Juke",
+      "albumUrl": "https://istotne-nagr.bandcamp.com/album/silly-juke",
+      "comp": true,
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=2543923336/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=3990916860/transparent=true/",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 5,
+          "segLabel": "Istotne Nagr.",
+          "labels": [
+            "Istotne Nagr."
+          ]
+        }
+      ],
+      "searchText": "Rumble In The Chicken Farm \n Kid Kozmoe \n Istotne Nagr. \n modem 254 \n 254"
+    },
+    {
       "key": "bc:331053261:-",
       "kind": "bandcamp",
       "title": "Talking To Ghosts",
@@ -140984,6 +141658,32 @@
         }
       ],
       "searchText": "Pyrosome \n Kuthi Jin \n Bio Future Laboratory \n modem 38 \n 38"
+    },
+    {
+      "key": "bc:2738839802:1041892373",
+      "kind": "bandcamp",
+      "title": "SAI PON RITMI",
+      "artist": "Kuthi Jin",
+      "artUrl": "https://f4.bcbits.com/img/a3625644346_16.jpg",
+      "link": "https://clam-pressure.bandcamp.com/track/sai-pon-ritmi",
+      "duration": 74,
+      "album": "KiNDER PARNAXUS",
+      "albumUrl": "https://clam-pressure.bandcamp.com/album/kinder-parnaxus",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=2738839802/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=1041892373/transparent=true/",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 18,
+          "segLabel": "CLAM",
+          "labels": [
+            "CLAM"
+          ]
+        }
+      ],
+      "searchText": "SAI PON RITMI \n Kuthi Jin \n CLAM \n modem 254 \n 254"
     },
     {
       "key": "bc:3349382921:4013099824",
@@ -144294,6 +144994,32 @@
         }
       ],
       "searchText": "The Bravest Selfie Ever \n LIFEPOD5"
+    },
+    {
+      "key": "bc:4149284413:2573873314",
+      "kind": "bandcamp",
+      "title": "ennuch",
+      "artist": "lifesteal",
+      "artUrl": "https://f4.bcbits.com/img/a421065193_16.jpg",
+      "link": "https://aby55.bandcamp.com/track/ennuch",
+      "duration": 166,
+      "album": "mythology part: xii",
+      "albumUrl": "https://aby55.bandcamp.com/album/mythology-part-xii",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=4149284413/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2573873314/transparent=true/",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 16,
+          "segLabel": "lifesteal",
+          "labels": [
+            "ABY55"
+          ]
+        }
+      ],
+      "searchText": "ennuch \n lifesteal \n lifesteal \n modem 254 \n 254"
     },
     {
       "key": "bc:2262369616:702719230",
@@ -149388,6 +150114,35 @@
       "scPlay": 780222754,
       "scPlayTitle": "PREMIERE ❋ MARTYYNA—RAINDROP COUNTING",
       "scPlayArtist": "NEMESIS"
+    },
+    {
+      "key": "bc:1383732955:2631051724",
+      "kind": "bandcamp",
+      "title": "[bonus track] fishing trip",
+      "artist": "MASSI",
+      "artUrl": "https://f4.bcbits.com/img/a9749731_16.jpg",
+      "link": "https://qaher.bandcamp.com/track/bonus-track-fishing-trip",
+      "duration": 209,
+      "album": "qaher [extension]",
+      "albumUrl": "https://qaher.bandcamp.com/album/qaher-extension",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=1383732955/size=small/bgcol=ffffff/linkcol=0687f5/track=2631051724/transparent=true/",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 1,
+          "segLabel": "qaher",
+          "labels": [
+            "qaher"
+          ]
+        }
+      ],
+      "searchText": "[bonus track] fishing trip \n MASSI \n qaher \n modem 254 \n 254 \n [bonus track] fishing trip \n skii",
+      "scPlay": 2363639381,
+      "scPlayTitle": "[bonus track] fishing trip",
+      "scPlayArtist": "skii"
     },
     {
       "key": "sc:2224044392",
@@ -155379,6 +156134,30 @@
       "searchText": "Super Potato \n Motoko & Myers \n Open Hand Real Flames \n modem 43 \n 43"
     },
     {
+      "key": "sc:2338303343",
+      "kind": "soundcloud",
+      "title": "752025",
+      "artist": "mouse man 2",
+      "artUrl": "https://i1.sndcdn.com/avatars-M9H7wb4CSV4tedea-yyLx1g-t500x500.jpg",
+      "link": "https://soundcloud.com/dumping-grounds",
+      "duration": null,
+      "album": null,
+      "albumUrl": null,
+      "embedSrc": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2338303343&show_artwork=true",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 11,
+          "segLabel": "mouse man 2",
+          "labels": []
+        }
+      ],
+      "searchText": "752025 \n mouse man 2 \n mouse man 2 \n modem 254 \n 254"
+    },
+    {
       "key": "sc:2302233146",
       "kind": "soundcloud",
       "title": "90 presses weekly",
@@ -156853,6 +157632,32 @@
       "searchText": "splayyered \n namacalathus s"
     },
     {
+      "key": "bc:2549322310:3470047934",
+      "kind": "bandcamp",
+      "title": "Trapecio volante",
+      "artist": "ñami~ñames",
+      "artUrl": "https://f4.bcbits.com/img/a484945074_16.jpg",
+      "link": "https://phobhorecords.bandcamp.com/track/trapecio-volante",
+      "duration": 244,
+      "album": "llegando a la luna",
+      "albumUrl": "https://phobhorecords.bandcamp.com/album/llegando-a-la-luna",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=2549322310/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=3470047934/transparent=true/",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 4,
+          "segLabel": "PHO BHO",
+          "labels": [
+            "PHO BHO"
+          ]
+        }
+      ],
+      "searchText": "Trapecio volante \n ñami~ñames \n PHO BHO \n modem 254 \n 254"
+    },
+    {
       "key": "bc:3629988327:446199957",
       "kind": "bandcamp",
       "title": "BALLAD",
@@ -156969,6 +157774,35 @@
       "scPlay": 1532478022,
       "scPlayTitle": "PREMIERE CDL || A-Tweed & Nandele - Naja [Jollies Records] (2023)",
       "scPlayArtist": "COMME DES LARMES"
+    },
+    {
+      "key": "bc:1595819511:75660063",
+      "kind": "bandcamp",
+      "title": "𒑍𒑡𒒩 𒔷𒓟𒊹",
+      "artist": "NASDAQ",
+      "artUrl": "https://f4.bcbits.com/img/a1480481779_16.jpg",
+      "link": "https://heatcrimes.bandcamp.com/track/--10",
+      "duration": 72,
+      "album": "Tactical Worship",
+      "albumUrl": "https://heatcrimes.bandcamp.com/album/tactical-worship",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=1595819511/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=75660063/transparent=true/",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 17,
+          "segLabel": "HEAT CRIMES",
+          "labels": [
+            "HEAT CRIMES"
+          ]
+        }
+      ],
+      "searchText": "𒑍𒑡𒒩 𒔷𒓟𒊹 \n NASDAQ \n HEAT CRIMES \n modem 254 \n 254",
+      "scPlay": 2458114764,
+      "scPlayTitle": "𒑍𒑡𒒩 𒔷𒓟𒊹",
+      "scPlayArtist": "NASDAQ"
     },
     {
       "key": "bc:2494084077:3416061919",
@@ -175586,6 +176420,30 @@
       "searchText": "Vo✓trYk⁕‰✓ \n serpuline \n serpuline \n modem 221 \n 221"
     },
     {
+      "key": "sc:2453591886",
+      "kind": "soundcloud",
+      "title": "𐑚𐑰𐑦𐑙 𐑯𐑵 : 𐑧𐑯𐑑𐑮𐑩𐑐𐑦",
+      "artist": "serpuline",
+      "artUrl": "https://i1.sndcdn.com/avatars-sFJt0YiYKS2vckmk-laCtzA-t500x500.jpg",
+      "link": "https://soundcloud.com/serpuline",
+      "duration": null,
+      "album": null,
+      "albumUrl": null,
+      "embedSrc": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2453591886&show_artwork=true",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 10,
+          "segLabel": "serpuline",
+          "labels": []
+        }
+      ],
+      "searchText": "𐑚𐑰𐑦𐑙 𐑯𐑵 : 𐑧𐑯𐑑𐑮𐑩𐑐𐑦 \n serpuline \n serpuline \n modem 254 \n 254"
+    },
+    {
       "key": "bc:844769010:-",
       "kind": "bandcamp",
       "title": "IV (OUEST086)",
@@ -182246,6 +183104,30 @@
       "scPlay": 967409683,
       "scPlayTitle": "T5UMUT5UMU - Tropical Biodiversity",
       "scPlayArtist": "Eco Futurism Corporation"
+    },
+    {
+      "key": "bc:1119353745:178016115",
+      "kind": "bandcamp",
+      "title": "On the top of a grassy mound, a morning star lays on the ground",
+      "artist": "Tachyon",
+      "artUrl": "https://f4.bcbits.com/img/a2162865285_16.jpg",
+      "link": "https://tachyon6.bandcamp.com/track/on-the-top-of-a-grassy-mound-a-morning-star-lays-on-the-ground",
+      "duration": 235,
+      "album": "How to hold a Hedgehog",
+      "albumUrl": "https://tachyon6.bandcamp.com/album/how-to-hold-a-hedgehog",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=1119353745/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=178016115/transparent=true/",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 2,
+          "segLabel": "Tachyon",
+          "labels": []
+        }
+      ],
+      "searchText": "On the top of a grassy mound, a morning star lays on the ground \n Tachyon \n Tachyon \n modem 254 \n 254"
     },
     {
       "key": "bc:139547882:1191971738",
@@ -199736,6 +200618,30 @@
       "searchText": "米縷(MERU) \n YNO \n YNO \n modem 218 \n 218"
     },
     {
+      "key": "sc:2456662998",
+      "kind": "soundcloud",
+      "title": "粉出(CODE)",
+      "artist": "YNO",
+      "artUrl": "https://i1.sndcdn.com/avatars-000425583105-o59kcl-t500x500.jpg",
+      "link": "https://soundcloud.com/user-252471624",
+      "duration": null,
+      "album": null,
+      "albumUrl": null,
+      "embedSrc": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F2456662998&show_artwork=true",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 6,
+          "segLabel": "YNO",
+          "labels": []
+        }
+      ],
+      "searchText": "粉出(CODE) \n YNO \n YNO \n modem 254 \n 254"
+    },
+    {
       "key": "sc:1084595923",
       "kind": "soundcloud",
       "title": "紙縒(KOYORI)",
@@ -200651,6 +201557,33 @@
         }
       ],
       "searchText": "SPA007: Yre Den - pointGlare \n Yre Den \n SPA \n modem 107 \n 107"
+    },
+    {
+      "key": "bc:3096290933:4055447897",
+      "kind": "bandcamp",
+      "title": "Serial Killer Starter Pack",
+      "artist": "YS",
+      "artUrl": "https://f4.bcbits.com/img/a4100263738_16.jpg",
+      "link": "https://yriisamoilove.bandcamp.com/track/serial-killer-starter-pack-2",
+      "duration": 900,
+      "album": "Serial Killer Starter Pack",
+      "albumUrl": "https://yriisamoilove.bandcamp.com/album/serial-killer-starter-pack",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=3096290933/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=4055447897/transparent=true/",
+      "shows": [
+        {
+          "number": 254,
+          "slug": "modem-254",
+          "date": "21. 12. 2026",
+          "type": "show",
+          "seg": 20,
+          "segLabel": "YS",
+          "labels": []
+        }
+      ],
+      "searchText": "Serial Killer Starter Pack \n YS \n YS \n modem 254 \n 254",
+      "scPlay": 2453941938,
+      "scPlayTitle": "Serial Killer Starter Pack",
+      "scPlayArtist": "YS"
     },
     {
       "key": "bc:3488410627:608987555",
@@ -203413,5 +204346,5 @@
       "searchText": "Nazo House \n 食品まつり a.k.a. foodman \n Diskotopia \n modem 26 \n 26"
     }
   ],
-  "tracksGeneratedAt": "2026-12-07T09:03:20.263Z"
+  "tracksGeneratedAt": "2026-12-19T13:28:27.678Z"
 }
