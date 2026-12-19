@@ -1,46 +1,14 @@
 {
  "items": [
   {
-   "label": "",
-   "headingSource": "artist",
-   "groupHeading": "woopheadclrms",
-   "source": "soundcloud",
    "key": "sc:2455852608",
-   "title": "空虚の誇張",
-   "artist": "woopheadclrms",
-   "url": "https://soundcloud.com/woopheadclrms/a123",
-   "embeddable": true,
-   "artwork": "https://i1.sndcdn.com/artworks-pw5zqg4sA0eyavmA-MXqDKQ-large.png",
-   "date": "2026-12-15T14:04:21Z",
-   "releaseDate": "2026-12-13T07:55:10Z",
-   "isPlaylist": false,
-   "trackCount": null,
-   "duration": 184,
-   "labelChecked": true,
-   "spareAt": 1797680642426,
-   "fromShow": "254",
-   "updated": 1797680642591
+   "removed": true,
+   "updated": 1797681374687
   },
   {
-   "label": "",
-   "headingSource": "artist",
-   "groupHeading": "261ssh",
-   "source": "soundcloud",
    "key": "sc:2444066922",
-   "title": "puzzle KIT",
-   "artist": "261ssh",
-   "url": "https://soundcloud.com/261ssh/puzzle-kit",
-   "embeddable": true,
-   "artwork": "https://i1.sndcdn.com/artworks-YGBNbVeQafpGfALg-dBIjxQ-large.jpg",
-   "date": "2026-12-08T16:28:10Z",
-   "releaseDate": "2026-12-07T10:00:29Z",
-   "isPlaylist": false,
-   "trackCount": null,
-   "duration": 168,
-   "labelChecked": true,
-   "spareAt": 1797680442287,
-   "fromShow": "254",
-   "updated": 1797680442380
+   "removed": true,
+   "updated": 1797680717211
   },
   {
    "label": "",
