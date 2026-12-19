@@ -158,34 +158,80 @@ function checkReleaseStatus(item) {
   }
 }
 
+// A pre-order (or an upcoming release wishlisted early) counts from when it actually CAME OUT
+// (Matej, 2026-12-19: "if i buy something but it then officially only comes out later.. the later
+// date of its release should count for the scan"). Bandcamp's lists have no release date and drop
+// is_preorder once it's out, so items bought / wishlisted up to LOOKBACK_DAYS back are looked up on
+// their own page — once: the dates are kept in .cache/bc-release-dates.json (a date still in the
+// future is looked at again after a day, in case it moved).
+const LOOKBACK_DAYS = 180;
+const RELEASE_CACHE = 'bc-release-dates';
+function releaseDateOf(item, cache) {
+  const key = String(item.tralbum_id);
+  const hit = cache[key];
+  const fresh = hit && (hit.date ? new Date(hit.date) <= new Date() || Date.now() - hit.at < 864e5 : Date.now() - hit.at < 7 * 864e5);
+  if (fresh) return hit.date ? new Date(hit.date) : null;
+  let date = null;
+  try {
+    const html = curlGet(item.item_url);
+    const m = html.match(/data-tralbum="([^"]*)"/);
+    const td = m ? JSON.parse(decodeEntities(m[1])) : {};
+    const d = td.album_release_date || (td.current && td.current.release_date) || null;
+    date = d && !isNaN(new Date(d)) ? new Date(d) : null;
+  } catch (e) { return null; } // not kept: tried again next time
+  cache[key] = { date: date ? date.toISOString() : null, at: Date.now() };
+  return date;
+}
+
 // endpoint: 'wishlist_items' | 'collection_items'
 function fetchItems(endpoint, sourceLabel, fanId, cutoffDate) {
   const out = [];
+  const older = []; // came in before the 14 days, but within LOOKBACK_DAYS: maybe released since
+  const lookback = new Date(Date.now() - LOOKBACK_DAYS * 864e5);
   let olderThanToken = `${Math.floor(Date.now() / 1000)}:9999999999:a::`;
   let guard = 0;
-  while (olderThanToken && guard < 50) {
+  while (olderThanToken && guard < 80) {
     guard++;
-    const body = curlPostJson(`https://bandcamp.com/api/fancollection/1/${endpoint}`, {
-      fan_id: fanId,
-      older_than_token: olderThanToken,
-      count: 20,
-    });
-    const data = JSON.parse(body);
+    // an empty / cut-off answer (Bandcamp slowing a busy client down) is tried again, up to 3 times
+    let data = null;
+    for (let attempt = 0; attempt < 4 && !data; attempt++) {
+      if (attempt) Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 4000 * attempt);
+      const body = curlPostJson(`https://bandcamp.com/api/fancollection/1/${endpoint}`, {
+        fan_id: fanId,
+        older_than_token: olderThanToken,
+        count: 20,
+      });
+      try { data = JSON.parse(body); } catch (e) { if (attempt === 3) throw new Error(`Bandcamp ${endpoint}: no answer (tried 4 times)`); }
+    }
     if (data.error) throw new Error(`Bandcamp ${endpoint}: ${data.error_message}`);
     const items = data.items || [];
     if (!items.length) break;
     let hitOld = false;
     for (const item of items) {
       const added = new Date(whenOf(item, sourceLabel));
-      if (added < cutoffDate) {
-        hitOld = true;
-        break;
-      }
-      out.push(mapItem(item, sourceLabel));
+      if (added >= cutoffDate) { out.push(mapItem(item, sourceLabel)); continue; }
+      if (added < lookback) { hitOld = true; break; }
+      older.push(item);
     }
     if (hitOld || !data.more_available) break;
     const last = items[items.length - 1];
     olderThanToken = last.token || null;
+  }
+  if (older.length) {
+    const cache = cacheGet(RELEASE_CACHE) || {};
+    const now = new Date();
+    for (const item of older) {
+      if (item.is_preorder) continue; // not out yet
+      const released = releaseDateOf(item, cache);
+      if (released && released >= cutoffDate && released <= now) {
+        const row = mapItem(item, sourceLabel);
+        row.cameInAt = row.date; // bought / wishlisted
+        row.date = released.toISOString(); // counts (and sorts) from when it came out
+        row.cameOutLater = true;
+        out.push(row);
+      }
+    }
+    cacheSet(RELEASE_CACHE, cache);
   }
   return out;
 }
@@ -252,4 +298,32 @@ function fetchAlbumTracks(item) {
     }));
 }
 
-module.exports = { scanWishlistAndLibrary, getFanId, resolveStreamUrl, fetchAlbumTracks, releaseLabel, labelFromPage };
+// A Bandcamp album / track link pasted into the Scan tab ("Add by link", Matej 2026-12-19: a
+// purchase older than the scan's 14 days) — the row the library scan would give it, then the
+// same release-page check (tracks, label, pre-order, release date).
+function itemFromUrl(url) {
+  const html = curlGet(url);
+  const m = html.match(/data-tralbum="([^"]*)"/);
+  if (!m) throw new Error('that link is not a Bandcamp album or track page');
+  const td = JSON.parse(decodeEntities(m[1]));
+  const isAlbum = td.item_type === 'album';
+  const og = (prop) => { const x = html.match(new RegExp('<meta property="og:' + prop + '" content="([^"]*)"')); return x ? decodeEntities(x[1]) : null; };
+  const first = (td.trackinfo || []).find((t) => t.track_id) || {};
+  const item = {
+    source: 'bandcamp-library',
+    key: 'bc:' + td.id,
+    title: (td.current && td.current.title) || og('title') || url,
+    artist: cleanName(td.artist),
+    url: og('url') || url.split('?')[0],
+    artwork: og('image'),
+    date: new Date().toISOString(),
+    albumId: isAlbum ? td.id : null,
+    trackId: isAlbum ? first.track_id || null : td.id,
+    label: null,
+    byLink: true,
+  };
+  checkReleaseStatus(item);
+  return item;
+}
+
+module.exports = { itemFromUrl, scanWishlistAndLibrary, getFanId, resolveStreamUrl, fetchAlbumTracks, releaseLabel, labelFromPage };

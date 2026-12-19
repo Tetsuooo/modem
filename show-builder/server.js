@@ -185,6 +185,35 @@ app.post('/scan', (req, res) => {
   res.json(result);
 });
 
+// ---------- /scan-link — "Add by link": one release, pasted, into the Scan list -------------
+// (Matej, 2026-12-19: a Bandcamp purchase from 24 Nov, older than the scan's 14 days.) It's kept
+// in the last scan like the scanned rows, so it's still there after a reload, until the next Scan.
+app.post('/scan-link', (req, res) => {
+  const url = String((req.body && req.body.url) || '').trim();
+  try {
+    if (!/^https?:\/\//i.test(url)) throw new Error('paste a Bandcamp or SoundCloud link');
+    const host = new URL(url).hostname;
+    let item;
+    if (/(^|\.)soundcloud\.com$/i.test(host)) item = scanSoundcloud.itemFromUrl(url);
+    else if (/\.bandcamp\.com$/i.test(host) || /\/(album|track)\//.test(url)) item = scanBandcamp.itemFromUrl(url);
+    else throw new Error('only Bandcamp and SoundCloud links');
+    item.byLink = true;
+    const used = new Set(readJson(USED_FILE, []));
+    if (used.has(item.key)) item.alreadyUsed = true;
+    const dup = releaseDuplicate(item);
+    if (dup) item.previouslyPlayed = dup;
+    const last = readJson(LAST_SCAN_FILE, null) || { ok: true, items: [], errors: [] };
+    last.items = [item, ...(last.items || []).filter((it) => it.key !== item.key)];
+    try {
+      fs.writeFileSync(LAST_SCAN_FILE + '.tmp', JSON.stringify(last));
+      fs.renameSync(LAST_SCAN_FILE + '.tmp', LAST_SCAN_FILE);
+    } catch (e) { /* it still answers; it just isn't kept */ }
+    res.json({ ok: true, item });
+  } catch (e) {
+    res.json({ ok: false, error: String(e.message || e) });
+  }
+});
+
 // ---------- /scan-last — the last scan, for the Scan tab when the page opens -------
 // (Matej, 2026-11-20: "why doesn't the scan section's scans stay there even if I refresh"
 // — they only lived in the page). Per computer, not synced (data/last-scan.json is
@@ -194,7 +223,7 @@ app.get('/scan-last', (req, res) => {
   const last = readJson(LAST_SCAN_FILE, null);
   if (!last || !Array.isArray(last.items)) return res.json({ ok: true, none: true });
   const used = new Set(readJson(USED_FILE, []));
-  const items = last.items.filter((it) => !used.has(it.key));
+  const items = last.items.filter((it) => it.byLink || !used.has(it.key));
   for (const it of items) {
     delete it.previouslyPlayed;
     const dup = releaseDuplicate(it);

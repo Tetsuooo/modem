@@ -67,6 +67,49 @@ function resolveUserId(clientId) {
   return data.id;
 }
 
+// One scan row from a SoundCloud track or playlist object — the repost scan's rows and a pasted
+// link's (itemFromUrl()) are built the same way. `date` = when it came in (reposted / pasted).
+function scItem(track, isPlaylist, date, repostUser) {
+  return {
+    source: 'soundcloud',
+    key: 'sc:' + track.id,
+    title: track.title,
+    // SoundCloud now lets an uploading account (e.g. a label, or a
+    // curator compiling an OST) tag a track with the REAL performing
+    // artist via publisher_metadata.artist, distinct from who actually
+    // published it (track.user.username) — prefer that when set, so a
+    // various-artists compilation shows its real artists, not just the
+    // publisher's name repeated on every track.
+    artist: cleanName((track.publisher_metadata && track.publisher_metadata.artist) || (track.user && track.user.username) || repostUser) || 'unknown',
+    url: track.permalink_url,
+    // Some uploaders restrict embedding to themselves ("embeddable_by":
+    // "me" instead of "all") — SoundCloud's oEmbed API then refuses to
+    // generate a widget for anyone else, which generate-html.js can't
+    // work around. Flagging it here (free — already on the track object)
+    // lets the picker avoid it instead of hitting that wall at Generate.
+    embeddable: track.embeddable_by === 'all',
+    artwork: track.artwork_url || (track.user && track.user.avatar_url) || null,
+    date,
+    // SoundCloud's own `display_date` is what it actually shows publicly
+    // as the upload/publish date — NOT simply release_date||created_at:
+    // a track's created_at can predate when it was actually made public
+    // (e.g. re-published/rescheduled after being private), in which case
+    // display_date jumps forward to the real publish date and created_at
+    // stays stuck in the past. Confirmed against live data: a track
+    // "published 3 days ago" had created_at over a year old, but
+    // display_date matched the real 3-day-old publish date exactly.
+    releaseDate: track.display_date || track.release_date || track.created_at || null,
+    isPlaylist,
+    trackCount: isPlaylist ? (track.track_count || (track.tracks || []).length || null) : null,
+    // Free — already on the track/playlist object, no extra request.
+    // For a playlist this is its total length, not one track's.
+    duration: track.duration ? Math.round(track.duration / 1000) : null,
+    // the uploader's own "record label" field, when they filled it in
+    label: cleanName(track.label_name) || null,
+    labelChecked: true,
+  };
+}
+
 // Returns candidates shaped like:
 // { source:'soundcloud', key, title, artist, url, artwork, date, releaseDate, isPlaylist, trackCount }
 // `date` is when it was reposted; `releaseDate` is the track's own SoundCloud
@@ -94,44 +137,7 @@ function scanReposts(cutoffDate) {
       const isPlaylist = item.type === 'playlist-repost';
       const track = isPlaylist ? item.playlist : item.track;
       if (!track) continue;
-      out.push({
-        source: 'soundcloud',
-        key: 'sc:' + track.id,
-        title: track.title,
-        // SoundCloud now lets an uploading account (e.g. a label, or a
-        // curator compiling an OST) tag a track with the REAL performing
-        // artist via publisher_metadata.artist, distinct from who actually
-        // published it (track.user.username) — prefer that when set, so a
-        // various-artists compilation shows its real artists, not just the
-        // publisher's name repeated on every track.
-        artist: cleanName((track.publisher_metadata && track.publisher_metadata.artist) || (track.user && track.user.username) || item.user?.username) || 'unknown',
-        url: track.permalink_url,
-        // Some uploaders restrict embedding to themselves ("embeddable_by":
-        // "me" instead of "all") — SoundCloud's oEmbed API then refuses to
-        // generate a widget for anyone else, which generate-html.js can't
-        // work around. Flagging it here (free — already on the track object)
-        // lets the picker avoid it instead of hitting that wall at Generate.
-        embeddable: track.embeddable_by === 'all',
-        artwork: track.artwork_url || (track.user && track.user.avatar_url) || null,
-        date: item.created_at,
-        // SoundCloud's own `display_date` is what it actually shows publicly
-        // as the upload/publish date — NOT simply release_date||created_at:
-        // a track's created_at can predate when it was actually made public
-        // (e.g. re-published/rescheduled after being private), in which case
-        // display_date jumps forward to the real publish date and created_at
-        // stays stuck in the past. Confirmed against live data: a track
-        // "published 3 days ago" had created_at over a year old, but
-        // display_date matched the real 3-day-old publish date exactly.
-        releaseDate: track.display_date || track.release_date || track.created_at || null,
-        isPlaylist,
-        trackCount: isPlaylist ? (track.track_count || (track.tracks || []).length || null) : null,
-        // Free — already on the track/playlist object, no extra request.
-        // For a playlist this is its total length, not one track's.
-        duration: track.duration ? Math.round(track.duration / 1000) : null,
-        // the uploader's own "record label" field, when they filled it in
-        label: cleanName(track.label_name) || null,
-        labelChecked: true,
-      });
+      out.push(scItem(track, isPlaylist, item.created_at, item.user && item.user.username));
     }
     if (hitOld || !items.length) break;
     url = data.next_href || null;
@@ -252,4 +258,13 @@ function hlsRank(t) {
   return i < 0 ? order.length : i;
 }
 
-module.exports = { scanReposts, getClientId, resolveTracks, resolveStreamUrl, apiV2Get, trackLabel, latestUploads };
+// A SoundCloud track / playlist link pasted into the Scan tab ("Add by link", Matej 2026-12-19:
+// something older than the scan's 14 days) — the same row a repost of it would give.
+function itemFromUrl(url) {
+  const clientId = getClientId(false);
+  const { data } = apiV2Get('https://api-v2.soundcloud.com/resolve?url=' + encodeURIComponent(url), clientId);
+  if (!data || (data.kind !== 'track' && data.kind !== 'playlist')) throw new Error('that link is not a SoundCloud track or playlist');
+  return scItem(data, data.kind === 'playlist', new Date().toISOString(), null);
+}
+
+module.exports = { itemFromUrl, scanReposts, getClientId, resolveTracks, resolveStreamUrl, apiV2Get, trackLabel, latestUploads };

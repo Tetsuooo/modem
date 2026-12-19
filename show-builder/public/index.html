@@ -140,6 +140,9 @@
   .subtrack-row.featured { background: rgba(255, 209, 102, 0.07); border-radius: 6px; }
   .subtrack-row.featured:hover { background: rgba(255, 209, 102, 0.13); }
   .featured-star { color: #ffd166; font-size: 10px; margin-left: 5px; }
+  .add-link { display: inline-flex; gap: 6px; margin-left: auto; align-items: center; }
+  .add-link input { width: 300px; }
+  .row .came-in { font-size: 11px; color: #9ad0ff; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .row .preorder { font-size: 11px; color: #ffb066; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .row .playlist-note { font-size: 11px; color: #66b0ff; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .row .age-flag { font-size: 11px; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -577,6 +580,10 @@
     <div class="actions">
       <button id="scanBtn" class="primary">Scan (last 14 days)</button>
       <span id="statusText" class="status"></span>
+      <span class="add-link" title="a release the scan doesn't reach (older than 14 days, or not in your reposts / wishlist / library): paste its Bandcamp or SoundCloud link">
+        <input id="addLinkInput" type="url" placeholder="Bandcamp or SoundCloud link">
+        <button id="addLinkBtn">Add by link</button>
+      </span>
     </div>
     <div class="toolbar">
       <button id="selectAllBtn">Select all</button>
@@ -1029,6 +1036,17 @@ function toggleSelect(item) {
   saveDraft();
 }
 
+// a row that counts from its release date (a pre-order / early wishlist, scan-bandcamp.js) or
+// was pasted with "Add by link"
+function cameInNote(it) {
+  if (it.cameOutLater) {
+    const how = it.source === 'bandcamp-library' ? 'bought' : 'wishlisted';
+    return `<div class="came-in">came out ${esc(fmtDate(it.date))} · ${how} ${esc(fmtDate(it.cameInAt))}, before it was out</div>`;
+  }
+  if (it.byLink) return `<div class="came-in">added by link${it.alreadyUsed ? ' · already in a show of yours' : ''}</div>`;
+  return '';
+}
+
 function preorderNote(it) {
   if (!it.preorder) return '';
   const rd = it.releaseDate ? fmtDate(it.releaseDate) : 'unknown date';
@@ -1374,6 +1392,7 @@ function renderScanResults() {
             <div class="title">${esc(it.title)}</div>
             <div class="artist">${esc(it.artist)}</div>
             ${preorderNote(it)}
+            ${cameInNote(it)}
             ${playlistNote(it)}
             ${ageFlagNote(it)}
             ${duplicateNote(it)}
@@ -4360,6 +4379,32 @@ async function scan() {
     el('scanBtn').textContent = 'Scan (last 14 days)';
   }
 }
+
+// "Add by link" (Matej, 2026-12-19): one release the scan doesn't reach — fetched like a scanned
+// row (tracks, label, "already played"), put at the top of the list, and kept in the last scan.
+async function addByLink() {
+  const url = el('addLinkInput').value.trim();
+  if (!url) return;
+  const btn = el('addLinkBtn');
+  btn.disabled = true;
+  btn.textContent = 'Adding…';
+  el('errorsBox').innerHTML = '';
+  try {
+    const j = await (await fetch('/scan-link', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ url }) })).json();
+    if (!j.ok) throw new Error(j.error || 'could not add it');
+    scanResults = [j.item, ...scanResults.filter((it) => it.key !== j.item.key)];
+    renderScanResults();
+    el('addLinkInput').value = '';
+    el('statusText').textContent = `added: ${j.item.artist} - ${j.item.title}`;
+  } catch (e) {
+    el('errorsBox').innerHTML = `<div class="errors">add by link: ${esc(e.message || e)}</div>`;
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Add by link';
+  }
+}
+el('addLinkBtn').addEventListener('click', addByLink);
+el('addLinkInput').addEventListener('keydown', (e) => { if (e.key === 'Enter') addByLink(); });
 
 // The last scan, when the page opens (Matej, 2026-11-20: a refresh lost the Scan tab's
 // results). The server keeps it (data/last-scan.json, per computer), minus tracks used in a
