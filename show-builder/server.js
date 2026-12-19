@@ -23,6 +23,22 @@ const { previewDraft } = require('./preview');
 const { curlGet, nameKey } = require('./lib');
 const { timestampsFromDraft } = require('../scripts/tracklists/draft-timestamps');
 const { checkDuplicate } = require('./duplicate-check');
+// A scan row: the release itself (ids, then its name across services), and for an album whose
+// tracks are known, each of its tracks by name too — one of them played from SoundCloud flags
+// the Bandcamp album (Matej, 2026-12-19).
+function releaseDuplicate(it) {
+  const isRelease = !!(it.isPlaylist || (it.source !== 'soundcloud' && it.albumId));
+  const own = checkDuplicate({ ...it, isRelease });
+  if (own) return own;
+  if (!isRelease || !Array.isArray(it.tracks)) return null;
+  const shows = new Set();
+  const from = new Set();
+  for (const t of it.tracks) {
+    const d = checkDuplicate({ source: it.source, title: t.title, artist: t.artist || it.artist });
+    if (d) { d.shows.forEach((n) => shows.add(n)); (d.from || []).forEach((k) => from.add(k)); }
+  }
+  return shows.size ? { matchType: 'album', shows: [...shows].sort((a, b) => a - b), by: 'name', from: [...from] } : null;
+}
 const { getNames } = require('./artist-names');
 const { runSync, getHistory, addHistoryEntry } = require('./sync');
 const scLinks = require('./sc-links');
@@ -157,7 +173,7 @@ app.post('/scan', (req, res) => {
   // against scripts/build-track-index.js's flat track index — see
   // duplicate-check.js for the key scheme.
   for (const it of items) {
-    const dup = checkDuplicate(it);
+    const dup = releaseDuplicate(it);
     if (dup) it.previouslyPlayed = dup;
   }
   const result = { ok: true, items, errors, cutoff: cutoff.toISOString(), at: new Date().toISOString() };
@@ -181,7 +197,7 @@ app.get('/scan-last', (req, res) => {
   const items = last.items.filter((it) => !used.has(it.key));
   for (const it of items) {
     delete it.previouslyPlayed;
-    const dup = checkDuplicate(it);
+    const dup = releaseDuplicate(it);
     if (dup) it.previouslyPlayed = dup;
   }
   res.json({ ok: true, items, errors: last.errors || [], cutoff: last.cutoff, at: last.at || null });
@@ -207,9 +223,10 @@ app.post('/release-tracks', (req, res) => {
     // has its own trackId (checked against the parent's albumId), while a
     // resolved SoundCloud track is checked by its own id directly.
     for (const t of tracks) {
+      const named = { title: t.title, artist: t.artist || item.artist };
       const dup = isSc
-        ? checkDuplicate({ source: 'soundcloud', key: 'sc:' + t.id })
-        : checkDuplicate({ source: item.source, albumId: item.albumId, trackId: t.id });
+        ? checkDuplicate({ source: 'soundcloud', key: 'sc:' + t.id, ...named })
+        : checkDuplicate({ source: item.source, albumId: item.albumId, trackId: t.id, ...named });
       if (dup) t.previouslyPlayed = dup;
     }
     return res.json({ ok: true, tracks });

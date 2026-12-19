@@ -1084,8 +1084,11 @@ function duplicateNote(it) {
   const dup = it.previouslyPlayed;
   if (!dup || !dup.shows || !dup.shows.length) return '';
   const showsText = dup.shows.map((n) => '#' + n).join(', ');
-  const what = dup.matchType === 'album' ? 'a different track off this release' : 'this track';
-  return `<div class="dup-flag">♻ already played — ${esc(what)} in modem ${esc(showsText)}</div>`;
+  const what = dup.matchType === 'album' ? 'a track off this release' : 'this track';
+  // found by name, from another upload (Bandcamp ↔ SoundCloud, or someone else's upload)
+  const SVC = { soundcloud: 'SoundCloud', bandcamp: 'Bandcamp' };
+  const from = dup.by === 'name' && dup.from && dup.from.length ? ` (from ${dup.from.map((k) => SVC[k] || k).join(' / ')})` : '';
+  return `<div class="dup-flag">♻ already played — ${esc(what)} in modem ${esc(showsText)}${esc(from)}</div>`;
 }
 
 // SoundCloud uploaders can restrict embedding to themselves only
