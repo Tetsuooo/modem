@@ -1583,6 +1583,147 @@
     ]
    },
    {
+    "key": "bc:a:1383732955",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "1383732955",
+    "trackId": "944115878",
+    "title": "qaher [extension]",
+    "artist": "qaher",
+    "account": "qaher",
+    "label": "qaher",
+    "labelFrom": "tag",
+    "url": "https://qaher.bandcamp.com/album/qaher-extension",
+    "artistUrl": "https://qaher.bandcamp.com",
+    "labelUrl": "https://qaher.bandcamp.com",
+    "artwork": "https://f4.bcbits.com/img/a890892918_16.jpg",
+    "releaseDate": "2026-07-18",
+    "trackCount": 12,
+    "duration": 3071,
+    "type": "comp",
+    "tracks": [
+     {
+      "id": 944115878,
+      "title": "iyrliaes - felting",
+      "artist": "iyrliaes",
+      "url": "https://qaher.bandcamp.com/track/felting",
+      "duration": 207,
+      "playable": true
+     },
+     {
+      "id": 909186086,
+      "title": "kaho matsui - blinking until it's over",
+      "artist": "kaho matsui",
+      "url": "https://qaher.bandcamp.com/track/blinking-until-its-over",
+      "duration": 320,
+      "playable": true
+     },
+     {
+      "id": 149141003,
+      "title": "lluneth - 95",
+      "artist": "lluneth",
+      "url": "https://qaher.bandcamp.com/track/95",
+      "duration": 330,
+      "playable": true
+     },
+     {
+      "id": 101228523,
+      "title": "dorothée détachée - pour mon monde",
+      "artist": "dorothée détachée",
+      "url": "https://qaher.bandcamp.com/track/pour-mon-monde",
+      "duration": 416,
+      "playable": true
+     },
+     {
+      "id": 894768439,
+      "title": "cwondo - Cwjam July 2026",
+      "artist": "cwondo",
+      "url": "https://qaher.bandcamp.com/track/cwjam-july-2026",
+      "duration": 232,
+      "playable": true
+     },
+     {
+      "id": 1214040850,
+      "title": "simulacre et simulation & dernier détail - digital love",
+      "artist": "simulacre et simulation & dernier détail",
+      "url": "https://qaher.bandcamp.com/track/digital-love",
+      "duration": 149,
+      "playable": true
+     },
+     {
+      "id": 1761472303,
+      "title": "ixosyd - counting",
+      "artist": "ixosyd",
+      "url": "https://qaher.bandcamp.com/track/counting",
+      "duration": 121,
+      "playable": true
+     },
+     {
+      "id": 2186633517,
+      "title": "ema - autopilot eyes",
+      "artist": "ema",
+      "url": "https://qaher.bandcamp.com/track/autopilot-eyes",
+      "duration": 340,
+      "playable": true
+     },
+     {
+      "id": 479284188,
+      "title": "vånda & rosewither - i'm a ghost",
+      "artist": "vånda & rosewither",
+      "url": "https://qaher.bandcamp.com/track/im-a-ghost",
+      "duration": 142,
+      "playable": true
+     },
+     {
+      "id": 3560354142,
+      "title": "maher shalal hash baz - all tomorrow's parties",
+      "artist": "maher shalal hash baz",
+      "url": "https://qaher.bandcamp.com/track/all-tomorrows-parties",
+      "duration": 444,
+      "playable": true
+     },
+     {
+      "id": 2368343395,
+      "title": "assor akustik - The Song of My People (Nyanyian Bangsaku)",
+      "artist": "assor akustik",
+      "url": "https://qaher.bandcamp.com/track/the-song-of-my-people-nyanyian-bangsaku",
+      "duration": 161,
+      "playable": true
+     },
+     {
+      "id": 2631051724,
+      "title": "MASSI - [bonus track] fishing trip",
+      "artist": "MASSI",
+      "url": "https://qaher.bandcamp.com/track/bonus-track-fishing-trip",
+      "duration": 209,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 254,
+      "tracks": [
+       "2631051724",
+       "1761472303",
+       "944115878"
+      ]
+     }
+    ],
+    "playedTracks": 3,
+    "credits": [
+     "MASSI",
+     "ixosyd",
+     "iyrliaes"
+    ],
+    "year": 2026,
+    "scProfiles": [
+     {
+      "name": "skii",
+      "url": "https://soundcloud.com/helloiamskiinicetomeetyou"
+     }
+    ]
+   },
+   {
     "key": "bc:a:513945392",
     "source": "bandcamp",
     "kind": "album",
@@ -2845,90 +2986,6 @@
     ]
    },
    {
-    "key": "bc:a:2040588694",
-    "source": "bandcamp",
-    "kind": "album",
-    "albumId": "2040588694",
-    "trackId": "3290647673",
-    "title": "roleplay : interactive minds",
-    "artist": "261ssh",
-    "account": "261ssh",
-    "label": "261s.sh",
-    "labelFrom": "tag",
-    "url": "https://261ssh.bandcamp.com/album/roleplay-interactive-minds",
-    "artistUrl": "https://261ssh.bandcamp.com",
-    "labelUrl": null,
-    "artwork": "https://f4.bcbits.com/img/a1188902901_16.jpg",
-    "releaseDate": "2026-12-11",
-    "trackCount": 5,
-    "duration": 899,
-    "type": "EP",
-    "tracks": [
-     {
-      "id": 3290647673,
-      "title": "puzzle KIT",
-      "artist": "",
-      "url": "https://261ssh.bandcamp.com/track/puzzle-kit",
-      "duration": 168,
-      "playable": true
-     },
-     {
-      "id": 2357763036,
-      "title": "domino island",
-      "artist": "",
-      "url": "https://261ssh.bandcamp.com/track/domino-island",
-      "duration": 143,
-      "playable": true
-     },
-     {
-      "id": 3569998934,
-      "title": "roleplay : interactive minds",
-      "artist": "",
-      "url": "https://261ssh.bandcamp.com/track/roleplay-interactive-minds",
-      "duration": 245,
-      "playable": true
-     },
-     {
-      "id": 773383922,
-      "title": "live and GO",
-      "artist": "",
-      "url": "https://261ssh.bandcamp.com/track/live-and-go",
-      "duration": 156,
-      "playable": true
-     },
-     {
-      "id": 506212133,
-      "title": "eternity, forever",
-      "artist": "",
-      "url": "https://261ssh.bandcamp.com/track/eternity-forever",
-      "duration": 187,
-      "playable": true
-     }
-    ],
-    "shows": [
-     {
-      "number": 254,
-      "tracks": [
-       "2357763036",
-       "2444066922"
-      ],
-      "draft": true
-     }
-    ],
-    "playedTracks": 2,
-    "credits": [
-     "261ssh"
-    ],
-    "year": 2026,
-    "alsoOn": [
-     {
-      "source": "soundcloud",
-      "url": "https://soundcloud.com/261ssh/sets/roleplay-interactive-minds",
-      "key": "sc:p:2343392145"
-     }
-    ]
-   },
-   {
     "key": "bc:a:2112714760",
     "source": "bandcamp",
     "kind": "album",
@@ -3833,8 +3890,7 @@
       "number": 254,
       "tracks": [
        "2457948153"
-      ],
-      "draft": true
+      ]
      }
     ],
     "playedTracks": 1,
@@ -3875,8 +3931,9 @@
     "shows": [
      {
       "number": 254,
-      "tracks": [],
-      "draft": true
+      "tracks": [
+       "2965639639"
+      ]
      }
     ],
     "playedTracks": 1,
@@ -3918,8 +3975,7 @@
       "number": 254,
       "tracks": [
        "2457579501"
-      ],
-      "draft": true
+      ]
      }
     ],
     "playedTracks": 1,
@@ -3961,8 +4017,7 @@
       "number": 254,
       "tracks": [
        "2456662998"
-      ],
-      "draft": true
+      ]
      }
     ],
     "playedTracks": 1,
@@ -3972,30 +4027,63 @@
     "year": 2026
    },
    {
-    "key": "sc:t:2455852608",
-    "source": "soundcloud",
-    "kind": "track",
-    "scId": "2455852608",
-    "title": "空虚の誇張",
-    "artist": "woopheadclrms",
-    "account": "woopheadclrms",
+    "key": "bc:a:2040588694",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "2040588694",
+    "trackId": "3290647673",
+    "title": "roleplay : interactive minds",
+    "artist": "261ssh",
+    "account": "261ssh",
     "label": null,
     "labelFrom": null,
-    "url": "https://soundcloud.com/woopheadclrms/a123",
-    "artistUrl": "https://soundcloud.com/woopheadclrms",
+    "url": "https://261ssh.bandcamp.com/album/roleplay-interactive-minds",
+    "artistUrl": "https://261ssh.bandcamp.com",
     "labelUrl": null,
-    "artwork": "https://i1.sndcdn.com/artworks-pw5zqg4sA0eyavmA-MXqDKQ-t500x500.png",
-    "releaseDate": "2026-12-13",
-    "trackCount": 1,
-    "duration": 184,
-    "type": "single",
+    "artwork": "https://f4.bcbits.com/img/a1188902901_16.jpg",
+    "releaseDate": "2026-12-11",
+    "trackCount": 5,
+    "duration": 899,
+    "type": "EP",
     "tracks": [
      {
-      "id": 2455852608,
-      "title": "空虚の誇張",
-      "artist": "woopheadclrms",
-      "url": "https://soundcloud.com/woopheadclrms/a123",
-      "duration": 184,
+      "id": 3290647673,
+      "title": "puzzle KIT",
+      "artist": "",
+      "url": "https://261ssh.bandcamp.com/track/puzzle-kit",
+      "duration": 168,
+      "playable": true
+     },
+     {
+      "id": 2357763036,
+      "title": "domino island",
+      "artist": "",
+      "url": "https://261ssh.bandcamp.com/track/domino-island",
+      "duration": 143,
+      "playable": true
+     },
+     {
+      "id": 3569998934,
+      "title": "roleplay : interactive minds",
+      "artist": "",
+      "url": "https://261ssh.bandcamp.com/track/roleplay-interactive-minds",
+      "duration": 245,
+      "playable": true
+     },
+     {
+      "id": 773383922,
+      "title": "live and GO",
+      "artist": "",
+      "url": "https://261ssh.bandcamp.com/track/live-and-go",
+      "duration": 156,
+      "playable": true
+     },
+     {
+      "id": 506212133,
+      "title": "eternity, forever",
+      "artist": "",
+      "url": "https://261ssh.bandcamp.com/track/eternity-forever",
+      "duration": 187,
       "playable": true
      }
     ],
@@ -4003,16 +4091,21 @@
      {
       "number": 254,
       "tracks": [
-       "2455852608"
-      ],
-      "draft": true
+       "2357763036"
+      ]
      }
     ],
     "playedTracks": 1,
     "credits": [
-     "woopheadclrms"
+     "261ssh"
     ],
-    "year": 2026
+    "year": 2026,
+    "scProfiles": [
+     {
+      "name": "261ssh",
+      "url": "https://soundcloud.com/261ssh"
+     }
+    ]
    },
    {
     "key": "bc:a:2738839802",
@@ -4224,8 +4317,7 @@
       "number": 254,
       "tracks": [
        "1041892373"
-      ],
-      "draft": true
+      ]
      }
     ],
     "playedTracks": 1,
@@ -4235,44 +4327,109 @@
     "year": 2026
    },
    {
-    "key": "bc:a:3096290933",
+    "key": "bc:a:2549322310",
     "source": "bandcamp",
     "kind": "album",
-    "albumId": "3096290933",
-    "trackId": "4055447897",
-    "title": "Serial Killer Starter Pack",
-    "artist": "YS",
-    "account": "YS",
-    "label": null,
-    "labelFrom": null,
-    "url": "https://yriisamoilove.bandcamp.com/album/serial-killer-starter-pack",
-    "artistUrl": "https://yriisamoilove.bandcamp.com",
-    "labelUrl": null,
-    "artwork": "https://f4.bcbits.com/img/a4100263738_16.jpg",
+    "albumId": "2549322310",
+    "trackId": "2022639516",
+    "title": "llegando a la luna",
+    "artist": "ñami~ñames",
+    "account": "PHO BHO",
+    "label": "PHO BHO",
+    "labelFrom": "tag",
+    "url": "https://phobhorecords.bandcamp.com/album/llegando-a-la-luna",
+    "artistUrl": null,
+    "labelUrl": "https://phobhorecords.bandcamp.com",
+    "artwork": "https://f4.bcbits.com/img/a484945074_16.jpg",
     "releaseDate": "2026-12-10",
-    "trackCount": 1,
-    "duration": 900,
-    "type": "single",
+    "trackCount": 9,
+    "duration": 1832,
+    "type": "LP",
     "tracks": [
      {
-      "id": 4055447897,
-      "title": "Serial Killer Starter Pack",
+      "id": 2831554634,
+      "title": "Alarma a las 11",
       "artist": "",
-      "url": "https://yriisamoilove.bandcamp.com/track/serial-killer-starter-pack-2",
-      "duration": 900,
+      "url": "https://phobhorecords.bandcamp.com/track/alarma-a-las-11",
+      "duration": 129,
+      "playable": true
+     },
+     {
+      "id": 2022639516,
+      "title": "No quiero trabajar",
+      "artist": "",
+      "url": "https://phobhorecords.bandcamp.com/track/no-quiero-trabajar",
+      "duration": 252,
+      "playable": true
+     },
+     {
+      "id": 2335079533,
+      "title": "Dubscansar",
+      "artist": "",
+      "url": "https://phobhorecords.bandcamp.com/track/dubscansar",
+      "duration": 212,
+      "playable": true
+     },
+     {
+      "id": 3706290260,
+      "title": "Floor is lava",
+      "artist": "",
+      "url": "https://phobhorecords.bandcamp.com/track/floor-is-lava",
+      "duration": 225,
+      "playable": true
+     },
+     {
+      "id": 1363268570,
+      "title": "Marimbambum",
+      "artist": "",
+      "url": "https://phobhorecords.bandcamp.com/track/marimbambum",
+      "duration": 208,
+      "playable": true
+     },
+     {
+      "id": 1002567278,
+      "title": "Para que",
+      "artist": "",
+      "url": "https://phobhorecords.bandcamp.com/track/para-que",
+      "duration": 202,
+      "playable": true
+     },
+     {
+      "id": 1446735259,
+      "title": "Smelly belly",
+      "artist": "",
+      "url": "https://phobhorecords.bandcamp.com/track/smelly-belly",
+      "duration": 228,
+      "playable": true
+     },
+     {
+      "id": 3470047934,
+      "title": "Trapecio volante",
+      "artist": "",
+      "url": "https://phobhorecords.bandcamp.com/track/trapecio-volante",
+      "duration": 244,
+      "playable": true
+     },
+     {
+      "id": 1916763904,
+      "title": "La luna",
+      "artist": "",
+      "url": "https://phobhorecords.bandcamp.com/track/la-luna",
+      "duration": 132,
       "playable": true
      }
     ],
     "shows": [
      {
       "number": 254,
-      "tracks": [],
-      "draft": true
+      "tracks": [
+       "3470047934"
+      ]
      }
     ],
     "playedTracks": 1,
     "credits": [
-     "YS"
+     "ñami~ñames"
     ],
     "year": 2026
    },
@@ -4422,15 +4579,69 @@
       "number": 254,
       "tracks": [
        "75660063"
-      ],
-      "draft": true
+      ]
      }
     ],
     "playedTracks": 1,
     "credits": [
      "NASDAQ"
     ],
-    "year": 2026
+    "year": 2026,
+    "scProfiles": [
+     {
+      "name": "NASDAQ",
+      "url": "https://soundcloud.com/nasdaq-sc"
+     }
+    ]
+   },
+   {
+    "key": "bc:a:3096290933",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "3096290933",
+    "trackId": "4055447897",
+    "title": "Serial Killer Starter Pack",
+    "artist": "YS",
+    "account": "YS",
+    "label": null,
+    "labelFrom": null,
+    "url": "https://yriisamoilove.bandcamp.com/album/serial-killer-starter-pack",
+    "artistUrl": "https://yriisamoilove.bandcamp.com",
+    "labelUrl": null,
+    "artwork": "https://f4.bcbits.com/img/a4100263738_16.jpg",
+    "releaseDate": "2026-12-10",
+    "trackCount": 1,
+    "duration": 900,
+    "type": "single",
+    "tracks": [
+     {
+      "id": 4055447897,
+      "title": "Serial Killer Starter Pack",
+      "artist": "",
+      "url": "https://yriisamoilove.bandcamp.com/track/serial-killer-starter-pack-2",
+      "duration": 900,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 254,
+      "tracks": [
+       "4055447897"
+      ]
+     }
+    ],
+    "playedTracks": 1,
+    "credits": [
+     "YS"
+    ],
+    "year": 2026,
+    "scProfiles": [
+     {
+      "name": "YS",
+      "url": "https://soundcloud.com/ysnewloops"
+     }
+    ]
    },
    {
     "key": "sc:t:2453797164",
@@ -4465,13 +4676,12 @@
       "number": 254,
       "tracks": [
        "2453797164"
-      ],
-      "draft": true
+      ]
      }
     ],
     "playedTracks": 1,
     "credits": [
-     "‣ dogbite ☆ ˾ₑₜₑᵣₙₐₗ ₛₒₗₐᵣ"
+     "‣ dogbite ☆ ˾ₑₜₑᵣₙₐₗ ₛₒₗₐᵣ 𝓌ₒᵤₙ𝒹 ┚"
     ],
     "year": 2026
    },
@@ -4508,8 +4718,7 @@
       "number": 254,
       "tracks": [
        "2453591886"
-      ],
-      "draft": true
+      ]
      }
     ],
     "playedTracks": 1,
@@ -4551,13 +4760,111 @@
       "number": 254,
       "tracks": [
        "2452220499"
-      ],
-      "draft": true
+      ]
      }
     ],
     "playedTracks": 1,
     "credits": [
      "I am so high"
+    ],
+    "year": 2026
+   },
+   {
+    "key": "bc:a:3971355096",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "3971355096",
+    "trackId": "2766670022",
+    "title": "EmptyZip",
+    "artist": "CNDSD",
+    "account": "Gin&Platonic",
+    "label": "Gin&Platonic",
+    "labelFrom": "tag",
+    "url": "https://ginandplatonic.bandcamp.com/album/emptyzip",
+    "artistUrl": null,
+    "labelUrl": "https://ginandplatonic.bandcamp.com",
+    "artwork": "https://f4.bcbits.com/img/a2716700533_16.jpg",
+    "releaseDate": "2026-12-07",
+    "trackCount": 8,
+    "duration": 2063,
+    "type": "LP",
+    "tracks": [
+     {
+      "id": 996041882,
+      "title": "Dejalo ir",
+      "artist": "",
+      "url": "https://ginandplatonic.bandcamp.com/track/dejalo-ir",
+      "duration": 142,
+      "playable": true
+     },
+     {
+      "id": 2849252629,
+      "title": "GNO At Mine",
+      "artist": "",
+      "url": "https://ginandplatonic.bandcamp.com/track/gno-at-mine",
+      "duration": 156,
+      "playable": true
+     },
+     {
+      "id": 3054232384,
+      "title": "Furbot",
+      "artist": "",
+      "url": "https://ginandplatonic.bandcamp.com/track/furbot",
+      "duration": 348,
+      "playable": true
+     },
+     {
+      "id": 99404356,
+      "title": "File Pluie",
+      "artist": "",
+      "url": "https://ginandplatonic.bandcamp.com/track/file-pluie",
+      "duration": 448,
+      "playable": true
+     },
+     {
+      "id": 57205421,
+      "title": "Inner Surface",
+      "artist": "",
+      "url": "https://ginandplatonic.bandcamp.com/track/inner-surface",
+      "duration": 255,
+      "playable": true
+     },
+     {
+      "id": 880131855,
+      "title": "Cache Rooms",
+      "artist": "",
+      "url": "https://ginandplatonic.bandcamp.com/track/cache-rooms",
+      "duration": 203,
+      "playable": true
+     },
+     {
+      "id": 2766670022,
+      "title": "Performat",
+      "artist": "",
+      "url": "https://ginandplatonic.bandcamp.com/track/performat",
+      "duration": 306,
+      "playable": true
+     },
+     {
+      "id": 649041372,
+      "title": "Touchpad Solo (Bonus Track)",
+      "artist": "",
+      "url": "https://ginandplatonic.bandcamp.com/track/touchpad-solo-bonus-track",
+      "duration": 205,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 254,
+      "tracks": [
+       "2849252629"
+      ]
+     }
+    ],
+    "playedTracks": 1,
+    "credits": [
+     "CNDSD"
     ],
     "year": 2026
    },
@@ -5792,13 +6099,199 @@
       "number": 254,
       "tracks": [
        "178016115"
-      ],
-      "draft": true
+      ]
      }
     ],
     "playedTracks": 1,
     "credits": [
      "Tachyon"
+    ],
+    "year": 2026
+   },
+   {
+    "key": "bc:a:2543923336",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "2543923336",
+    "trackId": "3990916860",
+    "title": "Silly Juke",
+    "artist": "Various Artists",
+    "account": "Istotne Nagr.",
+    "label": "Istotne Nagr.",
+    "labelFrom": "tag",
+    "url": "https://istotne-nagr.bandcamp.com/album/silly-juke",
+    "artistUrl": null,
+    "labelUrl": "https://istotne-nagr.bandcamp.com",
+    "artwork": "https://f4.bcbits.com/img/a1632628424_16.jpg",
+    "releaseDate": "2026-11-23",
+    "trackCount": 19,
+    "duration": 3895,
+    "type": "comp",
+    "tracks": [
+     {
+      "id": 3990916860,
+      "title": "Kid Kozmoe - Rumble In The Chicken Farm",
+      "artist": "",
+      "url": "https://istotne-nagr.bandcamp.com/track/kid-kozmoe-rumble-in-the-chicken-farm",
+      "duration": 133,
+      "playable": true
+     },
+     {
+      "id": 512187850,
+      "title": "Joe Howe - Was Dog A Diamond",
+      "artist": "",
+      "url": "https://istotne-nagr.bandcamp.com/track/joe-howe-was-dog-a-diamond",
+      "duration": 224,
+      "playable": true
+     },
+     {
+      "id": 3367229769,
+      "title": "Pink Abduction Ray - Got No Strings",
+      "artist": "",
+      "url": "https://istotne-nagr.bandcamp.com/track/pink-abduction-ray-got-no-strings",
+      "duration": 226,
+      "playable": true
+     },
+     {
+      "id": 1706687496,
+      "title": "Tropical Punch & DJ One Go - Sevillana (ft. Qolder)",
+      "artist": "",
+      "url": "https://istotne-nagr.bandcamp.com/track/tropical-punch-dj-one-go-sevillana-ft-qolder",
+      "duration": 194,
+      "playable": true
+     },
+     {
+      "id": 1279977368,
+      "title": "DJ DIKE - 160% Silly Games",
+      "artist": "",
+      "url": "https://istotne-nagr.bandcamp.com/track/dj-dike-160-silly-games",
+      "duration": 178,
+      "playable": true
+     },
+     {
+      "id": 3877102774,
+      "title": "Nvrwerk - Who's World Is This",
+      "artist": "",
+      "url": "https://istotne-nagr.bandcamp.com/track/nvrwerk-whos-world-is-this",
+      "duration": 190,
+      "playable": true
+     },
+     {
+      "id": 2378332494,
+      "title": "dentals - oppa",
+      "artist": "",
+      "url": "https://istotne-nagr.bandcamp.com/track/dentals-oppa",
+      "duration": 251,
+      "playable": true
+     },
+     {
+      "id": 1897338312,
+      "title": "Comoc - Bagno",
+      "artist": "",
+      "url": "https://istotne-nagr.bandcamp.com/track/comoc-bagno",
+      "duration": 176,
+      "playable": true
+     },
+     {
+      "id": 1345377991,
+      "title": "DjBadshape - I've Got My Driving Licence",
+      "artist": "",
+      "url": "https://istotne-nagr.bandcamp.com/track/djbadshape-ive-got-my-driving-licence",
+      "duration": 236,
+      "playable": true
+     },
+     {
+      "id": 3337061818,
+      "title": "Debmaster - How Many Games Have You Played",
+      "artist": "",
+      "url": "https://istotne-nagr.bandcamp.com/track/debmaster-how-many-games-have-you-played",
+      "duration": 182,
+      "playable": true
+     },
+     {
+      "id": 606491013,
+      "title": "We Rob Rave - Something Like This",
+      "artist": "",
+      "url": "https://istotne-nagr.bandcamp.com/track/we-rob-rave-something-like-this",
+      "duration": 262,
+      "playable": true
+     },
+     {
+      "id": 3446996667,
+      "title": "JADIS 3000 - Obsoletus Eternam",
+      "artist": "",
+      "url": "https://istotne-nagr.bandcamp.com/track/jadis-3000-obsoletus-eternam",
+      "duration": 290,
+      "playable": true
+     },
+     {
+      "id": 518414331,
+      "title": "Maciej Maciągowski - I'm going crazy on the whistle",
+      "artist": "",
+      "url": "https://istotne-nagr.bandcamp.com/track/maciej-maci-gowski-im-going-crazy-on-the-whistle",
+      "duration": 135,
+      "playable": true
+     },
+     {
+      "id": 536644786,
+      "title": "bplrxxiii - Eat My Feet Feuille",
+      "artist": "",
+      "url": "https://istotne-nagr.bandcamp.com/track/bplrxxiii-eat-my-feet-feuille",
+      "duration": 182,
+      "playable": true
+     },
+     {
+      "id": 1629212262,
+      "title": "DJ Puffin - Rusty Angel",
+      "artist": "",
+      "url": "https://istotne-nagr.bandcamp.com/track/dj-puffin-rusty-angel",
+      "duration": 191,
+      "playable": true
+     },
+     {
+      "id": 1531753068,
+      "title": "dadan karambolo & repmeis - ptaki pióra",
+      "artist": "",
+      "url": "https://istotne-nagr.bandcamp.com/track/dadan-karambolo-repmeis-ptaki-pi-ra",
+      "duration": 219,
+      "playable": true
+     },
+     {
+      "id": 3608244048,
+      "title": "Mardvk - Rain And Snow",
+      "artist": "",
+      "url": "https://istotne-nagr.bandcamp.com/track/mardvk-rain-and-snow",
+      "duration": 191,
+      "playable": true
+     },
+     {
+      "id": 1250858467,
+      "title": "Laxenanchaos - Gomen-ne",
+      "artist": "",
+      "url": "https://istotne-nagr.bandcamp.com/track/laxenanchaos-gomen-ne",
+      "duration": 266,
+      "playable": true
+     },
+     {
+      "id": 1208314849,
+      "title": "Guchon - My Future Bass",
+      "artist": "",
+      "url": "https://istotne-nagr.bandcamp.com/track/guchon-my-future-bass",
+      "duration": 169,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 254,
+      "tracks": [
+       "3990916860"
+      ]
+     }
+    ],
+    "playedTracks": 1,
+    "credits": [
+     "Kid Kozmoe"
     ],
     "year": 2026
    },
@@ -7617,9 +8110,8 @@
      {
       "number": 254,
       "tracks": [
-       "2278679226"
-      ],
-      "draft": true
+       "80422047"
+      ]
      }
     ],
     "playedTracks": 1,
@@ -9612,8 +10104,7 @@
       "number": 254,
       "tracks": [
        "2421141705"
-      ],
-      "draft": true
+      ]
      }
     ],
     "playedTracks": 1,
@@ -18677,8 +19168,7 @@
       "number": 254,
       "tracks": [
        "2573873314"
-      ],
-      "draft": true
+      ]
      }
     ],
     "playedTracks": 1,
@@ -21342,8 +21832,7 @@
       "number": 254,
       "tracks": [
        "2338303343"
-      ],
-      "draft": true
+      ]
      }
     ],
     "playedTracks": 1,
@@ -22805,6 +23294,135 @@
      "Exyaponochabaroramadojejalalerorajotelapalexya"
     ],
     "year": 2026
+   },
+   {
+    "key": "bc:a:1449918688",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "1449918688",
+    "trackId": "2159524546",
+    "title": "Audiovisual Yonk",
+    "artist": "Apulati Bien",
+    "account": "Bamboo Shows",
+    "label": "Bamboo Shows",
+    "labelFrom": "tag",
+    "url": "https://bambooshows.bandcamp.com/album/audiovisual-yonk",
+    "artistUrl": null,
+    "labelUrl": "https://bambooshows.bandcamp.com",
+    "artwork": "https://f4.bcbits.com/img/a3432762537_16.jpg",
+    "releaseDate": "2026-05-20",
+    "trackCount": 11,
+    "duration": 2527,
+    "type": "LP",
+    "tracks": [
+     {
+      "id": 2159524546,
+      "title": "Despierta cuando el eje de los astros entra en simetría",
+      "artist": "",
+      "url": "https://bambooshows.bandcamp.com/track/despierta-cuando-el-eje-de-los-astros-entra-en-simetri-a",
+      "duration": 196,
+      "playable": true
+     },
+     {
+      "id": 2432234061,
+      "title": "Viven en ella",
+      "artist": "",
+      "url": "https://bambooshows.bandcamp.com/track/viven-en-ella",
+      "duration": 193,
+      "playable": true
+     },
+     {
+      "id": 1387662218,
+      "title": "Una sombra hecha de hollín",
+      "artist": "",
+      "url": "https://bambooshows.bandcamp.com/track/una-sombra-hecha-de-holl-n",
+      "duration": 399,
+      "playable": true
+     },
+     {
+      "id": 2124767262,
+      "title": "Torna color ocre",
+      "artist": "",
+      "url": "https://bambooshows.bandcamp.com/track/torna-color-ocre",
+      "duration": 77,
+      "playable": true
+     },
+     {
+      "id": 1960550689,
+      "title": "Boca de estómago",
+      "artist": "",
+      "url": "https://bambooshows.bandcamp.com/track/boca-de-est-mago",
+      "duration": 223,
+      "playable": true
+     },
+     {
+      "id": 1069910153,
+      "title": "Frente al agua, el tiempo parece eterno",
+      "artist": "",
+      "url": "https://bambooshows.bandcamp.com/track/frente-al-agua-el-tiempo-parece-eterno",
+      "duration": 125,
+      "playable": true
+     },
+     {
+      "id": 3989870322,
+      "title": "Cada objeto que toca desaparece",
+      "artist": "",
+      "url": "https://bambooshows.bandcamp.com/track/cada-objeto-que-toca-desaparece",
+      "duration": 197,
+      "playable": true
+     },
+     {
+      "id": 2520433141,
+      "title": "Unos segundos antes de un halo de luz blanca",
+      "artist": "",
+      "url": "https://bambooshows.bandcamp.com/track/unos-segundos-antes-de-un-halo-de-luz-blanca",
+      "duration": 286,
+      "playable": true
+     },
+     {
+      "id": 4269898222,
+      "title": "Batalla con no destruir todo",
+      "artist": "",
+      "url": "https://bambooshows.bandcamp.com/track/batalla-con-no-destruir-todo",
+      "duration": 391,
+      "playable": true
+     },
+     {
+      "id": 3393504705,
+      "title": "Hay silencios y voces atropelladas",
+      "artist": "",
+      "url": "https://bambooshows.bandcamp.com/track/hay-silencios-y-voces-atropelladas",
+      "duration": 266,
+      "playable": true
+     },
+     {
+      "id": 3672726137,
+      "title": "Continúan flotando pero dejan de emanar luz",
+      "artist": "",
+      "url": "https://bambooshows.bandcamp.com/track/contin-an-flotando-pero-dejan-de-emanar-luz",
+      "duration": 174,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 254,
+      "tracks": [
+       "2159524546"
+      ]
+     }
+    ],
+    "playedTracks": 1,
+    "credits": [
+     "Apulati Bien"
+    ],
+    "year": 2026,
+    "scProfiles": [
+     {
+      "name": "Bamboo Shows",
+      "url": "https://soundcloud.com/bambooshows"
+     }
+    ]
    },
    {
     "key": "sc:t:2324547860",
@@ -31793,55 +32411,6 @@
     "year": 2026
    },
    {
-    "key": "bc:t:2416318397",
-    "source": "bandcamp",
-    "kind": "track",
-    "albumId": null,
-    "trackId": "2416318397",
-    "title": "peròsperiprosperi",
-    "artist": "CANETAMBURO",
-    "account": "CANETAMBURO",
-    "label": null,
-    "labelFrom": null,
-    "url": "https://canetamburo.bandcamp.com/track/per-speriprosperi",
-    "artistUrl": "https://canetamburo.bandcamp.com",
-    "labelUrl": null,
-    "artwork": "https://f4.bcbits.com/img/a2787259476_16.jpg",
-    "releaseDate": "2026-01-26",
-    "trackCount": 1,
-    "duration": 598,
-    "type": "single",
-    "tracks": [
-     {
-      "id": 2416318397,
-      "title": "peròsperiprosperi",
-      "artist": "",
-      "url": "https://canetamburo.bandcamp.com/track/per-speriprosperi",
-      "duration": 598,
-      "playable": true
-     }
-    ],
-    "shows": [
-     {
-      "number": 232,
-      "tracks": [
-       "2416318397"
-      ]
-     }
-    ],
-    "playedTracks": 1,
-    "credits": [
-     "CANETAMBURO"
-    ],
-    "year": 2026,
-    "scProfiles": [
-     {
-      "name": "CANETAMBURO",
-      "url": "https://soundcloud.com/canetamburo"
-     }
-    ]
-   },
-   {
     "key": "bc:a:3624201682",
     "source": "bandcamp",
     "kind": "album",
@@ -31899,15 +32468,69 @@
       "number": 254,
       "tracks": [
        "62393585"
-      ],
-      "draft": true
+      ]
      }
     ],
     "playedTracks": 1,
     "credits": [
      "01f9d9"
     ],
-    "year": 2026
+    "year": 2026,
+    "scProfiles": [
+     {
+      "name": "01f9d9",
+      "url": "https://soundcloud.com/iseebugs"
+     }
+    ]
+   },
+   {
+    "key": "bc:t:2416318397",
+    "source": "bandcamp",
+    "kind": "track",
+    "albumId": null,
+    "trackId": "2416318397",
+    "title": "peròsperiprosperi",
+    "artist": "CANETAMBURO",
+    "account": "CANETAMBURO",
+    "label": null,
+    "labelFrom": null,
+    "url": "https://canetamburo.bandcamp.com/track/per-speriprosperi",
+    "artistUrl": "https://canetamburo.bandcamp.com",
+    "labelUrl": null,
+    "artwork": "https://f4.bcbits.com/img/a2787259476_16.jpg",
+    "releaseDate": "2026-01-26",
+    "trackCount": 1,
+    "duration": 598,
+    "type": "single",
+    "tracks": [
+     {
+      "id": 2416318397,
+      "title": "peròsperiprosperi",
+      "artist": "",
+      "url": "https://canetamburo.bandcamp.com/track/per-speriprosperi",
+      "duration": 598,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 232,
+      "tracks": [
+       "2416318397"
+      ]
+     }
+    ],
+    "playedTracks": 1,
+    "credits": [
+     "CANETAMBURO"
+    ],
+    "year": 2026,
+    "scProfiles": [
+     {
+      "name": "CANETAMBURO",
+      "url": "https://soundcloud.com/canetamburo"
+     }
+    ]
    },
    {
     "key": "sc:t:2254536689",
@@ -38588,7 +39211,7 @@
    "bc:a:720533525"
   ],
   "edits": {},
-  "gatheredAt": "2026-12-19T11:16:15.036Z",
+  "gatheredAt": "2026-12-19T13:36:18.784Z",
   "shows": [
    229,
    230,
@@ -38614,15 +39237,12 @@
    250,
    251,
    252,
-   253
+   253,
+   254
   ],
-  "savedAt": 1797678975036,
-  "draftShow": {
-   "number": 254,
-   "airDate": "21. 12. 2026",
-   "tracks": 19
-  },
-  "draftSig": "3762cfae6692d628",
+  "savedAt": 1797687378784,
+  "draftShow": null,
+  "draftSig": "a0ec15a39b1dede7",
   "picksAt": 1797346209602
  },
  "aliases": {
