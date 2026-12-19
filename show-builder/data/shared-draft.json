@@ -4,24 +4,6 @@
       "label": "",
       "headingSource": "artist",
       "groupHeading": "261ssh",
-      "source": "soundcloud",
-      "key": "sc:2444066922",
-      "title": "puzzle KIT",
-      "artist": "261ssh",
-      "url": "https://soundcloud.com/261ssh/puzzle-kit",
-      "embeddable": true,
-      "artwork": "https://i1.sndcdn.com/artworks-YGBNbVeQafpGfALg-dBIjxQ-large.jpg",
-      "date": "2026-12-08T16:28:10Z",
-      "releaseDate": "2026-12-07T10:00:29Z",
-      "isPlaylist": false,
-      "trackCount": null,
-      "duration": 168,
-      "labelChecked": true
-    },
-    {
-      "label": "",
-      "headingSource": "artist",
-      "groupHeading": "261ssh",
       "source": "bandcamp-wishlist",
       "key": "bc:2357763036",
       "title": "domino island",
@@ -213,24 +195,6 @@
     {
       "label": "",
       "headingSource": "artist",
-      "groupHeading": "woopheadclrms",
-      "source": "soundcloud",
-      "key": "sc:2455852608",
-      "title": "空虚の誇張",
-      "artist": "woopheadclrms",
-      "url": "https://soundcloud.com/woopheadclrms/a123",
-      "embeddable": true,
-      "artwork": "https://i1.sndcdn.com/artworks-pw5zqg4sA0eyavmA-MXqDKQ-large.png",
-      "date": "2026-12-15T14:04:21Z",
-      "releaseDate": "2026-12-13T07:55:10Z",
-      "isPlaylist": false,
-      "trackCount": null,
-      "duration": 184,
-      "labelChecked": true
-    },
-    {
-      "label": "",
-      "headingSource": "artist",
       "groupHeading": "human pachinko",
       "source": "soundcloud",
       "key": "sc:2421141705",
@@ -244,6 +208,24 @@
       "isPlaylist": false,
       "trackCount": null,
       "duration": 118,
+      "labelChecked": true
+    },
+    {
+      "label": "",
+      "headingSource": "artist",
+      "groupHeading": "woopheadclrms",
+      "source": "soundcloud",
+      "key": "sc:2455852608",
+      "title": "空虚の誇張",
+      "artist": "woopheadclrms",
+      "url": "https://soundcloud.com/woopheadclrms/a123",
+      "embeddable": true,
+      "artwork": "https://i1.sndcdn.com/artworks-pw5zqg4sA0eyavmA-MXqDKQ-large.png",
+      "date": "2026-12-15T14:04:21Z",
+      "releaseDate": "2026-12-13T07:55:10Z",
+      "isPlaylist": false,
+      "trackCount": null,
+      "duration": 184,
       "labelChecked": true
     },
     {
@@ -453,6 +435,36 @@
           "duration": 900
         }
       ]
+    },
+    {
+      "label": "glint music",
+      "headingSource": "artist",
+      "groupHeading": "angelito",
+      "source": "bandcamp-wishlist",
+      "key": "bc:3523193141",
+      "title": "World tour",
+      "artist": "angelito",
+      "url": "https://angelito17.bandcamp.com/track/world-tour",
+      "artwork": "https://f4.bcbits.com/img/a0390678695_9.jpg",
+      "date": "30 Nov 2026 14:05:31 GMT",
+      "releaseDate": "05 Nov 2026 00:00:00 GMT",
+      "previouslyPlayed": null,
+      "groupKey": "bc:3438371385",
+      "groupLabel": "angelito",
+      "fromRelease": "bc:3438371385",
+      "labelChecked": true,
+      "albumId": 3438371385,
+      "trackId": 3523193141,
+      "duration": 131,
+      "featured": false,
+      "scPlay": 2399151348,
+      "scMeta": {
+        "title": "World tour",
+        "user": "glint music",
+        "permalink": "https://soundcloud.com/divineglintmusic/world-tour-10",
+        "artwork": "https://i1.sndcdn.com/artworks-mNyI90mKryrwXSOy-zAcnaA-large.jpg",
+        "duration": 131
+      }
     }
   ],
   "showNumber": "254",
@@ -463,6 +475,6 @@
   "artistListEdited": false,
   "scTracklist": "0:43 yubae suzui - Hammesu [ Orange Milk Records ]\n5:07 djytb - underground\n6:13 Computer man - Butterfilled\n8:58 Mifu - How to stop floating as a satellite (sub ita)\n12:07 julek ploski - Hamlet\n15:01 Glint - Love Triangle\n17:44 myohmy - rohsie\n21:08 blue steel - Misery, Quiet...\n23:40 love life all the time & monker178 - ☯ rvre bliss ☯ feat. monker178 ☯\n26:16 LLC - town, flow of time, people\n28:27 imuhki - ‎\n29:34 志見祥 - memo pad\n31:52 (13) - Lei o la sorella [ TAX FREE RECORDS ]\n33:23 dj kune - 260817-003440-10s\n33:33 guu - -\n36:24 Cryptovolans - Gulp Swamp ~ Escapement (Chicory: A Musical Tale)\n40:37 ity - Village Fire [ Seedlink⁺ ]\n42:45 vånda & MASSI & boyhoodie - i disappeared (ft. MASSI & boyhoodie)\n45:24 egoseed - Lifewaster\n47:14 Broshuda - Fox Potion\n49:52 Joshua Chuquimia Crampton - Quatro Horizontes\n53:13 NOT399093 - PHERRO [ RIFORMA ]",
   "scTracklistEdited": false,
-  "savedAt": 1797680041901,
+  "savedAt": 1797680452133,
   "builderRunning": "91025a6"
 }
