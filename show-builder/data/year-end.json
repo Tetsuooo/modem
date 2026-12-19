@@ -38861,6 +38861,282 @@
     "playedTracks": 0,
     "addedByHand": true,
     "year": 2026
+   },
+   {
+    "key": "bc:a:2359584130",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "2359584130",
+    "trackId": "554053034",
+    "title": "Joskussaaret",
+    "artist": "Kemialliset Ystävät",
+    "account": "Kemialliset Ystävät",
+    "label": null,
+    "labelFrom": null,
+    "url": "https://kemiallisetystavat.bandcamp.com/album/joskussaaret",
+    "artistUrl": "https://kemiallisetystavat.bandcamp.com",
+    "labelUrl": null,
+    "artwork": "https://f4.bcbits.com/img/a4278456226_16.jpg",
+    "releaseDate": "2026-11-27",
+    "trackCount": 17,
+    "duration": 2464,
+    "type": "LP",
+    "tracks": [
+     {
+      "id": 3857510281,
+      "title": "Portti & info",
+      "artist": "",
+      "url": "https://kemiallisetystavat.bandcamp.com/track/portti-info",
+      "duration": 101,
+      "playable": true
+     },
+     {
+      "id": 545782180,
+      "title": "Kesäkeittiö",
+      "artist": "",
+      "url": "https://kemiallisetystavat.bandcamp.com/track/kes-keitti",
+      "duration": 235,
+      "playable": true
+     },
+     {
+      "id": 1906490183,
+      "title": "Luutavaja",
+      "artist": "",
+      "url": "https://kemiallisetystavat.bandcamp.com/track/luutavaja",
+      "duration": 212,
+      "playable": true
+     },
+     {
+      "id": 554053034,
+      "title": "Rajujen aikojen taverna",
+      "artist": "",
+      "url": "https://kemiallisetystavat.bandcamp.com/track/rajujen-aikojen-taverna",
+      "duration": 198,
+      "playable": true
+     },
+     {
+      "id": 4258522560,
+      "title": "Vesitorni",
+      "artist": "",
+      "url": "https://kemiallisetystavat.bandcamp.com/track/vesitorni",
+      "duration": 177,
+      "playable": true
+     },
+     {
+      "id": 632167436,
+      "title": "Maalauksellinen loukko",
+      "artist": "",
+      "url": "https://kemiallisetystavat.bandcamp.com/track/maalauksellinen-loukko",
+      "duration": 42,
+      "playable": true
+     },
+     {
+      "id": 4200079657,
+      "title": "Kasino",
+      "artist": "",
+      "url": "https://kemiallisetystavat.bandcamp.com/track/kasino",
+      "duration": 180,
+      "playable": true
+     },
+     {
+      "id": 3195171268,
+      "title": "Kauppahalli",
+      "artist": "",
+      "url": "https://kemiallisetystavat.bandcamp.com/track/kauppahalli",
+      "duration": 33,
+      "playable": true
+     },
+     {
+      "id": 2983911772,
+      "title": "Pentupyhättö",
+      "artist": "",
+      "url": "https://kemiallisetystavat.bandcamp.com/track/pentupyh-tt",
+      "duration": 126,
+      "playable": true
+     },
+     {
+      "id": 2766295397,
+      "title": "Unijoki",
+      "artist": "",
+      "url": "https://kemiallisetystavat.bandcamp.com/track/unijoki",
+      "duration": 68,
+      "playable": true
+     },
+     {
+      "id": 3790891702,
+      "title": "Hautausmaa",
+      "artist": "",
+      "url": "https://kemiallisetystavat.bandcamp.com/track/hautausmaa",
+      "duration": 261,
+      "playable": true
+     },
+     {
+      "id": 346119166,
+      "title": "Rauniokoulu",
+      "artist": "",
+      "url": "https://kemiallisetystavat.bandcamp.com/track/rauniokoulu",
+      "duration": 83,
+      "playable": true
+     },
+     {
+      "id": 2861645639,
+      "title": "Ruusutarha",
+      "artist": "",
+      "url": "https://kemiallisetystavat.bandcamp.com/track/ruusutarha",
+      "duration": 172,
+      "playable": true
+     },
+     {
+      "id": 2868070005,
+      "title": "Jatulintarha",
+      "artist": "",
+      "url": "https://kemiallisetystavat.bandcamp.com/track/jatulintarha",
+      "duration": 66,
+      "playable": true
+     },
+     {
+      "id": 1162203606,
+      "title": "Nurkaton kirkko",
+      "artist": "",
+      "url": "https://kemiallisetystavat.bandcamp.com/track/nurkaton-kirkko",
+      "duration": 231,
+      "playable": true
+     },
+     {
+      "id": 98864408,
+      "title": "Lääkintäteltta",
+      "artist": "",
+      "url": "https://kemiallisetystavat.bandcamp.com/track/l-kint-teltta",
+      "duration": 52,
+      "playable": true
+     },
+     {
+      "id": 1754955091,
+      "title": "Todellinen keto",
+      "artist": "",
+      "url": "https://kemiallisetystavat.bandcamp.com/track/todellinen-keto",
+      "duration": 227,
+      "playable": true
+     }
+    ],
+    "shows": [],
+    "playedTracks": 0,
+    "addedByHand": true,
+    "year": 2026
+   },
+   {
+    "key": "bc:a:585049950",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "585049950",
+    "trackId": "523690081",
+    "title": "Fusion",
+    "artist": "Nuke Watch",
+    "account": "Sagome",
+    "label": "Sagome",
+    "labelFrom": "account",
+    "url": "https://sagome.bandcamp.com/album/fusion",
+    "artistUrl": null,
+    "labelUrl": "https://sagome.bandcamp.com",
+    "artwork": "https://f4.bcbits.com/img/a2809859565_16.jpg",
+    "releaseDate": "2026-06-27",
+    "trackCount": 11,
+    "duration": 2837,
+    "type": "LP",
+    "tracks": [
+     {
+      "id": 2465413951,
+      "title": "Citizens for a Non-Nuclear Future",
+      "artist": "",
+      "url": "https://sagome.bandcamp.com/track/citizens-for-a-non-nuclear-future",
+      "duration": 218,
+      "playable": true
+     },
+     {
+      "id": 379127062,
+      "title": "Bamboo Wireless",
+      "artist": "",
+      "url": "https://sagome.bandcamp.com/track/bamboo-wireless",
+      "duration": 215,
+      "playable": true
+     },
+     {
+      "id": 1903092807,
+      "title": "Mr. If",
+      "artist": "",
+      "url": "https://sagome.bandcamp.com/track/mr-if",
+      "duration": 203,
+      "playable": true
+     },
+     {
+      "id": 472919691,
+      "title": "War Lock 1",
+      "artist": "",
+      "url": "https://sagome.bandcamp.com/track/war-lock-1",
+      "duration": 392,
+      "playable": true
+     },
+     {
+      "id": 2488615208,
+      "title": "War Lock 2",
+      "artist": "",
+      "url": "https://sagome.bandcamp.com/track/war-lock-2",
+      "duration": 247,
+      "playable": true
+     },
+     {
+      "id": 2369859945,
+      "title": "War Lock 3",
+      "artist": "",
+      "url": "https://sagome.bandcamp.com/track/war-lock-3",
+      "duration": 148,
+      "playable": true
+     },
+     {
+      "id": 523690081,
+      "title": "Chosen Instruments",
+      "artist": "",
+      "url": "https://sagome.bandcamp.com/track/chosen-instruments",
+      "duration": 178,
+      "playable": true
+     },
+     {
+      "id": 2935053007,
+      "title": "94 Trip-Free Relay",
+      "artist": "",
+      "url": "https://sagome.bandcamp.com/track/94-trip-free-relay",
+      "duration": 103,
+      "playable": true
+     },
+     {
+      "id": 2126759015,
+      "title": "New American Psycho 1",
+      "artist": "",
+      "url": "https://sagome.bandcamp.com/track/new-american-psycho-1",
+      "duration": 580,
+      "playable": true
+     },
+     {
+      "id": 1201708389,
+      "title": "New American Psycho 2",
+      "artist": "",
+      "url": "https://sagome.bandcamp.com/track/new-american-psycho-2",
+      "duration": 466,
+      "playable": true
+     },
+     {
+      "id": 2716038997,
+      "title": "New American Psycho 3",
+      "artist": "",
+      "url": "https://sagome.bandcamp.com/track/new-american-psycho-3",
+      "duration": 87,
+      "playable": true
+     }
+    ],
+    "shows": [],
+    "playedTracks": 0,
+    "addedByHand": true,
+    "year": 2026
    }
   ],
   "decisions": {
@@ -38931,7 +39207,9 @@
    "bc:a:2445551320": "in",
    "bc:a:2549322310": "in",
    "bc:a:3971355096": "in",
-   "bc:a:4149284413": "in"
+   "bc:a:4149284413": "in",
+   "bc:a:2359584130": "in",
+   "bc:a:585049950": "in"
   },
   "order": [
    "bc:a:4163463262",
@@ -39001,7 +39279,9 @@
    "bc:a:42204836",
    "bc:a:2185131822",
    "bc:a:839427358",
-   "bc:a:720533525"
+   "bc:a:720533525",
+   "bc:a:2359584130",
+   "bc:a:585049950"
   ],
   "edits": {},
   "gatheredAt": "2026-12-19T13:48:57.020Z",
@@ -39033,10 +39313,10 @@
    253,
    254
   ],
-  "savedAt": 1797693583330,
+  "savedAt": 1797711561845,
   "draftShow": null,
   "draftSig": "a0ec15a39b1dede7",
-  "picksAt": 1797693583330
+  "picksAt": 1797711561845
  },
  "aliases": {
   "groups": [
