@@ -7039,7 +7039,7 @@
     "kind": "track",
     "scId": "2435929770",
     "title": "Last summer in Bermuda !",
-    "artist": ".ant. adventure. . ...ᐟ tenuta",
+    "artist": "'ant. adventure. . ...ᐟ tenuta",
     "account": "ant. adventure.ᐟ",
     "label": null,
     "labelFrom": null,
@@ -7055,7 +7055,7 @@
      {
       "id": 2435929770,
       "title": "Last summer in Bermuda !",
-      "artist": ".ant. adventure. . ...ᐟ tenuta",
+      "artist": "'ant. adventure. . ...ᐟ tenuta",
       "url": "https://soundcloud.com/anteaterworld/last-summer-in-bermuda",
       "duration": 149,
       "playable": true
@@ -7114,97 +7114,6 @@
     "playedTracks": 1,
     "credits": [
      "tomato-mart up'on thyme"
-    ],
-    "year": 2026
-   },
-   {
-    "key": "sc:p:2325969312",
-    "source": "soundcloud",
-    "kind": "set",
-    "scId": "2325969312",
-    "setType": "ep",
-    "title": "soundsuites",
-    "artist": "parka neko michra",
-    "account": "parka neko michra",
-    "label": null,
-    "labelFrom": null,
-    "url": "https://soundcloud.com/parka-neko-michra/sets/soundsuites-ep",
-    "artistUrl": "https://soundcloud.com/parka-neko-michra",
-    "labelUrl": null,
-    "artwork": "https://i1.sndcdn.com/artworks-7cDa76120N7BGPXW-oX2UTA-t500x500.jpg",
-    "releaseDate": "2026-11-07",
-    "trackCount": 7,
-    "duration": 1004,
-    "type": "EP",
-    "tracks": [
-     {
-      "id": 2418520782,
-      "title": "intrapersonal",
-      "artist": "parka neko michra",
-      "url": "https://soundcloud.com/parka-neko-michra/intrapersonal",
-      "duration": 167,
-      "playable": true
-     },
-     {
-      "id": 2418999171,
-      "title": "sea men",
-      "artist": "parka neko michra",
-      "url": "https://soundcloud.com/parka-neko-michra/sea-men",
-      "duration": 135,
-      "playable": true
-     },
-     {
-      "id": 2423383458,
-      "title": "make me feel",
-      "artist": "parka neko michra",
-      "url": "https://soundcloud.com/parka-neko-michra/make-me-feel",
-      "duration": 192,
-      "playable": true
-     },
-     {
-      "id": 2424445089,
-      "title": "filter nautilus",
-      "artist": "parka neko michra",
-      "url": "https://soundcloud.com/parka-neko-michra/nautilu",
-      "duration": 116,
-      "playable": true
-     },
-     {
-      "id": 2433909657,
-      "title": "lumen",
-      "artist": "parka neko michra",
-      "url": "https://soundcloud.com/parka-neko-michra/lumen",
-      "duration": 226,
-      "playable": true
-     },
-     {
-      "id": 2433918771,
-      "title": null,
-      "artist": "",
-      "url": null,
-      "duration": null,
-      "playable": true
-     },
-     {
-      "id": 2433928566,
-      "title": null,
-      "artist": "",
-      "url": null,
-      "duration": null,
-      "playable": true
-     }
-    ],
-    "shows": [
-     {
-      "number": 250,
-      "tracks": [
-       "2418520782"
-      ]
-     }
-    ],
-    "playedTracks": 1,
-    "credits": [
-     "parka neko michra"
     ],
     "year": 2026
    },
@@ -8001,8 +7910,8 @@
     "kind": "track",
     "scId": "2432890002",
     "title": "WOW!!!! So many Golden Chests!!!!!!!!!!!!!!!!!!!",
-    "artist": "𝒞. 𝐹.",
-    "account": "𝒞. 𝐹.",
+    "artist": "𝒞𝒾𝑜𝒸𝒾𝒶𝓇𝒾𝒶𝓃 𝐹𝑜𝓁𝓀𝓈𝓉𝒶𝓇",
+    "account": "𝒞𝒾𝑜𝒸𝒾𝒶𝓇𝒾𝒶𝓃 𝐹𝑜𝓁𝓀𝓈𝓉𝒶𝓇",
     "label": null,
     "labelFrom": null,
     "url": "https://soundcloud.com/ciociarianfolkstar00/wow-so-many-golden-chests",
@@ -9469,6 +9378,79 @@
     "year": 2026
    },
    {
+    "key": "bc:a:3148654056",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "3148654056",
+    "trackId": "203138771",
+    "title": "ToySoldier - Recital",
+    "artist": "ToySoldier",
+    "account": "Muzik",
+    "label": "Muzik",
+    "labelFrom": "tag",
+    "url": "https://muzik-label.bandcamp.com/album/toysoldier-recital",
+    "artistUrl": null,
+    "labelUrl": "https://muzik-label.bandcamp.com",
+    "artwork": "https://f4.bcbits.com/img/a1846361508_16.jpg",
+    "releaseDate": "2026-10-20",
+    "trackCount": 4,
+    "duration": 471,
+    "type": "EP",
+    "tracks": [
+     {
+      "id": 203138771,
+      "title": "Forgiveness",
+      "artist": "",
+      "url": "https://muzik-label.bandcamp.com/track/forgiveness",
+      "duration": 97,
+      "playable": true
+     },
+     {
+      "id": 635235998,
+      "title": "Take Me Home",
+      "artist": "",
+      "url": "https://muzik-label.bandcamp.com/track/take-me-home",
+      "duration": 136,
+      "playable": true
+     },
+     {
+      "id": 934501000,
+      "title": "Burdened by images",
+      "artist": "",
+      "url": "https://muzik-label.bandcamp.com/track/burdened-by-images",
+      "duration": 104,
+      "playable": true
+     },
+     {
+      "id": 2853326965,
+      "title": "Terminal Beach",
+      "artist": "",
+      "url": "https://muzik-label.bandcamp.com/track/terminal-beach",
+      "duration": 134,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 250,
+      "tracks": [
+       "635235998"
+      ]
+     }
+    ],
+    "playedTracks": 1,
+    "credits": [
+     "ToySoldier"
+    ],
+    "year": 2026,
+    "scProfiles": [
+     {
+      "name": "Muzik",
+      "url": "https://soundcloud.com/muzik_label"
+     }
+    ]
+   },
+   {
     "key": "bc:a:3007317970",
     "source": "bandcamp",
     "kind": "album",
@@ -10360,6 +10342,48 @@
     "year": 2026
    },
    {
+    "key": "sc:t:2418520782",
+    "source": "soundcloud",
+    "kind": "track",
+    "scId": "2418520782",
+    "title": "intrapersonal",
+    "artist": "parka neko michra",
+    "account": "parka neko michra",
+    "label": null,
+    "labelFrom": null,
+    "url": "https://soundcloud.com/parka-neko-michra/intrapersonal",
+    "artistUrl": "https://soundcloud.com/parka-neko-michra",
+    "labelUrl": null,
+    "artwork": "https://i1.sndcdn.com/artworks-CTIx9yn7kAHPk9rI-fzp2Kg-t500x500.jpg",
+    "releaseDate": "2026-10-14",
+    "trackCount": 1,
+    "duration": 167,
+    "type": "single",
+    "tracks": [
+     {
+      "id": 2418520782,
+      "title": "intrapersonal",
+      "artist": "parka neko michra",
+      "url": "https://soundcloud.com/parka-neko-michra/intrapersonal",
+      "duration": 167,
+      "playable": true
+     }
+    ],
+    "shows": [
+     {
+      "number": 250,
+      "tracks": [
+       "2418520782"
+      ]
+     }
+    ],
+    "playedTracks": 1,
+    "credits": [
+     "parka neko michra"
+    ],
+    "year": 2026
+   },
+   {
     "key": "bc:a:3008188927",
     "source": "bandcamp",
     "kind": "album",
@@ -10869,7 +10893,7 @@
     "url": "https://soundcloud.com/valuablescholar/staircase",
     "artistUrl": "https://soundcloud.com/valuablescholar",
     "labelUrl": null,
-    "artwork": "https://i1.sndcdn.com/artworks-OrYWr7jkav3aMrUb-4e1oGw-t500x500.jpg",
+    "artwork": "https://i1.sndcdn.com/artworks-MSEfb79O8QrtGywD-RdnoUQ-t500x500.jpg",
     "releaseDate": "2026-10-10",
     "trackCount": 1,
     "duration": 116,
@@ -10878,7 +10902,7 @@
      {
       "id": 2416561878,
       "title": "Staircase",
-      "artist": "",
+      "artist": "ValuableScholar",
       "url": "https://soundcloud.com/valuablescholar/staircase",
       "duration": 116,
       "playable": true
@@ -10905,7 +10929,7 @@
     "scId": "2416445697",
     "title": "figuring out who i am٩(̾●̮̮̃̾•̃̾)۶٩(̾●̮̮̃̾•̃̾)۶٩(̾●̮̮̃̾•̃̾)۶٩(̾●̮̮̃̾•̃̾)۶٩(̾●̮̮̃̾•̃̾)۶٩(̾●̮̮̃̾•̃̾)۶٩(̾●̮̮̃̾•̃̾)۶becoming something new before time gets me i like to get hypnotized c[○┬●]כ c[○┬●]כ c[○┬●]כ c[○┬●]כ c[○┬●]כ c[○┬●] nice playtime buddyt",
     "artist": "supersheep",
-    "account": "supersheep(◡̀_◡́҂)",
+    "account": "supersheep𓆙𓆙𓆙𖠌",
     "label": null,
     "labelFrom": null,
     "url": "https://soundcloud.com/supersheepworms/figuring-out-who-i-am-o-o-o-o",
@@ -11105,48 +11129,6 @@
     "playedTracks": 1,
     "credits": [
      "YNO"
-    ],
-    "year": 2026
-   },
-   {
-    "key": "sc:t:2413343829",
-    "source": "soundcloud",
-    "kind": "track",
-    "scId": "2413343829",
-    "title": "ti ne veš kje je tvoje mesto cluny",
-    "artist": "rne",
-    "account": "rne",
-    "label": null,
-    "labelFrom": null,
-    "url": "https://soundcloud.com/burekzazajtrk/ti-ne-ves-kje-je-tvoje-mesto",
-    "artistUrl": "https://soundcloud.com/burekzazajtrk",
-    "labelUrl": null,
-    "artwork": "https://i1.sndcdn.com/artworks-XzZuKDQYHy9SpUXL-bGLqMQ-t500x500.jpg",
-    "releaseDate": "2026-10-05",
-    "trackCount": 1,
-    "duration": 121,
-    "type": "single",
-    "tracks": [
-     {
-      "id": 2413343829,
-      "title": "ti ne veš kje je tvoje mesto cluny",
-      "artist": "rne",
-      "url": "https://soundcloud.com/burekzazajtrk/ti-ne-ves-kje-je-tvoje-mesto",
-      "duration": 121,
-      "playable": true
-     }
-    ],
-    "shows": [
-     {
-      "number": 249,
-      "tracks": [
-       "2413343829"
-      ]
-     }
-    ],
-    "playedTracks": 1,
-    "credits": [
-     "rne"
     ],
     "year": 2026
    },
@@ -12256,48 +12238,6 @@
     "playedTracks": 1,
     "credits": [
      "хмора"
-    ],
-    "year": 2026
-   },
-   {
-    "key": "sc:t:2404811436",
-    "source": "soundcloud",
-    "kind": "track",
-    "scId": "2404811436",
-    "title": "yume",
-    "artist": "jumango",
-    "account": "jumango",
-    "label": null,
-    "labelFrom": null,
-    "url": "https://soundcloud.com/jumang4423/yuumee",
-    "artistUrl": "https://soundcloud.com/jumang4423",
-    "labelUrl": null,
-    "artwork": "https://i1.sndcdn.com/artworks-jdyniPGVZzAu9ULy-i0FHpQ-t500x500.jpg",
-    "releaseDate": "2026-09-21",
-    "trackCount": 1,
-    "duration": 157,
-    "type": "single",
-    "tracks": [
-     {
-      "id": 2404811436,
-      "title": "yume",
-      "artist": "jumango",
-      "url": "https://soundcloud.com/jumang4423/yuumee",
-      "duration": 157,
-      "playable": true
-     }
-    ],
-    "shows": [
-     {
-      "number": 248,
-      "tracks": [
-       "2404811436"
-      ]
-     }
-    ],
-    "playedTracks": 1,
-    "credits": [
-     "jumango"
     ],
     "year": 2026
    },
@@ -18822,8 +18762,8 @@
     "account": "z",
     "label": null,
     "labelFrom": null,
-    "url": "https://soundcloud.com/zombiebasketball/ad21412412",
-    "artistUrl": "https://soundcloud.com/zombiebasketball",
+    "url": "https://soundcloud.com/z00o1/ad21412412",
+    "artistUrl": "https://soundcloud.com/z00o1",
     "labelUrl": null,
     "artwork": "https://i1.sndcdn.com/artworks-cGUCv14KArzjAzcI-PJDyWQ-t500x500.jpg",
     "releaseDate": "2026-07-08",
@@ -18835,7 +18775,7 @@
       "id": 2355928262,
       "title": "🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸🛸",
       "artist": "zombie basketball",
-      "url": "https://soundcloud.com/zombiebasketball/ad21412412",
+      "url": "https://soundcloud.com/z00o1/ad21412412",
       "duration": 66,
       "playable": true
      }
@@ -23110,45 +23050,6 @@
     ]
    },
    {
-    "key": "bc:a:3799102483",
-    "source": "bandcamp",
-    "kind": "album",
-    "albumId": "3799102483",
-    "trackId": "810807776",
-    "title": "Anything I touch I bruised",
-    "artist": "Bruised SpringsTeen feat. DJ Torpedo",
-    "account": "Señor Service",
-    "label": "Señor Service",
-    "labelFrom": "account",
-    "url": "https://senorservice.bandcamp.com/album/anything-i-touch-i-bruised",
-    "artistUrl": null,
-    "labelUrl": "https://senorservice.bandcamp.com",
-    "artwork": "https://f4.bcbits.com/img/a1595912289_16.jpg",
-    "releaseDate": "2026-05-22",
-    "trackCount": 1,
-    "duration": 110,
-    "type": "single",
-    "tracks": [
-     {
-      "id": 810807776,
-      "title": "Anything I touch I bruised",
-      "artist": "",
-      "url": "https://senorservice.bandcamp.com/track/anything-i-touch-i-bruised",
-      "duration": 110,
-      "playable": true
-     }
-    ],
-    "shows": [
-     {
-      "number": 239,
-      "tracks": []
-     }
-    ],
-    "playedTracks": 1,
-    "credits": [],
-    "year": 2026
-   },
-   {
     "key": "bc:a:461624552",
     "source": "bandcamp",
     "kind": "album",
@@ -24813,77 +24714,6 @@
       "artist": "",
       "url": "https://awaport.bandcamp.com/track/charades-your-iphone-8-is-dead-remix",
       "duration": 182,
-      "playable": true
-     }
-    ],
-    "shows": [
-     {
-      "number": 238,
-      "tracks": []
-     }
-    ],
-    "playedTracks": 1,
-    "credits": [],
-    "year": 2026
-   },
-   {
-    "key": "bc:a:2082944026",
-    "source": "bandcamp",
-    "kind": "album",
-    "albumId": "2082944026",
-    "trackId": "4098358853",
-    "title": "orc tape to drop fw this tape dude seriously fw this tape why not man just fw it fr🧟🏀TEAMZOMBIE tape to drop (((( ( (( ( im movin wayy SHOUTOUT 3c for the cover we gon do this n im not failin yeh go follow my ig",
-    "artist": "Zombie Basketball",
-    "account": "Zombie Basketball",
-    "label": null,
-    "labelFrom": null,
-    "url": "https://zombiebasketball.bandcamp.com/album/orc-tape-to-drop-fw-this-tape-dude-seriously-fw-this-tape-why-not-man-just-fw-it-fr-teamzombie-tape-to-drop-im-movin-wayy-shoutout-3c-for-the-cover-we-gon-do-this-n-im-not-failin-yeh-go-follow-my",
-    "artistUrl": "https://zombiebasketball.bandcamp.com",
-    "labelUrl": null,
-    "artwork": "https://f4.bcbits.com/img/a3092807528_16.jpg",
-    "releaseDate": "2026-05-01",
-    "trackCount": 5,
-    "duration": 455,
-    "type": "EP",
-    "tracks": [
-     {
-      "id": 4098358853,
-      "title": "frankenstein emojis. Prod Me Page 6 | Fright Images | Free Vectors, Stock Photos & PSD The Frankenstein emoji represents a green, scary creature symbolizing monsters, horror, and scientific experimentation. The Frankenstein emoji depicts a green, monstr",
-      "artist": "",
-      "url": "https://zombiebasketball.bandcamp.com/track/frankenstein-emojis-prod-me-page-6-fright-images-free-vectors-stock-photos-psd-the-frankenstein-emoji-represents-a-green-scary-creature-symbolizing-monsters-horror-and-scientific-experimentation",
-      "duration": 130,
-      "playable": true
-     },
-     {
-      "id": 24207116,
-      "title": "i b lookinu p my name but non really come up so it dont rlly matter ngl im js seeing wassup w wtv used tk's mel go fw traykoolin go fw me https://instagram.com/orchead420 https://www.instagram.com/traykoolinn",
-      "artist": "",
-      "url": "https://zombiebasketball.bandcamp.com/track/i-b-lookinu-p-my-name-but-non-really-come-up-so-it-dont-rlly-matter-ngl-im-js-seeing-wassup-w-wtv-used-tks-mel-go-fw-traykoolin-go-fw-me-https-instagram-com-orchead420-https-www-instagram-com-tra",
-      "duration": 87,
-      "playable": true
-     },
-     {
-      "id": 202663914,
-      "title": "mino xae is a multifaceted societal issue plaguing every1 around me n i hav my faults but u need to understand there is a zenith of negativity trapped within an individual undercover in a virtual society anyways big rochead420 go fw me",
-      "artist": "",
-      "url": "https://zombiebasketball.bandcamp.com/track/mino-xae-is-a-multifaceted-societal-issue-plaguing-every1-around-me-n-i-hav-my-faults-but-u-need-to-understand-there-is-a-zenith-of-negativity-trapped-within-an-individual-undercover-in-a-virtual",
-      "duration": 89,
-      "playable": true
-     },
-     {
-      "id": 2708686198,
-      "title": "﴾◣.,,.◢﴿ - ion kno what to name this i was laid up out the crib texting santana tellin him to send me somn to drop shoutout big bro for clutching it up for me this prod me n him go fw my bro thats day 1 ong",
-      "artist": "",
-      "url": "https://zombiebasketball.bandcamp.com/track/ion-kno-what-to-name-this-i-was-laid-up-out-the-crib-texting-santana-tellin-him-to-send-me-somn-to-drop-shoutout-big-bro-for-clutching-it-up-for-me-this-prod-me-n-him-go-fw-my-bro-thats-day-1-ong",
-      "duration": 65,
-      "playable": true
-     },
-     {
-      "id": 2013764059,
-      "title": "6fig - mouth box (Prod orc n kita) https://www.instagram.com/6figpunkin/ + https://www.instagram.com/orchead420/ + https://www.instagram.com/kita1x/",
-      "artist": "",
-      "url": "https://zombiebasketball.bandcamp.com/track/6fig-mouth-box-prod-orc-n-kita-https-www-instagram-com-6figpunkin-https-www-instagram-com-orchead420-https-www-instagram-com-kita1x",
-      "duration": 84,
       "playable": true
      }
     ],
@@ -28208,49 +28038,6 @@
     "year": 2026
    },
    {
-    "key": "bc:t:4097474195",
-    "source": "bandcamp",
-    "kind": "track",
-    "albumId": null,
-    "trackId": "4097474195",
-    "title": "orchead420 - #robots",
-    "artist": "orchead420",
-    "account": "Zombie Basketball",
-    "label": "Zombie Basketball",
-    "labelFrom": "account",
-    "url": "https://zombiebasketball.bandcamp.com/track/robots",
-    "artistUrl": null,
-    "labelUrl": "https://zombiebasketball.bandcamp.com",
-    "artwork": "https://f4.bcbits.com/img/a1379247329_16.jpg",
-    "releaseDate": "2026-03-26",
-    "trackCount": 1,
-    "duration": 140,
-    "type": "single",
-    "tracks": [
-     {
-      "id": 4097474195,
-      "title": "orchead420 - #robots",
-      "artist": "orchead420",
-      "url": "https://zombiebasketball.bandcamp.com/track/robots",
-      "duration": 140,
-      "playable": true
-     }
-    ],
-    "shows": [
-     {
-      "number": 236,
-      "tracks": [
-       "4097474195"
-      ]
-     }
-    ],
-    "playedTracks": 1,
-    "credits": [
-     "orchead420"
-    ],
-    "year": 2026
-   },
-   {
     "key": "bc:a:29051778",
     "source": "bandcamp",
     "kind": "album",
@@ -28427,8 +28214,8 @@
     "trackId": "1028339051",
     "title": "\"lyserian little one screams their heart out until breathing becomes merely a suggestion\"",
     "artist": "eileen & norway",
-    "account": "focusupo",
-    "label": "focusupo",
+    "account": "allofitsflowers",
+    "label": "allofitsflowers",
     "labelFrom": "account",
     "url": "https://focusupo.bandcamp.com/album/lyserian-little-one-screams-their-heart-out-until-breathing-becomes-merely-a-suggestion",
     "artistUrl": null,
@@ -33739,8 +33526,8 @@
     "account": "z",
     "label": null,
     "labelFrom": null,
-    "url": "https://soundcloud.com/zombiebasketball/camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo",
-    "artistUrl": "https://soundcloud.com/zombiebasketball",
+    "url": "https://soundcloud.com/z00o1/camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo",
+    "artistUrl": "https://soundcloud.com/z00o1",
     "labelUrl": null,
     "artwork": "https://i1.sndcdn.com/artworks-I7TTIwGBoyDCG8lb-XNixeg-t500x500.png",
     "releaseDate": "2026-01-18",
@@ -33752,7 +33539,7 @@
       "id": 2249862890,
       "title": "camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆ camo ☆",
       "artist": "zombie basketball",
-      "url": "https://soundcloud.com/zombiebasketball/camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo",
+      "url": "https://soundcloud.com/z00o1/camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo-camo",
       "duration": 135,
       "playable": true
      }
@@ -33865,8 +33652,8 @@
     "account": "z",
     "label": null,
     "labelFrom": null,
-    "url": "https://soundcloud.com/zombiebasketball/zombie-basketball",
-    "artistUrl": "https://soundcloud.com/zombiebasketball",
+    "url": "https://soundcloud.com/z00o1/zombie-basketball",
+    "artistUrl": "https://soundcloud.com/z00o1",
     "labelUrl": null,
     "artwork": "https://i1.sndcdn.com/artworks-09vuq3WMDmdWTxg2-tObtaQ-t500x500.jpg",
     "releaseDate": "2026-01-16",
@@ -33878,7 +33665,7 @@
       "id": 2248834373,
       "title": "zombie basketball basketball",
       "artist": "zombie basketball",
-      "url": "https://soundcloud.com/zombiebasketball/zombie-basketball",
+      "url": "https://soundcloud.com/z00o1/zombie-basketball",
       "duration": 116,
       "playable": true
      }
@@ -37407,8 +37194,8 @@
     "trackId": "3325070566",
     "title": "Ornamental Hermits",
     "artist": "C.D. Noé",
-    "account": "iriai verden",
-    "label": "iriai verden",
+    "account": "iriai verlag",
+    "label": "iriai verlag",
     "labelFrom": "account",
     "url": "https://iriai.bandcamp.com/album/ornamental-hermits",
     "artistUrl": null,
@@ -39141,7 +38928,10 @@
    "bc:a:3457656995": "in",
    "bc:a:3151470256": "in",
    "bc:a:2040588694": "in",
-   "bc:a:2445551320": "in"
+   "bc:a:2445551320": "in",
+   "bc:a:2549322310": "in",
+   "bc:a:3971355096": "in",
+   "bc:a:4149284413": "in"
   },
   "order": [
    "bc:a:4163463262",
@@ -39196,6 +38986,9 @@
    "bc:a:2776417967",
    "bc:a:2040588694",
    "bc:a:2445551320",
+   "bc:a:2549322310",
+   "bc:a:3971355096",
+   "bc:a:4149284413",
    "bc:a:3313272727",
    "bc:a:3151470256",
    "bc:a:3457656995",
@@ -39211,7 +39004,7 @@
    "bc:a:720533525"
   ],
   "edits": {},
-  "gatheredAt": "2026-12-19T13:36:18.784Z",
+  "gatheredAt": "2026-12-19T13:48:57.020Z",
   "shows": [
    229,
    230,
@@ -39240,10 +39033,10 @@
    253,
    254
   ],
-  "savedAt": 1797687378784,
+  "savedAt": 1797688171127,
   "draftShow": null,
   "draftSig": "a0ec15a39b1dede7",
-  "picksAt": 1797346209602
+  "picksAt": 1797688171127
  },
  "aliases": {
   "groups": [
