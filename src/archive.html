@@ -1996,6 +1996,12 @@
         // the (up to a couple) entries with no logo, until/unless one loads.
         body.querySelectorAll('.seg-marker[data-seg]').forEach((marker) => {
           marker.classList.add('label-list-entry');
+          // On the year-end lists the link hidden in the slashes (the label's / artist's
+          // own page) is drawn LONG, so it's easy to spot — the headings elsewhere cap it
+          // at 4. One link = 30 slashes, several = 12 each; .seg-links still clips on a
+          // narrow screen so the chips keep their place — Matej 2026-12-18
+          const links = marker.querySelectorAll('.seg-links a');
+          links.forEach((a) => { if (/^\/+$/.test(a.textContent)) a.textContent = '/'.repeat(links.length === 1 ? 30 : 12); });
         });
         loadLabelLogos().then((logos) => {
           if (!logos || !Object.keys(logos).length) return;
