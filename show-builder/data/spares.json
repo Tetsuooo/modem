@@ -32,9 +32,37 @@
    "updated": 1796630200969
   },
   {
+   "label": "glint music",
+   "headingSource": "artist",
+   "groupHeading": "angelito",
+   "source": "bandcamp-wishlist",
    "key": "bc:3523193141",
-   "removed": true,
-   "updated": 1797682036844
+   "title": "World tour",
+   "artist": "angelito",
+   "url": "https://angelito17.bandcamp.com/track/world-tour",
+   "artwork": "https://f4.bcbits.com/img/a0390678695_9.jpg",
+   "date": "30 Nov 2026 14:05:31 GMT",
+   "releaseDate": "05 Nov 2026 00:00:00 GMT",
+   "previouslyPlayed": null,
+   "groupKey": "bc:3438371385",
+   "groupLabel": "angelito",
+   "fromRelease": "bc:3438371385",
+   "labelChecked": true,
+   "albumId": 3438371385,
+   "trackId": 3523193141,
+   "duration": 131,
+   "featured": false,
+   "scPlay": 2399151348,
+   "scMeta": {
+    "title": "World tour",
+    "user": "glint music",
+    "permalink": "https://soundcloud.com/divineglintmusic/world-tour-10",
+    "artwork": "https://i1.sndcdn.com/artworks-mNyI90mKryrwXSOy-zAcnaA-large.jpg",
+    "duration": 131
+   },
+   "spareAt": 1797681766468,
+   "fromShow": "254",
+   "updated": 1797682805605
   },
   {
    "key": "sc:2445227307",
