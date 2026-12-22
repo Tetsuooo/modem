@@ -39137,6 +39137,80 @@
     "playedTracks": 0,
     "addedByHand": true,
     "year": 2026
+   },
+   {
+    "key": "sc:p:2201988008",
+    "source": "soundcloud",
+    "kind": "set",
+    "scId": "2201988008",
+    "setType": "album",
+    "title": "Bruised SpringsTeen - it will Never hatch",
+    "artist": "Bruised SpringsTeen",
+    "account": "Bruised SpringsTeen",
+    "label": null,
+    "labelFrom": null,
+    "url": "https://soundcloud.com/bruisedst/sets/it-will-never-hatch-1",
+    "artistUrl": "https://soundcloud.com/bruisedst",
+    "labelUrl": null,
+    "artwork": "https://i1.sndcdn.com/artworks-ARCHfiICGZW5jq2z-rJuiaw-t500x500.jpg",
+    "releaseDate": "2026-03-06",
+    "trackCount": 6,
+    "duration": 750,
+    "type": "LP",
+    "tracks": [
+     {
+      "id": 2278577402,
+      "title": "Bruised SpringsTeen - It will Never hatch - 01 sHkeet",
+      "artist": "Bruised SpringsTeen",
+      "url": "https://soundcloud.com/bruisedst/bruised-springsteen-it-will-never-hatch-01-shkeet-1",
+      "duration": 27,
+      "playable": true
+     },
+     {
+      "id": 2278577405,
+      "title": "Bruised SpringsTeen - It will Never hatch - 02 ˙𐃷˙𓆇 🥚",
+      "artist": "Bruised SpringsTeen",
+      "url": "https://soundcloud.com/bruisedst/bruised-springsteen-it-will-never-hatch-02-2",
+      "duration": 175,
+      "playable": true
+     },
+     {
+      "id": 2278577399,
+      "title": "Bruised SpringsTeen - It will Never hatch - 03 🚫 🫦",
+      "artist": "Bruised SpringsTeen",
+      "url": "https://soundcloud.com/bruisedst/bruised-springsteen-it-will-never-hatch-03-3",
+      "duration": 121,
+      "playable": true
+     },
+     {
+      "id": 2278577411,
+      "title": "Bruised SpringsTeen - It will Never hatch - 04 cuckoo ૮(•͈⌔•͈)ა swindle",
+      "artist": "Bruised SpringsTeen",
+      "url": "https://soundcloud.com/bruisedst/bruised-springsteen-it-will-never-hatch-04-cuckoo-8a-swindle-4",
+      "duration": 153,
+      "playable": true
+     },
+     {
+      "id": 2282988866,
+      "title": "Bruised SpringsTeen - It will Never hatch - 05 ̅t̅̅h̅̅e̅ ̅ gяｅ𝐚丅 ̾ᗪ𝐚z̾̾e̾",
+      "artist": "Señor Service",
+      "url": "https://soundcloud.com/bruisedst/bruised-springsteen-it-will",
+      "duration": 126,
+      "playable": true
+     },
+     {
+      "id": 2278577408,
+      "title": null,
+      "artist": "",
+      "url": null,
+      "duration": null,
+      "playable": true
+     }
+    ],
+    "shows": [],
+    "playedTracks": 0,
+    "addedByHand": true,
+    "year": 2026
    }
   ],
   "decisions": {
@@ -39211,7 +39285,8 @@
    "bc:a:2359584130": "in",
    "bc:a:585049950": "in",
    "bc:a:3148654056": "in",
-   "bc:a:4290135981": "in"
+   "bc:a:4290135981": "in",
+   "sc:p:2201988008": "in"
   },
   "order": [
    "bc:a:4163463262",
@@ -39260,10 +39335,11 @@
    "bc:a:3263860235",
    "bc:a:668453289",
    "bc:a:3488410627",
-   "bc:a:2445551320",
+   "sc:p:2201988008",
    "bc:a:2549322310",
    "bc:a:3971355096",
    "bc:a:3313272727",
+   "bc:a:2445551320",
    "bc:a:1279628895",
    "bc:a:2776417967",
    "bc:a:3995800564",
@@ -39317,10 +39393,10 @@
    253,
    254
   ],
-  "savedAt": 1797870997308,
+  "savedAt": 1797943653468,
   "draftShow": null,
   "draftSig": "a0ec15a39b1dede7",
-  "picksAt": 1797870997308
+  "picksAt": 1797943653468
  },
  "aliases": {
   "groups": [
