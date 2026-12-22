@@ -25,7 +25,7 @@
       "url": "https://radiostudent.si/glasba/modem/modem-254",
       "date": "21. 12. 2026",
       "cover": "/assets/modem_covers/modem254.webp",
-      "mp3": null,
+      "mp3": "https://radiostudent.si/sites/default/files/posnetki/modem/2026-12-21-modem-modem-254.mp3",
       "soundcloud": {
         "track": "https://soundcloud.com/modemodemodem/modem-254",
         "api": "https://api.soundcloud.com/tracks/2460144324",
