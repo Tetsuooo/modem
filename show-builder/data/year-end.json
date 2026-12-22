@@ -39211,6 +39211,112 @@
     "playedTracks": 0,
     "addedByHand": true,
     "year": 2026
+   },
+   {
+    "key": "bc:a:452442889",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "452442889",
+    "trackId": "177053078",
+    "title": "La malinconia del Grande Drago Tartaruga",
+    "artist": "edeF.",
+    "account": "edeF.",
+    "label": null,
+    "labelFrom": null,
+    "url": "https://edef.bandcamp.com/album/la-malinconia-del-grande-drago-tartaruga",
+    "artistUrl": "https://edef.bandcamp.com",
+    "labelUrl": null,
+    "artwork": "https://f4.bcbits.com/img/a1034979823_16.jpg",
+    "releaseDate": "2026-04-29",
+    "trackCount": 10,
+    "duration": 2119,
+    "type": "LP",
+    "tracks": [
+     {
+      "id": 1032088573,
+      "title": "Above the roofline like antennas",
+      "artist": "",
+      "url": "https://edef.bandcamp.com/track/above-the-roofline-like-antennas",
+      "duration": 184,
+      "playable": true
+     },
+     {
+      "id": 781825352,
+      "title": "FURNISHED WITH RHYTHM & LIGHTNESS",
+      "artist": "",
+      "url": "https://edef.bandcamp.com/track/furnished-with-rhythm-lightness",
+      "duration": 151,
+      "playable": true
+     },
+     {
+      "id": 177053078,
+      "title": "I wish I could be your telescope",
+      "artist": "",
+      "url": "https://edef.bandcamp.com/track/i-wish-i-could-be-your-telescope",
+      "duration": 195,
+      "playable": true
+     },
+     {
+      "id": 2577003392,
+      "title": "Sunlit with a full library I",
+      "artist": "",
+      "url": "https://edef.bandcamp.com/track/sunlit-with-a-full-library-i",
+      "duration": 240,
+      "playable": true
+     },
+     {
+      "id": 1044178804,
+      "title": "Be Machine",
+      "artist": "",
+      "url": "https://edef.bandcamp.com/track/be-machine",
+      "duration": 146,
+      "playable": true
+     },
+     {
+      "id": 1791885982,
+      "title": "Walking in discrete units",
+      "artist": "",
+      "url": "https://edef.bandcamp.com/track/walking-in-discrete-units",
+      "duration": 224,
+      "playable": true
+     },
+     {
+      "id": 1665343785,
+      "title": "Golden City, a magenta dot.",
+      "artist": "",
+      "url": "https://edef.bandcamp.com/track/golden-city-a-magenta-dot",
+      "duration": 242,
+      "playable": true
+     },
+     {
+      "id": 4175425246,
+      "title": "Evergreen wardrobe",
+      "artist": "",
+      "url": "https://edef.bandcamp.com/track/evergreen-wardrobe-2",
+      "duration": 237,
+      "playable": true
+     },
+     {
+      "id": 874907136,
+      "title": "20 1 18 20 1",
+      "artist": "",
+      "url": "https://edef.bandcamp.com/track/20-1-18-20-1",
+      "duration": 70,
+      "playable": true
+     },
+     {
+      "id": 2300013376,
+      "title": "My Robotic Skills Failed The Day The World Went Away",
+      "artist": "",
+      "url": "https://edef.bandcamp.com/track/my-robotic-skills-failed-the-day-the-world-went-away",
+      "duration": 430,
+      "playable": true
+     }
+    ],
+    "shows": [],
+    "playedTracks": 0,
+    "addedByHand": true,
+    "year": 2026
    }
   ],
   "decisions": {
@@ -39287,7 +39393,8 @@
    "bc:a:3148654056": "in",
    "bc:a:4290135981": "in",
    "sc:p:2201988008": "in",
-   "bc:a:1016997834": "in"
+   "bc:a:1016997834": "in",
+   "bc:a:452442889": "in"
   },
   "order": [
    "bc:a:4163463262",
@@ -39363,7 +39470,8 @@
    "bc:a:839427358",
    "bc:a:720533525",
    "sc:p:2294591778",
-   "bc:a:29051778"
+   "bc:a:29051778",
+   "bc:a:452442889"
   ],
   "edits": {},
   "gatheredAt": "2026-12-19T13:48:57.020Z",
@@ -39395,10 +39503,10 @@
    253,
    254
   ],
-  "savedAt": 1797944605851,
+  "savedAt": 1797945054830,
   "draftShow": null,
   "draftSig": "a0ec15a39b1dede7",
-  "picksAt": 1797944605851
+  "picksAt": 1797945054830
  },
  "aliases": {
   "groups": [
