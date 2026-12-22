@@ -284,4 +284,6 @@
       host().innerHTML = `<div class="errors">could not load the tracklists: ${esc(e.message || e)}</div>`;
     }
   };
+  // the tab the page reopened on (switchTab ran before this file loaded) — it stayed on "Loading…"
+  if (document.getElementById('panel-times') && !document.getElementById('panel-times').hidden) window.timesTabActivated();
 })();

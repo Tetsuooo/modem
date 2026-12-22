@@ -1,0 +1,275 @@
+/* The builder on the Surface as a tablet. Two separate things, loaded after tools.css:
+
+   1. NARROW / UPRIGHT WINDOW (by the window's width alone, mouse or finger). Under 1250 px
+      the header wraps: title and Sync on one row, the tabs on a second row that scrolls
+      sideways (twelve tabs no longer fit in one). Under 1000 px (the Surface upright)
+      Arrange's side box becomes a bar across the top, Covers puts the picture above its
+      layers, Year-end's rows stay inside the window.
+      A wide window (the PC, the Surface on its side at 200 %) is untouched.
+
+   2. html.touch (public/touch.js: a finger is the main pointer — keyboard off or folded
+      back; ?touch=1 / ?touch=0 by hand): bigger things to press, no hover-only bits.
+      With a mouse or trackpad nothing here applies.
+
+   The Covers layer list keeps its own touch sizes from index.html (toned down on
+   2026-10-24, "36-px buttons were too big"), so it isn't enlarged again here. */
+
+/* Community's wide tables: when the window is narrower than their columns need, they scroll
+   sideways inside their own frame (the right-hand columns used to be cut off, out of reach).
+   No media query: a window wide enough for the columns never gets a scroll bar. */
+.cl-table, .cl-past { overflow-x: auto; overscroll-behavior-x: contain; }
+.cl-row { min-width: 1170px; }
+.cl-prow { min-width: 1045px; }
+.cl-prow.cl-srow { min-width: 1070px; }
+.cl-row.st-row, .cl-prow.st-row { min-width: max-content; }
+
+/* ============================ 1. narrow / upright ============================ */
+@media (max-width: 1250px) {
+  html, body { overflow-x: clip; } /* nothing may push the page sideways */
+  header { flex-wrap: wrap; gap: 6px 12px; padding: 10px 14px 0; }
+  header h1 { order: 0; white-space: nowrap; }
+  .header-actions { order: 1; }
+  /* the tabs: one row under the title that scrolls sideways (touch.js keeps the open one in view) */
+  .tabs {
+    order: 2; flex: 1 0 100%; min-width: 0; gap: 4px; overflow-x: auto; overscroll-behavior-x: contain;
+    scrollbar-width: none; margin: 0 -14px; padding: 0 14px;
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 14px, #000 calc(100% - 28px), transparent 100%);
+            mask-image: linear-gradient(to right, transparent 0, #000 14px, #000 calc(100% - 28px), transparent 100%);
+  }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab-btn { flex: none; white-space: nowrap; padding: 8px 9px; }
+  .tab-panel { padding: 14px; }
+  .errors, .restart-banner { padding-left: 14px; padding-right: 14px; }
+
+  /* things that stick under the header: it is taller here (--header-h from touch.js) */
+  .tt-player, .arrange-sidebar, .pick-bar { top: var(--header-h, 92px); }
+}
+
+@media (max-width: 1000px) {
+  /* Scan: the "add by link" box takes its own line when there's no room beside the button */
+  #panel-scan .actions .add-link { flex: 1 1 320px; margin-left: 0; }
+  #panel-scan .actions .add-link input { flex: 1; width: auto; min-width: 0; }
+
+  /* Arrange: the side box becomes a bar across the top that stays in view */
+  .arrange-layout { flex-direction: column; gap: 10px; }
+  .arrange-main { width: 100%; flex: none; }
+  .arrange-sidebar {
+    flex: none; width: 100%; top: var(--header-h, 92px); z-index: 4;
+    display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; padding: 8px 12px;
+    box-shadow: 0 6px 12px -6px rgba(0, 0, 0, .7);
+  }
+  .arrange-sidebar > .arrange-sidebar-label { margin: 0; }
+  .arrange-sidebar .undo-redo-row,
+  .arrange-sidebar .compact-toggle,
+  .arrange-sidebar .sc-sidebar-block { margin: 0; padding: 0; border: 0; }
+  .arrange-sidebar .undo-redo-row { margin-left: auto; }
+  .arrange-sidebar .undo-redo-row button { flex: none; padding: 5px 12px; }
+  .arrange-sidebar .sc-sidebar-block { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .arrange-sidebar .sc-sidebar-block .arrange-sidebar-label { display: none; }
+  .arrange-sidebar .sc-sidebar-block button { width: auto; padding: 5px 12px; }
+  .arrange-sidebar #scFindStatus { margin: 0; }
+  .arrange-sidebar #scFindStatus:empty, .arrange-sidebar #scSummary:empty { display: none; }
+  /* several tracks ticked: their bar sits at the bottom of the window, by the thumb */
+  .pick-bar {
+    position: fixed; top: auto; left: 10px; right: 10px; bottom: 10px; z-index: 6; margin: 0;
+    padding: 8px 12px; box-shadow: 0 6px 22px rgba(0, 0, 0, .7);
+  }
+  #panel-arrange { padding-bottom: 84px; }
+  .sc-line .sc-what { max-width: 100%; flex: 0 1 auto; }
+
+  .cl-cols { grid-template-columns: 1fr; }
+  .cl-links input, .cl-fixform input.sc-input, .cl-fixform .cl-fixnote input.sc-input { width: min(260px, 70vw); }
+  /* Year-end list, stacked: one column no wider than the window (a plain "1fr" grew with its
+     longest row and pushed the buttons at the right out of reach) */
+  .ye-cols { grid-template-columns: minmax(0, 1fr); }
+  .ye-bar .sc-input { min-width: 0; }
+  .ye-editor { grid-template-columns: repeat(2, minmax(0, 1fr)); padding-left: 10px; }
+  .ye-tracks, .ye-item .ye-tracks { padding-left: 10px; }
+  .se-ttitle { max-width: none; flex: 0 1 auto; min-width: 0; }
+  .se-tcred { flex: 1 1 0; min-width: 0; }
+  .preview-frame { padding-left: 8px; }
+}
+
+/* Covers, upright: the picture on top (it stays in view), then Adjust, then the layers */
+@media (max-width: 1000px) and (orientation: portrait) {
+  .cover-layout { flex-direction: column-reverse; gap: 10px; }
+  .cover-canvas-wrap {
+    flex: none; width: 100%; position: sticky; top: var(--header-h, 92px); z-index: 3;
+    background: #14151a; padding: 4px 0 8px; box-shadow: 0 8px 12px -8px rgba(0, 0, 0, .8);
+  }
+  #coverCanvas { max-height: 44vh; }
+  .cover-sidebar { flex: none; max-width: none; width: 100%; }
+  .cover-sidebar > .cover-section-title, .cover-sidebar > .cover-global-adjust { order: -1; }
+  .cover-layers-scroll { max-height: none; overflow: visible; padding-right: 0; }
+}
+
+/* ================================ 2. touch ================================== */
+html.touch button, html.touch a, html.touch label, html.touch select, html.touch summary { touch-action: manipulation; }
+
+/* --- buttons: the plain ones 40 px, the small in-row ones 36 px --- */
+html.touch button { min-height: 40px; }
+html.touch .tab-btn { min-height: 44px; padding-top: 10px; padding-bottom: 10px; }
+html.touch .toolbar button,
+html.touch .sc-bar button,
+html.touch .sc-line button,
+html.touch .sc-cand-btns button,
+html.touch .tt-row button,
+html.touch .ye-btn,
+html.touch .ye-rescan .ye-btn,
+html.touch .ye-seg-btn,
+html.touch .cl-chip,
+html.touch .cl-fix,
+html.touch .cl-kind,
+html.touch .cl-nolinks,
+html.touch button.cl-in,
+html.touch .pill-btn,
+html.touch .spare-btn,
+html.touch .file-keep-btn,
+html.touch .preview-btn,
+html.touch .mix-zoom button,
+html.touch .undo-redo-row button,
+html.touch .sc-sidebar-block button {
+  min-height: 36px; min-width: 36px; padding: 6px 12px; font-size: 12.5px;
+}
+html.touch .cl-kind, html.touch .cl-fix, html.touch .cl-nolinks, html.touch button.cl-in { min-width: 0; min-height: 32px; padding: 3px 8px; font-size: 11px; }
+/* Invites & lists: a little more room for the columns whose buttons grew */
+html.touch .cl-row:not(.st-row) {
+  grid-template-columns: minmax(230px, 1.5fr) 150px minmax(120px, 1fr) minmax(140px, 1.1fr) 92px 140px minmax(130px, 1.6fr) 56px 170px;
+  min-width: 1330px;
+}
+html.touch .cl-links-cell a { min-width: 34px; padding: 5px 7px; }
+/* Still active? / From the shows: the same for their links and button columns */
+html.touch .cl-prow:not(.st-row):not(.cl-srow) {
+  grid-template-columns: minmax(150px, 1.5fr) 90px 64px 130px 34px 34px 34px 66px 56px minmax(110px, 1fr) 140px 116px;
+  min-width: 1115px;
+}
+html.touch .cl-prow.cl-srow {
+  grid-template-columns: minmax(150px, 1.6fr) 46px 46px 100px 60px 120px 34px 34px 34px 64px minmax(100px, 1fr) 140px 116px;
+  min-width: 1145px;
+}
+html.touch .cl-prow .ye-go { flex-wrap: nowrap; }
+html.touch .mix-zoom button { min-width: 42px; font-size: 16px; }
+html.touch .actions { gap: 10px; }
+html.touch .toolbar, html.touch .sc-bar, html.touch .tg-sub, html.touch .ye-bar, html.touch .ye-head, html.touch .cl-bar { gap: 10px; }
+html.touch .cl-chips { gap: 6px; }
+
+/* --- the little symbol buttons in a row --- */
+html.touch .move-buttons { gap: 2px; }
+html.touch #selected .move-btn,
+html.touch .spare-item .move-btn,
+html.touch .pick-bar .move-btn { min-width: 36px; min-height: 36px; font-size: 15px; padding: 4px; }
+html.touch .remove { min-width: 38px; min-height: 38px; font-size: 22px; padding: 0 6px; }
+html.touch .file-drop-btn { min-width: 36px; min-height: 36px; font-size: 20px; }
+html.touch .name-btn { width: 32px; height: 32px; min-height: 32px; font-size: 16px; }
+html.touch .expand-btn, html.touch .expand-spacer { width: 40px; }
+html.touch .expand-btn { height: 40px; }
+html.touch .ye-move { gap: 4px; }
+html.touch .ye-move button { min-width: 36px; min-height: 36px; padding: 4px 8px; font-size: 14px; }
+html.touch .ye-play { width: 40px; height: 40px; font-size: 14px; }
+html.touch .se-move { gap: 4px; }
+html.touch .se-move .pill-btn { min-width: 34px; min-height: 34px; padding: 0 8px; font-size: 12px; line-height: 1; }
+html.touch .se-chip, html.touch .tg-lab, html.touch .tg-variant { min-height: 34px; font-size: 13px; }
+html.touch .se-chip button, html.touch .tg-lab button { min-width: 30px; min-height: 30px; font-size: 17px; padding: 0 6px; }
+html.touch .se-chips, html.touch .tg-labs, html.touch .tg-cluster .variants, html.touch .tg-list { gap: 8px; }
+html.touch .se-track { padding: 4px 0; gap: 10px; }
+html.touch .se-track img, html.touch .se-track .tg-thumb { width: 30px; height: 30px; }
+
+/* --- links that are buttons --- */
+html.touch .ye-go a,
+html.touch .cl-links-cell a,
+html.touch a.pill-btn,
+html.touch .st-dpick a {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 34px; padding: 5px 11px; font-size: 12px;
+}
+html.touch .st-dpick a { justify-content: flex-start; padding: 5px 0; }
+html.touch .cl-go, html.touch .ye-t-go { display: inline-flex; align-items: center; justify-content: center; min-width: 34px; min-height: 34px; font-size: 15px; }
+html.touch .sc-line a, html.touch .ye-facts a, html.touch .sc-bc .dur a, html.touch .sc-cand-main .dur a { padding: 8px 4px; margin: -8px 0; display: inline-block; }
+
+/* --- tick boxes, round choices --- */
+html.touch .select-hit { padding: 11px; margin: -11px; }
+html.touch .select-hit .selectbox { width: 22px; height: 22px; }
+html.touch .pick-hit { margin: -11px -5px -11px -11px; }
+html.touch .heading-choice { gap: 6px; font-size: 12.5px; margin-top: 5px; }
+html.touch .heading-choice label { padding: 7px 8px 7px 4px; gap: 6px; }
+html.touch .heading-choice input, html.touch .compact-toggle input, html.touch .cl-tog input { width: 20px; height: 20px; margin: 0; }
+html.touch .compact-toggle { min-height: 36px; gap: 8px; }
+
+/* --- fields --- */
+html.touch input[type=text], html.touch input[type=url], html.touch input[type=search], html.touch input[type=number],
+html.touch input:not([type]), html.touch select,
+html.touch .edit-field, html.touch .sc-input, html.touch .tg-input, html.touch .show-num-label input {
+  min-height: 38px; font-size: 14px;
+}
+html.touch .edit-row { gap: 8px; margin-top: 5px; }
+html.touch .name-line { gap: 5px; }
+/* the Community tables are a spreadsheet: a little taller, not a lot */
+html.touch .cl-row input, html.touch .cl-row select { min-height: 34px; font-size: 13px; }
+html.touch .cl-row, html.touch .cl-prow { padding-top: 6px; padding-bottom: 6px; }
+html.touch input[type=range] { min-height: 30px; }
+
+/* --- hover-only things get a look that's simply there --- */
+html.touch .ye-t-go { opacity: 1; }
+html.touch .cl-hand { padding: 5px 10px; font-size: 12px; }
+html.touch .cl-hand b { display: inline; }
+/* "in 2026 ✔" turned into "✕ take off" under the mouse; a finger has no hover, so the ✕ is always shown */
+html.touch button.cl-in:hover { border-color: #2c5a40; color: #7dffb0; background: none; }
+html.touch button.cl-in:hover .cl-in-on { display: inline; }
+html.touch button.cl-in:hover .cl-in-off { display: none; }
+html.touch button.cl-in .cl-in-on::after { content: '  ✕'; color: #ff8a8a; white-space: pre; }
+
+/* --- Scan / Arrange rows --- */
+/* Arrange: the bigger buttons took the room of the artist / label fields (Surface on its side) */
+html.touch #panel-arrange { max-width: 1120px; }
+html.touch .row { padding-top: 8px; padding-bottom: 8px; }
+html.touch .row img { width: 42px; height: 42px; }
+html.touch .subtrack-row { padding-top: 5px; padding-bottom: 5px; }
+/* compact view stays compact: its name fields are only shown there, not typed in */
+html.touch #selected.compact .row { padding: 2px 8px; }
+html.touch #selected.compact .row img { width: 34px; height: 34px; }
+html.touch #selected.compact .edit-field { min-height: 0; font-size: 12.5px; }
+html.touch #selected.compact .edit-row { margin-top: 0; }
+html.touch #selected.compact .spare-btn { padding: 4px 10px; }
+/* the player: a thicker line to grab */
+html.touch .track-player { height: 54px; padding-bottom: 16px; }
+html.touch .scrub-bar, html.touch .track-player:hover .scrub-bar { height: 16px; }
+html.touch #selected.compact .track-player { height: 20px; padding: 0; }
+html.touch #selected.compact .scrub-bar,
+html.touch #selected.compact .track-player:hover .scrub-bar { height: auto; background-size: 100% 7px; }
+html.touch #selected.compact .scrub-fill,
+html.touch #selected.compact .track-player:hover .scrub-fill { height: 7px; }
+html.touch .sc-row { margin-bottom: 12px; }
+html.touch .sc-line { gap: 8px 10px; }
+html.touch .ye-t { padding: 9px 6px; font-size: 13px; }
+html.touch .ye-row { padding: 8px; }
+html.touch .tt-row { padding: 7px 8px; }
+html.touch .tt-timeline { height: 52px; }
+html.touch .tg-merge-row { padding: 8px 10px; }
+
+/* --- Mix: the corners of a clip --- */
+html.touch .mix-ruler { height: 32px; font-size: 11px; }
+html.touch .mix-ruler span { top: 9px; }
+html.touch .mix-clip-mute { min-height: 0; top: 0; left: 14px; padding: 8px 9px; font-size: 13px; }
+html.touch .mix-clip-remove { min-height: 0; top: 0; right: 16px; padding: 6px 9px; font-size: 19px; }
+html.touch .mix-clip-label { padding-left: 50px; padding-right: 50px; font-size: 12px; }
+html.touch .mix-clip-gain { left: 26px; bottom: 5px; padding: 8px 9px; font-size: 12px; }
+html.touch .mix-fade-handle { width: 26px; height: 26px; }
+html.touch .mix-fade-handle::after { top: 5px; width: 11px; height: 11px; box-shadow: 0 0 0 2px rgba(0, 0, 0, .45); }
+html.touch .mix-fade-handle.left::after { left: 3px; }
+html.touch .mix-fade-handle.right::after { right: 3px; }
+html.touch .mix-trim-handle { top: 26px; width: 22px; }
+html.touch .mix-trim-handle::after {
+  content: ''; position: absolute; top: 30%; bottom: 30%; left: 50%; width: 3px; margin-left: -1.5px;
+  border-radius: 2px; background: rgba(255, 255, 255, .35);
+}
+
+/* --- upright and touch: an Arrange row gets a second line for its buttons --- */
+@media (max-width: 900px) {
+  html.touch #selected:not(.compact) .selected-item > .row,
+  html.touch .spare-item > .row { flex-wrap: wrap; row-gap: 4px; }
+  html.touch #selected:not(.compact) .selected-item > .row > .meta,
+  html.touch .spare-item > .row > .meta { flex: 1 1 calc(100% - 150px); }
+  html.touch #selected:not(.compact) .selected-item > .row > .dur,
+  html.touch .spare-item > .row > .dur { margin-left: auto; }
+  html.touch #selected:not(.compact) .selected-item > .row > .remove,
+  html.touch .spare-item > .row > .remove { margin-left: 6px; }
+}

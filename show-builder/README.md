@@ -10,6 +10,36 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
 
 ---
 
+## Where we left off (2026-12-22: the Surface as a tablet — touch and upright)
+
+Only the page changed (`public/touch.css`, `public/touch.js`, two lines in `index.html`, one
+in `timestamps.js`); no server code. A builder that was already running shows its yellow
+"new version" bar: reloading the page is enough, Restart the builder does no harm.
+
+- **Touch mode switches itself on** when a finger is the main pointer (keyboard off or folded
+  back) and off again with the keyboard: buttons 36–40 px, bigger tick boxes and fields, a
+  thicker line to scrub a track by, bigger corners on a Mix clip (mute, ×, volume, fade dots,
+  trim edges), and the things that only showed under the mouse are simply shown (the ✕ on
+  "in 2026 ✔" and "by hand", the ↗ on a Year-end track). With a mouse or trackpad the page
+  is as it was. By hand: add `?touch=1` (always on), `?touch=0` (always off) or `?touch=auto`
+  to the address; it's remembered on that computer. The Covers layer list keeps the sizes you
+  toned down on 10-24.
+- **A narrow window (under 1250 px):** the twelve tabs no longer fit in one row — Sync and
+  Start fresh were pushed off the screen. Now the title and Sync sit on one row and the tabs
+  on a second row that scrolls sideways; the open tab scrolls into view.
+- **Upright (under 1000 px):** Arrange's side box is a bar across the top that stays in view;
+  with touch, a track's move / later / × buttons go on a second line so the name fields keep
+  their room; the bar for ticked tracks sits at the bottom, by the thumb. Covers: the picture
+  on top (it stays while you scroll), then Adjust, then the layers. Year-end list: rows were
+  wider than the window and their buttons out of reach — fixed.
+- **Community tables** scroll sideways inside their own frame when the window is narrower
+  than their columns (the right-hand columns used to be cut off). Any window size.
+- **Tracklist** stayed on "Loading…" when the page reopened on that tab — fixed.
+- **Not changed:** reordering by drag in Arrange is still the browser's own drag (on touch:
+  hold a row, then drag); the ▲▼ buttons are the sure way with a finger.
+- **Checked** with screenshots at the Surface's sizes (768×1152 and 960×1440 upright,
+  1152×768 and 1440×960 on its side) on a read-only copy; **not yet tried with real fingers**.
+
 ## Where we left off (2026-12-08: Sync runs by itself)
 
 - **Why lists didn't show up on the Surface:** nothing was broken. They only travelled when
