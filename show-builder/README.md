@@ -10,6 +10,33 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
 
 ---
 
+## Where we left off (2026-12-22, later: Sync works when both computers have new commits)
+
+- **The Surface's Sync kept failing while the PC's worked.** (Matej: "on PC it says the sync
+  is okay … here on the Surface it says there was an error with the sync".) The Surface had a
+  commit of its own (the touch mode, committed that morning, not pushed) while the PC kept
+  syncing, so both had new commits. Sync set its own files (year-end list, shared draft,
+  community lists…) to GitHub's copies before pulling. That's fine while a computer is only
+  behind, but a real merge refused it: "Your local changes to the following files would be
+  overwritten by merge: community.json shared-draft.json year-end.json". It failed every
+  time, and the touch-mode commit couldn't reach GitHub.
+- Now (`mergeGitHub()` in sync.js) Sync sets those files back to this computer's last commit
+  instead (their merged contents are worked out before and written right after, as always),
+  then merges GitHub in: nothing to do, a fast-forward, or a merge commit. Where both sides
+  changed one of Sync's own files, GitHub's copy is taken for the moment and the merged copy
+  goes over it. A clash in anything else (the same lines of code changed on both computers)
+  is backed out, nothing changes, and Sync says which file: "the same lines of … were
+  changed on this computer and on the other one … ask Claude to sort it out".
+- It went through for real the same afternoon: the builder was restarted (the yellow
+  banner), its Sync on opening merged the touch-mode commit with the PC's 13 Syncs and
+  pushed (`1122215`, `b66d614`). The PC just catches up with its next Sync.
+- Tested in a throwaway copy against a stand-in GitHub, from that afternoon's exact state
+  (17 checks): the Surface's case (merged, pushed, nothing left over), only behind (a
+  fast-forward), both sides changing year-end.json, and a clash in README.md (stops, nothing
+  changed, nothing pushed).
+- Spares: Sync keeps GitHub's order of the spare tracks (as before). The Surface had only
+  reordered them, so it now shows the PC's order.
+
 ## Where we left off (2026-12-22: the Surface as a tablet — touch and upright)
 
 Only the page changed (`public/touch.css`, `public/touch.js`, two lines in `index.html`, one

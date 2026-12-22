@@ -390,6 +390,37 @@ const ARCHIVE_REL = 'src/assets/modem-archive.json';
 
 let syncing = false;
 
+// GitHub's commits in (fetched already): nothing to do when up to date, a fast-forward when
+// this computer is only behind, a merge commit when both have commits of their own. Sync's
+// own files are at this computer's last commit when this runs (see runSync). Where both
+// sides changed one of them, GitHub's copy is taken for now — the merged copy goes over it
+// right after. A clash anywhere else (the same lines of code changed on both computers) is
+// backed out (merge --abort) and stops the Sync with the file names.
+function mergeGitHub(ownFiles) {
+  try {
+    git(['merge', '--no-edit', 'origin/main']);
+    return;
+  } catch (e) {
+    let clashes = [];
+    try { clashes = git(['diff', '--name-only', '--diff-filter=U']).split(/\r?\n/).filter(Boolean); } catch (e2) { /* not merging */ }
+    const others = clashes.filter((f) => !ownFiles.includes(f));
+    if (!clashes.length || others.length) {
+      try { git(['merge', '--abort']); } catch (e3) { /* nothing to abort */ }
+      if (others.length) {
+        throw new Error(`the same lines of ${others.join(', ')} were changed on this computer and on the other one, so they can't be put together by themselves — ask Claude to sort it out`);
+      }
+      throw e;
+    }
+    try {
+      for (const f of clashes) git(['checkout', 'origin/main', '--', f]);
+      git(['commit', '--no-edit']);
+    } catch (e4) {
+      try { git(['merge', '--abort']); } catch (e5) { /* nothing to abort */ }
+      throw e4;
+    }
+  }
+}
+
 function runSync() {
   if (syncing) return { ok: false, error: 'a sync is already running' };
   syncing = true;
@@ -457,14 +488,23 @@ function runSync() {
     const originals = backUpLocal(touched);
 
     try {
-      // Reset the working tree to remote for exactly these managed paths so the
-      // upcoming pull has nothing local to conflict with — our own merge
-      // (computed above, from local+remote) gets written back over them right
-      // after, regardless of what the pull leaves there.
+      // Set exactly these files back to this computer's last commit, so the merge below has
+      // nothing uncommitted in its way — our own merge (computed above, from local+remote)
+      // gets written back over them right after, whatever the merge leaves there.
+      // (2026-12-22: they used to be set to GitHub's copies here instead. That's fine while a
+      // computer is only behind GitHub (git just moves ahead), but `git pull` refused it
+      // whenever this computer also had a commit of its own — "Your local changes to the
+      // following files would be overwritten by merge" — so the Surface couldn't Sync after
+      // a code change committed there, and that commit never reached GitHub.)
       for (const relPath of touched) {
-        if (existsAtRef('origin/main', relPath)) git(['checkout', 'origin/main', '--', relPath]);
+        if (existsAtRef('HEAD', relPath)) git(['checkout', 'HEAD', '--', relPath]);
+        else {
+          // never committed here: out of the way (it's backed up, and its merged copy comes back)
+          try { git(['rm', '-q', '--cached', '--ignore-unmatch', '--', relPath]); } catch (e2) { /* not staged */ }
+          fs.rmSync(path.join(REPO_ROOT, relPath), { force: true });
+        }
       }
-      git(['pull', 'origin', 'main']);
+      mergeGitHub(touched);
     } catch (e) {
       restoreLocal(originals);
       throw new Error('Sync stopped (nothing was lost — this machine\'s files are as before): ' + String(e.message || e));
