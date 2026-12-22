@@ -537,13 +537,17 @@ function mount(app) {
     res.json({ ok: r.code === 0, log: r.out.slice(-3000) });
   });
 
-  // Restart = run start.bat again (it closes this server first — see start.bat), minimised
-  // and without opening another browser tab; the page waits for /health/ping to change.
+  // Restart = run start.bat again (it closes this server first — see start.bat), without
+  // opening another browser tab; the page waits for /health/ping to change. Since 2026-12-22
+  // with no window at all, like the desktop shortcut: through conhost.exe --headless (Windows'
+  // console host, no window). `start` makes it a process of its own rather than this server's
+  // child, which start.bat's closing of this server (and everything under it) would end too.
   function restart() {
     if (process.platform !== 'win32') return { ok: false, log: 'Restart it by hand on this computer (stop the server, start it again).' };
     const bat = path.join(HERE, 'start.bat');
-    const child = spawn('cmd.exe', ['/d', '/s', '/c', `start "modem show builder restart" /min cmd /c ""${bat}" --restart"`],
-      { cwd: REPO_ROOT, detached: true, stdio: 'ignore', windowsVerbatimArguments: true });
+    const conhost = path.join(process.env.WINDIR || 'C:\\Windows', 'System32', 'conhost.exe');
+    const child = spawn('cmd.exe', ['/d', '/s', '/c', `start "" "${conhost}" --headless cmd /d /c ""${bat}" --restart"`],
+      { cwd: REPO_ROOT, detached: true, stdio: 'ignore', windowsVerbatimArguments: true, windowsHide: true });
     child.unref();
     return { ok: true, log: 'Restarting…' };
   }

@@ -36,6 +36,28 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
   changed, nothing pushed).
 - Spares: Sync keeps GitHub's order of the spare tracks (as before). The Surface had only
   reordered them, so it now shows the PC's order.
+- **No more builder window.** (Matej: "it appears as a separate window, which is sort of
+  annoying. Could the terminal window … be silent?") The server now runs without a window:
+  - `start.bat` starts it hidden. What it prints goes to `data\.cache\server.log` (the run
+    before's: `server-previous.log`).
+  - The desktop shortcut runs `start.bat` through `conhost.exe --headless` (Windows' console
+    host with no window), so a start shows nothing but the browser tab. `make-shortcut.ps1`
+    turns existing shortcuts into this form at every start, so the PC's shortcut changes by
+    itself after a Sync and a restart.
+  - "Restart the builder" (the banner / Health) goes the same windowless way (health.js
+    `restart()`).
+  - To stop it: Task Manager (see "Starting it"); it ends with Windows anyway.
+  - `start.bat` takes the port from `PORT` (8090 when unset), and closes old-style server
+    windows by their title only on 8090. While testing this, a test copy's `start.bat` on
+    port 8097 closed the REAL builder by its window title. It was back three minutes later;
+    no files were affected, but anything typed in the page in those minutes may not have
+    been saved.
+  - Tested on a copy of the repo on port 8097, watching every visible window on the screen:
+    started like the shortcut and restarted from its page, no console window at all, the
+    log written, the old run gone, the real builder on 8090 untouched (the same run before
+    and after). `make-shortcut.ps1` on a copy of the real shortcut in a scratch folder:
+    turned into the windowless form, nothing changed on a second run, a new one made on an
+    empty desktop.
 
 ## Where we left off (2026-12-22: the Surface as a tablet — touch and upright)
 
@@ -898,28 +920,40 @@ Nothing is live until step 6 — if anything looks off before that, just stop.
 
 ## Starting it
 
-- Double-click **`show-builder\start.bat`** — opens a console window (the server)
-  and the page at <http://localhost:8090>. Or from the repo folder: `npm run showbuilder`.
-  `show-builder\make-shortcut.bat` puts a shortcut to it, with the modem icon, on the
-  desktop.
-- To restart (needed after pulling new code): run `start.bat` again. Since 2026-10-24 it
-  closes a show builder that's still running first (its window, or whatever holds port
-  8090). Before that, a still-open server window kept the port, the new one failed to start
-  and the page was the OLD version — an update that "did nothing".
+- Double-click the **desktop shortcut** (or `show-builder\start.bat`) — it starts the
+  server and opens the page at <http://localhost:8090>. Since 2026-12-22 the server has
+  **no window**: it runs in the background, and what it prints goes to
+  `show-builder\data\.cache\server.log` (the run before's: `server-previous.log`) — look
+  there when something goes wrong. The shortcut starts it through `conhost.exe --headless`, so
+  nothing but the browser tab appears (`start.bat` double-clicked itself shows its own small
+  window for 3 seconds). `show-builder\make-shortcut.bat` puts a shortcut on the desktop;
+  every start turns an older shortcut into this windowless one. Or from the repo folder:
+  `npm run showbuilder`.
+- To restart (needed after pulling new code): the yellow banner's "Restart the builder", or
+  the shortcut again. Each start closes a show builder that's still running first (whatever
+  holds port 8090, and an old-style one by its window). Before 2026-10-24, a still-open server
+  kept the port, the new one failed to start and the page was the OLD version.
+- **To stop it** (rarely needed; it ends when Windows shuts down): Task Manager → the
+  "Node.js JavaScript Runtime" running show-builder\server.js → End task. Or just start it
+  again, which replaces it.
+- A test copy of the repo can run on another port: `set PORT=8097` before its `start.bat`.
+  It then leaves the real builder (8090) alone — 2026-12-22, a test copy's start closed the
+  real one by its window title before this.
 - Needs Node.js, plus Python for the "Download selected" button (`modem_download.py`).
 
 ### Getting the latest version onto another machine (e.g. the Surface Pro)
 
-1. Close the show builder's console window on that machine.
+1. Usually just **Sync** (it pulls new code too), then "Restart the builder" in the yellow
+   banner. By hand:
 2. In the repo folder: `git pull` (or GitHub Desktop → Pull).
 3. If `package.json` changed: `npm install`.
-4. Start it again with `start.bat`.
+4. Start it again with the shortcut (it closes the running one first).
 
 The page may need a hard refresh (Ctrl+F5) the first time.
 
 The Sync button pulls new code as well, but the running builder keeps using its old code
 until it restarts. When that happens, a yellow banner at the top says so: press "Restart the
-builder" in it (or close the window and run `start.bat`).
+builder" in it (or start it again with the shortcut).
 
 ---
 
