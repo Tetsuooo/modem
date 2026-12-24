@@ -39317,6 +39317,104 @@
     "playedTracks": 0,
     "addedByHand": true,
     "year": 2026
+   },
+   {
+    "key": "bc:a:1174729952",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "1174729952",
+    "trackId": "3382279536",
+    "title": "field of unfinished thoughts",
+    "artist": "digital data",
+    "account": "BFF Music",
+    "label": "BFF Music",
+    "labelFrom": "account",
+    "url": "https://bffmusicbffmusic.bandcamp.com/album/field-of-unfinished-thoughts",
+    "artistUrl": null,
+    "labelUrl": "https://bffmusicbffmusic.bandcamp.com",
+    "artwork": "https://f4.bcbits.com/img/a3484919004_16.jpg",
+    "releaseDate": "2026-06-02",
+    "trackCount": 9,
+    "duration": 1327,
+    "type": "LP",
+    "tracks": [
+     {
+      "id": 3382279536,
+      "title": "undertow",
+      "artist": "",
+      "url": "https://bffmusicbffmusic.bandcamp.com/track/undertow",
+      "duration": 99,
+      "playable": true
+     },
+     {
+      "id": 76288468,
+      "title": "afterimage",
+      "artist": "",
+      "url": "https://bffmusicbffmusic.bandcamp.com/track/afterimage",
+      "duration": 204,
+      "playable": true
+     },
+     {
+      "id": 1510391939,
+      "title": "tuluq",
+      "artist": "",
+      "url": "https://bffmusicbffmusic.bandcamp.com/track/tuluq",
+      "duration": 135,
+      "playable": true
+     },
+     {
+      "id": 213691244,
+      "title": "gobelin",
+      "artist": "",
+      "url": "https://bffmusicbffmusic.bandcamp.com/track/gobelin",
+      "duration": 150,
+      "playable": true
+     },
+     {
+      "id": 1238405119,
+      "title": "leex",
+      "artist": "",
+      "url": "https://bffmusicbffmusic.bandcamp.com/track/leex",
+      "duration": 139,
+      "playable": true
+     },
+     {
+      "id": 4055770205,
+      "title": "secret gravity",
+      "artist": "",
+      "url": "https://bffmusicbffmusic.bandcamp.com/track/secret-gravity",
+      "duration": 128,
+      "playable": true
+     },
+     {
+      "id": 2302295091,
+      "title": "system",
+      "artist": "",
+      "url": "https://bffmusicbffmusic.bandcamp.com/track/system",
+      "duration": 156,
+      "playable": true
+     },
+     {
+      "id": 4226801239,
+      "title": "internet melody",
+      "artist": "",
+      "url": "https://bffmusicbffmusic.bandcamp.com/track/internet-melody",
+      "duration": 104,
+      "playable": true
+     },
+     {
+      "id": 3028136992,
+      "title": "tender ruins",
+      "artist": "",
+      "url": "https://bffmusicbffmusic.bandcamp.com/track/tender-ruins",
+      "duration": 212,
+      "playable": true
+     }
+    ],
+    "shows": [],
+    "playedTracks": 0,
+    "addedByHand": true,
+    "year": 2026
    }
   ],
   "decisions": {
@@ -39398,7 +39496,8 @@
    "bc:a:718200646": "in",
    "bc:a:1404642430": "in",
    "bc:a:2494084077": "in",
-   "bc:a:1544326668": "in"
+   "bc:a:1544326668": "in",
+   "bc:a:1174729952": "in"
   },
   "order": [
    "bc:a:4163463262",
@@ -39479,7 +39578,8 @@
    "bc:a:29051778",
    "bc:a:1404642430",
    "bc:a:2494084077",
-   "bc:a:1544326668"
+   "bc:a:1544326668",
+   "bc:a:1174729952"
   ],
   "edits": {},
   "gatheredAt": "2026-12-19T13:48:57.020Z",
@@ -39511,10 +39611,10 @@
    253,
    254
   ],
-  "savedAt": 1798139360663,
+  "savedAt": 1798141750124,
   "draftShow": null,
   "draftSig": "a0ec15a39b1dede7",
-  "picksAt": 1798139360663
+  "picksAt": 1798141750124
  },
  "aliases": {
   "groups": [
