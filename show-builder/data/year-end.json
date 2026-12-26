@@ -39847,6 +39847,104 @@
     "playedTracks": 0,
     "addedByHand": true,
     "year": 2026
+   },
+   {
+    "key": "bc:a:4210123559",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "4210123559",
+    "trackId": "1531030299",
+    "title": "Cash Back",
+    "artist": "Running Out Of Time",
+    "account": "Running Out Of Time",
+    "label": null,
+    "labelFrom": null,
+    "url": "https://666abdul666.bandcamp.com/album/cash-back",
+    "artistUrl": "https://666abdul666.bandcamp.com",
+    "labelUrl": null,
+    "artwork": "https://f4.bcbits.com/img/a2473168472_16.jpg",
+    "releaseDate": "2026-01-16",
+    "trackCount": 9,
+    "duration": 1282,
+    "type": "LP",
+    "tracks": [
+     {
+      "id": 3988731400,
+      "title": "Cash Back",
+      "artist": "",
+      "url": "https://666abdul666.bandcamp.com/track/cash-back",
+      "duration": 199,
+      "playable": true
+     },
+     {
+      "id": 1531030299,
+      "title": "Thraxx",
+      "artist": "",
+      "url": "https://666abdul666.bandcamp.com/track/thraxx",
+      "duration": 153,
+      "playable": true
+     },
+     {
+      "id": 3911220738,
+      "title": "Antiqua / Ghotica",
+      "artist": "",
+      "url": "https://666abdul666.bandcamp.com/track/antiqua-ghotica",
+      "duration": 223,
+      "playable": true
+     },
+     {
+      "id": 3541747548,
+      "title": "Salabog",
+      "artist": "",
+      "url": "https://666abdul666.bandcamp.com/track/salabog",
+      "duration": 124,
+      "playable": true
+     },
+     {
+      "id": 1463807167,
+      "title": "Super Bazar",
+      "artist": "",
+      "url": "https://666abdul666.bandcamp.com/track/super-bazar",
+      "duration": 129,
+      "playable": true
+     },
+     {
+      "id": 3900065496,
+      "title": "Badouin",
+      "artist": "",
+      "url": "https://666abdul666.bandcamp.com/track/badouin",
+      "duration": 151,
+      "playable": true
+     },
+     {
+      "id": 1903696717,
+      "title": "Shark Trek",
+      "artist": "",
+      "url": "https://666abdul666.bandcamp.com/track/shark-trek",
+      "duration": 90,
+      "playable": true
+     },
+     {
+      "id": 2700791241,
+      "title": "Maximum Damage",
+      "artist": "",
+      "url": "https://666abdul666.bandcamp.com/track/maximum-damage",
+      "duration": 85,
+      "playable": true
+     },
+     {
+      "id": 934808793,
+      "title": "Magmar (Omnitopia)",
+      "artist": "",
+      "url": "https://666abdul666.bandcamp.com/track/magmar-omnitopia",
+      "duration": 128,
+      "playable": true
+     }
+    ],
+    "shows": [],
+    "playedTracks": 0,
+    "addedByHand": true,
+    "year": 2026
    }
   ],
   "decisions": {
@@ -39937,7 +40035,8 @@
    "bc:a:3698574458": "in",
    "bc:a:3055257923": "in",
    "bc:a:2267596490": "in",
-   "bc:a:3438724489": "in"
+   "bc:a:3438724489": "in",
+   "bc:a:4210123559": "in"
   },
   "order": [
    "bc:a:2191371049",
@@ -39996,6 +40095,7 @@
    "bc:a:860889532",
    "bc:a:1544326668",
    "bc:a:2267596490",
+   "bc:a:4210123559",
    "bc:a:3995800564",
    "bc:a:668453289",
    "bc:a:42204836",
@@ -40059,10 +40159,10 @@
    253,
    254
   ],
-  "savedAt": 1798294022042,
+  "savedAt": 1798294901995,
   "draftShow": null,
   "draftSig": "a0ec15a39b1dede7",
-  "picksAt": 1798294022042
+  "picksAt": 1798294901995
  },
  "aliases": {
   "groups": [
