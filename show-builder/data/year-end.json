@@ -39717,6 +39717,136 @@
     "playedTracks": 0,
     "addedByHand": true,
     "year": 2026
+   },
+   {
+    "key": "bc:a:3438724489",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "3438724489",
+    "trackId": "1408035654",
+    "title": "Mobile Suit Gym Rat",
+    "artist": "Giant Claw & galen tipton",
+    "account": "Orange Milk Records",
+    "label": "Orange Milk Records",
+    "labelFrom": "account",
+    "url": "https://orangemilkrecords.bandcamp.com/album/mobile-suit-gym-rat",
+    "artistUrl": null,
+    "labelUrl": "https://orangemilkrecords.bandcamp.com",
+    "artwork": "https://f4.bcbits.com/img/a1215845821_16.jpg",
+    "releaseDate": "2026-04-29",
+    "trackCount": 13,
+    "duration": 2287,
+    "type": "LP",
+    "tracks": [
+     {
+      "id": 1408035654,
+      "title": "Matters of the Family",
+      "artist": "",
+      "url": "https://orangemilkrecords.bandcamp.com/track/matters-of-the-family",
+      "duration": 86,
+      "playable": true
+     },
+     {
+      "id": 2788527590,
+      "title": "Dark Empath",
+      "artist": "",
+      "url": "https://orangemilkrecords.bandcamp.com/track/dark-empath",
+      "duration": 217,
+      "playable": true
+     },
+     {
+      "id": 1874285339,
+      "title": "Junk Band ft. diana starshine",
+      "artist": "",
+      "url": "https://orangemilkrecords.bandcamp.com/track/junk-band-ft-diana-starshine",
+      "duration": 183,
+      "playable": true
+     },
+     {
+      "id": 3520884217,
+      "title": "Gungan Motion",
+      "artist": "",
+      "url": "https://orangemilkrecords.bandcamp.com/track/gungan-motion",
+      "duration": 198,
+      "playable": true
+     },
+     {
+      "id": 2399853152,
+      "title": "The Avant-Teen",
+      "artist": "",
+      "url": "https://orangemilkrecords.bandcamp.com/track/the-avant-teen",
+      "duration": 196,
+      "playable": true
+     },
+     {
+      "id": 2963044301,
+      "title": "Rip Swan",
+      "artist": "",
+      "url": "https://orangemilkrecords.bandcamp.com/track/rip-swan",
+      "duration": 218,
+      "playable": true
+     },
+     {
+      "id": 3357470355,
+      "title": "Seething Chud",
+      "artist": "",
+      "url": "https://orangemilkrecords.bandcamp.com/track/seething-chud",
+      "duration": 182,
+      "playable": true
+     },
+     {
+      "id": 1723847993,
+      "title": "Sip Flavored Air",
+      "artist": "",
+      "url": "https://orangemilkrecords.bandcamp.com/track/sip-flavored-air",
+      "duration": 166,
+      "playable": true
+     },
+     {
+      "id": 1459365374,
+      "title": "Trauma John",
+      "artist": "",
+      "url": "https://orangemilkrecords.bandcamp.com/track/trauma-john",
+      "duration": 125,
+      "playable": true
+     },
+     {
+      "id": 1634667649,
+      "title": "Trendless World",
+      "artist": "",
+      "url": "https://orangemilkrecords.bandcamp.com/track/trendless-world",
+      "duration": 163,
+      "playable": true
+     },
+     {
+      "id": 1018593932,
+      "title": "Slop Merchant",
+      "artist": "",
+      "url": "https://orangemilkrecords.bandcamp.com/track/slop-merchant",
+      "duration": 146,
+      "playable": true
+     },
+     {
+      "id": 4222379846,
+      "title": "Angel Crap",
+      "artist": "",
+      "url": "https://orangemilkrecords.bandcamp.com/track/angel-crap",
+      "duration": 242,
+      "playable": true
+     },
+     {
+      "id": 930279300,
+      "title": "Don't Cry It's Only Music",
+      "artist": "",
+      "url": "https://orangemilkrecords.bandcamp.com/track/dont-cry-its-only-music",
+      "duration": 165,
+      "playable": true
+     }
+    ],
+    "shows": [],
+    "playedTracks": 0,
+    "addedByHand": true,
+    "year": 2026
    }
   ],
   "decisions": {
@@ -39806,7 +39936,8 @@
    "bc:a:3604896221": "in",
    "bc:a:3698574458": "in",
    "bc:a:3055257923": "in",
-   "bc:a:2267596490": "in"
+   "bc:a:2267596490": "in",
+   "bc:a:3438724489": "in"
   },
   "order": [
    "bc:a:2191371049",
@@ -39895,7 +40026,8 @@
    "bc:a:2445551320",
    "bc:a:213601897",
    "bc:a:3488410627",
-   "bc:a:2776495973"
+   "bc:a:2776495973",
+   "bc:a:3438724489"
   ],
   "edits": {},
   "gatheredAt": "2026-12-19T13:48:57.020Z",
@@ -39927,10 +40059,10 @@
    253,
    254
   ],
-  "savedAt": 1798292315720,
+  "savedAt": 1798292505706,
   "draftShow": null,
   "draftSig": "a0ec15a39b1dede7",
-  "picksAt": 1798292315720
+  "picksAt": 1798292505706
  },
  "aliases": {
   "groups": [
