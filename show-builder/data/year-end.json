@@ -39481,6 +39481,120 @@
     "playedTracks": 0,
     "addedByHand": true,
     "year": 2026
+   },
+   {
+    "key": "bc:a:3698574458",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "3698574458",
+    "trackId": "4120377124",
+    "title": "Unexpected Percussion",
+    "artist": "aJaJ",
+    "account": "Cosima Pitz",
+    "label": "Cosima Pitz",
+    "labelFrom": "account",
+    "url": "https://cosimapitz.bandcamp.com/album/unexpected-percussion",
+    "artistUrl": null,
+    "labelUrl": "https://cosimapitz.bandcamp.com",
+    "artwork": "https://f4.bcbits.com/img/a3510785065_16.jpg",
+    "releaseDate": "2026-04-15",
+    "trackCount": 11,
+    "duration": 1695,
+    "type": "LP",
+    "tracks": [
+     {
+      "id": 4120377124,
+      "title": "fffff",
+      "artist": "",
+      "url": "https://cosimapitz.bandcamp.com/track/fffff",
+      "duration": 79,
+      "playable": true
+     },
+     {
+      "id": 1906797144,
+      "title": "whooo duuuh",
+      "artist": "",
+      "url": "https://cosimapitz.bandcamp.com/track/whooo-duuuh",
+      "duration": 152,
+      "playable": true
+     },
+     {
+      "id": 1312703235,
+      "title": "tkketikk",
+      "artist": "",
+      "url": "https://cosimapitz.bandcamp.com/track/tkketikk",
+      "duration": 147,
+      "playable": true
+     },
+     {
+      "id": 4136397264,
+      "title": "klanggg",
+      "artist": "",
+      "url": "https://cosimapitz.bandcamp.com/track/klanggg",
+      "duration": 174,
+      "playable": true
+     },
+     {
+      "id": 3419095086,
+      "title": "uhwahhh",
+      "artist": "",
+      "url": "https://cosimapitz.bandcamp.com/track/uhwahhh",
+      "duration": 242,
+      "playable": true
+     },
+     {
+      "id": 1222378693,
+      "title": "ruuuum",
+      "artist": "",
+      "url": "https://cosimapitz.bandcamp.com/track/ruuuum",
+      "duration": 148,
+      "playable": true
+     },
+     {
+      "id": 2927228310,
+      "title": "pploooop",
+      "artist": "",
+      "url": "https://cosimapitz.bandcamp.com/track/pploooop",
+      "duration": 104,
+      "playable": true
+     },
+     {
+      "id": 4246134313,
+      "title": "gglloongg",
+      "artist": "",
+      "url": "https://cosimapitz.bandcamp.com/track/gglloongg",
+      "duration": 176,
+      "playable": true
+     },
+     {
+      "id": 1099706647,
+      "title": "ggrra",
+      "artist": "",
+      "url": "https://cosimapitz.bandcamp.com/track/ggrra",
+      "duration": 93,
+      "playable": true
+     },
+     {
+      "id": 3568220606,
+      "title": "fhooo fhaaa",
+      "artist": "",
+      "url": "https://cosimapitz.bandcamp.com/track/fhooo-fhaaa",
+      "duration": 126,
+      "playable": true
+     },
+     {
+      "id": 4166980822,
+      "title": "zzzungg",
+      "artist": "",
+      "url": "https://cosimapitz.bandcamp.com/track/zzzungg",
+      "duration": 254,
+      "playable": true
+     }
+    ],
+    "shows": [],
+    "playedTracks": 0,
+    "addedByHand": true,
+    "year": 2026
    }
   ],
   "decisions": {
@@ -39567,7 +39681,8 @@
    "bc:a:770584318": "in",
    "bc:a:2776495973": "in",
    "bc:a:1778429045": "in",
-   "bc:a:3604896221": "in"
+   "bc:a:3604896221": "in",
+   "bc:a:3698574458": "in"
   },
   "order": [
    "bc:a:2191371049",
@@ -39653,7 +39768,8 @@
    "bc:a:2445551320",
    "bc:a:213601897",
    "bc:a:3488410627",
-   "bc:a:2776495973"
+   "bc:a:2776495973",
+   "bc:a:3698574458"
   ],
   "edits": {},
   "gatheredAt": "2026-12-19T13:48:57.020Z",
@@ -39685,10 +39801,10 @@
    253,
    254
   ],
-  "savedAt": 1798287253761,
+  "savedAt": 1798289717145,
   "draftShow": null,
   "draftSig": "a0ec15a39b1dede7",
-  "picksAt": 1798287253761
+  "picksAt": 1798289717145
  },
  "aliases": {
   "groups": [
