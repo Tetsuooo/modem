@@ -380,188 +380,148 @@
       }
     }(window.location));
 
+    // One dashed line of the background. Every dash has its own equal slot along the path
+    // (a dash, then a gap), and a circle takes the place of a dash, in the middle of it.
+    // The shape is made first and then put where all of it fits on the screen, so nothing
+    // has to bend away from an edge or gets cut off.
     class SwirlyLine {
-      constructor(canvas) {
+      constructor(canvas, others = []) {
         this.canvas = canvas;
         this.ctx = canvas.getContext('2d');
-        this.points = [];
         this.isStraightLine = Math.random() < 0.35;
-        
-        // Scale based on screen size
-        this.screenScale = Math.min(canvas.width, canvas.height) / 1000; // Base scale on smaller dimension
-        this.screenScale = Math.max(0.5, Math.min(2, this.screenScale)); // Clamp between 0.5x and 2x
-        
-        // Fixed dash count first - keep between 6 and 26
-        this.dashCount = Math.floor(Math.random() * 20) + 6;
-        
-        // Set line length based on dash count and screen scale
-        const baseLength = this.dashCount * (20 * this.screenScale);
-        this.maxPoints = this.isStraightLine ? 
-          baseLength * 1.2 : // Slightly longer for straight lines
-          baseLength;
 
-        this.life = 0;
+        // Sizes follow the smaller side of the screen, between 0.5x and 2x
+        this.screenScale = Math.max(0.5, Math.min(2, Math.min(canvas.width, canvas.height) / 1000));
+        this.dashLength = 15 * this.screenScale;
+        this.slotLength = this.dashLength * 1.8; // dash + gap
+        this.circleSize = 8.5 * this.screenScale;
+
+        this.dashCount = Math.floor(Math.random() * 20) + 6; // 6 to 25
+
         this.drawingIndex = 0;    // Current dash being drawn
-        this.erasingIndex = 0;    // Current dash being erased
-        this.drawDelay = 200;      // Faster drawing
+        this.drawDelay = 200;     // Time per dash, drawing and erasing
         this.displayDelay = 1000; // How long to show complete line
         this.lastDrawTime = 0;    // Track when drawing finished
-        this.erasingDelay = 150;   // Match draw speed
-        this.maxLife = 9999;      // Use indices instead of life for control
         this.visibleDashIndices = [];
-        this.currentDashIndex = 0;  // Track current dash being drawn
         this.nextActionTime = performance.now(); // Start immediately
-        this.circles = []; // Store circle positions and colors
-        this.addCircle = Math.random() < 0.5; // 35% chance of having circles
-        this.numCircles = this.addCircle ? (Math.random() < 0.1 ? 2 : 1) : 0; // 10% of lines with circles get 2
-        this.pathLength = 0; // Store total path length
-        this.maxDashLength = 20 * this.screenScale; // Maximum length for any dash
-        this.hasSecondaryWave = Math.random() < 0.4; // 50% chance of having secondary wave
-        this.isErasing = false;  // Track if we're in erase phase
-        this.generatePath();
-        this.calculatePathLength();
+
+        this.generatePath(others);
         this.generateCircles();
       }
 
-      calculatePathLength() {
-        this.pathLength = 0;
-        for (let i = 1; i < this.points.length; i++) {
-          const dx = this.points[i].x - this.points[i - 1].x;
-          const dy = this.points[i].y - this.points[i - 1].y;
-          this.pathLength += Math.sqrt(dx * dx + dy * dy);
+      // Tries shapes and places until one fits on the screen, doesn't run over itself and
+      // stays clear of the other lines. The last tries give up the other lines, then the rest.
+      generatePath(others) {
+        const TRIES = 60;
+        for (let attempt = 0; attempt < TRIES; attempt++) {
+          const dashes = this.isStraightLine ? this.straightShape() : this.curvedShape(1 - attempt / TRIES);
+          const fits = this.place(dashes);
+          this.dashes = dashes;
+          if (!fits || this.runsOverItself(dashes)) continue;
+          if (attempt < TRIES * 0.7 && others.some(o => this.tooClose(dashes, o.dashes))) continue;
+          return;
         }
       }
 
-      generatePath() {
-        this.points = [];
-        const edgeRepulsionDistance = Math.min(this.canvas.width, this.canvas.height) * 0.08;
-        const maxRepulsionForce = 0.05;
-        
-        // Different starting position logic for straight vs curved lines
-        let x, y;
-        if (this.isStraightLine) {
-          x = Math.random() * this.canvas.width;
-          y = Math.random() * this.canvas.height;
-        } else {
-          const safeBounds = edgeRepulsionDistance * 2;
-          x = safeBounds + Math.random() * (this.canvas.width - safeBounds * 2);
-          y = safeBounds + Math.random() * (this.canvas.height - safeBounds * 2);
+      // Walks along the path; headingAt(distance) is the direction there. Returns one list
+      // of points per dash, always an odd number, so the middle one is the dash's middle.
+      walk(headingAt) {
+        const STEPS = 12; // per dash
+        const step = this.dashLength / STEPS;
+        const gapSteps = Math.round((this.slotLength - this.dashLength) / step);
+        const dashes = [];
+        let x = 0, y = 0, distance = 0;
+        const advance = () => {
+          const angle = headingAt(distance + step / 2);
+          x += Math.cos(angle) * step;
+          y += Math.sin(angle) * step;
+          distance += step;
+        };
+        for (let d = 0; d < this.dashCount; d++) {
+          const points = [{ x, y }];
+          for (let i = 0; i < STEPS; i++) { advance(); points.push({ x, y }); }
+          dashes.push(points);
+          for (let i = 0; i < gapSteps; i++) advance();
         }
-        
-        let angle = this.isStraightLine ? 
-          (Math.random() < 0.5 ? 0 : Math.PI / 2) :
-          Math.random() * Math.PI * 2;
-
-        function calculateEdgeRepulsion(x, y, width, height) {
-          let angleAdjustment = 0;
-          let distanceToEdge;
-          
-          // More gradual repulsion with squared falloff
-          const calcRepulsion = (dist) => {
-            const force = (1 - (dist / edgeRepulsionDistance)) ** 2;
-            return force * maxRepulsionForce;
-          };
-          
-          if (x < edgeRepulsionDistance) 
-            angleAdjustment -= calcRepulsion(x);
-          if (width - x < edgeRepulsionDistance) 
-            angleAdjustment += calcRepulsion(width - x);
-          if (y < edgeRepulsionDistance) 
-            angleAdjustment -= calcRepulsion(y);
-          if (height - y < edgeRepulsionDistance) 
-            angleAdjustment += calcRepulsion(height - y);
-          
-          return angleAdjustment;
-        }
-
-        if (this.isStraightLine) {
-          const numTurns = Math.floor(Math.random() * 2) + 1;
-          const turnPoints = Array(numTurns).fill(0)
-            .map(() => Math.floor(Math.random() * (this.maxPoints - 100) + 50))
-            .sort((a, b) => a - b);
-          
-          for (let i = 0; i < this.maxPoints; i++) {
-            if (turnPoints.includes(i)) {
-              angle = (angle === 0) ? Math.PI / 2 : 0;
-            }
-            
-            x += Math.cos(angle) * (2 * this.screenScale); // Scale movement speed
-            y += Math.sin(angle) * (2 * this.screenScale); // Scale movement speed
-            this.points.push({ x, y });
-          }
-        } else {
-          let turnDirection = Math.random() * Math.PI * 2;
-          const baseSpeed = (1.5 + Math.random() * 0.5) * this.screenScale; // Scale base speed
-          const turnSpeed = (Math.random() * 0.04 + 0.05) * (Math.random() < 0.5 ? 1 : -1);
-          const waviness = Math.random() * 0.2 + 0.2;
-          const complexity = Math.random() * 0.01 + 0.05;
-          const secondaryWave = this.hasSecondaryWave ? (Math.random() * 0.5 + 0.3) : 0;
-          const loopFactor = Math.random() * 0.01 + 0.03;
-          const turnVariation = Math.random() * 0.2 + 0.05;
-          
-          const padding = Math.min(this.canvas.width, this.canvas.height) * 0.05;
-          
-          for (let i = 0; i < this.maxPoints; i++) {
-            turnDirection += Math.sin(i * turnVariation) * 0.05;
-            
-            const primaryWave = Math.sin(i * complexity) * waviness;
-            const secondaryPattern = Math.cos(i * complexity * 0.5) * secondaryWave;
-            const loopInfluence = Math.sin(i * 0.01) * loopFactor;
-            
-            angle += turnSpeed * (primaryWave + secondaryPattern) + 
-                     Math.sin(turnDirection) * loopInfluence * 0.5;
-            
-            const edgeAngle = calculateEdgeRepulsion(x, y, this.canvas.width, this.canvas.height);
-            angle += edgeAngle;
-
-            const speedVariation = 1 + Math.sin(i * 0.05) * 0.2;
-            const currentSpeed = baseSpeed * speedVariation;
-            
-            x += Math.cos(angle) * currentSpeed;
-            y += Math.sin(angle) * currentSpeed;
-
-            x = Math.max(-padding, Math.min(this.canvas.width + padding, x));
-            y = Math.max(-padding, Math.min(this.canvas.height + padding, y));
-
-            this.points.push({ x, y });
-          }
-        }
+        return dashes;
       }
 
+      // Straight pieces with one or two square corners, each in the middle of a dash
+      straightShape() {
+        const start = Math.floor(Math.random() * 4) * Math.PI / 2;
+        const side = Math.random() < 0.5 ? 1 : -1;
+        const corners = [2 + Math.floor(Math.random() * (this.dashCount - 4))];
+        if (Math.random() < 0.5) {
+          const second = 2 + Math.floor(Math.random() * (this.dashCount - 4));
+          if (Math.abs(second - corners[0]) >= 3) corners.push(second);
+        }
+        const at = corners.map(c => c * this.slotLength + this.dashLength / 2);
+        return this.walk(distance => {
+          const passed = at.filter(a => distance > a).length;
+          return start + (passed % 2) * side * Math.PI / 2; // the second corner turns back
+        });
+      }
+
+      // Two slow waves of bending added together; never tighter than minRadius
+      curvedShape(strength) {
+        const minRadius = 55 * this.screenScale;
+        const bend = (0.45 + Math.random() * 0.55) * Math.max(0.3, strength) / minRadius;
+        const wave = (Math.random() * 250 + 250) * this.screenScale;
+        const mix = Math.random() * 0.4;
+        const p1 = Math.random() * Math.PI * 2, p2 = Math.random() * Math.PI * 2;
+        let angle = Math.random() * Math.PI * 2;
+        let last = 0;
+        return this.walk(distance => {
+          const t = distance / wave * Math.PI * 2;
+          angle += bend * ((1 - mix) * Math.sin(t + p1) + mix * Math.sin(t * 0.43 + p2)) * (distance - last);
+          last = distance;
+          return angle;
+        });
+      }
+
+      // Moves the shape to a random place where all of it is on the screen; false if it's too big
+      place(dashes) {
+        const all = dashes.flat();
+        const margin = this.circleSize * 2;
+        const xs = all.map(p => p.x), ys = all.map(p => p.y);
+        const left = Math.min(...xs), top = Math.min(...ys);
+        const roomX = this.canvas.width - margin * 2 - (Math.max(...xs) - left);
+        const roomY = this.canvas.height - margin * 2 - (Math.max(...ys) - top);
+        const dx = margin - left + Math.random() * roomX;
+        const dy = margin - top + Math.random() * roomY;
+        all.forEach(p => { p.x += dx; p.y += dy; });
+        return roomX >= 0 && roomY >= 0;
+      }
+
+      near(a, b, distance) {
+        const spots = [0, a.length >> 1, a.length - 1];
+        return spots.some(i => spots.some(j => Math.hypot(a[i].x - b[j].x, a[i].y - b[j].y) < distance));
+      }
+
+      runsOverItself(dashes) {
+        return dashes.some((a, i) => dashes.some((b, j) => j > i + 2 && this.near(a, b, this.slotLength)));
+      }
+
+      tooClose(dashes, otherDashes) {
+        return dashes.some(a => otherDashes.some(b => this.near(a, b, this.slotLength)));
+      }
+
+      // Half of the lines have a circle, and a tenth of those have two. Never on the first or
+      // the last dash, and two are never right next to each other.
       generateCircles() {
-        if (!this.addCircle) return;
-        
+        this.circles = [];
+        if (Math.random() >= 0.5) return;
         const colors = ['#ff0000', '#00ff00', '#0000ff', '#ffa500'];
-        const usedIndices = new Set();
-
-        for (let i = 0; i < this.numCircles; i++) {
-          let dashIndex;
-          // Keep trying until we find an unused index
-          do {
-            dashIndex = Math.floor(Math.random() * this.dashCount);
-          } while (usedIndices.has(dashIndex));
-          usedIndices.add(dashIndex);
-
-          const baseDashLength = this.pathLength / this.dashCount;
-          const actualDashLength = Math.min(baseDashLength, this.maxDashLength);
-          
-          let currentLength = 0;
-          let targetLength = baseDashLength * dashIndex;
-          let pointIndex = 0;
-
-          // Find correct point for circle based on actual path length
-          while (currentLength < targetLength && pointIndex < this.points.length - 1) {
-            const dx = this.points[pointIndex + 1].x - this.points[pointIndex].x;
-            const dy = this.points[pointIndex + 1].y - this.points[pointIndex].y;
-            currentLength += Math.sqrt(dx * dx + dy * dy);
-            pointIndex++;
-          }
-
+        const wanted = Math.random() < 0.1 ? 2 : 1;
+        let free = this.dashes.map((_, i) => i).slice(1, -1);
+        for (let i = 0; i < wanted && free.length; i++) {
+          const dashIndex = free[Math.floor(Math.random() * free.length)];
+          free = free.filter(f => Math.abs(f - dashIndex) >= 3);
+          const points = this.dashes[dashIndex];
           this.circles.push({
             dashIndex,
-            point: this.points[pointIndex],
-            color: colors[Math.floor(Math.random() * colors.length)],
-            size: (actualDashLength / 2) * this.screenScale // Scale circle size
+            point: points[points.length >> 1],
+            color: colors[Math.floor(Math.random() * colors.length)]
           });
         }
       }
@@ -597,38 +557,19 @@
       }
 
       draw() {
-        if (this.visibleDashIndices.length === 0) return;
-
-        // Scale dash and gap lengths based on screen size
-        const dashLength = 15 * this.screenScale;
-        const gapLength = dashLength * 0.8;
-
         this.ctx.lineWidth = 2 * this.screenScale; // Scale line width
         this.ctx.strokeStyle = 'rgba(0, 0, 0, 0.25)';
-        this.ctx.setLineDash([dashLength, gapLength]);
 
         this.visibleDashIndices.forEach(dashIndex => {
-          if (this.circles.some(c => c.dashIndex === dashIndex)) return;
-          
-          const startPoint = dashIndex * Math.floor(this.maxPoints / this.dashCount);
-          const endPoint = Math.min(startPoint + Math.floor(this.maxPoints / this.dashCount), this.points.length - 1);
-          
+          const circle = this.circles.find(c => c.dashIndex === dashIndex);
           this.ctx.beginPath();
-          this.ctx.moveTo(this.points[startPoint].x, this.points[startPoint].y);
-          
-          for (let i = startPoint + 1; i <= endPoint; i++) {
-            this.ctx.lineTo(this.points[i].x, this.points[i].y);
-          }
-          this.ctx.stroke();
-        });
-
-        // Draw circles
-        this.circles.forEach(circle => {
-          if (this.visibleDashIndices.includes(circle.dashIndex)) {
-            this.ctx.beginPath();
+          if (circle) {
             this.ctx.fillStyle = circle.color;
-            this.ctx.arc(circle.point.x, circle.point.y, circle.size, 0, Math.PI * 2);
+            this.ctx.arc(circle.point.x, circle.point.y, this.circleSize, 0, Math.PI * 2);
             this.ctx.fill();
+          } else {
+            this.dashes[dashIndex].forEach(p => this.ctx.lineTo(p.x, p.y));
+            this.ctx.stroke();
           }
         });
       }
@@ -657,13 +598,13 @@
       
       // Only spawn first line after a short delay
       if (isInitializing && lines.length === 0 && now - lastSpawnTime > 1000) {
-        lines.push(new SwirlyLine(canvas));
+        lines.push(new SwirlyLine(canvas, lines));
         lastSpawnTime = now;
         isInitializing = false;
       }
       // Normal spawning after initialization
       else if (!isInitializing && lines.length < NUM_LINES && now - lastSpawnTime > SPAWN_DELAY) {
-        lines.push(new SwirlyLine(canvas));
+        lines.push(new SwirlyLine(canvas, lines));
         lastSpawnTime = now;
       }
       

@@ -10,6 +10,15 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
 
 ---
 
+## Where we left off (2026-12-26: the website background lines)
+
+- **The dashed lines with circles behind the site** (`SwirlyLine` in src/index.html) were too
+  long on big screens, bent oddly near the edges, ran off the screen, and the circles touched
+  the dash before them. The shape is now made first and then put where all of it fits; every
+  dash has its own equal slot and a circle replaces a dash, in its middle. Curves have a
+  smallest radius, and a line doesn't cross itself or the other lines.
+- Speed, number of dashes, how often circles come and the colours are as they were.
+
 ## Where we left off (2026-12-22, later: Sync works when both computers have new commits)
 
 - **The Surface's Sync kept failing while the PC's worked.** (Matej: "on PC it says the sync
