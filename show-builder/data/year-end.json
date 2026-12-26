@@ -39595,6 +39595,128 @@
     "playedTracks": 0,
     "addedByHand": true,
     "year": 2026
+   },
+   {
+    "key": "bc:a:3055257923",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "3055257923",
+    "trackId": "2038808418",
+    "title": "Poetics of a New Estate",
+    "artist": "Soli City",
+    "account": "Soli City",
+    "label": null,
+    "labelFrom": null,
+    "url": "https://soli-city.bandcamp.com/album/poetics-of-a-new-estate",
+    "artistUrl": "https://soli-city.bandcamp.com",
+    "labelUrl": null,
+    "artwork": "https://f4.bcbits.com/img/a3484988238_16.jpg",
+    "releaseDate": "2026-05-28",
+    "trackCount": 12,
+    "duration": 2716,
+    "type": "LP",
+    "tracks": [
+     {
+      "id": 2038808418,
+      "title": "1871 (Arena)",
+      "artist": "",
+      "url": "https://soli-city.bandcamp.com/track/1871-arena",
+      "duration": 209,
+      "playable": true
+     },
+     {
+      "id": 3522059349,
+      "title": "The Hills Of Copenhagen",
+      "artist": "",
+      "url": "https://soli-city.bandcamp.com/track/the-hills-of-copenhagen",
+      "duration": 265,
+      "playable": true
+     },
+     {
+      "id": 3354120939,
+      "title": "Touch Glass",
+      "artist": "",
+      "url": "https://soli-city.bandcamp.com/track/touch-glass",
+      "duration": 324,
+      "playable": true
+     },
+     {
+      "id": 573588515,
+      "title": "Back In A Building",
+      "artist": "",
+      "url": "https://soli-city.bandcamp.com/track/back-in-a-building",
+      "duration": 224,
+      "playable": true
+     },
+     {
+      "id": 3357294876,
+      "title": "Versailles",
+      "artist": "",
+      "url": "https://soli-city.bandcamp.com/track/versailles",
+      "duration": 172,
+      "playable": true
+     },
+     {
+      "id": 863316228,
+      "title": "A Year For What",
+      "artist": "",
+      "url": "https://soli-city.bandcamp.com/track/a-year-for-what",
+      "duration": 268,
+      "playable": true
+     },
+     {
+      "id": 1689438598,
+      "title": "American Poetry",
+      "artist": "",
+      "url": "https://soli-city.bandcamp.com/track/american-poetry",
+      "duration": 227,
+      "playable": true
+     },
+     {
+      "id": 2940959001,
+      "title": "Grammar",
+      "artist": "",
+      "url": "https://soli-city.bandcamp.com/track/grammar",
+      "duration": 188,
+      "playable": true
+     },
+     {
+      "id": 1451362734,
+      "title": "Jericho's Trumpet",
+      "artist": "",
+      "url": "https://soli-city.bandcamp.com/track/jerichos-trumpet",
+      "duration": 151,
+      "playable": true
+     },
+     {
+      "id": 1727618366,
+      "title": "The Water We Swim In",
+      "artist": "",
+      "url": "https://soli-city.bandcamp.com/track/the-water-we-swim-in",
+      "duration": 257,
+      "playable": true
+     },
+     {
+      "id": 1119099242,
+      "title": "Rooms & Walls",
+      "artist": "",
+      "url": "https://soli-city.bandcamp.com/track/rooms-walls",
+      "duration": 242,
+      "playable": true
+     },
+     {
+      "id": 2637600151,
+      "title": "U & I (Parahelion)",
+      "artist": "",
+      "url": "https://soli-city.bandcamp.com/track/u-i-parahelion",
+      "duration": 189,
+      "playable": true
+     }
+    ],
+    "shows": [],
+    "playedTracks": 0,
+    "addedByHand": true,
+    "year": 2026
    }
   ],
   "decisions": {
@@ -39682,7 +39804,8 @@
    "bc:a:2776495973": "in",
    "bc:a:1778429045": "in",
    "bc:a:3604896221": "in",
-   "bc:a:3698574458": "in"
+   "bc:a:3698574458": "in",
+   "bc:a:3055257923": "in"
   },
   "order": [
    "bc:a:2191371049",
@@ -39769,7 +39892,8 @@
    "bc:a:2445551320",
    "bc:a:213601897",
    "bc:a:3488410627",
-   "bc:a:2776495973"
+   "bc:a:2776495973",
+   "bc:a:3055257923"
   ],
   "edits": {},
   "gatheredAt": "2026-12-19T13:48:57.020Z",
@@ -39801,10 +39925,10 @@
    253,
    254
   ],
-  "savedAt": 1798289744779,
+  "savedAt": 1798291492644,
   "draftShow": null,
   "draftSig": "a0ec15a39b1dede7",
-  "picksAt": 1798289744779
+  "picksAt": 1798291492644
  },
  "aliases": {
   "groups": [
