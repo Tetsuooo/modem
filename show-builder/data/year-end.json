@@ -39415,6 +39415,72 @@
     "playedTracks": 0,
     "addedByHand": true,
     "year": 2026
+   },
+   {
+    "key": "bc:a:3604896221",
+    "source": "bandcamp",
+    "kind": "album",
+    "albumId": "3604896221",
+    "trackId": "2394836630",
+    "title": "Clock In, Clock Out",
+    "artist": "Musica Mosaica",
+    "account": "Futura Resistenza",
+    "label": "Futura Resistenza",
+    "labelFrom": "account",
+    "url": "https://futuraresistenza.bandcamp.com/album/clock-in-clock-out",
+    "artistUrl": null,
+    "labelUrl": "https://futuraresistenza.bandcamp.com",
+    "artwork": "https://f4.bcbits.com/img/a2831826883_16.jpg",
+    "releaseDate": "2026-06-02",
+    "trackCount": 5,
+    "duration": 1278,
+    "type": "EP",
+    "tracks": [
+     {
+      "id": 2394836630,
+      "title": "Interlocking",
+      "artist": "",
+      "url": "https://futuraresistenza.bandcamp.com/track/interlocking",
+      "duration": 256,
+      "playable": true
+     },
+     {
+      "id": 1784302377,
+      "title": "Codex Sybaris",
+      "artist": "",
+      "url": "https://futuraresistenza.bandcamp.com/track/codex-sybaris",
+      "duration": 298,
+      "playable": true
+     },
+     {
+      "id": 2875472362,
+      "title": "Tempistica Metronomica",
+      "artist": "",
+      "url": "https://futuraresistenza.bandcamp.com/track/tempistica-metronomica",
+      "duration": 244,
+      "playable": true
+     },
+     {
+      "id": 4145325395,
+      "title": "Concaténations",
+      "artist": "",
+      "url": "https://futuraresistenza.bandcamp.com/track/concate-nations",
+      "duration": 320,
+      "playable": true
+     },
+     {
+      "id": 183336305,
+      "title": "Endnotes",
+      "artist": "",
+      "url": "https://futuraresistenza.bandcamp.com/track/endnotes",
+      "duration": 160,
+      "playable": true
+     }
+    ],
+    "shows": [],
+    "playedTracks": 0,
+    "addedByHand": true,
+    "year": 2026
    }
   ],
   "decisions": {
@@ -39500,7 +39566,8 @@
    "bc:a:1174729952": "in",
    "bc:a:770584318": "in",
    "bc:a:2776495973": "in",
-   "bc:a:1778429045": "in"
+   "bc:a:1778429045": "in",
+   "bc:a:3604896221": "in"
   },
   "order": [
    "bc:a:2191371049",
@@ -39585,7 +39652,8 @@
    "bc:a:2445551320",
    "bc:a:213601897",
    "bc:a:3488410627",
-   "bc:a:2776495973"
+   "bc:a:2776495973",
+   "bc:a:3604896221"
   ],
   "edits": {},
   "gatheredAt": "2026-12-19T13:48:57.020Z",
@@ -39617,10 +39685,10 @@
    253,
    254
   ],
-  "savedAt": 1798200206180,
+  "savedAt": 1798282708342,
   "draftShow": null,
   "draftSig": "a0ec15a39b1dede7",
-  "picksAt": 1798200206180
+  "picksAt": 1798282708342
  },
  "aliases": {
   "groups": [
