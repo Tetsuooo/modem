@@ -468,14 +468,20 @@
   function fitCols() {
     const cols = host() && host().querySelector('.ye-cols');
     if (!cols || !cols.offsetParent) return; // the tab isn't showing
-    if (window.matchMedia('(max-width: 1100px)').matches) { cols.style.removeProperty('--ye-cols-h'); return; }
+    const root = document.documentElement;
+    if (window.matchMedia('(max-width: 1100px)').matches) { root.classList.remove('ye-fit'); cols.style.removeProperty('--ye-cols-h'); return; }
+    // The page's own scroll bar is off while the columns fit (tools.css html.ye-fit), and it
+    // goes off BEFORE measuring: the first try below is a little too tall, which used to bring
+    // the bar in, wrap the header's tabs onto two lines and leave the bar there with nothing
+    // to scroll, until the next small change flipped it back (2026-12-27, on the Surface)
+    root.classList.add('ye-fit');
     const top = cols.getBoundingClientRect().top + window.scrollY;
     let h = Math.max(320, Math.floor(window.innerHeight - top - 14));
     cols.style.setProperty('--ye-cols-h', h + 'px');
-    // whatever the page still overflows by (padding below, rounding) comes off too: not even
-    // 1 px of page scroll, or the page's own scroll bar is back
+    // whatever the page still overflows by (padding below, rounding) comes off too
     const over = document.scrollingElement.scrollHeight - window.innerHeight;
     if (over > 0 && h - over >= 320) { h -= over; cols.style.setProperty('--ye-cols-h', h + 'px'); }
+    else if (over > 0) root.classList.remove('ye-fit'); // a very low window: the page has to scroll
   }
   window.addEventListener('resize', () => fitCols());
   // ...and when anything above them changes size: the restart bar or an error line

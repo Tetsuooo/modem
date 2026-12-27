@@ -142,6 +142,21 @@ const ok = (summary, detail) => ({ status: 'ok', summary, detail: detail || '' }
 const warn = (summary, detail, fix, fixLabel) => ({ status: 'warn', summary, detail: detail || '', fix: fix || null, fixLabel: fixLabel || null });
 const fail = (summary, detail, fix, fixLabel) => ({ status: 'fail', summary, detail: detail || '', fix: fix || null, fixLabel: fixLabel || null });
 const skip = (summary, detail, fix, fixLabel) => ({ status: 'skip', summary, detail: detail || '', fix: fix || null, fixLabel: fixLabel || null });
+// Bandcamp itself being down (or slow, or turning requests away) isn't a changed page: say so
+// instead of "needs a code fix" (2026-12-27: a Bandcamp outage was reported as three code faults).
+const bcDown = (what) => fail(`Bandcamp is down or having trouble right now (${what}). Nothing is wrong with the builder — check again later.`);
+function bcTrouble(url, err) {
+  if (/timed out|\(28\)|\(7\)|\(35\)|\(52\)|\(56\)|ETIMEDOUT/i.test(errText(err))) return bcDown('no answer');
+  let page;
+  try { page = fetchUrl(url); } catch (e) { return bcDown('no answer'); }
+  if (page.status >= 500) return bcDown(`HTTP ${page.status}`);
+  if (page.status === 403 || page.status === 429 || /challenge|captcha|cf-chl/i.test(page.body.slice(0, 5000))) {
+    return fail(`Bandcamp is turning the builder's requests away (HTTP ${page.status}, too many requests or bot protection). Usually temporary — check again in a few hours.`, url);
+  }
+  // the page is fine on the second look: the first answer was a hiccup, not a changed layout
+  if (/data-tralbum="|id="pagedata" data-blob="/.test(page.body)) return warn('Bandcamp gave a broken answer once and a good one right after — it is probably having trouble. Check again later.', errText(err));
+  return null;
+}
 const errText = (e) => String((e && (e.stderr || e.message)) || e).trim().slice(0, 1500);
 
 // ---------- the checks (run in a child process) ----------------------------------------
@@ -231,6 +246,8 @@ const RUN = {
     try {
       fanId = bc.getFanId(true); // re-read off the page, as a new machine would
     } catch (e) {
+      const t = bcTrouble('https://bandcamp.com/Tetsuooo/wishlist', e);
+      if (t) return t;
       return fail("Bandcamp changed its wishlist page — the builder can't find your account on it. Needs a code fix (scan-bandcamp.js getFanId).", errText(e));
     }
     const token = `${Math.floor(Date.now() / 1000)}:9999999999:a::`;
@@ -253,10 +270,8 @@ const RUN = {
     try {
       r = bc.resolveStreamUrl(url, trackId);
     } catch (e) {
-      const page = fetchUrl(url);
-      if (page.status === 403 || page.status === 429 || /challenge|captcha|cf-chl/i.test(page.body.slice(0, 5000))) {
-        return fail(`Bandcamp is blocking the builder's requests (HTTP ${page.status}, bot protection). Scan, previews and downloads from Bandcamp are affected. Needs a code fix — or wait a day, it can be temporary.`, url);
-      }
+      const t = bcTrouble(url, e);
+      if (t) return t;
       return fail("Bandcamp changed its release pages — previews, album tracks and pre-order flags need a code fix (scan-bandcamp.js).", `${errText(e)}\n${url}`);
     }
     if (!r.url) return warn(`Release page read, but ${name} has no stream right now (a pre-order or a track that doesn't stream).`, url);
@@ -300,6 +315,9 @@ const RUN = {
       // Bandcamp needs curl_cffi (posing as a browser); without it yt-dlp says the target isn't available
       if (broken.some((t) => /impersonat\w* target .*not available|no impersonate target/i.test(t.out))) {
         return fail(`yt-dlp is missing a part it needs to read Bandcamp (curl_cffi), so Bandcamp downloads fail. "Install the missing part" fixes it; then restart the builder.`, detail, 'ytdlp', 'Install the missing part');
+      }
+      if (broken.length === 1 && broken[0].label === 'Bandcamp' && /HTTP Error 5\d\d|timed out/i.test(broken[0].out)) {
+        return fail('Bandcamp is down or having trouble right now, so its downloads fail. yt-dlp and SoundCloud are fine — check again later.', detail);
       }
       return outdated
         ? fail(`yt-dlp can't read ${which} any more. A newer yt-dlp is out, which usually fixes exactly this.`, detail, 'ytdlp', 'Update yt-dlp')

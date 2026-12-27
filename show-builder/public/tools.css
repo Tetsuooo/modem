@@ -232,6 +232,8 @@ button.warn { background: #3a2a1a; border-color: #6a4a22; color: #ffb066; }
    the page scrolls as before (Matej, 2026-10-25) */
 .ye-cols { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 18px; align-items: stretch; height: var(--ye-cols-h, auto); }
 .ye-pool, .ye-list { min-height: 0; overflow-y: auto; padding-right: 6px; }
+/* the columns fill the window: no scroll bar for the page itself (yearend.js fitCols()) */
+html.ye-fit:has(#panel-yearend:not([hidden])) { overflow-y: hidden; }
 @media (max-width: 1100px) {
   .ye-cols { grid-template-columns: 1fr; height: auto; }
   .ye-pool, .ye-list { overflow: visible; }
