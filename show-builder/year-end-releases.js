@@ -14,6 +14,7 @@ const { execFileSync } = require('child_process');
 const { UA, cacheGet, cacheSet } = require('./lib');
 const { getClientId } = require('./scan-soundcloud');
 const { cachedGet } = require('../scripts/sc-search');
+const { labelField } = require('./scan-bandcamp');
 
 let FRESH = false;
 const stats = { bcLive: 0, scLive: 0 };
@@ -123,6 +124,8 @@ function bandcampAlbumRaw(albumId, albumUrl) {
   const artist = td.artist || embed.artist || band.name || '';
   const account = band.name || '';
   const accountIsLabel = account && account.trim().toLowerCase() !== artist.trim().toLowerCase();
+  // on the artist's own page: the label Bandcamp names there, if any (vic bang's "Oda" → Mondoj)
+  const named = accountIsLabel ? null : labelField(html);
   const id = albumId || td.id; // a standalone track's album: the id comes from its own page
   return {
     key: 'bc:a:' + id,
@@ -133,8 +136,8 @@ function bandcampAlbumRaw(albumId, albumUrl) {
     title: embed.album_title || (td.current && td.current.title) || '',
     artist,
     account,
-    label: accountIsLabel ? account : null,
-    labelFrom: accountIsLabel ? 'account' : null,
+    label: accountIsLabel ? account : named,
+    labelFrom: accountIsLabel ? 'account' : named ? 'bandcamp' : null,
     url: albumUrl,
     artistUrl: accountIsLabel ? null : origin(albumUrl),
     labelUrl: accountIsLabel ? origin(albumUrl) : null,
@@ -163,10 +166,11 @@ function bandcampTrackRaw(trackUrl, trackId) {
   const duration = tr.duration ? Math.round(tr.duration) : null;
   const artist = td.artist || band.name || '';
   const accountIsLabel = band.name && band.name.trim().toLowerCase() !== artist.trim().toLowerCase();
+  const named = accountIsLabel ? null : labelField(html);
   return {
     key: 'bc:t:' + id, source: 'bandcamp', kind: 'track', albumId: null, trackId: id,
     title: tr.title || (td.current && td.current.title) || '', artist, account: band.name || artist,
-    label: accountIsLabel ? band.name : null, labelFrom: accountIsLabel ? 'account' : null,
+    label: accountIsLabel ? band.name : named, labelFrom: accountIsLabel ? 'account' : named ? 'bandcamp' : null,
     url: trackUrl, artistUrl: accountIsLabel ? null : origin(trackUrl), labelUrl: accountIsLabel ? origin(trackUrl) : null,
     artwork: bcArt(td),
     releaseDate: isoDate(td.current && (td.current.release_date || td.current.publish_date)),

@@ -62,6 +62,13 @@ function norm(s) {
   return String(s || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
 }
 
+// Bandcamp's own label field on a release page, or null (also the Year-end list's labels)
+function labelField(html) {
+  const ld = String(html || '').match(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/);
+  if (!ld) return null;
+  try { return recordLabelOf(JSON.parse(ld[1]), 0) || null; } catch (e) { return null; }
+}
+
 // The first `recordLabel` name anywhere in the page's structured data (ld+json):
 // albumRelease[].recordLabel on an album page, under inAlbum on a track page.
 function recordLabelOf(node, depth) {
@@ -84,13 +91,8 @@ function recordLabelOf(node, depth) {
 // "Sun Araw & M. Geddes Gengras") counts as the artist's own. Same idea as the Year-end
 // list's accountIsLabel (year-end-releases.js).
 function labelFromPage(html, artist) {
-  const ld = html.match(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/);
-  if (ld) {
-    try {
-      const found = recordLabelOf(JSON.parse(ld[1]), 0);
-      if (found) return found;
-    } catch (e) { /* no structured data */ }
-  }
+  const found = labelField(html);
+  if (found) return found;
   const b = html.match(/data-band="([^"]*)"/);
   let page = '';
   try { page = (b && JSON.parse(decodeEntities(b[1])).name) || ''; } catch (e) { page = ''; }
@@ -349,4 +351,4 @@ function itemFromUrl(url) {
   return item;
 }
 
-module.exports = { itemFromUrl, scanWishlistAndLibrary, getFanId, resolveStreamUrl, fetchAlbumTracks, releaseLabel, labelFromPage };
+module.exports = { labelField, itemFromUrl, scanWishlistAndLibrary, getFanId, resolveStreamUrl, fetchAlbumTracks, releaseLabel, labelFromPage };

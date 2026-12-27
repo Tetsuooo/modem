@@ -18,6 +18,9 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
   src/archive.html): "Giant Claw & galen tipton" → two. Only when every part is an artist the
   archive already knows, so names that merely contain "&" / "and" stay whole. Also changes 10
   entries on the 2021, 2022, 2024 and 2025 lists. On the site from the next build.
+- **Year-end list: labels on artists' own Bandcamp pages.** vic bang's "Oda" (Mondoj) and others said
+  "self-released": the release was read without Bandcamp's label field. Now it is (`labelField()` in
+  scan-bandcamp.js), for a new gather and "+ add"; the 7 affected picks of 2026 got theirs as edits.
 
 ## Where we left off (2026-12-26: the website background lines)
 
