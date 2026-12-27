@@ -134,8 +134,12 @@ function selfReleased(c, aliases) {
   return names.some((n) => n && who(n) === label);
 }
 
+// names starting with a number go after Z (Matej, 2026-12-27), so the list opens with a letter
+const startsWithNumber = (s) => /^\d/.test(sortName(s));
+
 function listHtml(entries, aliases) {
   const sorted = [...entries].sort((a, b) =>
+    startsWithNumber(a.artist) - startsWithNumber(b.artist) ||
     sortName(a.artist).localeCompare(sortName(b.artist), 'en', { sensitivity: 'base' }) ||
     String(a.title || '').localeCompare(String(b.title || ''), 'en', { sensitivity: 'base' }));
   const out = [`<p><strong>${escapeHtml(HEADING)}</strong></p>`];

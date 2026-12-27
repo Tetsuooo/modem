@@ -10,6 +10,15 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
 
 ---
 
+## Where we left off (2026-12-27: year-end list order + collaboration pills)
+
+- **Year-end list HTML: names starting with a number come after Z** (0xygen, 103110), so the list
+  opens with a letter (`listHtml()` in year-end.js).
+- **Year-end lists on the site: a collaboration gets one pill per artist** (`eachArtist()` in
+  src/archive.html): "Giant Claw & galen tipton" → two. Only when every part is an artist the
+  archive already knows, so names that merely contain "&" / "and" stay whole. Also changes 10
+  entries on the 2021, 2022, 2024 and 2025 lists. On the site from the next build.
+
 ## Where we left off (2026-12-26: the website background lines)
 
 - **The dashed lines with circles behind the site** (`SwirlyLine` in src/index.html) were too

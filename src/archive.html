@@ -1587,6 +1587,17 @@
           if ((m = src.match(/api\.soundcloud\.com\/tracks\/(\d+)/))) return byScId[m[1]] || null;
           return null;
         };
+        // A collaboration ("Giant Claw & galen tipton") gets one chip per artist — but
+        // only when every part is an artist the archive already knows, so a name that
+        // merely contains "&", "and" or a comma ("Shit & Shine") stays whole.
+        const known = new Set();
+        const know = (n) => { const k = n && normKey(n); if (k) known.add(k); };
+        ((window.__modemData && window.__modemData.records) || []).forEach((r) => (r.artists || []).forEach((a) => know(a.name)));
+        tracks.forEach((t) => (Array.isArray(t.artists) && t.artists.length ? t.artists : [t.artist]).forEach(know));
+        const eachArtist = (name) => {
+          const parts = name.split(/\s*,\s*(?:(?:and|&)\s+)?|\s+(?:&|\+|x|and|with|w\/|feat\.?|ft\.?)\s+|\s*\/\s*/i).filter(Boolean);
+          return parts.length > 1 && parts.every((n) => known.has(normKey(n))) ? parts : [name];
+        };
         const pencilHtml = (key) => admin
           ? '<button type="button" class="track-edit-pencil" data-track-key="' + esc(key) + '" title="edit this track\'s own tags">&#9998;</button>'
           : '';
@@ -1616,11 +1627,14 @@
           let artist;
           if (firstLink && txt.startsWith(firstLink.textContent.trim())) artist = firstLink.textContent.trim();
           else { const dash = txt.search(/\s[-–—]\s/); artist = dash > 0 ? txt.slice(0, dash).trim() : ''; }
+          // only the first of several artists may be linked: the text before the dash has them all
+          const before = txt.split(/\s[-–—]\s/)[0].trim();
+          const names = eachArtist(before).length > 1 ? eachArtist(before) : eachArtist(artist);
           const pm = txt.match(/\(([^()]*)\)\s*$/);
           let label = pm ? pm[1].trim() : '';
           if (/^self[\s-]?released$/i.test(label)) label = '';
           let chips = '';
-          if (artist && !/^(v\.?\s?\/?\s?a\.?|various\s+artists?)$/i.test(artist)) { chips += chip('artist', 'artist-chip', artist); artists.add(artist); }
+          if (artist && !/^(v\.?\s?\/?\s?a\.?|various\s+artists?)$/i.test(artist)) { names.forEach((n) => { chips += chip('artist', 'artist-chip', n); artists.add(n); }); }
           if (label && label.toLowerCase() !== artist.toLowerCase()) { chips += chip('label', 'label-chip', label); labels.add(label); }
           const tk = trackForEmbedP(next);
           const pencil = tk ? pencilHtml(tk.key) : '';
