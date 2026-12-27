@@ -1885,10 +1885,12 @@
         widget.getDuration((d) => { if (d) { durationMs = d; timeEl.textContent = fmtT(0) + ' / ' + fmtT(d); } });
         if (pendingSeekMs != null) { const s = pendingSeekMs; pendingSeekMs = null; widget.seekTo(s); }
       }
-      function bindWidget() {
+      // `late`: SoundCloud's script (async) came after the frame started loading, so the frame's
+      // READY may be missed already, and nothing would work — load the frame once more.
+      function bindWidget(late) {
         if (widget) return;                    // never bind twice (warm + start can race)
         widget = scByFrame.get(iframe) || SC.Widget(iframe); // the app-browser loader may have made it
-        if (!frameBySc.has(widget)) { register(iframe, widget); bindEvents(widget, iframe); }
+        if (!frameBySc.has(widget)) { register(iframe, widget); bindEvents(widget, iframe); if (late) iframe.src = iframe.src; }
       }
 
       // ---- app browsers: SoundCloud players waiting under our buttons ----
@@ -1961,6 +1963,7 @@
             if (!widget && frame !== iframeB) widget = nw;
             else if (!spare && nw !== widget) spare = nw;
             nw.bind(SC.Widget.Events.READY, check); // (if READY already came and went: the time limit)
+            if (n < 80) frame.src = frame.src; // the script came late: see bindWidget
           } else if (n > 0) setTimeout(() => wait(n - 1), 100);
           else check(); // no SoundCloud API: gives up (null)
         };
@@ -2213,7 +2216,7 @@
           iframe.src = 'https://w.soundcloud.com/player/?url=' + encodeURIComponent(item.apiUrl) +
             '&auto_play=true&visual=false&show_comments=false&show_artwork=false&buying=false&sharing=false&download=false&hide_related=true';
           const wait = (n) => {
-            if (window.SC && SC.Widget) { bindWidget(); if (!APP) widget.bind(SC.Widget.Events.READY, () => skipIfDead(item)); }
+            if (window.SC && SC.Widget) { bindWidget(n < 80); if (!APP) widget.bind(SC.Widget.Events.READY, () => skipIfDead(item)); }
             else if (n > 0) return setTimeout(() => wait(n - 1), 100);
           };
           wait(80);
@@ -2290,7 +2293,7 @@
           if (APP) { if (!loaders.has(iframe)) loadPaused(iframe, seed.apiUrl, () => {}); return; }
           iframe.src = 'https://w.soundcloud.com/player/?url=' + encodeURIComponent(seed.apiUrl) +
             '&auto_play=false&visual=false&show_comments=false&show_artwork=false&buying=false&sharing=false&download=false&hide_related=true';
-          const wait = (n) => { if (window.SC && SC.Widget) bindWidget(); else if (n > 0) setTimeout(() => wait(n - 1), 100); };
+          const wait = (n) => { if (window.SC && SC.Widget) bindWidget(n < 80); else if (n > 0) setTimeout(() => wait(n - 1), 100); };
           wait(80);
         });
       }
