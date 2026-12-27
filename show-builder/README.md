@@ -21,6 +21,9 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
 - **Year-end list: labels on artists' own Bandcamp pages.** vic bang's "Oda" (Mondoj) and others said
   "self-released": the release was read without Bandcamp's label field. Now it is (`labelField()` in
   scan-bandcamp.js), for a new gather and "+ add"; the 7 affected picks of 2026 got theirs as edits.
+- **An album's own cover on its player** (heavensouls' "cantu"): Bandcamp shows the current track's
+  picture and has no setting for the album's. `ALBUM_COVERS` in src/archive.html (Bandcamp album id →
+  picture) lays the cover over it, on the site's lists only — radioštudent's page still shows the track's.
 
 ## Where we left off (2026-12-26: the website background lines)
 
