@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>modem: archive</title>
+  <title>modem</title>
   <script>
     // Only redirect if we're not already in the SPA context (same guard as the other subpages)
     if (window.location.pathname !== '/' &&
@@ -2388,6 +2388,7 @@
 
         searchView.hidden = false;
         detailView.hidden = true;
+        document.title = 'modem: search';
         tagsEl.hidden = true;
         renderActiveTag();
         draw();

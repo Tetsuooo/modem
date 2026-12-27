@@ -724,6 +724,14 @@
           const html = await response.text();
           const parser = new DOMParser();
           const doc = parser.parseFromString(html, 'text/html');
+
+          // Before the page's own scripts run: archive.html sets the title to the
+          // show / list it opens, and setting it after them put the file's own
+          // <title> back over that.
+          const pageTitle = doc.querySelector('title');
+          if (pageTitle) {
+            document.title = pageTitle.textContent;
+          }
           
           const oldStyles = document.querySelectorAll('style[data-injected="true"]');
           oldStyles.forEach(style => style.remove());
@@ -837,11 +845,6 @@
                 });
               }
             }, 100);
-          }
-
-          const pageTitle = doc.querySelector('title');
-          if (pageTitle) {
-            document.title = pageTitle.textContent;
           }
         } catch (error) {
           console.error('Error loading page:', error);
