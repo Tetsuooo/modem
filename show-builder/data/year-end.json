@@ -40036,7 +40036,8 @@
    "bc:a:3055257923": "in",
    "bc:a:2267596490": "in",
    "bc:a:3438724489": "in",
-   "bc:a:4210123559": "in"
+   "bc:a:4210123559": "in",
+   "sc:p:2209065800": "in"
   },
   "order": [
    "bc:a:2191371049",
@@ -40095,12 +40096,12 @@
    "bc:a:4210123559",
    "bc:a:3055257923",
    "bc:a:42204836",
+   "bc:a:345707839",
    "bc:a:860889532",
    "bc:a:1279628895",
    "bc:a:2549322310",
    "bc:a:585049950",
    "bc:a:1778429045",
-   "bc:a:345707839",
    "bc:a:718200646",
    "bc:a:1016997834",
    "bc:a:2494084077",
@@ -40127,9 +40128,33 @@
    "bc:a:1245262590",
    "bc:a:3995800564",
    "bc:a:668453289",
-   "bc:a:3470721751"
+   "bc:a:3470721751",
+   "sc:p:2209065800"
   ],
-  "edits": {},
+  "edits": {
+   "bc:a:4163463262": {
+    "label": "Orange Milk Records"
+   },
+   "bc:a:3880270804": {
+    "label": "Mondoj"
+   },
+   "bc:a:3313272727": {
+    "label": "Transatlantic",
+    "labelLink": "https://soundcloud.com/transatlanticrecords"
+   },
+   "bc:a:452442889": {
+    "label": "gud serben"
+   },
+   "bc:a:2776417967": {
+    "label": "NTS Recordings"
+   },
+   "bc:a:4210123559": {
+    "label": "TAX FREE RECORDS"
+   },
+   "bc:a:3055257923": {
+    "label": "15 love"
+   }
+  },
   "gatheredAt": "2026-12-19T13:48:57.020Z",
   "shows": [
    229,
@@ -40159,10 +40184,10 @@
    253,
    254
   ],
-  "savedAt": 1798348957966,
+  "savedAt": 1798349762766,
   "draftShow": null,
   "draftSig": "a0ec15a39b1dede7",
-  "picksAt": 1798348957966
+  "picksAt": 1798349762766
  },
  "aliases": {
   "groups": [
