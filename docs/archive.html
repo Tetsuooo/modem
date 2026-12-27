@@ -264,6 +264,12 @@
     .modem-body iframe[src*="soundcloud"],
     .modem-body iframe[src*="bandcamp"] { display: block; width: 100%; max-width: var(--embed-w); height: 120px; }
     .modem-body iframe[src*="bandcamp"][src*="size=small"] { height: 42px; }
+    /* the album's own cover over a Bandcamp player that shows a track's picture (ALBUM_COVERS) */
+    .modem-body .embed-cover { display: block; position: relative; container-type: inline-size; max-width: var(--embed-w); margin: 0.25rem 0 1rem; }
+    .modem-body .embed-cover iframe { margin: 0; }
+    .modem-body .embed-cover img { position: absolute; left: 0; top: 0; width: 120px; height: 120px; margin: 0; display: none; object-fit: cover; pointer-events: none; }
+    /* a narrower player (phones) has no picture: its play button is there instead */
+    @container (min-width: 400px) { .modem-body .embed-cover img { display: block; } }
     .modem-body iframe[src*="youtube"] { width: 100%; aspect-ratio: 16 / 9; height: auto; }
     /* Shown only next to a SoundCloud embed that never gains real size (blocked
        client-side) — see watchForBlockedEmbeds(). Its own play/edit buttons (if
@@ -1508,6 +1514,28 @@
         else { btn.hidden = true; btn.removeAttribute('data-slug'); }
       }
 
+      // Bandcamp's player always shows the picture of the track it's on, when the track has
+      // one of its own, and has no setting for the album's cover. For these albums (by
+      // Bandcamp album id) the cover is laid over the player's picture; clicks go through.
+      const ALBUM_COVERS = {
+        2776417967: 'https://f4.bcbits.com/img/a3344365033_2.jpg', // heavensouls - "cantu" of the sower
+      };
+      function coverEmbeds(body) {
+        body.querySelectorAll('iframe[src*="bandcamp"]').forEach((f) => {
+          const m = (f.getAttribute('src') || '').match(/album=(\d+)/);
+          const cover = m && ALBUM_COVERS[m[1]];
+          if (!cover) return;
+          const wrap = document.createElement('span');
+          wrap.className = 'embed-cover';
+          f.parentNode.insertBefore(wrap, f);
+          wrap.appendChild(f);
+          const img = document.createElement('img');
+          img.src = cover; img.alt = '';
+          img.onerror = () => img.remove(); // the player's own picture again
+          wrap.appendChild(img);
+        });
+      }
+
       // Year-end lists have no "/////" headings — each entry is a description
       // paragraph ("Artist - Title (Label)") followed by its embed. Pull the artist
       // (first link) + label (the trailing "(…)" link) out of it and append the same
@@ -1542,6 +1570,17 @@
           if ((m = src.match(/api\.soundcloud\.com\/tracks\/(\d+)/))) return byScId[m[1]] || null;
           return null;
         };
+        // A collaboration ("Giant Claw & galen tipton") gets one chip per artist — but
+        // only when every part is an artist the archive already knows, so a name that
+        // merely contains "&", "and" or a comma ("Shit & Shine") stays whole.
+        const known = new Set();
+        const know = (n) => { const k = n && normKey(n); if (k) known.add(k); };
+        ((window.__modemData && window.__modemData.records) || []).forEach((r) => (r.artists || []).forEach((a) => know(a.name)));
+        tracks.forEach((t) => (Array.isArray(t.artists) && t.artists.length ? t.artists : [t.artist]).forEach(know));
+        const eachArtist = (name) => {
+          const parts = name.split(/\s*,\s*(?:(?:and|&)\s+)?|\s+(?:&|\+|x|and|with|w\/|feat\.?|ft\.?)\s+|\s*\/\s*/i).filter(Boolean);
+          return parts.length > 1 && parts.every((n) => known.has(normKey(n))) ? parts : [name];
+        };
         const pencilHtml = (key) => admin
           ? '<button type="button" class="track-edit-pencil" data-track-key="' + esc(key) + '" title="edit this track\'s own tags">&#9998;</button>'
           : '';
@@ -1571,11 +1610,14 @@
           let artist;
           if (firstLink && txt.startsWith(firstLink.textContent.trim())) artist = firstLink.textContent.trim();
           else { const dash = txt.search(/\s[-–—]\s/); artist = dash > 0 ? txt.slice(0, dash).trim() : ''; }
+          // only the first of several artists may be linked: the text before the dash has them all
+          const before = txt.split(/\s[-–—]\s/)[0].trim();
+          const names = eachArtist(before).length > 1 ? eachArtist(before) : eachArtist(artist);
           const pm = txt.match(/\(([^()]*)\)\s*$/);
           let label = pm ? pm[1].trim() : '';
           if (/^self[\s-]?released$/i.test(label)) label = '';
           let chips = '';
-          if (artist && !/^(v\.?\s?\/?\s?a\.?|various\s+artists?)$/i.test(artist)) { chips += chip('artist', 'artist-chip', artist); artists.add(artist); }
+          if (artist && !/^(v\.?\s?\/?\s?a\.?|various\s+artists?)$/i.test(artist)) { names.forEach((n) => { chips += chip('artist', 'artist-chip', n); artists.add(n); }); }
           if (label && label.toLowerCase() !== artist.toLowerCase()) { chips += chip('label', 'label-chip', label); labels.add(label); }
           const tk = trackForEmbedP(next);
           const pencil = tk ? pencilHtml(tk.key) : '';
@@ -2034,6 +2076,7 @@
           // use, plus each label's own logo next to its heading.
           if (rec.type === 'list' && !body.querySelector('.seg-marker[data-seg]')) {
             listTags = injectListTags(body);
+            coverEmbeds(body);
           } else {
             separateVideoSection(body);
             segTags = injectSegTags(body, rec);
