@@ -9385,12 +9385,12 @@
     "trackId": "203138771",
     "title": "ToySoldier - Recital",
     "artist": "ToySoldier",
-    "account": "Muzik",
-    "label": "Muzik",
+    "account": "Xross",
+    "label": "Xross",
     "labelFrom": "tag",
-    "url": "https://muzik-label.bandcamp.com/album/toysoldier-recital",
+    "url": "https://xross-label.bandcamp.com/album/toysoldier-recital",
     "artistUrl": null,
-    "labelUrl": "https://muzik-label.bandcamp.com",
+    "labelUrl": "https://xross-label.bandcamp.com",
     "artwork": "https://f4.bcbits.com/img/a1846361508_16.jpg",
     "releaseDate": "2026-10-20",
     "trackCount": 4,
@@ -9401,7 +9401,7 @@
       "id": 203138771,
       "title": "Forgiveness",
       "artist": "",
-      "url": "https://muzik-label.bandcamp.com/track/forgiveness",
+      "url": "https://xross-label.bandcamp.com/track/forgiveness",
       "duration": 97,
       "playable": true
      },
@@ -9409,7 +9409,7 @@
       "id": 635235998,
       "title": "Take Me Home",
       "artist": "",
-      "url": "https://muzik-label.bandcamp.com/track/take-me-home",
+      "url": "https://xross-label.bandcamp.com/track/take-me-home",
       "duration": 136,
       "playable": true
      },
@@ -9417,7 +9417,7 @@
       "id": 934501000,
       "title": "Burdened by images",
       "artist": "",
-      "url": "https://muzik-label.bandcamp.com/track/burdened-by-images",
+      "url": "https://xross-label.bandcamp.com/track/burdened-by-images",
       "duration": 104,
       "playable": true
      },
@@ -9425,7 +9425,7 @@
       "id": 2853326965,
       "title": "Terminal Beach",
       "artist": "",
-      "url": "https://muzik-label.bandcamp.com/track/terminal-beach",
+      "url": "https://xross-label.bandcamp.com/track/terminal-beach",
       "duration": 134,
       "playable": true
      }
@@ -25653,12 +25653,12 @@
     "trackId": "3758260628",
     "title": "Mifu - Before the light disappeares forever",
     "artist": "Mifu",
-    "account": "Muzik",
-    "label": "Muzik",
+    "account": "Xross",
+    "label": "Xross",
     "labelFrom": "tag",
-    "url": "https://muzik-label.bandcamp.com/album/mifu-before-the-light-disappeares-forever",
+    "url": "https://xross-label.bandcamp.com/album/mifu-before-the-light-disappeares-forever",
     "artistUrl": null,
-    "labelUrl": "https://muzik-label.bandcamp.com",
+    "labelUrl": "https://xross-label.bandcamp.com",
     "artwork": "https://f4.bcbits.com/img/a2813378379_16.jpg",
     "releaseDate": "2026-04-19",
     "trackCount": 5,
@@ -25669,7 +25669,7 @@
       "id": 3758260628,
       "title": "Mifu - Afternoon, please be kind to me",
       "artist": "Mifu",
-      "url": "https://muzik-label.bandcamp.com/track/afternoon-please-be-kind-to-me",
+      "url": "https://xross-label.bandcamp.com/track/afternoon-please-be-kind-to-me",
       "duration": 86,
       "playable": true
      },
@@ -25677,7 +25677,7 @@
       "id": 2668882204,
       "title": "Mifu - Tyrrhenian Sea",
       "artist": "Mifu",
-      "url": "https://muzik-label.bandcamp.com/track/tyrrhenian-sea",
+      "url": "https://xross-label.bandcamp.com/track/tyrrhenian-sea",
       "duration": 202,
       "playable": true
      },
@@ -25685,7 +25685,7 @@
       "id": 2193375744,
       "title": "Mifu - Stars we fall and we will fly!",
       "artist": "Mifu",
-      "url": "https://muzik-label.bandcamp.com/track/stars-we-fall-and-we-will-fly",
+      "url": "https://xross-label.bandcamp.com/track/stars-we-fall-and-we-will-fly",
       "duration": 172,
       "playable": true
      },
@@ -25693,7 +25693,7 @@
       "id": 658746608,
       "title": "Mifu - Forest of Silliness",
       "artist": "Mifu",
-      "url": "https://muzik-label.bandcamp.com/track/forest-of-silliness",
+      "url": "https://xross-label.bandcamp.com/track/forest-of-silliness",
       "duration": 141,
       "playable": true
      },
@@ -25701,7 +25701,7 @@
       "id": 2860632521,
       "title": "Mifu - Before the light disappears forever",
       "artist": "Mifu",
-      "url": "https://muzik-label.bandcamp.com/track/before-the-light-disappears-forever",
+      "url": "https://xross-label.bandcamp.com/track/before-the-light-disappears-forever",
       "duration": 222,
       "playable": true
      }
@@ -40807,6 +40807,14 @@
    },
    "bc:a:2267596490": {
     "label": ""
+   },
+   "bc:a:3148654056": {
+    "label": "Xross",
+    "labelLink": "https://soundcloud.com/xross_label"
+   },
+   "bc:a:430878210": {
+    "label": "Xross",
+    "labelLink": "https://soundcloud.com/xross_label"
    }
   },
   "gatheredAt": "2026-12-19T13:48:57.020Z",
@@ -40838,10 +40846,10 @@
    253,
    254
   ],
-  "savedAt": 1798351301752,
+  "savedAt": 1798351436399,
   "draftShow": null,
   "draftSig": "a0ec15a39b1dede7",
-  "picksAt": 1798351301752
+  "picksAt": 1798351436399
  },
  "aliases": {
   "groups": [
