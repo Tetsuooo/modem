@@ -10,6 +10,16 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
 
 ---
 
+## Year-end tab scroll bar + Bandcamp outages in Health (2026-12-27)
+
+- Year-end tab: the page scroll bar kept coming and going on the Surface. `fitCols()` tries a height a
+  little too tall first; that brought the bar in, which wrapped the header tabs and could leave the bar
+  there with nothing to scroll. While the columns fit, `html.ye-fit` now turns the page scroll bar off
+  (before measuring); a very low or narrow window still scrolls. It only showed in a real Chrome window,
+  not in a headless one.
+- Health: Bandcamp being down (5xx, no answer) or turning requests away (403/429) is reported as that,
+  not as "needs a code fix" (`bcTrouble()` in `health.js`).
+
 ## Where we left off (2026-12-27: year-end list order + collaboration pills)
 
 - **Year-end list HTML: names starting with a number come after Z** (0xygen, 103110), so the list
