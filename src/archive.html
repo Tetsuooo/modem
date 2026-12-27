@@ -275,9 +275,11 @@
     .modem-body iframe[src*="bandcamp"] { display: block; width: 100%; max-width: var(--embed-w); height: 120px; }
     .modem-body iframe[src*="bandcamp"][src*="size=small"] { height: 42px; }
     /* the album's own cover over a Bandcamp player that shows a track's picture (ALBUM_COVERS) */
-    .modem-body .embed-cover { display: block; position: relative; max-width: var(--embed-w); margin: 0.25rem 0 1rem; }
+    .modem-body .embed-cover { display: block; position: relative; container-type: inline-size; max-width: var(--embed-w); margin: 0.25rem 0 1rem; }
     .modem-body .embed-cover iframe { margin: 0; }
-    .modem-body .embed-cover img { position: absolute; left: 0; top: 0; width: 120px; height: 120px; margin: 0; object-fit: cover; pointer-events: none; }
+    .modem-body .embed-cover img { position: absolute; left: 0; top: 0; width: 120px; height: 120px; margin: 0; display: none; object-fit: cover; pointer-events: none; }
+    /* a narrower player (phones) has no picture: its play button is there instead */
+    @container (min-width: 400px) { .modem-body .embed-cover img { display: block; } }
     .modem-body iframe[src*="youtube"] { width: 100%; aspect-ratio: 16 / 9; height: auto; }
     /* Shown only next to a SoundCloud embed that never gains real size (blocked
        client-side) — see watchForBlockedEmbeds(). Its own play/edit buttons (if
