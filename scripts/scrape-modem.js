@@ -590,7 +590,7 @@ async function main() {
     if (builderShows[t.slug]) {
       if (argv.includes('--reparse')) {
         const rec = JSON.parse(JSON.stringify(builderShows[t.slug]));
-        if (!rec.soundcloud) rec.soundcloud = resolveSoundcloud(rec.number, { hit: false }); // the upload may have appeared since
+        if (!rec.soundcloud && rec.type !== 'list') rec.soundcloud = resolveSoundcloud(rec.number, { hit: false }); // the upload may have appeared since
         records.push(rec);
         console.log(`  ✓ ${t.slug.padEnd(24)} (show builder) artists:${String(rec.artists.length).padStart(2)} labels:${String(rec.labels.length).padStart(2)} embeds:${String(rec.embeds.length).padStart(2)}`);
       } else {

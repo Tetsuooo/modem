@@ -10,6 +10,17 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
 
 ---
 
+## Best releases of 2026 published from the builder (2026-12-27)
+
+- The list went on the site before its radioštudent post existed, straight from the Year-end list tab:
+  `node scripts/add-list-from-builder.js --year 2026`, then `add-list-to-page.js --year 2026 --slug
+  best-releases-of-2026 --name "best releases" --cover releases2026`, then the usual rebuild steps
+  (build-track-index → apply-sc-matches → apply-overrides → apply-timestamp-edits → webpack).
+- To change it later: edit the tab, run the same steps again (the date is kept). The record is in
+  `builder-shows.json`, so a radioštudent scrape never replaces it.
+- Known: build-track-index looks SoundCloud playlists up as tracks, so a playlist can get a wrong title
+  in the search index (Blue:Gem OST, also in modem-247). The players are right.
+
 ## Year-end tab scroll bar + Bandcamp outages in Health (2026-12-27)
 
 - Year-end tab: the page scroll bar kept coming and going on the Surface. `fitCols()` tries a height a

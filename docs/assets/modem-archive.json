@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-19T13:28:27.678Z",
+  "generatedAt": "2026-12-27T14:07:51.794Z",
   "source": "https://radiostudent.si/glasba/modem",
   "counts": {
-    "total": 275,
+    "total": 276,
     "shows": 254,
-    "lists": 21,
+    "lists": 22,
     "withSoundcloud": 252,
     "lastScraped": [
       "modem-254"
     ],
-    "tracks": 4730,
+    "tracks": 4769,
     "scMatched": 1658,
     "tagMerges": 171,
     "tagEdits": 190,
@@ -77098,6 +77098,617 @@
     },
     {
       "type": "list",
+      "slug": "best-releases-of-2026",
+      "number": null,
+      "title": "Best releases of 2026",
+      "url": "https://radiostudent.si/glasba/modem/best-releases-of-2026",
+      "date": "27. 12. 2026",
+      "cover": "/assets/modem_covers/best-releases-of-2026.webp",
+      "mp3": null,
+      "soundcloud": null,
+      "artists": [
+        {
+          "name": "Andy Loebs",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "ant. adventure.ᐟ",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Ashton Hyatt",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "b7lanket",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "bogdan sėkalski",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "boyhoodie",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Bruised SpringsTeen",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Charlie Thall",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Chickenmilk dot com",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "CNDSD",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Computer man",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Connect the Dots",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "digital data",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Dilian",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Ervin Omsk",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "estuary..fragmentation",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Giant Claw",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Galen Tipton",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Glint",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Hui",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Inbox Within",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Inferior Design",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "iyrliaes",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "J and the woolen stars",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "j.b. glazer",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "love life all the time",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Metoronori",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Mifu",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "blue steel",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "music lovers anonymous",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Musica Mosaica",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "O A K M I L K",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Ogel",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Popbot",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Portamento",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "prototype money",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "rogergoon",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Shmu",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "strange pressure vessel",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Tachyon",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "tau contrib",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Tutoriel",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "vic bang",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Vies",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "𖥠 ⚙︎ 𓊆⌖bøne⚕prøtrusiøn⌖𓊇 ⚙︎ 𖥠",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "0xygen",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "103110",
+          "url": null,
+          "seg": null
+        }
+      ],
+      "labels": [
+        {
+          "name": "Orange Milk Records",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "surf",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "BFF",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Artetetra",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Transatlantic",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Gin&Platonic",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "BFF Music",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Clam",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Orange Milk",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "RIFORMA",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Deleted",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Jollies",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "COPYRIGHT420",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "i.u",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "se Dessaisir Publishing",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "glint music",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "sair",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Xross",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "am.spritzer",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Portraiture",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Futura Resistenza",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "katharsis",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "co:clear",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "soak",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "tau records",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "PHO BHO",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "NikitaPromised You✟",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "mappa",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Mondoj",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "Blorpus Editions",
+          "url": null,
+          "seg": null
+        },
+        {
+          "name": "awaport",
+          "url": null,
+          "seg": null
+        }
+      ],
+      "embeds": [
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=4163463262/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=1518172827/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=3025477923/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=2112714760/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=3007317970/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=3290257084/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=1335763063/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=3313272727/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=3971355096/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=3651519720/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=1591535907/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=1174729952/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=3309943983/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=2508841876/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=4215731890/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=3438724489/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=4187872915/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=1834293393/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=2631693765/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=3661532075/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=2114147120/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=1604024973/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=770584318/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=366181556/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=2480980952/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=430878210/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=576741943/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=1119139300/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=3604896221/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=28366204/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=3211619469/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=1136624974/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=3881606648/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=3198824310/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=705312098/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=1295454538/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=3008188927/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=1119353745/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=245789471/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=2012030593/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=147029047/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=1878880625/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=3880270804/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=3694621525/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=4056395548/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=968084798/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "bandcamp",
+          "src": "https://bandcamp.com/EmbeddedPlayer/album=2267596490/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+        },
+        {
+          "kind": "soundcloud",
+          "src": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Fplaylists%2F2285442951&show_artwork=true"
+        },
+        {
+          "kind": "soundcloud",
+          "src": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Fplaylists%2F2271140696&show_artwork=true"
+        }
+      ],
+      "segments": [],
+      "bodyHtml": "<p><strong>★*ﾟ50 best releases in alphabetical order *★</strong></p>\n<p><a href=\"https://soundcloud.com/andy-loebs\" data-entity-type=\"external\">Andy Loebs</a> - Glide By (<a href=\"https://soundcloud.com/orangemilk\" data-entity-type=\"external\">Orange Milk Records</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=4163463262/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://andyloebs.bandcamp.com/album/glide-by-2\">Glide By by Andy Loebs</a></iframe></p>\n<p><a href=\"https://soundcloud.com/anteaterworld\" data-entity-type=\"external\">ant. adventure.ᐟ</a> - The broken umbrellas trick (self-released)</p>\n<p><iframe width=\"100%\" height=\"450\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Fplaylists%2F2285442951&show_artwork=true\"></iframe></p>\n<p>Ashton Hyatt - 'Urban' Regurgitate (<a href=\"https://soundcloud.com/wesurf\" data-entity-type=\"external\">surf</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=1518172827/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://surf.bandcamp.com/album/urban-regurgitate\">'Urban' Regurgitate by Ashton Hyatt</a></iframe></p>\n<p><a href=\"https://soundcloud.com/b7lanket\" data-entity-type=\"external\">b7lanket</a> - Seven Ate Nine (self-released)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=3025477923/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://b7lanket.bandcamp.com/album/seven-ate-nine\">Seven Ate Nine by b7lanket</a></iframe></p>\n<p><a href=\"https://soundcloud.com/bogdansekalski-music\" data-entity-type=\"external\">bogdan sėkalski</a> - Final Boss Poems (<a href=\"https://soundcloud.com/bffmusicbffmusic\" data-entity-type=\"external\">BFF</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=2112714760/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://bffmusicbffmusic.bandcamp.com/album/final-boss-poems\">Final Boss Poems by bogdan sėkalski</a></iframe></p>\n<p><a href=\"https://soundcloud.com/boyhoodie\" data-entity-type=\"external\">boyhoodie</a> - pedestrian (self-released)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=3007317970/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://boyhoodie.bandcamp.com/album/pedestrian\">pedestrian by boyhoodie</a></iframe></p>\n<p><a href=\"https://soundcloud.com/senorservice\" data-entity-type=\"external\">Bruised SpringsTeen</a> - It will Never hatch (self-released)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=3290257084/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://bruisedst.bandcamp.com/album/it-will-never-hatch\">It will Never hatch by Bruised SpringsTeen</a></iframe></p>\n<p>Charlie Thall - Telegogue (<a href=\"https://soundcloud.com/artetetra\" data-entity-type=\"external\">Artetetra</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=1335763063/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://artetetra.bandcamp.com/album/telegogue\">Telegogue by Charlie Thall</a></iframe></p>\n<p><a href=\"https://soundcloud.com/chickenmilkdotcom\" data-entity-type=\"external\">Chickenmilk dot com</a> - Babystep (<a href=\"https://soundcloud.com/transatlanticrecords\" data-entity-type=\"external\">Transatlantic</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=3313272727/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://chickenmilkdotcom.bandcamp.com/album/babystep\">Babystep by Chickenmilk dot com</a></iframe></p>\n<p>CNDSD - EmptyZip (<a href=\"https://soundcloud.com/ginandplatonic\" data-entity-type=\"external\">Gin&amp;Platonic</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=3971355096/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://ginandplatonic.bandcamp.com/album/emptyzip\">EmptyZip by CNDSD</a></iframe></p>\n<p><a href=\"https://soundcloud.com/c0mput3rm4n\" data-entity-type=\"external\">Computer man</a> - The recluse (self-released)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=3651519720/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://c0mput3rm4n.bandcamp.com/album/the-recluse-2\">The recluse by Computer man</a></iframe></p>\n<p><a href=\"https://c0nnectthedots.bandcamp.com\" data-entity-type=\"external\">Connect the Dots</a> - Last Stop, Somewhere City (self-released)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=1591535907/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://c0nnectthedots.bandcamp.com/album/last-stop-somewhere-city\">Last Stop, Somewhere City by Connect the Dots</a></iframe></p>\n<p><a href=\"https://soundcloud.com/digitaldata-music\" data-entity-type=\"external\">digital data</a> - field of unfinished thoughts (<a href=\"https://soundcloud.com/bffmusicbffmusic\" data-entity-type=\"external\">BFF Music</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=1174729952/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://bffmusicbffmusic.bandcamp.com/album/field-of-unfinished-thoughts\">field of unfinished thoughts by digital data</a></iframe></p>\n<p><a href=\"https://soundcloud.com/dilian\" data-entity-type=\"external\">Dilian</a> - GOLEM (<a href=\"https://soundcloud.com/clam-pressure\" data-entity-type=\"external\">Clam</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=3309943983/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://clam-pressure.bandcamp.com/album/golem\">GOLEM by Dilian</a></iframe></p>\n<p><a href=\"https://soundcloud.com/user-990865714\" data-entity-type=\"external\">Ervin Omsk</a> - Der Saal tobt (<a href=\"https://soundcloud.com/orangemilk\" data-entity-type=\"external\">Orange Milk</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=2508841876/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://orangemilkrecords.bandcamp.com/album/der-saal-tobt\">Der Saal tobt by Ervin Omsk</a></iframe></p>\n<p>estuary..fragmentation - sedimentary flesh diary (<a href=\"https://soundcloud.com/riforma\" data-entity-type=\"external\">RIFORMA</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=4215731890/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://riforma.bandcamp.com/album/sedimentary-flesh-diary\">sedimentary flesh diary by estuary..fragmentation</a></iframe></p>\n<p>Giant Claw &amp; galen tipton - Mobile Suit Gym Rat (<a href=\"https://soundcloud.com/orangemilk\" data-entity-type=\"external\">Orange Milk Records</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=3438724489/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://orangemilkrecords.bandcamp.com/album/mobile-suit-gym-rat\">Mobile Suit Gym Rat by Giant Claw &amp; galen tipton</a></iframe></p>\n<p><a href=\"https://soundcloud.com/107_18/tracks\" data-entity-type=\"external\">Glint</a> - Half Circles (<a href=\"https://soundcloud.com/deleted900000\" data-entity-type=\"external\">Deleted</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=4187872915/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://deletedeletedeleted.bandcamp.com/album/half-circles\">Half Circles by Glint</a></iframe></p>\n<p>Hui - Zerbricht Fels (<a href=\"https://soundcloud.com/jollies1\" data-entity-type=\"external\">Jollies</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=1834293393/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://jollies.bandcamp.com/album/zerbricht-fels\">Zerbricht Fels by Hui</a></iframe></p>\n<p>Inbox Within - Hangouts Vol. 2 (<a href=\"https://copyright420.bandcamp.com\" data-entity-type=\"external\">COPYRIGHT420</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=2631693765/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://copyright420.bandcamp.com/album/hangouts-vol-2\">Hangouts Vol. 2 by Inbox Within</a></iframe></p>\n<p><a href=\"https://soundcloud.com/isabarb\" data-entity-type=\"external\">Inferior Design</a> - Inferior Design - Mobile Home Sagas (<a href=\"https://soundcloud.com/inunisonlabel\" data-entity-type=\"external\">i.u</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=3661532075/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://inunison.bandcamp.com/album/inferior-design-mobile-home-sagas\">Inferior Design - Mobile Home Sagas by Inferior Design</a></iframe></p>\n<p><a href=\"https://soundcloud.com/iyrliaes\" data-entity-type=\"external\">iyrliaes</a> - Inward 3 toss swap stilt (self-released)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=2114147120/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://iyrliaes.bandcamp.com/album/inward-3-toss-swap-stilt\">Inward 3 toss swap stilt by iyrliaes</a></iframe></p>\n<p>J and the woolen stars - Puff (28912) (<a href=\"https://soundcloud.com/se-dessaisir-publishing\" data-entity-type=\"external\">se Dessaisir Publishing</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=1604024973/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://sedessaisirpublishing.bandcamp.com/album/puff-28912\">Puff (28912) by J and the woolen stars</a></iframe></p>\n<p><a href=\"https://soundcloud.com/jbglazer26878\" data-entity-type=\"external\">jb glazer</a> - Angel Repost (glint music)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=770584318/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://jbglazer.bandcamp.com/album/angel-repost\">Angel Repost by jb glazer</a></iframe></p>\n<p><a href=\"https://soundcloud.com/lovelifeallthetime\" data-entity-type=\"external\">love life all the time</a> - ☯ love life all the time ☯ (self-released)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=366181556/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://lovelifeallthetime.bandcamp.com/album/love-life-all-the-time\">☯ love life all the time ☯ by love life all the time</a></iframe></p>\n<p><a href=\"https://soundcloud.com/metoronori-music\" data-entity-type=\"external\">Metoronori</a> - forgot reef number (<a href=\"https://soundcloud.com/ssair\" data-entity-type=\"external\">sair</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=2480980952/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://ssair.bandcamp.com/album/forgot-reef-number\">forgot reef number by Metoronori</a></iframe></p>\n<p><a href=\"https://soundcloud.com/mifuboi\" data-entity-type=\"external\">Mifu</a> - Mifu - Before the light disappeares forever (<a href=\"https://soundcloud.com/xross_label\" data-entity-type=\"external\">Xross</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=430878210/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://xross-label.bandcamp.com/album/mifu-before-the-light-disappeares-forever\">Mifu - Before the light disappeares forever by Mifu</a></iframe></p>\n<p>Mifu &amp; blue steel - Oof, What a Day (<a href=\"https://soundcloud.com/amspritzer\" data-entity-type=\"external\">am.spritzer</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=576741943/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://amspritzer.bandcamp.com/album/oof-what-a-day\">Oof, What a Day by Mifu &amp; blue steel</a></iframe></p>\n<p><a href=\"https://soundcloud.com/emellay\" data-entity-type=\"external\">music lovers anonymous</a> - I painted my fence in the rain so I could do it all over again (<a href=\"https://soundcloud.com/portraitureplatform\" data-entity-type=\"external\">Portraiture</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=1119139300/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://portraitureplatform.bandcamp.com/album/i-painted-my-fence-in-the-rain-so-i-could-do-it-all-over-again\">I painted my fence in the rain so I could do it all over again by music lovers anonymous</a></iframe></p>\n<p><a href=\"https://soundcloud.com/musicamosaica\" data-entity-type=\"external\">Musica Mosaica</a> - Clock In, Clock Out (<a href=\"https://soundcloud.com/futuraresistenza\" data-entity-type=\"external\">Futura Resistenza</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=3604896221/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://futuraresistenza.bandcamp.com/album/clock-in-clock-out\">Clock In, Clock Out by Musica Mosaica</a></iframe></p>\n<p><a href=\"https://soundcloud.com/oakmilk\" data-entity-type=\"external\">O A K M I L K</a> - ***hidden__+__valley*** (self-released)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=28366204/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://oakmilk.bandcamp.com/album/hidden-valley\">***hidden__+__valley*** by O A K M I L K</a></iframe></p>\n<p><a href=\"https://soundcloud.com/337bow\" data-entity-type=\"external\">Ogel</a> - The Whereabouts of Ogel (<a href=\"https://soundcloud.com/katharsislabel\" data-entity-type=\"external\">katharsis</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=3211619469/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://katharsis-label.bandcamp.com/album/the-whereabouts-of-ogel\">The Whereabouts of Ogel by Ogel</a></iframe></p>\n<p>Popbot - Simulated Microcosm (<a href=\"https://soundcloud.com/orangemilk\" data-entity-type=\"external\">Orange Milk Records</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=1136624974/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://orangemilkrecords.bandcamp.com/album/simulated-microcosm\">Simulated Microcosm by Popbot</a></iframe></p>\n<p>Portamento - At the Right Place at the Right Time (<a href=\"https://soundcloud.com/coclear\" data-entity-type=\"external\">co:clear</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=3881606648/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://coclear.bandcamp.com/album/at-the-right-place-at-the-right-time\">At the Right Place at the Right Time by Portamento</a></iframe></p>\n<p><a href=\"https://prototypemoney.bandcamp.com\" data-entity-type=\"external\">prototype money</a> - lovejector (<a href=\"https://soundcloud.com/soaku\" data-entity-type=\"external\">soak</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=3198824310/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://prototypemoney.bandcamp.com/album/lovejector\">lovejector by prototype money</a></iframe></p>\n<p><a href=\"https://rogergoon.bandcamp.com\" data-entity-type=\"external\">rogergoon</a> - Zero (self-released)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=705312098/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://rogergoon.bandcamp.com/album/zero\">Zero by rogergoon</a></iframe></p>\n<p>Shmu, Andy Loebs, galen tipton - ACROBATS IN THE NIGHT GARDEN (<a href=\"https://soundcloud.com/orangemilk\" data-entity-type=\"external\">Orange Milk</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=1295454538/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://o0o0o0o0.bandcamp.com/album/acrobats-in-the-night-garden\">ACROBATS IN THE NIGHT GARDEN by Shmu, Andy Loebs, galen tipton</a></iframe></p>\n<p><a href=\"https://soundcloud.com/hentenna\" data-entity-type=\"external\">strange pressure vessel</a> - hollow carapace (self-released)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=3008188927/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://calligraphyofbear.bandcamp.com/album/hollow-carapace\">hollow carapace by strange pressure vessel</a></iframe></p>\n<p><a href=\"https://tachyon6.bandcamp.com\" data-entity-type=\"external\">Tachyon</a> - How to hold a Hedgehog (self-released)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=1119353745/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://tachyon6.bandcamp.com/album/how-to-hold-a-hedgehog\">How to hold a Hedgehog by Tachyon</a></iframe></p>\n<p><a href=\"https://soundcloud.com/taucontrib\" data-entity-type=\"external\">tau contrib</a> - myriad sparkle (<a href=\"https://soundcloud.com/tuantau\" data-entity-type=\"external\">tau records</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=245789471/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://taucontrib.bandcamp.com/album/myriad-sparkle\">myriad sparkle by tau contrib</a></iframe></p>\n<p><a href=\"https://soundcloud.com/thomasdurand307\" data-entity-type=\"external\">Tutoriel</a> - Maison (<a href=\"https://soundcloud.com/phobhorecords\" data-entity-type=\"external\">PHO BHO</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=2012030593/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://phobhorecords.bandcamp.com/album/maison\">Maison by Tutoriel</a></iframe></p>\n<p>V/A - Blue:Gem OST (<a href=\"https://soundcloud.com/nkieve8\" data-entity-type=\"external\">NikitaPromised You✟</a>)</p>\n<p><iframe width=\"100%\" height=\"450\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay; encrypted-media\" src=\"https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Fplaylists%2F2271140696&show_artwork=true\"></iframe></p>\n<p>V/A - Eraser Anthems (V/A) (<a href=\"https://soundcloud.com/inunisonlabel\" data-entity-type=\"external\">i.u</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://inunison.bandcamp.com/album/eraser-anthems-v-a\">Eraser Anthems (V/A) by V/A</a></iframe></p>\n<p>V/A - Some Things Never Change, But We Won't Always Be Around To See Them (<a href=\"https://soundcloud.com/portraitureplatform\" data-entity-type=\"external\">Portraiture</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=147029047/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://portraitureplatform.bandcamp.com/album/some-things-never-change-but-we-wont-always-be-around-to-see-them-2\">Some Things Never Change, But We Won't Always Be Around To See Them by V/A</a></iframe></p>\n<p>V/A - Synthetic Water Music (<a href=\"https://soundcloud.com/mappaeditions\" data-entity-type=\"external\">mappa</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=1878880625/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://mappa.bandcamp.com/album/synthetic-water-music\">Synthetic Water Music by V/A</a></iframe></p>\n<p><a href=\"https://soundcloud.com/vic-bang\" data-entity-type=\"external\">vic bang</a> - Oda (<a href=\"https://soundcloud.com/mondoj-org\" data-entity-type=\"external\">Mondoj</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=3880270804/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://vicbang.bandcamp.com/album/oda-2\">Oda by vic bang</a></iframe></p>\n<p>Vies - Schaduw / Fleeting Images (<a href=\"https://blorpuseditions.bandcamp.com\" data-entity-type=\"external\">Blorpus Editions</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=3694621525/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://blorpuseditions.bandcamp.com/album/schaduw-fleeting-images\">Schaduw / Fleeting Images by Vies</a></iframe></p>\n<p><a href=\"https://soundcloud.com/boneprotrusion\" data-entity-type=\"external\">𖥠 ⚙︎ 𓊆⌖bøne⚕prøtrusiøn⌖𓊇 ⚙︎ 𖥠</a> - ຟɧi๓Şiፈ (self-released)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=4056395548/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://boneprotrusion.bandcamp.com/album/i-i\">ຟɧi๓Şiፈ by 𖥠 ⚙︎ 𓊆⌖bøne⚕prøtrusiøn⌖𓊇 ⚙︎ 𖥠</a></iframe></p>\n<p>0xygen - [awa005] 0xygen - Dolla 0xides (<a href=\"https://soundcloud.com/awaport\" data-entity-type=\"external\">awaport</a>)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=968084798/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://awaport.bandcamp.com/album/awa005-0xygen-dolla-0xides\">[awa005] 0xygen - Dolla 0xides by 0xygen</a></iframe></p>\n<p>103110 - 33 (self-released)</p>\n<p><iframe src=\"https://bandcamp.com/EmbeddedPlayer/album=2267596490/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/\"><a href=\"https://s1m0nc3ll0.bandcamp.com/album/33\">33 by 103110</a></iframe></p>",
+      "searchText": "Best releases of 2026 \n 27. 12. 2026 \n Andy Loebs ant. adventure.ᐟ Ashton Hyatt b7lanket bogdan sėkalski boyhoodie Bruised SpringsTeen Charlie Thall Chickenmilk dot com CNDSD Computer man Connect the Dots digital data Dilian Ervin Omsk estuary..fragmentation Giant Claw galen tipton Glint Hui Inbox Within Inferior Design iyrliaes J and the woolen stars jb glazer love life all the time Metoronori Mifu blue steel music lovers anonymous Musica Mosaica O A K M I L K Ogel Popbot Portamento prototype money rogergoon Shmu strange pressure vessel Tachyon tau contrib Tutoriel vic bang Vies 𖥠 ⚙︎ 𓊆⌖bøne⚕prøtrusiøn⌖𓊇 ⚙︎ 𖥠 0xygen 103110 \n Orange Milk Records surf BFF Artetetra Transatlantic Gin&Platonic BFF Music Clam Orange Milk RIFORMA Deleted Jollies COPYRIGHT420 i.u se Dessaisir Publishing glint music sair Xross am.spritzer Portraiture Futura Resistenza katharsis co:clear soak tau records PHO BHO NikitaPromised You✟ mappa Mondoj Blorpus Editions awaport \n ★*ﾟ50 best releases in alphabetical order *★ Andy Loebs - Glide By ( Orange Milk Records ) Glide By by Andy Loebs ant. adventure.ᐟ - The broken umbrellas trick (self-released) Ashton Hyatt - 'Urban' Regurgitate ( surf ) 'Urban' Regurgitate by Ashton Hyatt b7lanket - Seven Ate Nine (self-released) Seven Ate Nine by b7lanket bogdan sėkalski - Final Boss Poems ( BFF ) Final Boss Poems by bogdan sėkalski boyhoodie - pedestrian (self-released) pedestrian by boyhoodie Bruised SpringsTeen - It will Never hatch (self-released) It will Never hatch by Bruised SpringsTeen Charlie Thall - Telegogue ( Artetetra ) Telegogue by Charlie Thall Chickenmilk dot com - Babystep ( Transatlantic ) Babystep by Chickenmilk dot com CNDSD - EmptyZip ( Gin&Platonic ) EmptyZip by CNDSD Computer man - The recluse (self-released) The recluse by Computer man Connect the Dots - Last Stop, Somewhere City (self-released) Last Stop, Somewhere City by Connect the Dots digital data - field of unfinished thoughts ( BFF Music ) field of unfinished thoughts by digital data Dilian - GOLEM ( Clam ) GOLEM by Dilian Ervin Omsk - Der Saal tobt ( Orange Milk ) Der Saal tobt by Ervin Omsk estuary..fragmentation - sedimentary flesh diary ( RIFORMA ) sedimentary flesh diary by estuary..fragmentation Giant Claw & galen tipton - Mobile Suit Gym Rat ( Orange Milk Records ) Mobile Suit Gym Rat by Giant Claw & galen tipton Glint - Half Circles ( Deleted ) Half Circles by Glint Hui - Zerbricht Fels ( Jollies ) Zerbricht Fels by Hui Inbox Within - Hangouts Vol. 2 ( COPYRIGHT420 ) Hangouts Vol. 2 by Inbox Within Inferior Design - Inferior Design - Mobile Home Sagas ( i.u ) Inferior Design - Mobile Home Sagas by Inferior Design iyrliaes - Inward 3 toss swap stilt (self-released) Inward 3 toss swap stilt by iyrliaes J and the woolen stars - Puff (28912) ( se Dessaisir Publishing ) Puff (28912) by J and the woolen stars jb glazer - Angel Repost (glint music) Angel Repost by jb glazer love life all the time - ☯ love life all the time ☯ (self-released) ☯ love life all the time ☯ by love life all the time Metoronori - forgot reef number ( sair ) forgot reef number by Metoronori Mifu - Mifu - Before the light disappeares forever ( Xross ) Mifu - Before the light disappeares forever by Mifu Mifu & blue steel - Oof, What a Day ( am.spritzer ) Oof, What a Day by Mifu & blue steel music lovers anonymous - I painted my fence in the rain so I could do it all over again ( Portraiture ) I painted my fence in the rain so I could do it all over again by music lovers anonymous Musica Mosaica - Clock In, Clock Out ( Futura Resistenza ) Clock In, Clock Out by Musica Mosaica O A K M I L K - ***hidden__+__valley*** (self-released) ***hidden__+__valley*** by O A K M I L K Ogel - The Whereabouts of Ogel ( katharsis ) The Whereabouts of Ogel by Ogel Popbot - Simulated Microcosm ( Orange Milk Records ) Simulated Microcosm by Popbot Portamento - At the Right Place at the Right Time ( co:clear ) At the Right Place at the Right Time by Portamento prototype money - lovejector ( soak ) lovejector by prototype money rogergoon - Zero (self-released) Zero by rogergoon Shmu, Andy Loebs, galen tipton - ACROBATS IN THE NIGHT GARDEN ( Orange Milk ) ACROBATS IN THE NIGHT GARDEN by Shmu, Andy Loebs, galen tipton strange pressure vessel - hollow carapace (self-released) hollow carapace by strange pressure vessel Tachyon - How to hold a Hedgehog (self-released) How to hold a Hedgehog by Tachyon tau contrib - myriad sparkle ( tau records ) myriad sparkle by tau contrib Tutoriel - Maison ( PHO BHO ) Maison by Tutoriel V/A - Blue:Gem OST ( NikitaPromised You✟ ) V/A - Eraser Anthems (V/A) ( i.u ) Eraser Anthems (V/A) by V/A V/A - Some Things Never Change, But We Won't Always Be Around To See Them ( Portraiture ) Some Things Never Change, But We Won't Always Be Around To See Them by V/A V/A - Synthetic Water Music ( mappa ) Synthetic Water Music by V/A vic bang - Oda ( Mondoj ) Oda by vic bang Vies - Schaduw / Fleeting Images ( Blorpus Editions ) Schaduw / Fleeting Images by Vies 𖥠 ⚙︎ 𓊆⌖bøne⚕prøtrusiøn⌖𓊇 ⚙︎ 𖥠 - ຟɧi๓Şiፈ (self-released) ຟɧi๓Şiፈ by 𖥠 ⚙︎ 𓊆⌖bøne⚕prøtrusiøn⌖𓊇 ⚙︎ 𖥠 0xygen - [awa005] 0xygen - Dolla 0xides ( awaport ) [awa005] 0xygen - Dolla 0xides by 0xygen 103110 - 33 (self-released) 33 by 103110",
+      "origin": "show-builder"
+    },
+    {
+      "type": "list",
       "slug": "best-videos-of-2018",
       "number": null,
       "title": "BEST VIDEOS OF 2018",
@@ -80230,6 +80841,17 @@
           "labels": [
             "awaport"
           ]
+        },
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": [
+            "awaport"
+          ]
         }
       ],
       "searchText": "[awa005] 0xygen - Dolla 0xides \n 0xygen \n awa \n modem 238 \n 238 \n Dufftown \n awaport",
@@ -80472,6 +81094,30 @@
       "scPlay": 2035905788,
       "scPlayTitle": "103110 - ☾ ⋆*sl0w🎼d0wn➶-͙˚ ༘✶",
       "scPlayArtist": "✰ 103110 ✰"
+    },
+    {
+      "key": "bc:2267596490:-",
+      "kind": "bandcamp",
+      "title": "33",
+      "artist": "103110",
+      "artUrl": "https://f4.bcbits.com/img/a2967054543_16.jpg",
+      "link": "https://s1m0nc3ll0.bandcamp.com/album/33",
+      "duration": null,
+      "album": "33",
+      "albumUrl": "https://s1m0nc3ll0.bandcamp.com/album/33",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=2267596490/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "33 \n 103110"
     },
     {
       "key": "bc:4014441658:2947595715",
@@ -86916,6 +87562,30 @@
       "searchText": "Flexuous Vertex \n Andy Loebs"
     },
     {
+      "key": "bc:4163463262:-",
+      "kind": "bandcamp",
+      "title": "Glide By",
+      "artist": "Andy Loebs",
+      "artUrl": "https://f4.bcbits.com/img/a3238606192_16.jpg",
+      "link": "https://andyloebs.bandcamp.com/album/glide-by-2",
+      "duration": null,
+      "album": "Glide By",
+      "albumUrl": "https://andyloebs.bandcamp.com/album/glide-by-2",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=4163463262/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "Glide By \n Andy Loebs"
+    },
+    {
       "key": "bc:-:3314206883",
       "kind": "bandcamp",
       "title": "In Star City Next To House Of Hair",
@@ -89106,6 +89776,30 @@
       "searchText": "Asemix \n Asemix \n Warm Winters Ltd. \n modem 114 \n 114"
     },
     {
+      "key": "bc:1518172827:-",
+      "kind": "bandcamp",
+      "title": "'Urban' Regurgitate",
+      "artist": "Ashton Hyatt",
+      "artUrl": "https://f4.bcbits.com/img/a1080891360_16.jpg",
+      "link": "https://surf.bandcamp.com/album/urban-regurgitate",
+      "duration": null,
+      "album": "'Urban' Regurgitate",
+      "albumUrl": "https://surf.bandcamp.com/album/urban-regurgitate",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=1518172827/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "'Urban' Regurgitate \n Ashton Hyatt"
+    },
+    {
       "key": "bc:1518172827:3654339211",
       "kind": "bandcamp",
       "title": "DM",
@@ -91047,6 +91741,30 @@
       "scPlay": 2345108120,
       "scPlayTitle": "Pillow",
       "scPlayArtist": "b7lanket"
+    },
+    {
+      "key": "bc:3025477923:-",
+      "kind": "bandcamp",
+      "title": "Seven Ate Nine",
+      "artist": "b7lanket",
+      "artUrl": "https://f4.bcbits.com/img/a1093864839_16.jpg",
+      "link": "https://b7lanket.bandcamp.com/album/seven-ate-nine",
+      "duration": null,
+      "album": "Seven Ate Nine",
+      "albumUrl": "https://b7lanket.bandcamp.com/album/seven-ate-nine",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=3025477923/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "Seven Ate Nine \n b7lanket"
     },
     {
       "key": "bc:1267480946:728916221",
@@ -95029,6 +95747,30 @@
       "scPlayArtist": "Noumenal Loom"
     },
     {
+      "key": "bc:2112714760:-",
+      "kind": "bandcamp",
+      "title": "Final Boss Poems",
+      "artist": "bogdan sėkalski",
+      "artUrl": "https://f4.bcbits.com/img/a1981451135_16.jpg",
+      "link": "https://bffmusicbffmusic.bandcamp.com/album/final-boss-poems",
+      "duration": null,
+      "album": "Final Boss Poems",
+      "albumUrl": "https://bffmusicbffmusic.bandcamp.com/album/final-boss-poems",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=2112714760/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "Final Boss Poems \n bogdan sėkalski"
+    },
+    {
       "key": "bc:2112714760:510547925",
       "kind": "bandcamp",
       "title": "Fish Breath",
@@ -95611,6 +96353,30 @@
       "scPlay": 2348632550,
       "scPlayTitle": "boyhoodie - middle of my phone",
       "scPlayArtist": "XVIENCE"
+    },
+    {
+      "key": "bc:3007317970:-",
+      "kind": "bandcamp",
+      "title": "pedestrian",
+      "artist": "boyhoodie",
+      "artUrl": "https://f4.bcbits.com/img/a137600878_16.jpg",
+      "link": "https://boyhoodie.bandcamp.com/album/pedestrian",
+      "duration": null,
+      "album": "pedestrian",
+      "albumUrl": "https://boyhoodie.bandcamp.com/album/pedestrian",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=3007317970/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "pedestrian \n boyhoodie"
     },
     {
       "key": "bc:2165204902:-",
@@ -96280,6 +97046,30 @@
         }
       ],
       "searchText": "Bro Skyler & Joane Shuda \n Broshuda & Joane Skyler \n Sonic Router \n modem 9 \n 9"
+    },
+    {
+      "key": "bc:3290257084:-",
+      "kind": "bandcamp",
+      "title": "It will Never hatch",
+      "artist": "Bruised SpringsTeen",
+      "artUrl": "https://f4.bcbits.com/img/a23405763_16.jpg",
+      "link": "https://bruisedst.bandcamp.com/album/it-will-never-hatch",
+      "duration": null,
+      "album": "It will Never hatch",
+      "albumUrl": "https://bruisedst.bandcamp.com/album/it-will-never-hatch",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=3290257084/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "It will Never hatch \n Bruised SpringsTeen"
     },
     {
       "key": "bc:2445551320:80422047",
@@ -98749,6 +99539,15 @@
           "labels": [
             "Artetetra"
           ]
+        },
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
         }
       ],
       "searchText": "Telegogue \n Charlie Thall \n Artetetra \n modem 240 \n 240"
@@ -98877,6 +99676,30 @@
       "scPlay": 2032423368,
       "scPlayTitle": "cherish me - wet damp bus stop",
       "scPlayArtist": "Ukiuki Atama"
+    },
+    {
+      "key": "bc:3313272727:-",
+      "kind": "bandcamp",
+      "title": "Babystep",
+      "artist": "Chickenmilk dot com",
+      "artUrl": "https://f4.bcbits.com/img/a498747678_16.jpg",
+      "link": "https://chickenmilkdotcom.bandcamp.com/album/babystep",
+      "duration": null,
+      "album": "Babystep",
+      "albumUrl": "https://chickenmilkdotcom.bandcamp.com/album/babystep",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=3313272727/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "Babystep \n Chickenmilk dot com"
     },
     {
       "key": "bc:565587585:983361818",
@@ -99977,6 +100800,30 @@
       "scPlay": 1278714088,
       "scPlayTitle": "Clue Faxe - Picnic at Precipice",
       "scPlayArtist": "embalming lately"
+    },
+    {
+      "key": "bc:3971355096:-",
+      "kind": "bandcamp",
+      "title": "EmptyZip",
+      "artist": "CNDSD",
+      "artUrl": "https://f4.bcbits.com/img/a2716700533_16.jpg",
+      "link": "https://ginandplatonic.bandcamp.com/album/emptyzip",
+      "duration": null,
+      "album": "EmptyZip",
+      "albumUrl": "https://ginandplatonic.bandcamp.com/album/emptyzip",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=3971355096/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "EmptyZip \n CNDSD"
     },
     {
       "key": "bc:3971355096:2849252629",
@@ -101081,6 +101928,30 @@
       "searchText": "The drug-resistant sickness unto death \n Computer man \n Computer man \n modem 242 \n 242"
     },
     {
+      "key": "bc:3651519720:-",
+      "kind": "bandcamp",
+      "title": "The recluse",
+      "artist": "Computer man",
+      "artUrl": "https://f4.bcbits.com/img/a3140260037_16.jpg",
+      "link": "https://c0mput3rm4n.bandcamp.com/album/the-recluse-2",
+      "duration": null,
+      "album": "The recluse",
+      "albumUrl": "https://c0mput3rm4n.bandcamp.com/album/the-recluse-2",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=3651519720/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "The recluse \n Computer man"
+    },
+    {
       "key": "sc:2229081746",
       "kind": "soundcloud",
       "title": "Thine enquiry",
@@ -101419,6 +102290,30 @@
         }
       ],
       "searchText": "Caution ! Construction Ahead \n Connect the Dots \n Connect the Dots \n modem 245 \n 245"
+    },
+    {
+      "key": "bc:1591535907:-",
+      "kind": "bandcamp",
+      "title": "Last Stop, Somewhere City",
+      "artist": "Connect the Dots",
+      "artUrl": "https://f4.bcbits.com/img/a1636057681_16.jpg",
+      "link": "https://c0nnectthedots.bandcamp.com/album/last-stop-somewhere-city",
+      "duration": null,
+      "album": "Last Stop, Somewhere City",
+      "albumUrl": "https://c0nnectthedots.bandcamp.com/album/last-stop-somewhere-city",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=1591535907/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "Last Stop, Somewhere City \n Connect the Dots"
     },
     {
       "key": "sc:2316480806",
@@ -106749,6 +107644,30 @@
       "scPlayArtist": "Ukiuki Atama"
     },
     {
+      "key": "bc:1174729952:-",
+      "kind": "bandcamp",
+      "title": "field of unfinished thoughts",
+      "artist": "digital data",
+      "artUrl": "https://f4.bcbits.com/img/a3484919004_16.jpg",
+      "link": "https://bffmusicbffmusic.bandcamp.com/album/field-of-unfinished-thoughts",
+      "duration": null,
+      "album": "field of unfinished thoughts",
+      "albumUrl": "https://bffmusicbffmusic.bandcamp.com/album/field-of-unfinished-thoughts",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=1174729952/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "field of unfinished thoughts \n digital data"
+    },
+    {
       "key": "bc:2394639620:3072371670",
       "kind": "bandcamp",
       "title": "200619",
@@ -107063,6 +107982,30 @@
       "scPlay": 808834735,
       "scPlayTitle": "Dilian - Esca",
       "scPlayArtist": "SØVN"
+    },
+    {
+      "key": "bc:3309943983:-",
+      "kind": "bandcamp",
+      "title": "GOLEM",
+      "artist": "Dilian",
+      "artUrl": "https://f4.bcbits.com/img/a2841401889_16.jpg",
+      "link": "https://clam-pressure.bandcamp.com/album/golem",
+      "duration": null,
+      "album": "GOLEM",
+      "albumUrl": "https://clam-pressure.bandcamp.com/album/golem",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=3309943983/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "GOLEM \n Dilian"
     },
     {
       "key": "bc:2185175441:-",
@@ -115144,6 +116087,30 @@
       "searchText": "Beim besten Willen \n Ervin Omsk \n Orange Milk \n modem 248 \n 248"
     },
     {
+      "key": "bc:2508841876:-",
+      "kind": "bandcamp",
+      "title": "Der Saal tobt",
+      "artist": "Ervin Omsk",
+      "artUrl": "https://f4.bcbits.com/img/a2397849134_16.jpg",
+      "link": "https://orangemilkrecords.bandcamp.com/album/der-saal-tobt",
+      "duration": null,
+      "album": "Der Saal tobt",
+      "albumUrl": "https://orangemilkrecords.bandcamp.com/album/der-saal-tobt",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=2508841876/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "Der Saal tobt \n Ervin Omsk"
+    },
+    {
       "key": "bc:2244867891:1702821702",
       "kind": "bandcamp",
       "title": "Fez Umbra",
@@ -115362,6 +116329,30 @@
         }
       ],
       "searchText": "headphone viewfinder \n estuary..fragmentation \n Riforma \n modem 230 \n 230"
+    },
+    {
+      "key": "bc:4215731890:-",
+      "kind": "bandcamp",
+      "title": "sedimentary flesh diary",
+      "artist": "estuary..fragmentation",
+      "artUrl": "https://f4.bcbits.com/img/a2256928297_16.jpg",
+      "link": "https://riforma.bandcamp.com/album/sedimentary-flesh-diary",
+      "duration": null,
+      "album": "sedimentary flesh diary",
+      "albumUrl": "https://riforma.bandcamp.com/album/sedimentary-flesh-diary",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=4215731890/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "sedimentary flesh diary \n estuary..fragmentation"
     },
     {
       "key": "bc:-:1310334921",
@@ -122417,6 +123408,30 @@
       ]
     },
     {
+      "key": "bc:3438724489:-",
+      "kind": "bandcamp",
+      "title": "Mobile Suit Gym Rat",
+      "artist": "Giant Claw & galen tipton",
+      "artUrl": "https://f4.bcbits.com/img/a1215845821_16.jpg",
+      "link": "https://orangemilkrecords.bandcamp.com/album/mobile-suit-gym-rat",
+      "duration": null,
+      "album": "Mobile Suit Gym Rat",
+      "albumUrl": "https://orangemilkrecords.bandcamp.com/album/mobile-suit-gym-rat",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=3438724489/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "Mobile Suit Gym Rat \n Giant Claw & galen tipton"
+    },
+    {
       "key": "bc:857779612:-",
       "kind": "bandcamp",
       "title": "Together, Our Thing",
@@ -123216,6 +124231,30 @@
       "scPlay": 2242352120,
       "scPlayTitle": "Glint - Eaves",
       "scPlayArtist": "Deleted"
+    },
+    {
+      "key": "bc:4187872915:-",
+      "kind": "bandcamp",
+      "title": "Half Circles",
+      "artist": "Glint",
+      "artUrl": "https://f4.bcbits.com/img/a3254226332_16.jpg",
+      "link": "https://deletedeletedeleted.bandcamp.com/album/half-circles",
+      "duration": null,
+      "album": "Half Circles",
+      "albumUrl": "https://deletedeletedeleted.bandcamp.com/album/half-circles",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=4187872915/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "Half Circles \n Glint"
     },
     {
       "key": "bc:2191371049:3213191067",
@@ -128019,6 +129058,15 @@
           "labels": [
             "Jollies"
           ]
+        },
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
         }
       ],
       "searchText": "Zerbricht Fels \n Hui \n Jollies \n modem 243 \n 243"
@@ -128532,6 +129580,31 @@
         }
       ],
       "searchText": "visible window \n i.ruuu / Cammack Lindsey \n Quantum Natives \n modem 76 \n 76"
+    },
+    {
+      "key": "bc:2191371049:-",
+      "kind": "bandcamp",
+      "title": "Eraser Anthems (V/A)",
+      "artist": "i.u",
+      "artUrl": "https://f4.bcbits.com/img/a3528422283_16.jpg",
+      "link": "https://inunison.bandcamp.com/album/eraser-anthems-v-a",
+      "duration": null,
+      "album": "Eraser Anthems (V/A)",
+      "albumUrl": "https://inunison.bandcamp.com/album/eraser-anthems-v-a",
+      "comp": true,
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=2191371049/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "Eraser Anthems (V/A) \n i.u"
     },
     {
       "key": "bc:4126962157:-",
@@ -129871,6 +130944,30 @@
       "searchText": "‎ \n imuhki \n imuhki \n modem 230 \n 230"
     },
     {
+      "key": "bc:2631693765:-",
+      "kind": "bandcamp",
+      "title": "Hangouts Vol. 2",
+      "artist": "Inbox Within",
+      "artUrl": "https://f4.bcbits.com/img/a4154739788_16.jpg",
+      "link": "https://copyright420.bandcamp.com/album/hangouts-vol-2",
+      "duration": null,
+      "album": "Hangouts Vol. 2",
+      "albumUrl": "https://copyright420.bandcamp.com/album/hangouts-vol-2",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=2631693765/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "Hangouts Vol. 2 \n Inbox Within"
+    },
+    {
       "key": "bc:2631693765:1404320671",
       "kind": "bandcamp",
       "title": "Pattern Set, Variation Write, Out Assign",
@@ -130374,6 +131471,30 @@
       "scPlay": 2370512018,
       "scPlayTitle": "Inferior Design - Hidden Mother Techniques",
       "scPlayArtist": "i.u"
+    },
+    {
+      "key": "bc:3661532075:-",
+      "kind": "bandcamp",
+      "title": "Mobile Home Sagas",
+      "artist": "Inferior Design",
+      "artUrl": "https://f4.bcbits.com/img/a899548631_16.jpg",
+      "link": "https://inunison.bandcamp.com/album/inferior-design-mobile-home-sagas",
+      "duration": null,
+      "album": "Inferior Design - Mobile Home Sagas",
+      "albumUrl": "https://inunison.bandcamp.com/album/inferior-design-mobile-home-sagas",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=3661532075/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "Mobile Home Sagas \n Inferior Design"
     },
     {
       "key": "sc:2239128740",
@@ -132171,6 +133292,30 @@
       "scPlayArtist": "skii"
     },
     {
+      "key": "bc:2114147120:-",
+      "kind": "bandcamp",
+      "title": "Inward 3 toss swap stilt",
+      "artist": "iyrliaes",
+      "artUrl": "https://f4.bcbits.com/img/a3643305408_16.jpg",
+      "link": "https://iyrliaes.bandcamp.com/album/inward-3-toss-swap-stilt",
+      "duration": null,
+      "album": "Inward 3 toss swap stilt",
+      "albumUrl": "https://iyrliaes.bandcamp.com/album/inward-3-toss-swap-stilt",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=2114147120/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "Inward 3 toss swap stilt \n iyrliaes"
+    },
+    {
       "key": "bc:720533525:1640904365",
       "kind": "bandcamp",
       "title": "karst spring",
@@ -132326,6 +133471,15 @@
           "labels": [
             "se Dessaisir Publishing"
           ]
+        },
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
         }
       ],
       "searchText": "Puff (28912) \n J and the woolen stars \n se Dessaisir Publishing \n modem 240 \n 240"
@@ -133614,6 +134768,30 @@
         }
       ],
       "searchText": "Aylu + Bustos : Encuentro n1 \n Javier Bustos \n Aylu + Javier Bustos \n modem 54 \n 54"
+    },
+    {
+      "key": "bc:770584318:-",
+      "kind": "bandcamp",
+      "title": "Angel Repost",
+      "artist": "j.b. glazer",
+      "artUrl": "https://f4.bcbits.com/img/a3342116913_16.jpg",
+      "link": "https://jbglazer.bandcamp.com/album/angel-repost",
+      "duration": null,
+      "album": "Angel Repost",
+      "albumUrl": "https://jbglazer.bandcamp.com/album/angel-repost",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=770584318/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "Angel Repost \n j.b. glazer"
     },
     {
       "key": "bc:1913647361:-",
@@ -146817,6 +147995,30 @@
       "searchText": "[GNM036] Stationery \n love life all the time"
     },
     {
+      "key": "bc:366181556:-",
+      "kind": "bandcamp",
+      "title": "☯ love life all the time ☯",
+      "artist": "love life all the time",
+      "artUrl": "https://f4.bcbits.com/img/a544950175_16.jpg",
+      "link": "https://lovelifeallthetime.bandcamp.com/album/love-life-all-the-time",
+      "duration": null,
+      "album": "☯ love life all the time ☯",
+      "albumUrl": "https://lovelifeallthetime.bandcamp.com/album/love-life-all-the-time",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=366181556/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "☯ love life all the time ☯ \n love life all the time"
+    },
+    {
       "key": "bc:366181556:2013159171",
       "kind": "bandcamp",
       "title": "☯ rvre bliss ☯ feat. monker178 ☯",
@@ -151647,6 +152849,30 @@
       "searchText": "Evenings \n metoronori"
     },
     {
+      "key": "bc:2480980952:-",
+      "kind": "bandcamp",
+      "title": "forgot reef number",
+      "artist": "Metoronori",
+      "artUrl": "https://f4.bcbits.com/img/a1385372373_16.jpg",
+      "link": "https://ssair.bandcamp.com/album/forgot-reef-number",
+      "duration": null,
+      "album": "forgot reef number",
+      "albumUrl": "https://ssair.bandcamp.com/album/forgot-reef-number",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=2480980952/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "forgot reef number \n Metoronori"
+    },
+    {
       "key": "bc:2719025435:1156291642",
       "kind": "bandcamp",
       "title": "Pearl? Ptyx?",
@@ -152569,6 +153795,30 @@
       "scPlayArtist": "Mifu"
     },
     {
+      "key": "bc:430878210:-",
+      "kind": "bandcamp",
+      "title": "Before the light disappeares forever",
+      "artist": "Mifu",
+      "artUrl": "https://f4.bcbits.com/img/a2813378379_16.jpg",
+      "link": "https://xross-label.bandcamp.com/album/mifu-before-the-light-disappeares-forever",
+      "duration": null,
+      "album": "Mifu - Before the light disappeares forever",
+      "albumUrl": "https://xross-label.bandcamp.com/album/mifu-before-the-light-disappeares-forever",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=430878210/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "Before the light disappeares forever \n Mifu"
+    },
+    {
       "key": "bc:1054807429:2981321290",
       "kind": "bandcamp",
       "title": "plim plem plom.. . .",
@@ -152617,6 +153867,17 @@
           "type": "show",
           "seg": 0,
           "segLabel": "am spritzer",
+          "labels": [
+            "am spritzer"
+          ]
+        },
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
           "labels": [
             "am spritzer"
           ]
@@ -156842,6 +158103,30 @@
       "scPlayArtist": "Глубина Неба"
     },
     {
+      "key": "bc:1119139300:-",
+      "kind": "bandcamp",
+      "title": "I painted my fence in the rain so I could do it all over again",
+      "artist": "music lovers anonymous",
+      "artUrl": "https://f4.bcbits.com/img/a1353564272_16.jpg",
+      "link": "https://portraitureplatform.bandcamp.com/album/i-painted-my-fence-in-the-rain-so-i-could-do-it-all-over-again",
+      "duration": null,
+      "album": "I painted my fence in the rain so I could do it all over again",
+      "albumUrl": "https://portraitureplatform.bandcamp.com/album/i-painted-my-fence-in-the-rain-so-i-could-do-it-all-over-again",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=1119139300/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "I painted my fence in the rain so I could do it all over again \n music lovers anonymous"
+    },
+    {
       "key": "bc:3965648941:3369526915",
       "kind": "bandcamp",
       "title": "the best compliment",
@@ -156926,6 +158211,30 @@
         }
       ],
       "searchText": "October \n music lovers anonymous & staś czekalski \n music lovers anonymous & staś czekalski \n modem 232 \n 232"
+    },
+    {
+      "key": "bc:3604896221:-",
+      "kind": "bandcamp",
+      "title": "Clock In, Clock Out",
+      "artist": "Musica Mosaica",
+      "artUrl": "https://f4.bcbits.com/img/a2831826883_16.jpg",
+      "link": "https://futuraresistenza.bandcamp.com/album/clock-in-clock-out",
+      "duration": null,
+      "album": "Clock In, Clock Out",
+      "albumUrl": "https://futuraresistenza.bandcamp.com/album/clock-in-clock-out",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=3604896221/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "Clock In, Clock Out \n Musica Mosaica"
     },
     {
       "key": "sc:2315997350",
@@ -157847,6 +159156,15 @@
           "type": "show",
           "seg": 11,
           "segLabel": "NikitaPromised You✟",
+          "labels": []
+        },
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
           "labels": []
         }
       ],
@@ -160801,6 +162119,30 @@
       "searchText": "_swelt** \n O A K M I L K \n O A K M I L K \n modem 57 \n 57"
     },
     {
+      "key": "bc:28366204:-",
+      "kind": "bandcamp",
+      "title": "***hidden__+__valley***",
+      "artist": "O A K M I L K",
+      "artUrl": "https://f4.bcbits.com/img/a3449282386_16.jpg",
+      "link": "https://oakmilk.bandcamp.com/album/hidden-valley",
+      "duration": null,
+      "album": "***hidden__+__valley***",
+      "albumUrl": "https://oakmilk.bandcamp.com/album/hidden-valley",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=28366204/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "***hidden__+__valley*** \n O A K M I L K"
+    },
+    {
       "key": "bc:1627255022:2997184783",
       "kind": "bandcamp",
       "title": "+_ _ primal' _sscape_ +",
@@ -161552,6 +162894,30 @@
       "scPlay": 2392125573,
       "scPlayTitle": "Ogel - labufobufo w/ galen tipton",
       "scPlayArtist": "katharsis"
+    },
+    {
+      "key": "bc:3211619469:-",
+      "kind": "bandcamp",
+      "title": "The Whereabouts of Ogel",
+      "artist": "Ogel",
+      "artUrl": "https://f4.bcbits.com/img/a3633690528_16.jpg",
+      "link": "https://katharsis-label.bandcamp.com/album/the-whereabouts-of-ogel",
+      "duration": null,
+      "album": "The Whereabouts of Ogel",
+      "albumUrl": "https://katharsis-label.bandcamp.com/album/the-whereabouts-of-ogel",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=3211619469/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "The Whereabouts of Ogel \n Ogel"
     },
     {
       "key": "bc:3211619469:514622710",
@@ -164852,6 +166218,30 @@
       "searchText": "Mirage FM \n patten \n patten \n modem 163 \n 163"
     },
     {
+      "key": "bc:1878880625:-",
+      "kind": "bandcamp",
+      "title": "Synthetic Water Music",
+      "artist": "Pauline Anna Strom",
+      "artUrl": "https://f4.bcbits.com/img/a2000102701_16.jpg",
+      "link": "https://mappa.bandcamp.com/album/synthetic-water-music",
+      "duration": null,
+      "album": "Synthetic Water Music",
+      "albumUrl": "https://mappa.bandcamp.com/album/synthetic-water-music",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=1878880625/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "Synthetic Water Music \n Pauline Anna Strom"
+    },
+    {
       "key": "bc:1630169128:-",
       "kind": "bandcamp",
       "title": "Paide & Fischerle presents Doubts 2 [ppt44]",
@@ -167237,6 +168627,15 @@
           "labels": [
             "Orange Milk"
           ]
+        },
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
         }
       ],
       "searchText": "Simulated Microcosm \n Popbot \n Orange Milk \n modem 230 \n 230"
@@ -167290,6 +168689,30 @@
         }
       ],
       "searchText": "ye♪♪ow raincoat freestyle¹, l🗴fe_and_schism²+expytora \n porkbelly \n porkbelly \n modem 211 \n 211"
+    },
+    {
+      "key": "bc:3881606648:-",
+      "kind": "bandcamp",
+      "title": "At the Right Place at the Right Time",
+      "artist": "Portamento",
+      "artUrl": "https://f4.bcbits.com/img/a2597548160_16.jpg",
+      "link": "https://coclear.bandcamp.com/album/at-the-right-place-at-the-right-time",
+      "duration": null,
+      "album": "At the Right Place at the Right Time",
+      "albumUrl": "https://coclear.bandcamp.com/album/at-the-right-place-at-the-right-time",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=3881606648/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "At the Right Place at the Right Time \n Portamento"
     },
     {
       "key": "bc:3881606648:985484512",
@@ -168127,6 +169550,15 @@
           "labels": [
             "soak"
           ]
+        },
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
         }
       ],
       "searchText": "anything helps \n prototype money \n ˢᵒᵃᵏ \n modem 242 \n 242 \n anything helps \n ˢᵒᵃᵏ",
@@ -172376,6 +173808,15 @@
           "type": "show",
           "seg": 1,
           "segLabel": "rogergoon",
+          "labels": []
+        },
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
           "labels": []
         }
       ],
@@ -177395,6 +178836,30 @@
       ]
     },
     {
+      "key": "bc:1295454538:-",
+      "kind": "bandcamp",
+      "title": "ACROBATS IN THE NIGHT GARDEN",
+      "artist": "Shmu, Andy Loebs, galen tipton",
+      "artUrl": "https://f4.bcbits.com/img/a3698595915_16.jpg",
+      "link": "https://o0o0o0o0.bandcamp.com/album/acrobats-in-the-night-garden",
+      "duration": null,
+      "album": "ACROBATS IN THE NIGHT GARDEN",
+      "albumUrl": "https://o0o0o0o0.bandcamp.com/album/acrobats-in-the-night-garden",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=1295454538/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "ACROBATS IN THE NIGHT GARDEN \n Shmu, Andy Loebs, galen tipton"
+    },
+    {
       "key": "bc:1714824017:-",
       "kind": "bandcamp",
       "title": "Faith Exotica",
@@ -181002,6 +182467,30 @@
       "scPlay": 1855396434
     },
     {
+      "key": "bc:3008188927:-",
+      "kind": "bandcamp",
+      "title": "hollow carapace",
+      "artist": "strange pressure vessel",
+      "artUrl": "https://f4.bcbits.com/img/a854408010_16.jpg",
+      "link": "https://calligraphyofbear.bandcamp.com/album/hollow-carapace",
+      "duration": null,
+      "album": "hollow carapace",
+      "albumUrl": "https://calligraphyofbear.bandcamp.com/album/hollow-carapace",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=3008188927/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "hollow carapace \n strange pressure vessel"
+    },
+    {
       "key": "bc:3008188927:656489146",
       "kind": "bandcamp",
       "title": "hydrangea",
@@ -183106,6 +184595,30 @@
       "scPlayArtist": "Eco Futurism Corporation"
     },
     {
+      "key": "bc:1119353745:-",
+      "kind": "bandcamp",
+      "title": "How to hold a Hedgehog",
+      "artist": "Tachyon",
+      "artUrl": "https://f4.bcbits.com/img/a2162865285_16.jpg",
+      "link": "https://tachyon6.bandcamp.com/album/how-to-hold-a-hedgehog",
+      "duration": null,
+      "album": "How to hold a Hedgehog",
+      "albumUrl": "https://tachyon6.bandcamp.com/album/how-to-hold-a-hedgehog",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=1119353745/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "How to hold a Hedgehog \n Tachyon"
+    },
+    {
       "key": "bc:1119353745:178016115",
       "kind": "bandcamp",
       "title": "On the top of a grassy mound, a morning star lays on the ground",
@@ -184766,6 +186279,30 @@
       "scPlay": 1998052215,
       "scPlayTitle": "tau contrib - moviestar (subtractive vers)",
       "scPlayArtist": "Cold Storage"
+    },
+    {
+      "key": "bc:245789471:-",
+      "kind": "bandcamp",
+      "title": "myriad sparkle",
+      "artist": "tau contrib",
+      "artUrl": "https://f4.bcbits.com/img/a4182521500_16.jpg",
+      "link": "https://taucontrib.bandcamp.com/album/myriad-sparkle",
+      "duration": null,
+      "album": "myriad sparkle",
+      "albumUrl": "https://taucontrib.bandcamp.com/album/myriad-sparkle",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=245789471/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "myriad sparkle \n tau contrib"
     },
     {
       "key": "bc:3426422156:2353147892",
@@ -188989,6 +190526,30 @@
       "scPlayArtist": "Pho Bho Records"
     },
     {
+      "key": "bc:2012030593:-",
+      "kind": "bandcamp",
+      "title": "Maison",
+      "artist": "Tutoriel",
+      "artUrl": "https://f4.bcbits.com/img/a3200362492_16.jpg",
+      "link": "https://phobhorecords.bandcamp.com/album/maison",
+      "duration": null,
+      "album": "Maison",
+      "albumUrl": "https://phobhorecords.bandcamp.com/album/maison",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=2012030593/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "Maison \n Tutoriel"
+    },
+    {
       "key": "bc:2493830436:1812794473",
       "kind": "bandcamp",
       "title": "notebook city",
@@ -192155,6 +193716,31 @@
       "searchText": "ORGANIC ELEMENT_KII.01.06 \n various artists \n KIIBERBOREA \n modem 52 \n 52"
     },
     {
+      "key": "bc:147029047:-",
+      "kind": "bandcamp",
+      "title": "Some Things Never Change, But We Won't Always Be Around To See Them",
+      "artist": "various artists",
+      "artUrl": "https://f4.bcbits.com/img/a1074454009_16.jpg",
+      "link": "https://portraitureplatform.bandcamp.com/album/some-things-never-change-but-we-wont-always-be-around-to-see-them-2",
+      "duration": null,
+      "album": "Some Things Never Change, But We Won't Always Be Around To See Them",
+      "albumUrl": "https://portraitureplatform.bandcamp.com/album/some-things-never-change-but-we-wont-always-be-around-to-see-them-2",
+      "comp": true,
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=147029047/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "Some Things Never Change, But We Won't Always Be Around To See Them \n various artists"
+    },
+    {
       "key": "bc:2607156325:3791806448",
       "kind": "bandcamp",
       "title": "ssaliva - isolation",
@@ -192598,6 +194184,15 @@
           "labels": [
             "Mondoj"
           ]
+        },
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
         }
       ],
       "searchText": "Oda \n vic bang \n Mondoj \n modem 233 \n 233"
@@ -192870,6 +194465,30 @@
         }
       ],
       "searchText": "Fleeting Images \n Vies \n Blorpus \n modem 247 \n 247"
+    },
+    {
+      "key": "bc:3694621525:-",
+      "kind": "bandcamp",
+      "title": "Schaduw / Fleeting Images",
+      "artist": "Vies",
+      "artUrl": "https://f4.bcbits.com/img/a4191276420_16.jpg",
+      "link": "https://blorpuseditions.bandcamp.com/album/schaduw-fleeting-images",
+      "duration": null,
+      "album": "Schaduw / Fleeting Images",
+      "albumUrl": "https://blorpuseditions.bandcamp.com/album/schaduw-fleeting-images",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=3694621525/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "Schaduw / Fleeting Images \n Vies"
     },
     {
       "key": "bc:3485253275:4165574064",
@@ -203458,6 +205077,30 @@
       "searchText": "ɢʟօʀքʊʟօʊֆ ֆʟʊʀքɛɛ ǟɖʋɛռȶʊʀɛ \n 𖥠 ⚙︎ 𓊆⌖bøne⚕prøtrusiøn⌖𓊇 ⚙︎ 𖥠 \n 𖥠 ⚙︎ 𓊆⌖bøne⚕prøtrusiøn⌖𓊇 ⚙︎ 𖥠 \n modem 252 \n 252"
     },
     {
+      "key": "bc:4056395548:-",
+      "kind": "bandcamp",
+      "title": "ຟɧi๓Şiፈ",
+      "artist": "𖥠 ⚙︎ 𓊆⌖bøne⚕prøtrusiøn⌖𓊇 ⚙︎ 𖥠",
+      "artUrl": "https://f4.bcbits.com/img/a2801503061_16.jpg",
+      "link": "https://boneprotrusion.bandcamp.com/album/i-i",
+      "duration": null,
+      "album": "ຟɧi๓Şiፈ",
+      "albumUrl": "https://boneprotrusion.bandcamp.com/album/i-i",
+      "embedSrc": "https://bandcamp.com/EmbeddedPlayer/album=4056395548/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/",
+      "shows": [
+        {
+          "number": null,
+          "slug": "best-releases-of-2026",
+          "date": "27. 12. 2026",
+          "type": "list",
+          "seg": null,
+          "segLabel": null,
+          "labels": []
+        }
+      ],
+      "searchText": "ຟɧi๓Şiፈ \n 𖥠 ⚙︎ 𓊆⌖bøne⚕prøtrusiøn⌖𓊇 ⚙︎ 𖥠"
+    },
+    {
       "key": "bc:701408169:-",
       "kind": "bandcamp",
       "title": "Flash",
@@ -204346,5 +205989,5 @@
       "searchText": "Nazo House \n 食品まつり a.k.a. foodman \n Diskotopia \n modem 26 \n 26"
     }
   ],
-  "tracksGeneratedAt": "2026-12-19T13:28:27.678Z"
+  "tracksGeneratedAt": "2026-12-27T14:07:51.794Z"
 }
