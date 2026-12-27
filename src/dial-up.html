@@ -11,7 +11,7 @@
         !window.location.search.includes('embedded') &&
         !document.querySelector('nav') && 
         window === window.top) {
-      window.location.replace('/?redirect=' + encodeURIComponent(window.location.pathname.replace(/^\/|\.html$/g, '')));
+      window.location.replace('/?redirect=' + encodeURIComponent(window.location.pathname.replace(/^\/|\.html$/g, '')) + window.location.hash); // the #hash: a direct link to a mix
     }
   </script>
   <style>
@@ -180,16 +180,6 @@
       .back-arrow { font-size: 18px !important; padding: 3px 9px !important; right: 12px !important; } /* !important: the script that shows it sets its size inline */
     }
   </style>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/pixi.js/7.2.4/pixi.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/pixi-apngandgif@latest/dist/pixi-apngandgif.min.js"></script>
-  <script type="module">
-    // Import the loadSpritesheet function and attach it to window.Framework.
-    import { loadSpritesheet } from './framework.js';
-    window.Framework = { loadSpritesheet };
-    // Set a ready promise so that other scripts can await this if needed.
-    window.frameworkReadyPromise = Promise.resolve(window.Framework);
-    console.log("Framework loaded:", window.Framework);
-  </script>
 </head>
 <body>
   <button class="back-arrow" onclick="window.location.hash = ''">←</button>
@@ -280,32 +270,8 @@
     </div>
   </div>
   <script>
-    // Suppress all external framework errors immediately
-    const originalError = window.onerror;
-    window.onerror = function(message, source, lineno, colno, error) {
-      // Suppress import statement errors and null addEventListener errors
-      if (message && (
-          message.includes('import statement') || 
-          message.includes('addEventListener') ||
-          message.includes('Cannot read properties of null')
-        )) {
-        return true; // Suppress the error
-      }
-      // Call original error handler if it exists
-      if (originalError) {
-        return originalError.call(this, message, source, lineno, colno, error);
-      }
-      return false;
-    };
-
-    // Also suppress unhandled promise rejections
-    window.addEventListener('unhandledrejection', function(event) {
-      if (event.reason && event.reason.message && 
-          (event.reason.message.includes('import statement') || 
-           event.reason.message.includes('addEventListener'))) {
-        event.preventDefault();
-      }
-    });
+    // No top-level const / let here: this script runs again on every visit to the page
+    // (index.html's loadPage), and declaring one twice stops the whole script.
 
     // Make these available globally for reinitialization
     window.assetData = null;
@@ -387,10 +353,7 @@
         window.mixSequences?.clear();
     }
 
-    // Clean up when navigating away
-    window.addEventListener('unload', cleanup);
-    window.addEventListener('beforeunload', cleanup);
-    // Also clean up when this script is re-run
+    // Clean up when this script is re-run
     cleanup();
 
     function showIframeForMix() {
@@ -667,16 +630,13 @@
     addHoverListeners();
 
     // Initialize hashchange listener and back button
-    window.addEventListener('hashchange', showIframeForMix);
-    document.addEventListener('DOMContentLoaded', showIframeForMix);
+    // (one listener, even though this script re-runs per visit; quiet on the other pages)
+    window.removeEventListener('hashchange', window.__dialUpHash);
+    window.__dialUpHash = () => { if (document.querySelector('.dial-up-list')) showIframeForMix(); };
+    window.addEventListener('hashchange', window.__dialUpHash);
     
     // Also check immediately when script loads
     showIframeForMix();
-
-    const backArrow = document.querySelector('.back-arrow');
-    backArrow.addEventListener('click', () => {
-        window.location.hash = '';
-    });
   </script>
 </body>
 </html>

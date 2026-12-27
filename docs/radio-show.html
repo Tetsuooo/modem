@@ -173,10 +173,7 @@
     function initializeRadioShow() {
       const grid = document.querySelector('.number-grid');
       if (!grid) {
-        console.warn('Grid element not found');
-        // If grid isn't found, retry after a short delay
-        setTimeout(initializeRadioShow, 100);
-        return;
+        return; // already left the page (this also runs on timers): nothing to fill
       }
 
       // Clear any existing content and preview

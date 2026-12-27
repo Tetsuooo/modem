@@ -253,7 +253,9 @@
     }
   </style>
   <!-- Cloudflare Web Analytics (visitor counts, no cookies) -->
-  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "761e93e4dc4b4e6c9fe42ee991d07513"}'></script>
+  <!-- async, like SoundCloud's api.js below: a slow or stuck third-party script otherwise holds
+       back DOMContentLoaded, and with it every page of the site (it stayed blank) -->
+  <script async type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "761e93e4dc4b4e6c9fe42ee991d07513"}'></script>
 </head>
 <body>
   <canvas id="swirlyCanvas"></canvas>
@@ -354,6 +356,12 @@
   <script>
     // Handle redirect from 404.html for GitHub Pages SPA
     (function(l) {
+      // "/radio-show/" -> "/radio-show": pages and assets are fetched relative to the
+      // address, so with the "/" at the end nothing was found and the page stayed blank
+      function dropEndSlash() {
+        const p = l.pathname.replace(/\/+$/, '');
+        if (p && p !== l.pathname) window.history.replaceState(null, null, p + l.search + l.hash);
+      }
       // Check for redirect parameter from subpages
       const urlParams = new URLSearchParams(l.search);
       const redirectPath = urlParams.get('redirect');
@@ -366,6 +374,7 @@
         window.history.replaceState(null, null, cleanUrl);
         // Set a flag so we know to load this page after DOM loads
         window.initialRedirectPath = redirectPath;
+        dropEndSlash();
         return;
       }
       
@@ -378,6 +387,7 @@
             l.pathname.slice(0, -1) + decoded + l.hash
         );
       }
+      dropEndSlash();
     }(window.location));
 
     // One dashed line of the background. Every dash has its own equal slot along the path
@@ -642,11 +652,15 @@
         if (PAGES.has(seg)) return loadPage(seg);
         return loadArchiveSlug(seg);
       }
+      // Which load is the newest, and which page it is for. A page that arrives after a
+      // newer click is dropped (it used to replace the page the visitor had gone on to).
+      let loadSeq = 0, currentPage = null;
       function loadArchiveSlug() {
         // If the archive fragment is already mounted, just re-route it from the
         // current path (no re-fetch / no flash); otherwise mount it and let its
         // own router pick the slug up from location.pathname.
         if (document.querySelector('.modem-archive') && window.routeArchive) {
+          loadSeq++; currentPage = 'archive';
           window.routeArchive();
           return Promise.resolve();
         }
@@ -711,8 +725,10 @@
       window.updateActiveNavGlobal = updateActiveNav;
 
       async function loadPage(url) {
+        const seq = ++loadSeq;
         try {
           const navKey = url.replace(/\.html$/, '');
+          currentPage = navKey;
           // 'archive' has no nav link of its own — leave the underline as-is
           // (whatever the previous page/slug resolved to) rather than clear
           // it, since archive.html will correct it to radio-show or
@@ -775,6 +791,7 @@
             throw new Error(`Failed to load ${fetchUrl}`);
           }
           const html = await response.text();
+          if (seq !== loadSeq) return; // clicked on meanwhile
           const parser = new DOMParser();
           const doc = parser.parseFromString(html, 'text/html');
 
@@ -821,40 +838,6 @@
 
           if (url === 'year-end-lists.html' || url === 'year-end-lists') {
             initializeYearEndListsHover();
-          } else if (url === 'dial-up.html' || url === 'dial-up') {
-            if (window.loadAssetData) {
-              window.loadAssetData();
-            }
-            const dialUpItems = document.querySelectorAll('.dial-up-item');
-            if (dialUpItems.length > 0 && window.updatePreview) {
-              dialUpItems.forEach((link) => {
-                link.addEventListener('mouseenter', () => {
-                  if (window.sampleInterval) {
-                    clearInterval(window.sampleInterval);
-                  }
-                  const mixNum = link.href.split('#mix')[1];
-                  window.mixSequences?.delete(window.getMixKey(mixNum));
-                  window.updatePreview(mixNum);
-                  window.sampleInterval = setInterval(() => {
-                    window.updatePreview(mixNum);
-                  }, 500);
-                });
-
-                link.addEventListener('mouseleave', () => {
-                  if (window.sampleInterval) {
-                    clearInterval(window.sampleInterval);
-                    window.sampleInterval = null;
-                  }
-                  if (window.preview) {
-                    window.preview.style.opacity = '0';
-                  }
-                });
-              });
-            }
-            if (window.showIframeForMix) {
-              window.showIframeForMix();
-              window.addEventListener('hashchange', window.showIframeForMix);
-            }
           } else if (url === 'radio-show.html' || url === 'radio-show') {
             const initGrid = () => {
               const grid = document.querySelector('.number-grid');
@@ -914,11 +897,11 @@
           if (existingIframe) {
             existingIframe.parentNode.removeChild(existingIframe);
           }
-          history.pushState("", document.title, window.location.pathname + window.location.search);
-          
-          const page = link.getAttribute('href').replace('/', '');
-          loadPage(page);
-          history.pushState({}, '', link.getAttribute('href'));
+          // one history entry per click (there were two, so "back" took two presses), and
+          // none for the page that's already open
+          const href = link.getAttribute('href');
+          if (window.location.pathname + window.location.hash !== href) history.pushState({}, '', href);
+          loadPage(href.replace('/', ''));
         });
       });
 
@@ -942,6 +925,10 @@
           existingIframe.parentNode.removeChild(existingIframe);
         }
         
+        // opening / closing a mix only changes the #hash: dial-up.html's own hashchange
+        // handler does that, the list under it stays (and keeps its scroll position)
+        if (currentPage === 'dial-up' && window.location.pathname === '/dial-up') return;
+
         routeSegment(window.location.pathname);
       });
     });
@@ -1610,7 +1597,8 @@
     <a class="mp-show" id="mp-show"></a>
   </div>
 
-  <script src="https://w.soundcloud.com/player/api.js"></script>
+  <!-- async: everything that uses SC waits for it (see the wait() loops) -->
+  <script async src="https://w.soundcloud.com/player/api.js"></script>
   <script>
     // Live-tracklist timestamps (where each track starts in each show's SoundCloud
     // upload — scripts/tracklists/README.md), fetched once and shared by the show
@@ -2020,7 +2008,7 @@
           if (spareReady) takeOverFromSpare(); else { w.pause(); return; }
         }
         if (w !== widget) return;
-        playing = true; toggleBtn.innerHTML = ICON_PAUSE; wantPlaying = true;
+        playing = true; toggleBtn.innerHTML = ICON_PAUSE; wantPlaying = true; skipped = 0;
         el.classList.add('mp-playing'); // the tap window over the play button steps aside (.mp-tapwin)
         if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'playing';
         resolvePermalink();
@@ -2355,7 +2343,7 @@
           iframe.src = 'https://w.soundcloud.com/player/?url=' + encodeURIComponent(item.apiUrl) +
             '&auto_play=true&visual=false&show_comments=false&show_artwork=false&buying=false&sharing=false&download=false&hide_related=true';
           const wait = (n) => {
-            if (window.SC && SC.Widget) bindWidget();
+            if (window.SC && SC.Widget) { bindWidget(); if (!APP) widget.bind(SC.Widget.Events.READY, () => skipIfDead(item)); }
             else if (n > 0) return setTimeout(() => wait(n - 1), 100);
           };
           wait(80);
@@ -2386,12 +2374,28 @@
         }
         widget.load(item.apiUrl, Object.assign({}, LOAD_OPTS, {
           auto_play: true,
-          callback: function () { if (wantPlaying && widget) widget.play(); },
+          callback: function () { if (wantPlaying && widget) widget.play(); skipIfDead(item); },
         }));
+      }
+
+      // A track that's gone from SoundCloud (removed / private) loads but never plays: the
+      // player sat silent at 0:00. Once it has loaded, ask what it holds, and go on to the
+      // next one (or the previous, after a tap on that). At most 5 in a row, so a SoundCloud
+      // outage doesn't run through the whole queue. App browsers check in loadPaused().
+      let skipDir = 1, skipped = 0;
+      function skipIfDead(item) {
+        if (APP || !widget || current !== item) return;
+        widget.getCurrentSound((s) => {
+          if (current !== item || !wantPlaying || playing) return; // moved on / closed / it plays
+          if (s && s.title && s.streamable !== false && s.policy !== 'BLOCK') return;
+          deadUrls.add(item.apiUrl);
+          if (++skipped <= 5 && nextAlive(idx, skipDir) !== idx) go(skipDir);
+        });
       }
 
       function go(delta) {
         if (!queue.length || !widget) return;
+        skipDir = delta < 0 ? -1 : 1;
         idx = deadUrls.size ? nextAlive(idx, delta < 0 ? -1 : 1) : (idx + delta + queue.length) % queue.length;
         loadAndPlay(queue[idx]);
         preloadSpare();
