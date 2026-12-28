@@ -21,6 +21,13 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
 - Known: build-track-index looks SoundCloud playlists up as tracks, so a playlist can get a wrong title
   in the search index (Blue:Gem OST, also in modem-247). The players are right.
 
+## Community lists 2026 on the site (2026-12-28)
+
+The same way, from the Community lists tab: `node scripts/add-list-from-builder.js --year 2026 --community`,
+  then `add-list-to-page.js --year 2026 --slug modem-community-lists-2026 --name "community lists" --cover
+  community2026`, then the usual rebuild steps. A list that comes later: put it in the tab ("formatted") and run
+  the same steps again. Both the tab's "View on page" and this use `community.js` postPage().
+
 ## Year-end tab scroll bar + Bandcamp outages in Health (2026-12-27)
 
 - Year-end tab: the page scroll bar kept coming and going on the Surface. `fitCols()` tries a height a

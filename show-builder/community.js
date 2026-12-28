@@ -101,6 +101,27 @@ function postHtml(yearData) {
   return { html: out.join('\n'), count: people.length };
 }
 
+// the year's lists as if they were the radioštudent page — what the site's own scraper
+// (scripts/scrape-modem.js parsePage) reads: for "View on page" and scripts/add-list-from-builder.js
+const readyOf = (yearData) => (yearData.people || []).filter((p) => !p.deleted && ['formatted', 'published'].includes(p.status) && picksOf(p).length);
+function postPage(year, yearData) {
+  const { html, count } = postHtml(yearData);
+  const ready = readyOf(yearData);
+  const page = `<!doctype html><html><head><meta property="og:title" content="${escapeHtml(`modem community lists ${year}`)}"></head><body>
+<div class="field field--name-body field__item">
+${html}
+</div>
+<div class="field field--name-field-umetniki">
+${ready.filter((p) => p.kind === 'friend').map((p) => `<a href="#">${escapeHtml(p.name)}</a>`).join('\n')}
+</div>
+<div class="field field--name-field-zalozba">
+${ready.filter((p) => p.kind !== 'friend').map((p) => `<a href="#">${escapeHtml(p.name)}</a>`).join('\n')}
+</div>
+</body></html>`;
+  return { page, count, ready };
+}
+const yearLists = (year) => ({ ...emptyYear(), ...(readJson(FILE, {})[year] || {}) });
+
 function mount(app) {
   app.get('/cl/state', (req, res) => {
     const year = Number(req.query.year) || new Date().getFullYear();
@@ -188,24 +209,11 @@ function mount(app) {
   app.post('/cl/view', async (req, res) => {
     try {
       const year = Number((req.body || {}).year) || new Date().getFullYear();
-      const all = readJson(FILE, {});
-      const { html, count } = postHtml(all[year] || emptyYear());
+      const { page, count, ready } = postPage(year, yearLists(year));
       if (!count) return res.status(400).json({ ok: false, error: 'nobody at "formatted" or "published" yet — nothing to show' });
-      const ready = (all[year].people || []).filter((p) => !p.deleted && ['formatted', 'published'].includes(p.status) && picksOf(p).length);
       // each name's small picture, as the published lists have (list-logos.js) — fetched once
       const logos = require('./list-logos').ensureLogos(ready);
       const slug = `modem-community-lists-${year}-preview`;
-      const page = `<!doctype html><html><head><meta property="og:title" content="${escapeHtml(`modem community lists ${year}`)}"></head><body>
-<div class="field field--name-body field__item">
-${html}
-</div>
-<div class="field field--name-field-umetniki">
-${ready.filter((p) => p.kind === 'friend').map((p) => `<a href="#">${escapeHtml(p.name)}</a>`).join('\n')}
-</div>
-<div class="field field--name-field-zalozba">
-${ready.filter((p) => p.kind !== 'friend').map((p) => `<a href="#">${escapeHtml(p.name)}</a>`).join('\n')}
-</div>
-</body></html>`;
       const { parsePage } = require('../scripts/scrape-modem.js');
       const rec = parsePage(slug, page, 'list');
       const d = new Date();
@@ -284,4 +292,4 @@ ${ready.filter((p) => p.kind !== 'friend').map((p) => `<a href="#">${escapeHtml(
   });
 }
 
-module.exports = { mount, postHtml, parsePick };
+module.exports = { mount, postPage, yearLists, postHtml, parsePick };
