@@ -953,8 +953,8 @@
    "status": "active"
   },
   {
-   "key": "muzik",
-   "name": "Muzik",
+   "key": "xross",
+   "name": "Xross",
    "kind": "label",
    "shows": [
     227,
@@ -966,7 +966,7 @@
    "instagram": "",
    "note": "",
    "big": false,
-   "handNote": "now called Xross on SoundCloud (muzik-label.bandcamp.com is gone)",
+   "handNote": "used to be called Muzik (muzik-label.bandcamp.com is gone)",
    "guessed": false,
    "bc": null,
    "soundcloud": "https://soundcloud.com/xross_label",
@@ -5229,13 +5229,6 @@
    "note": "",
    "updated": 1796232585406
   },
-  "muzik": {
-   "bandcamp": "",
-   "soundcloud": "https://soundcloud.com/xross_label",
-   "kind": "label",
-   "note": "now called Xross on SoundCloud (muzik-label.bandcamp.com is gone)",
-   "updated": 1796232585406
-  },
   "unseelie": {
    "bandcamp": "https://unseelie-nyc.bandcamp.com",
    "soundcloud": "",
@@ -5354,6 +5347,14 @@
    "kind": "label",
    "note": "",
    "updated": 1796232585406
+  },
+  "xross": {
+   "bandcamp": "",
+   "soundcloud": "https://soundcloud.com/xross_label",
+   "kind": "label",
+   "note": "used to be called Muzik (muzik-label.bandcamp.com is gone)",
+   "updated": 1798461466516
   }
- }
+ },
+ "fixedAt": 1798461466517
 }

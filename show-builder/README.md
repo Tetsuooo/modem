@@ -21,6 +21,12 @@ Runs on your own computer only (nothing here is public). Last big update: 2026-1
 - Known: build-track-index looks SoundCloud playlists up as tracks, so a playlist can get a wrong title
   in the search index (Blue:Gem OST, also in modem-247). The players are right.
 
+## Muzik is now Xross (2026-12-28)
+
+- The tag: overrides.json tagMerges "Muzik": "Xross". The rest (old Bandcamp address in links, headings and
+  search text of shows 227, 237, 247, 250): `scripts/label-renames.js`, run by apply-overrides.js on every build.
+  Another label that changes its name goes in the same two places.
+
 ## Community lists 2026 on the site (2026-12-28)
 
 The same way, from the Community lists tab: `node scripts/add-list-from-builder.js --year 2026 --community`,
