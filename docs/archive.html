@@ -194,6 +194,8 @@
 
     .modem-body { font-size: 1rem; line-height: 1.5; word-break: break-word; }
     .modem-body p { margin: 0.4rem 0; }
+    /* the "★ 28 labels and friends … ★" line: a hair tighter, so both stars fit on one line */
+    .modem-body p.list-intro { letter-spacing: -0.01em; }
     .modem-body a { color: #0645ad; }
     /* separation between entries: gap ABOVE each heading, tight to its own embed */
     .modem-body .seg-marker { scroll-margin-top: 5rem; margin: 1.8rem 0 0.3rem; }
@@ -1991,6 +1993,8 @@
           .replace(/[̀-ͯ]/g, '').replace(/[\s._*|~^;:`'"()[\]/\\?<>-]/g, '');
       }
       function injectLabelLogos(body, rec) {
+        const intro = body.querySelector('p');
+        if (intro && /^\s*★/.test(intro.textContent)) intro.classList.add('list-intro');
         // Spacing (margin-top) applies to every entry right away, regardless
         // of whether a logo resolves — otherwise the rhythm looks uneven for
         // the (up to a couple) entries with no logo, until/unless one loads.
