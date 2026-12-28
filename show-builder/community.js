@@ -86,6 +86,9 @@ function postHtml(yearData) {
   const intro = (yearData.intro && yearData.intro.text) || DEFAULT_INTRO(people.length);
   const out = [`<p><strong>${escapeHtml(intro)}</strong></p>`];
   for (const p of people) {
+    // three empty lines between the lists and one under the intro, as in the 2025 post: radioštudent puts no space between
+    // paragraphs (modemodemodem.xyz makes its own; its scraper drops these) — Matej 2026-12-28
+    out.push(...Array(out.length > 1 ? 3 : 1).fill('<p>&nbsp;</p>'));
     const link = p.soundcloud || p.bandcamp;
     // the linked run is 30 slashes (7, then 14 on 12-09) so the link is easy to spot — Matej 2026-12-18
     const run = '/'.repeat(30);
