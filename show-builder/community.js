@@ -47,7 +47,7 @@ function writePast(past) {
   fs.writeFileSync(PAST + '.tmp', JSON.stringify(past, null, 1));
   fs.renameSync(PAST + '.tmp', PAST);
 }
-const DEFAULT_INTRO = (n) => `★ ${n} labels and friends in alphabetical order and ${n} of their best-of lists in no particular order ★`;
+const DEFAULT_INTRO = (n) => `★ ${n} labels and friends in alphabetical order and ${n} of their best-of lists in no particular order★`;
 const emptyYear = () => ({ people: [], intro: { text: '', updated: 0 } });
 
 // "Artist - Title (Label) | link" → { text, label, url }; a line without " - " stays plain text
