@@ -40819,6 +40819,12 @@
    "bc:a:430878210": {
     "label": "Xross",
     "labelLink": "https://soundcloud.com/xross_label"
+   },
+   "bc:a:245789471": {
+    "label": ""
+   },
+   "bc:a:1834293393": {
+    "labelLink": "https://soundcloud.com/jollies_records"
    }
   },
   "gatheredAt": "2026-12-19T13:48:57.020Z",
@@ -40850,10 +40856,10 @@
    253,
    254
   ],
-  "savedAt": 1798380370797,
+  "savedAt": 1798503560838,
   "draftShow": null,
   "draftSig": "a0ec15a39b1dede7",
-  "picksAt": 1798380370797
+  "picksAt": 1798503560838
  },
  "aliases": {
   "groups": [

@@ -79,7 +79,16 @@ function withEdits(c, e) {
     out.artist = 'V/A';
     out.artistUrl = null;
   }
+  if (!(e && typeof e.title === 'string' && e.title.trim())) out.title = withoutArtist(out.title, out.artist);
   return out;
+}
+// Labels often name the artist in the title on their page ("Mifu - Before the light…",
+// "[awa005] 0xygen - Dolla 0xides"), and the list puts the artist in front already: once is
+// enough. A title fixed by hand stays as typed. Same rule in public/yearend.js. — Matej 2026-12-29
+function withoutArtist(title, artist) {
+  if (artist === 'V/A') title = String(title || '').replace(/\s*[([]\s*(?:v\s*\/\s*a|various(?:\s+artists)?)\s*[)\]]\s*$/i, '') || title; // "Eraser Anthems (V/A)" by V/A
+  const m = String(title || '').match(/^\s*(?:\[[^\]]*\]\s*)?(.+?)\s+[-–—]\s+(\S.*)$/);
+  return m && spelled(artist) && spelled(m[1]) === spelled(artist) ? m[2].trim() : title;
 }
 const origin = (u) => { try { return new URL(u).origin; } catch (e) { return null; } };
 
@@ -332,4 +341,4 @@ function mount(app) {
   });
 }
 
-module.exports = { mount, listHtml, selfReleased, withEdits, LIST_SIZE };
+module.exports = { mount, listHtml, selfReleased, withEdits, withoutArtist, LIST_SIZE };

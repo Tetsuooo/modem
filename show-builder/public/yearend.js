@@ -175,7 +175,15 @@
       if (!out.label && !(e && e.label === '')) out.label = c.account || c.artist;
       out.artist = 'V/A';
     }
+    if (!(e && typeof e.title === 'string' && e.title.trim())) out.title = withoutArtist(out.title, out.artist);
     return out;
+  }
+  // "Mifu - Before the light…" by Mifu → "Before the light…" (year-end.js's withoutArtist())
+  const plainName = (s) => String(s || '').normalize('NFKD').replace(/\p{M}/gu, '').replace(/\p{Cf}/gu, '').toLowerCase().replace(/\s+/g, ' ').trim();
+  function withoutArtist(title, artist) {
+    if (artist === 'V/A') title = String(title || '').replace(/\s*[([]\s*(?:v\s*\/\s*a|various(?:\s+artists)?)\s*[)\]]\s*$/i, '') || title; // "Eraser Anthems (V/A)" by V/A
+    const m = String(title || '').match(/^\s*(?:\[[^\]]*\]\s*)?(.+?)\s+[-–—]\s+(\S.*)$/);
+    return m && plainName(artist) && plainName(m[1]) === plainName(artist) ? m[2].trim() : title;
   }
 
   // ---------- small pieces -----------------------------------------------------------
